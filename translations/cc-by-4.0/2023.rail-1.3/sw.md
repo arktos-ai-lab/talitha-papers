@@ -43,7 +43,7 @@ Seti ya data ya Vuk'uzenzele iliundwa kutokana na matoleo ya jarida la serikali 
 
 ## 2.1.1 Uundaji wa Vuk'uzenzele
 
-Data ghafi ya Vuk'uzenzele inakusanywa kutoka kwa matoleo ya PDF ya jarida hilo. Toleo kuu la Vuk'uzenzele liko katika lugha ya Kiingereza. Ni makala chache tu kati ya hizi za Kiingereza zinazotafsiriwa katika lugha nyingine 10 rasmi za Afrika Kusini (Afrikaans, isiNdebele, isiXhosa, IsiZulu, Sepedi, Sesotho, siSwati, Tshivenda, Xitsonga na Setswana). Kwa hivyo, tuliunda bomba la kazi ili kutambua ni makala zipi zinapaswa kutolewa kutoka kwa pdf ya kila lugha kutoka toleo maalum. Makala binafsi zilitolewa na kuwekwa kwenye faili za maandishi. Faili za maandishi zilizotolewa bado zina changamoto fulani kutokana na utoaji wa PDF. Ili kuzisafisha, mwanachama wa timu hupitia kila faili ya maandishi iliyotolewa na kuiunda kama ifuatavyo:
+Data ghafi ya Vuk'uzenzele inakusanywa kutoka kwa matoleo ya PDF ya jarida hilo. Toleo kuu la Vuk'uzenzele liko katika lugha ya Kiingereza. Ni makala chache tu kati ya hizi za Kiingereza zinazotafsiriwa katika lugha nyingine 10 rasmi za Afrika Kusini (Afrikaans, isiNdebele, isiXhosa, IsiZulu, Sepedi, Sesotho, siSwati, Tshivenda, Xitsonga na Setswana). Kwa hivyo, tuliunda mnyororo wa usindikaji ili kutambua ni makala zipi zinapaswa kutolewa kutoka kwa pdf ya kila lugha kutoka toleo maalum. Makala binafsi zilitolewa na kuwekwa kwenye faili za maandishi. Faili za maandishi zilizotolewa bado zina changamoto fulani kutokana na utoaji wa PDF. Ili kuzisafisha, mwanachama wa timu hupitia kila faili ya maandishi iliyotolewa na kuiunda kama ifuatavyo:
 
 Mstari wa 1: Kichwa cha makala (kwa lugha)
 
@@ -85,7 +85,7 @@ Muundo huu unafanya iwe rahisi kwa watafiti na wachambuzi kufanya kazi mbalimbal
 
 ## 3 Korasi kama msingi wa kazi nyingine za NLP na utafiti zaidi
 
-Mbali na kusaidia uundaji wa miundo ya NMT (iliyojadiliwa katika sehemu inayofuata), seti zetu za data zina uwezo wa kutumika kama msingi wa kazi nyingine nyingi za NLP zaidi ya tafsiri. Tunaamini kwamba seti hizi za data zitakuwa rasilimali muhimu kwa ajili ya utafiti wa mawasiliano ya serikali ya Afrika Kusini, na kwamba zinaweza kutumika kwa uundaji wa moja kwa moja wa uainishaji/uainishaji wa nyaraka za lugha nyingi (Schwenk na Li, 2018), kurahisisha (Lu et al., 2021; Siddharthan, 2014; Martin et al., 2022), uchimbaji wa huluki (Tedeschi et al., 2021; Chen et al., 2018; Pappu et al., 2017; Emelyanov na Artemova, 2019), na kazi nyingine za NLP. Ili kupanua zaidi manufaa ya seti ya data, tunapendekeza kuangalia kazi kama vile Parallel Meaning Bank (Abzianidze et al., 2017), ambayo inaweza kutumika kama msukumo wa kuhamisha maarifa kutoka lugha moja hadi nyingine na kutoa vigezo vipya ambavyo vinaweza kusaidia Lugha za Afrika Kusini mwa Afrika zaidi ya Afrika Kusini. Tunatazamia seti hizi za data kuwa kianzio cha utafiti zaidi katika eneo la NLP ya lugha nyingi kwa lugha za Afrika Kusini na Lugha za Afrika.
+Mbali na kusaidia uundaji wa miundo ya NMT (iliyojadiliwa katika sehemu inayofuata), seti zetu za data zina uwezo wa kutumika kama msingi wa kazi nyingine nyingi za NLP zaidi ya tafsiri. Tunaamini kwamba seti hizi za data zitakuwa rasilimali muhimu kwa ajili ya utafiti wa mawasiliano ya serikali ya Afrika Kusini, na kwamba zinaweza kutumika kwa uundaji wa moja kwa moja wa uainishaji/uainishaji wa nyaraka za lugha nyingi (Schwenk na Li, 2018), kurahisisha (Lu et al., 2021; Siddharthan, 2014; Martin et al., 2022), uchimbaji wa huluki (Tedeschi et al., 2021; Chen et al., 2018; Pappu et al., 2017; Emelyanov na Artemova, 2019), na kazi nyingine za NLP. Ili kupanua zaidi manufaa ya seti ya data, tunapendekeza kuangalia kazi kama vile Parallel Meaning Bank (Abzianidze et al., 2017), ambayo inaweza kutumika kama msukumo wa kuhamisha maarifa kutoka lugha moja hadi nyingine na kutoa vigezo vipya ambavyo vinaweza kusaidia lugha za Afrika Kusini mwa Afrika zaidi ya Afrika Kusini. Tunatazamia seti hizi za data kuwa kianzio cha utafiti zaidi katika eneo la NLP ya lugha nyingi kwa lugha za Afrika Kusini na lugha za Afrika.
 
 ## 4 Mbinu za Uchakataji na Ukusanyaji
 
@@ -125,7 +125,7 @@ Kubadilisha mfululizo wa alama za uakifishaji, kama vile nukta, nukta mbili, nus
 
 ## 4.2 Upangaji wa Korasi
 
-Mara tu baada ya kuchakatwa awali, maandishi yalipitishwa kwa kigawanyaji cha NLTK "punkt" ambacho kinarudisha vekta ya tokeni za sentensi. Sentensi za n zilizogawanywa katika tokeni zilitumwa kwa kisimbuzi cha LASER ambacho kinazisimba kuwa vekta za sentensi za n, kila moja ikiwa na urefu wa 1024. Vekta za sentensi zinalinganishwa na algoriti ya ufanano wa kosini ilitekelezwa ili kutoa alama kutoka 0 hadi 1 kuhusu ufanano wa vekta hizo mbili kama ilivyoelezwa katika sehemu ya 4.2.1.
+Mara tu baada ya kuchakatwa awali, maandishi yalipitishwa kwa kigawanya tokeni cha NLTK "punkt" ambacho kinarudisha vekta ya tokeni za sentensi. Sentensi za n zilizogawanywa katika tokeni zilitumwa kwa kisimbuzi cha LASER ambacho kinazisimba kuwa vekta za sentensi za n, kila moja ikiwa na urefu wa 1024. Vekta za sentensi zinalinganishwa na algoriti ya ufanano wa kosini ilitekelezwa ili kutoa alama kutoka 0 hadi 1 kuhusu ufanano wa vekta hizo mbili kama ilivyoelezwa katika sehemu ya 4.2.1.
 
 ## 4.2.1 Usimbaji wa LASER
 
@@ -147,9 +147,9 @@ Kwa seti za data zilizolinganishwa rahisi, sentensi chanzi na sentensi lengwa zi
 
 ## 5 Vigezo vya NMT
 
-Korasi ndogo za sentensi zilizolinganishwa, kwa Lugha za Afrika zenye rasilimali chache, zinakwamisha ubora wa modeli za NMT zinazofunzwa kutoka mwanzo (Martinus and Abbott, 2019; Nekoto et al., 2020; Adelani et al., 2022). Hivi karibuni Adelani et al. (2022) walishughulikia tatizo hili kwa kurekebisha vizuri modeli za lugha nyingi kwa kiwango kikubwa, ikiwemo modeli ya M2M100 (Fan et al., 2021), kwenye idadi ndogo ya sentensi zilizolinganishwa. Modeli ya M2M100 ni modeli ya lugha ya Nyingi-kwa-Nyingi isiyozingatia Kiingereza iliyofunzwa kutafsiri moja kwa moja kati ya lugha 100, ikiwemo lugha rasmi tano za Afrika Kusini (Fan et al., 2021). Adelani et al. (2022) walionyesha jinsi ya kutumia modeli hii kwa ufanisi kwa kiasi kidogo cha data, ili kuunda mifumo ya NMT kwa lugha na vikoa ambavyo havijajumuishwa katika mafunzo ya awali.
+Korasi ndogo za sentensi zilizolinganishwa, kwa lugha za Afrika zenye rasilimali chache, zinakwamisha ubora wa modeli za NMT zinazofunzwa kutoka mwanzo (Martinus and Abbott, 2019; Nekoto et al., 2020; Adelani et al., 2022). Hivi karibuni Adelani et al. (2022) walishughulikia tatizo hili kwa kurekebisha vizuri modeli za lugha nyingi kwa kiwango kikubwa, ikiwemo modeli ya M2M100 (Fan et al., 2021), kwenye idadi ndogo ya sentensi zilizolinganishwa. Modeli ya M2M100 ni modeli ya lugha ya Nyingi-kwa-Nyingi isiyozingatia Kiingereza iliyofunzwa kutafsiri moja kwa moja kati ya lugha 100, ikiwemo lugha rasmi tano za Afrika Kusini (Fan et al., 2021). Adelani et al. (2022) walionyesha jinsi ya kutumia modeli hii kwa ufanisi kwa kiasi kidogo cha data, ili kuunda mifumo ya NMT kwa lugha na vikoa ambavyo havijajumuishwa katika mafunzo ya awali.
 
-Kwa kujenga juu ya kazi yao, tunaunda vigezo vya msingi vya tafsiri kwa seti za data za Vuk'uzenzele na ZA-gov-multilingual, katika kikoa cha machapisho ya serikali, kwa kurekebisha vizuri modeli ya M2M100. Ili kutoa matokeo yetu katika muktadha na kwa madhumuni ya kulinganisha, pia tunarekebisha vizuri modeli ya M2M100 kwenye vikundi vidogo vya korasi sambamba zilizopo za Autshumato zilizopatikana kutoka Kituo cha Afrika Kusini cha Rasilimali za Lugha za Kidijitali (McKellar, (2021,2,2,2,0,2) (https://sadilar.org). Tunaelekeza juhudi zetu katika kutoa vigezo vya NMT kwa Lugha za Afrika zenye rasilimali chache katika seti za data, kwa hivyo tafsiri za Kiafrikana hazijajumuishwa kwa sababu ya upatikanaji wa juu kiasi wa seti za data za kidijitali katika lugha hii, na tunaacha hili kwa kazi ya baadaye.
+Kwa kujenga juu ya kazi yao, tunaunda vigezo vya msingi vya tafsiri kwa seti za data za Vuk'uzenzele na ZA-gov-multilingual, katika kikoa cha machapisho ya serikali, kwa kurekebisha vizuri modeli ya M2M100. Ili kutoa matokeo yetu katika muktadha na kwa madhumuni ya kulinganisha, pia tunarekebisha vizuri modeli ya M2M100 kwenye vikundi vidogo vya korasi sambamba zilizopo za Autshumato zilizopatikana kutoka Kituo cha Afrika Kusini cha Rasilimali za Lugha za Kidijitali (McKellar, (2021,2,2,2,0,2) (https://sadilar.org). Tunaelekeza juhudi zetu katika kutoa vigezo vya NMT kwa lugha za Afrika zenye rasilimali chache katika seti za data, kwa hivyo tafsiri za Kiafrikana hazijajumuishwa kwa sababu ya upatikanaji wa juu kiasi wa seti za data za kidijitali katika lugha hii, na tunaacha hili kwa kazi ya baadaye.
 
 ## 5.1 Usindikaji wa awali
 
@@ -167,17 +167,17 @@ p05-01.png
 
 Kurekebisha vizuri kwenye seti za data za Vuk'uzenzele kulipata alama za jumla za chini zaidi za BLEU, hii inatarajiwa kutokana na ukubwa mdogo wa seti za data zilizopangiliwa ikilinganishwa na zile za seti za data za ZA-gov-multilingual na Autshumato. Alama za juu zaidi za BLEU zinasambazwa kwa njia isiyo thabiti kati ya miundo ya NMT ya ZA-gov-multilingual na Autshumato, huku miundo ya ZA-gov-multilingual ikipata alama ya juu zaidi kwa Setswana, Xitsonga na isiZulu. Hii inaweza kusababishwa na uteuzi nasibu wa seti ndogo kutoka kwa seti za data za Autshumato, na pia ni matokeo ya tofauti katika michanganyiko ya vyanzo na mbinu za kusafisha zilizotumiwa na mradi wa Autshumato wakati wa kuunda korasi zilizolinganishwa. Inabainishwa kuwa tofauti katika uteuzi wa seti ndogo zitatoa matokeo tofauti na uchambuzi wa kina umeachwa kwa kazi ya baadaye.
 
-Tunapata matokeo ya juu zaidi ya kigezo kwa Xitsonga ('tso-eng') katika seti zote za data, ambayo ni lugha ambayo muundo wa M2M100 haujafunzwa awali, ikionyesha ufanisi wa Ujifunzaji hamishi kwa seti mpya za data za lugha yenye rasilimali chache.
+Tunapata matokeo ya juu zaidi ya kigezo kwa Xitsonga ('tso-eng') katika seti zote za data, ambayo ni lugha ambayo muundo wa M2M100 haujafunzwa awali, ikionyesha ufanisi wa ujifunzaji hamishi kwa seti mpya za data za lugha yenye rasilimali chache.
 
 Pia inabainishwa kuwa rasilimali za sasa za NMT kwa seti za data za Autshumato zinapatikana tu katika mwelekeo wa tafsiri wa 'eng-xxx' kwa Xitsonga, Setswana, Sepedi, Sesotho na isiZulu (Skosana na Mlambo, 2021). Kwa hiyo michango yetu inapanua rasilimali za tafsiri za kigezo (katika kikoa cha data za serikali) hadi isiNdebele, isiXhosa, siSwati na Tshivenda; na kupanua mwelekeo wa tafsiri zaidi ya Kiingereza kama lugha chanzo.
 
 ## 6 Hitimisho
 
-Hatimaye, makala hii iliwasilisha korasi mbili za lugha nyingi ambazo zimelinganishwa kiotomatiki ili kuwezesha tafsiri ya maandishi kati ya lugha. Seti hizi za data zinachangia mkusanyiko unaopanuka wa korasi kwa ajili ya kufunza miundo ya NMT ya lugha za Kiafrika ambazo zimeachwa nje au zenye rasilimali pungufu katika utafiti wa kisasa wa NLP. Ni matumaini ya waandishi kwamba seti hizi za data zitasaidia katika kuunda modeli za NMT kwa Lugha za Afrika zenye rasilimali chache na kwamba modeli hizo zinaweza kutumika kuwezesha upatikanaji wa huduma za tafsiri, zikiwawezesha wazungumzaji na waandishi wa Kiafrika kuwasiliana kwa ufanisi zaidi katika lugha zao za asili. Pia inatarajiwa kwamba seti za data zitaimarisha utafiti wa NLP kuhusu wingilugha wa Lugha za Afrika na kuchangia uelewa wa lahaja mbalimbali zilizopo Afrika.
+Hatimaye, makala hii iliwasilisha korasi mbili za lugha nyingi ambazo zimelinganishwa kiotomatiki ili kuwezesha tafsiri ya maandishi kati ya lugha. Seti hizi za data zinachangia mkusanyiko unaopanuka wa korasi kwa ajili ya kufunza miundo ya NMT ya lugha za Kiafrika ambazo zimeachwa nje au zenye rasilimali pungufu katika utafiti wa kisasa wa NLP. Ni matumaini ya waandishi kwamba seti hizi za data zitasaidia katika kuunda modeli za NMT kwa lugha za Afrika zenye rasilimali chache na kwamba modeli hizo zinaweza kutumika kuwezesha upatikanaji wa huduma za tafsiri, zikiwawezesha wazungumzaji na waandishi wa Kiafrika kuwasiliana kwa ufanisi zaidi katika lugha zao za asili. Pia inatarajiwa kwamba seti za data zitaimarisha utafiti wa NLP kuhusu wingilugha wa lugha za Afrika na kuchangia uelewa wa lahaja mbalimbali zilizopo Afrika.
 
 ## 7 Mapungufu
 
-Modeli za NMT zilizojadiliwa zimeundwa kwa ajili ya kuweka alama za kulinganisha kwenye seti za data zilizoelezwa na hazijajaribiwa kwa kina kwa ubora kwa madhumuni ya uzalishaji. Pia tulijaribu tu ufanisi wa kurekebisha vizuri modeli ya M2M100 kwa Kiingereza kama lugha lengwa na hatujapanua mifumo ya NMT kwa tafsiri kati ya Lugha za Afrika za asili za Afrika Kusini, kwa hiyo uwekaji alama zaidi wa kulinganisha bado unahitaji kutekelezwa. Tungependa kupanua upimaji ili kujumuisha seti ya tathmini iliyoundwa na (McKellar na Puttkammer, 2020), ambayo ina data (iliyotengwa kutoka kwa korasi za Autshumato) kwa lugha zote 11 rasmi za Afrika Kusini na inaweza kutoa ulinganisho sahihi zaidi wa modeli za NMT. Inabainishwa kwamba ingawa matokeo ya alama za BLEU yanaahidi, uchambuzi wa kiisimu wa kimaelezo bado unahitaji kufanywa kwenye modeli za tafsiri ili kubaini kama alama za BLEU kwa tafsiri za lugha fulani (yaani 'tso-eng') zinahusiana na tafsiri sahihi ndani ya kikoa chetu. Kama kazi ya baadaye tunatumaini kushirikiana na wanaisimu husika ili kuboresha ubora na ufanisi wa mifumo hiyo ya NMT kwa Lugha za Afrika Kusini (Skosana na Mlambo, 2021).
+Modeli za NMT zilizojadiliwa zimeundwa kwa ajili ya kuweka alama za kulinganisha kwenye seti za data zilizoelezwa na hazijajaribiwa kwa kina kwa ubora kwa madhumuni ya uzalishaji. Pia tulijaribu tu ufanisi wa kurekebisha vizuri modeli ya M2M100 kwa Kiingereza kama lugha lengwa na hatujapanua mifumo ya NMT kwa tafsiri kati ya lugha za Afrika za asili za Afrika Kusini, kwa hiyo uwekaji alama zaidi wa kulinganisha bado unahitaji kutekelezwa. Tungependa kupanua upimaji ili kujumuisha seti ya tathmini iliyoundwa na (McKellar na Puttkammer, 2020), ambayo ina data (iliyotengwa kutoka kwa korasi za Autshumato) kwa lugha zote 11 rasmi za Afrika Kusini na inaweza kutoa ulinganisho sahihi zaidi wa modeli za NMT. Inabainishwa kwamba ingawa matokeo ya alama za BLEU yanaahidi, uchambuzi wa kiisimu wa kimaelezo bado unahitaji kufanywa kwenye modeli za tafsiri ili kubaini kama alama za BLEU kwa tafsiri za lugha fulani (yaani 'tso-eng') zinahusiana na tafsiri sahihi ndani ya kikoa chetu. Kama kazi ya baadaye tunatumaini kushirikiana na wanaisimu husika ili kuboresha ubora na ufanisi wa mifumo hiyo ya NMT kwa Lugha za Afrika Kusini (Skosana na Mlambo, 2021).
 
 ## 8 Taarifa ya Maadili
 
@@ -197,29 +197,29 @@ Tungependa kutambua ufadhili kutoka kwa ABSA Chair of Data Science, programu ya 
 
 ## Marejeo
 
-Lasha Abzianidze, Johannes Bjerva, Kilian Evang, Hessel Haagsma, Rik van Noord, Pierre Ludmann, DucDuy Nguyen, and Johan Bos. 2017. The parallel meaning bank: Towards a multilingual corpus of translations annotated with compositional meaning representations. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers, pages 242-247.
+Lasha Abzianidze, Johannes Bjerva, Kilian Evang, Hessel Haagsma, Rik van Noord, Pierre Ludmann, DucDuy Nguyen, and Johan Bos. 2017. The parallel meaning bank: Towards a multilingual corpus of translations annotated with compositional meaning representations. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers, pages 242–247.
 
-David Adelani, Jesujoba Alabi, Angela Fan, Julia Kreutzer, Xiaoyu Shen, Machel Reid, Dana Ruiter, Dietrich Klakow, Peter Nabende, Ernie Chang, Tajuddeen Gwadabe, Freshia Sackey, Bonaventure F. P. Dossou, Chris Emezue, Colin Leong, Michael Beukman, Shamsuddeen Muhammad, Guyo Jarso, Oreen Yousuf, Andre Niyongabo Rubungo, Gilles Hacheme, Eric Peter Wairagala, Muhammad Umair Nasir, Benjamin Ajibade, Tunde Ajayi, Yvonne Gitau, Jade Abbott, Mohamed Ahmed, Millicent Ochieng, Anuoluwapo Aremu, Perez Ogayo, Jonathan Mukiibi, Fatoumata Ouoba Kabore, Godson Kalipe, Derguene Mbaye, Allahsera Auguste Tapo, Victoire Memdjokam Koagne, Edwin Munkoh-Buabeng, Valencia Wagner, Idris Abdulmumin, Ayodele Awokoya, Happy Buzaaba, Blessing Sibanda, Andiswa Bukula, and Sam Manthalu. 2022. A few thousand translations go a long way! leveraging pre-trained models for African news translation. In Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 3053-3070, Seattle, United States. Association for Computational Linguistics.
+David Adelani, Jesujoba Alabi, Angela Fan, Julia Kreutzer, Xiaoyu Shen, Machel Reid, Dana Ruiter, Dietrich Klakow, Peter Nabende, Ernie Chang, Tajuddeen Gwadabe, Freshia Sackey, Bonaventure F. P. Dossou, Chris Emezue, Colin Leong, Michael Beukman, Shamsuddeen Muhammad, Guyo Jarso, Oreen Yousuf, Andre Niyongabo Rubungo, Gilles Hacheme, Eric Peter Wairagala, Muhammad Umair Nasir, Benjamin Ajibade, Tunde Ajayi, Yvonne Gitau, Jade Abbott, Mohamed Ahmed, Millicent Ochieng, Anuoluwapo Aremu, Perez Ogayo, Jonathan Mukiibi, Fatoumata Ouoba Kabore, Godson Kalipe, Derguene Mbaye, Allahsera Auguste Tapo, Victoire Memdjokam Koagne, Edwin Munkoh-Buabeng, Valencia Wagner, Idris Abdulmumin, Ayodele Awokoya, Happy Buzaaba, Blessing Sibanda, Andiswa Bukula, and Sam Manthalu. 2022. A few thousand translations go a long way! leveraging pre-trained models for African news translation. In Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 3053–3070, Seattle, United States. Association for Computational Linguistics.
 
-Emily M. Bender, Timnit Gebru, Angelina McMillanMajor, and Shmargaret Shmitchell. 2021. On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, FAccT '21, pages 610-623, New York, NY, USA. Association for Computing Machinery.
+Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. 2021. On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, FAccT '21, pages 610–623, New York, NY, USA. Association for Computing Machinery.
 
 Muhao Chen, Yingtao Tian, Kai-Wei Chang, Steven Skiena, and Carlo Zaniolo. 2018. Co-training embeddings of knowledge graphs and entity descriptions for cross-lingual entity alignment. arXiv preprint arXiv: Arxiv-1806.06478.
 
 Anton A. Emelyanov and E. Artemova. 2019. Multilingual named entity recognition using pre-trained embeddings, attention mechanism and ncrf. BSNLP@ACL.
 
-Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. Journal of Machine Learning Research, 22(107):1-48.
+Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. Journal of Machine Learning Research, 22(107):1–48.
 
 Hendrik J Groenewald and Liza du Plooy. 2010. Processing parallel text corpora for three south african language pairs in the autshumato project. AfLaT 2010, page 27.
 
 Hendrik Johannes Groenewald and Wildrich Fourie. 2009. Introducing the autshumato integrated translation environment. In Proceedings of the 13th Annual conference of the European Association for Machine Translation.
 
-Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282-6293, Online. Association for Computational Linguistics.
+Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282–6293, Online. Association for Computational Linguistics.
 
 Xinyu Lu, Jipeng Qiang, Yun Li, Yunhao Yuan, and Yi Zhu. 2021. An unsupervised method for building sentence simplification corpora in multiple languages. Conference On Empirical Methods In Natural Language Processing.
 
 Vukosi Marivate, Daniel Njini, Andani Madodonga, Richard Lastrucci, Isheanesu Dzingirai, and Jenalea Rajab. 2023a. The Vuk'uzenzele South African multilingual corpus.
 
-Vukosi Marivate, Tshephisho Sefara, Vongani Chabalala, Keamogetswe Makhaya, Tumisho Mokgonyane, Rethabile Mokoena, and Abiodun Modupe. 2020. Investigating an approach for low resource language dataset creation, curation and classification: Setswana and sepedi. In Proceedings of the first workshop on Resources for African Indigenous Languages, pages 15-20.
+Vukosi Marivate, Tshephisho Sefara, Vongani Chabalala, Keamogetswe Makhaya, Tumisho Mokgonyane, Rethabile Mokoena, and Abiodun Modupe. 2020. Investigating an approach for low resource language dataset creation, curation and classification: Setswana and sepedi. In Proceedings of the first workshop on Resources for African Indigenous Languages, pages 15–20.
 
 Vukosi Marivate, Matimba Shingange, Richard Lastrucci, Isheanesu Dzingirai, and Jenalea Rajab. 2023b. The South African Gov-za multilingual corpus.
 
@@ -229,33 +229,33 @@ Laura Martinus and Jade Z Abbott. 2019. A focus on neural machine translation fo
 
 Cindy McKellar. (2020). Autshumato english-tshivenda parallel corpora, version 1.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/569.
 
-Cindy McKellar. (2021). Autshumato englishisindebele parallel corpora, version 1.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/572.
+Cindy McKellar. (2021). Autshumato english-isindebele parallel corpora, version 1.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/572.
 
 Cindy McKellar. (2022)a. Autshumato english-isizulu parallel corpora, version 2.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/575.
 
 Cindy McKellar. (2022)b. Autshumato english-sesotho parallel corpora, version 1.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/577.
 
-Cindy McKellar. (2022)c. Autshumato englishsetswana parallel corpora, version 2.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/578.
+Cindy McKellar. (2022)c. Autshumato english-setswana parallel corpora, version 2.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/578.
 
 Cindy McKellar. (2022)d. Autshumato english-xitsonga parallel corpora, version 2.0, [multilingual text corpora: Aligned]. Retrieved From https://hdl.handle.net/20.500.12185/579.
 
 Cindy A McKellar and Martin J Puttkammer. 2020. Dataset for comparable evaluation of machine translation between 11 south african languages. Data Brief, 29:105146.
 
-Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, et al. 2020. Participatory research for low-resourced machine translation: A case study in african languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2144-2160.
+Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, et al. 2020. Participatory research for low-resourced machine translation: A case study in african languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2144–2160.
 
-Aasish Pappu, Roi Blanco, Yashar Mehdad, Amanda Stent, and Kapil Thadani. 2017. Lightweight multilingual entity extraction and linking. In Proceedings of the Tenth ACM International Conference on Web Search and Data Mining, pages 365-374.
+Aasish Pappu, Roi Blanco, Yashar Mehdad, Amanda Stent, and Kapil Thadani. 2017. Lightweight multilingual entity extraction and linking. In Proceedings of the Tenth ACM International Conference on Web Search and Data Mining, pages 365–374.
 
-Surangika Ranathunga and Nisansa de Silva. 2022. Some languages are more equal than others: Probing deeper into the linguistic disparity in the NLP world. In Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pages 823-848, Online only. Association for Computational Linguistics.
+Surangika Ranathunga and Nisansa de Silva. 2022. Some languages are more equal than others: Probing deeper into the linguistic disparity in the NLP world. In Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pages 823–848, Online only. Association for Computational Linguistics.
 
 Holger Schwenk and Matthijs Douze. 2017. Learning joint multilingual sentence representations with neural machine translation. ACL 2017, page 157.
 
 Holger Schwenk and Xian Li. 2018. A corpus for multilingual document classification in eight languages. International Conference On Language Resources And Evaluation.
 
-Advaith Siddharthan. 2014. A survey of research on text simplification. ITL-International Journal of Applied Linguistics, 165(2):259-298.
+Advaith Siddharthan. 2014. A survey of research on text simplification. ITL-International Journal of Applied Linguistics, 165(2):259–298.
 
 Nomsa Skosana and Respect Mlambo. 2021. A brief study of the autshumato machine translation web service for south african languages. Literator, 42(1):7.
 
-Simone Tedeschi, Valentino Maiorca, Niccolò Campolungo, Francesco Cecconi, and Roberto Navigli. 2021. WikiNEuRal: Combined neural and knowledge-based silver data creation for multilingual NER. In Findings of the Association for Computational Linguistics: EMNLP 2021, pages 2521-2533, Punta Cana, Dominican Republic. Association for Computational Linguistics.
+Simone Tedeschi, Valentino Maiorca, Niccolò Campolungo, Francesco Cecconi, and Roberto Navigli. 2021. WikiNEuRal: Combined neural and knowledge-based silver data creation for multilingual NER. In Findings of the Association for Computational Linguistics: EMNLP 2021, pages 2521–2533, Punta Cana, Dominican Republic. Association for Computational Linguistics.
 
 ## A Kiambatisho
 

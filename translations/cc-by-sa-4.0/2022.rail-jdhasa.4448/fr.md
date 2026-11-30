@@ -207,7 +207,7 @@ Kubeka, Isaac Sibusiso. 1979. 'A Preliminary Survey of Zulu Dialects in Natal an
 
 Lafon, Michel, and Bolofo Mongezi. 2022. Lexique Français-Zoulou; Isichayamagama SesiZulu Kuya KwisiFulentshi. Moroni: KomEdit.
 
-Marlo, Michael R. 2013. 'Verb Tone in Bantu Languages: Micro-Typological Patterns and Research Models'. Africana Linguistica XIX: 137-234.
+Marlo, Michael R. 2013. 'Verb Tone in Bantu Languages: Micro-Typological Patterns and Research Models'. Africana Linguistica XIX: 137–234.
 
 Mbatha, M. O. 2006. Isichamazwi SesiZulu. Pietermaritzburg, South Africa.
 
@@ -217,4 +217,4 @@ Samuelson, R.C.A. 1923. The King Cetywayo Zulu Dictionary. Durban.
 
 Schryver, Gilles-Maurice de, ed. 2015. Funda IsiNgisi. Learn IsiZulu. IsiZulu-IsiNgisi IsiNgisi-IsiZulu. Isichazamazwi Sesikole. School Dictionary. 2nde ed. Cape Town: Oxford University Press.
 
-Schryver, Gilles-Maurice de, and Arnett Wilkes. 2008. 'User-Friendly Dictionaries for Zulu: An Exercise in Complexicography'. In Proceedings, edited by Elisenda Bernal and Janet DeCesaris, 827-36. Barcelone, Institut Universitari de Linguistica Applicada.
+Schryver, Gilles-Maurice de, and Arnett Wilkes. 2008. 'User-Friendly Dictionaries for Zulu: An Exercise in Complexicography'. In Proceedings, edited by Elisenda Bernal and Janet DeCesaris, 827–36. Barcelone, Institut Universitari de Linguistica Applicada.

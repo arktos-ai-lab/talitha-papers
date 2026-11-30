@@ -27,6 +27,18 @@
    "name": "Geez"
   },
   {
+   "id": "lang:hau",
+   "type": "language",
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "id": "lang:hay",
+   "type": "language",
+   "iso639_3": "hay",
+   "name": "Haya"
+  },
+  {
    "id": "lang:hts",
    "type": "language",
    "iso639_3": "hts",
@@ -61,6 +73,18 @@
    "type": "language",
    "iso639_3": "mlg",
    "name": "Malagasy"
+  },
+  {
+   "id": "lang:myg",
+   "type": "language",
+   "iso639_3": "myg",
+   "name": "Manta"
+  },
+  {
+   "id": "lang:nbl",
+   "type": "language",
+   "iso639_3": "nbl",
+   "name": "Ndebele"
   },
   {
    "id": "lang:nbv",
@@ -127,6 +151,12 @@
    "type": "language",
    "iso639_3": "xho",
    "name": "Xhosa"
+  },
+  {
+   "id": "lang:yor",
+   "type": "language",
+   "iso639_3": "yor",
+   "name": "Yoruba"
   },
   {
    "id": "lang:zul",
@@ -1026,6 +1056,412 @@
    "authors": "Laurette Marais, Laurette Pretorius, Lionel Clive Posthumus",
    "licence": "cc-by-nc-4.0",
    "source_url": "https://aclanthology.org/2024.rail-1.9/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6733",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6733",
+   "title": "Introducing the Historical African Languages Database: A Translingual Resource of Crosslinked Dictionaries",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "James Law, Daren E. Ray, Earl Brown",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6733",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6734",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6734",
+   "title": "Compiling Specialised Glossaries: A Case Study of English-isiNdebele Medical Terms",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Nomsebenzi Malele",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6734",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6736",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6736",
+   "title": "Mafoko: Structuring and Building Open Multilingual Terminologies for South African NLP",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Vukosi Marivate, Isheanesu Joseph Dzingirai, Fiskani Banda, Richard Lastrucci, Thapelo Sindane, Keabetswe Madumo, Kayode Olaleye, Abiodun Modupe, Unarine Netshifhefhe, Herkulaas Combrink, Mohlatlego Nakeng, Matome Ledwaba",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6736",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6737",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6737",
+   "title": "Multimodal Classification System for Hausa Using LLMs and Vision Transformers",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Ali Mijiyawa, Fatiha Sadat",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6737",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6738",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6738",
+   "title": "Bootstrapping Siswati lexical resources from isiZulu",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Roné Wierenga, Laurette Marais, Ilana Wilken",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6738",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6739",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6739",
+   "title": "Multilingual Data from the Agricultural Domain: Presenting the NWU-Pula/Imvula Corpora",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Tanja Gaustad, Cindy McKellar, Martin J. Puttkammer",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6739",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6740",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6740",
+   "title": "Exploring Zoonotic Disease Knowledge Through AI for Enhanced Risk, Prevention, and Response Awareness in Low-Resource Languages",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Armand De Wet, Reolin Govender, Tedson Nkoana, Wanda Markotter, Abiodun Modupe, Vukosi Marivate",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6740",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6741",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6741",
+   "title": "Using the isiZulu GF Resource Grammar for morphological annotation",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Laurette Marais, Laurette Pretorius",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6741",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6742",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6742",
+   "title": "SeSoDa: A Compact Context-Rich Sesotho-English Dataset for LoRA Fine-Tuning of SLMs",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Motaung Mandla, Graham Hill, Moseli Mots’oehli",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6742",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6743",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6743",
+   "title": "An exploration of the computational identification of English loan words in Sesotho",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Mmasibidi Setaka, Menno Van Zaanen",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6743",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6744",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6744",
+   "title": "Traditional Readability Approaches in Sesotho and isiZulu: A (First) Overview",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Johannes Sibeko, Mthuli Buthelezi",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6744",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6745",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6745",
+   "title": "Creating Bilingual Corpora for isiZulu: A Case Study from the University of KwaZulu-Natal",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Thandeka Mbali Gumede, Rooweither Mabuya, Njabulo Hadebe",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6745",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6746",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6746",
+   "title": "Stop words in Khoekhoe",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Menno Van Zaanen, Alena Witzlack-Makarevich",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6746",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6747",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6747",
+   "title": "Building Corpora for Low-Resource Kenyan Languages",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Audrey Mbogho, Quin Awuor, Andrew Kipkebut, Lilian Wanzare, Vivian Oloo",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6747",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6748",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6748",
+   "title": "Ideational Analysis and Integration of African Folktale in Science, Technology, and Education",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Elias Malete",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6748",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.rail-jdhasa.6749",
+   "type": "paper",
+   "paper_id": "2025.rail-jdhasa.6749",
+   "title": "Siswati Part of Speech Tagger: A Quantitative Evaluation",
+   "year": 2025,
+   "venue": "Proceedings of the Workshop on Resources for African Indigenous Languages (RAIL 2025), Journal of the Digital Humanities Association of Southern Africa",
+   "authors": "Muzi Matfunjwa",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6749",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.1",
+   "type": "paper",
+   "paper_id": "2026.rail-1.1",
+   "title": "A Morpho-Syntactically Annotated Corpus of Ògè Folk Narratives with a Focus on Nominal Structure",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Priscilla Adenuga",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.1/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.10",
+   "type": "paper",
+   "paper_id": "2026.rail-1.10",
+   "title": "Reclaiming African Voices: Surveying Indigenous Writing Systems for Inclusive NLP",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Mamady Traore, Ngoc Tan Le, Fatiha Sadat",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.10/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.11",
+   "type": "paper",
+   "paper_id": "2026.rail-1.11",
+   "title": "Getting Close to Cloze: Investigating Language Model and Human Cloze-test Performance in Afrikaans",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Susan Lotz, Rik van Noord, Gertjan van Noord",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.11/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.12",
+   "type": "paper",
+   "paper_id": "2026.rail-1.12",
+   "title": "The Hundzula Retreat-Based Infrastructure Model for African Natural Language Processing",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Johannes Sibeko, Seani Rananga, Neo N. Putini, Dan Masethe",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.12/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.13",
+   "type": "paper",
+   "paper_id": "2026.rail-1.13",
+   "title": "Open but Unvetted: The Ethics of African Language Data",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Ernst A.P. van Gassen",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.13/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.2",
+   "type": "paper",
+   "paper_id": "2026.rail-1.2",
+   "title": "Extension of Linguistic Resources for South African Languages: Part-of-Speech Annotated Domain-Specific Data",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Tanja Gaustad, Roald Eiselen, Cindy Arlene McKellar",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.2/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.3",
+   "type": "paper",
+   "paper_id": "2026.rail-1.3",
+   "title": "Mining Large Language Models for Low-Resource Language Data: Comparing Elicitation Strategies for Hausa and Fongbe",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Mahounan Pericles Adjovi, Roald Eiselen, Prasenjit Mitra",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.3/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.4",
+   "type": "paper",
+   "paper_id": "2026.rail-1.4",
+   "title": "Comparing Source Language Selection Strategies for Multi-Source Cross-Lingual Transfer to African Languages",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Tewodros Kederalah Idris, Roald Eiselen, Prasenjit Mitra",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.4/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.5",
+   "type": "paper",
+   "paper_id": "2026.rail-1.5",
+   "title": "Benchmarking Text Embedding Models for South African Languages",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Ockert de Villiers, Roald Eiselen",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.5/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.6",
+   "type": "paper",
+   "paper_id": "2026.rail-1.6",
+   "title": "Improving Amharic Information Retrieval with Translative and Multi-Agent Debate Retrieval Augmented Generation",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Abel Alemu Jotie, Prasenjit Mitra",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.6/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.7",
+   "type": "paper",
+   "paper_id": "2026.rail-1.7",
+   "title": "Less can be More: Towards a Parameter-Efficient Fine-Tuning of Wav2Vec2 XLSR for Low-Resource Cape Verdean Creole ASR",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Mateus Neves Andrade, Mouhamadou Lamine Ba, Idy Diop, Arlindo Oliveira da Veiga",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.7/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.8",
+   "type": "paper",
+   "paper_id": "2026.rail-1.8",
+   "title": "From Script to Semantics: Prompting Strategies for African NLI",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Anuj Tiwari, Terry Oko-odion, Hannah Nwokocha",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.8/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.rail-1.9",
+   "type": "paper",
+   "paper_id": "2026.rail-1.9",
+   "title": "HaYo: Repurposing DiaSafety Dataset for Dialogue Safety Evaluation in Hausa and Yoruba",
+   "year": 2026,
+   "venue": "Proceedings of Resources for African Indigenous Languages (RAIL) 2026 @ LREC 2026",
+   "authors": "Tunde Oluwaseyi Ajayi, Bolade Deborah Ashaolu, Falalu Ibrahim Lawan, Daud Olamide Abolade, Amina Imam Abubakar, Oluwatosin Ayomide Akinrinde, Murja Sani Gadanya, Omodolapo Dorcas Ashaolu, Abubakar Khalid Auwal, Adewumi Awujoola, Shamsuddeen Umaru Adamu, Israel Olawole Ashaolu, Mihael Arcan, Paul Buitelaar",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.rail-1.9/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -5100,6 +5536,151 @@
   {
    "source": "paper:2024.rail-1.9",
    "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6733",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6734",
+   "target": "lang:nbl",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6736",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6737",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6738",
+   "target": "lang:ssw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6738",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6741",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6742",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6743",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6744",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6744",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6745",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6748",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.rail-jdhasa.6749",
+   "target": "lang:ssw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.10",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.11",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.12",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.13",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.2",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.3",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.4",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.5",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.6",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.7",
+   "target": "lang:les",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.8",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.8",
+   "target": "lang:myg",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.9",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.9",
+   "target": "lang:hay",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.rail-1.9",
+   "target": "lang:yor",
    "type": "studies_language"
   },
   {

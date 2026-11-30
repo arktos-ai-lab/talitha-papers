@@ -17,7 +17,7 @@ The University of the Witwatersrand, Johannesburg
 
 ## Muhtasari
 
-Gazeti hili lilieleza juu ya Corpus ya vitabu 104. Vitabu viliorodheshwa katika metadata sanifu ya maktaba na kumbukumbu: Dublin core. Sehemu ya chini ilikuwa digitalized na kusafishwa. Vitabu kisha viligawanywa katika vikundi vidogo vitano na kulinganishwa kati yao na Korasi nzima. Tulikisia kwamba Corpus kwa ujumla ingeweza kutumiwa kama kitabu cha kawaida cha kuandikisha lugha. Mifano mingine pia inatolewa ya sifa za seti za aina. Makala hii inalenga kuwatambulisha watafiti wa uchakataji wa lugha asilia (NLP) Korasi na kuitoa kwa utafiti zaidi.
+Makala hii ilieleza korasi ya vitabu 104. Vitabu viliorodheshwa katika metadata sanifu ya maktaba na kumbukumbu: Dublin core. Sehemu ya chini ilikuwa digitalized na kusafishwa. Vitabu kisha viligawanywa katika vikundi vidogo vitano na kulinganishwa kati yao na Korasi nzima. Tulikisia kwamba Corpus kwa ujumla ingeweza kutumiwa kama kitabu cha kawaida cha kuandikisha lugha. Mifano mingine pia inatolewa ya sifa za seti za aina. Makala hii inalenga kuwatambulisha watafiti wa uchakataji wa lugha asilia (NLP) Korasi na kuitoa kwa utafiti zaidi.
 
 ## 1 Utangulizi
 
@@ -27,11 +27,11 @@ Wakati huohuo, NLP ni mojawapo ya matatizo tata zaidi ya hesabu ambayo yamewakab
 
 ## 1.1 Usuli
 
-Mradi huu una historia ndefu, kutoka kuhifadhi vitabu ambavyo vingekuwa vimetupwa kama vilivyopitwa na wakati hadi kuunda Corpus. Tunaona hili kama kufungua rasilimali ambazo vizazi vingi vya wahifadhi kumbukumbu, wakutubi, watafiti, waandishi, na watafsiri wamezihifadhi kwa imani kwamba vitabu hivyo vilikuwa na thamani. Ingawa, watu binafsi waliohusika hawangeweza kufikiria matumizi ya kompyuta katika 1980. Maktaba ya William Cullen: Mkusanyiko wa Africana una kikusanyiko kidogo cha vitabu adimu vya lugha za Afrika vilivyoanzia miaka ya 1800 katika eneo lililofungwa bila ufikiaji wa watafiti. Vitabu hivi awali vilikuwa mikusanyiko ya kibinafsi ya wahadhiri katika idara. Viliongezwa na kuchaguliwa kwa uangalifu na idara ya Lugha za Afrika kama maktaba ya ndani ambayo kisha ikapewa Maktaba ya Africana). Vitabu hivi vinatoa historia ya maendeleo ya lugha mbalimbali na mbinu mbalimbali za kuandika.
+Mradi huu una historia ndefu, kutoka kuhifadhi vitabu ambavyo vingekuwa vimetupwa kama vilivyopitwa na wakati hadi kuunda Corpus. Tunaona hili kama kufungua rasilimali ambazo vizazi vingi vya wahifadhi kumbukumbu, wakutubi, watafiti, waandishi, na watafsiri wamezihifadhi kwa imani kwamba vitabu hivyo vilikuwa na thamani. Ingawa, watu binafsi waliohusika hawangeweza kufikiria matumizi ya kompyuta katika 1980. Maktaba ya William Cullen: Mkusanyiko wa Africana una kikusanyiko kidogo cha vitabu adimu vya lugha za Kiafrika vilivyoanzia miaka ya 1800 katika eneo lililofungwa bila ufikiaji wa watafiti. Vitabu hivi awali vilikuwa mikusanyiko ya kibinafsi ya wahadhiri katika idara. Viliongezwa na kuchaguliwa kwa uangalifu na idara ya lugha za Afrika kama maktaba ya ndani ambayo kisha ikapewa Maktaba ya Africana). Vitabu hivi vinatoa historia ya maendeleo ya lugha mbalimbali na mbinu mbalimbali za kuandika.
 
 ## 2 Maandalizi ya Mkusanyiko
 
-Hatua ya kwanza ilikuwa kuorodhesha mkusanyiko. Ilikuwa na orodha iliyopo tayari, lakini ilikuwa kwenye kadi za kimwili na, tuligundua, haikuwa kamili. Tuliondoa vitabu kutoka kwenye rafu na tukafanya orodha ya msingi. Tulijikita katika kuunda katalogi kamili ya vitabu katika lugha za Kusini mwa Afrika. Bado kuna mkusanyiko mkubwa katika Lugha za Afrika nyingine mbalimbali unaosubiri utafiti zaidi. Mkusanyo kamili katika lugha za Kusini mwa Afrika unaelezwa kwingineko. Kisha tukakusanya metadata katika Dublin core (na tukajumuisha baadhi ya vipengele vya kumbukumbu) vya vitabu vya Setswana vyenye lahaja za lugha kutoka Botswana na Afrika Kusini. Orodha ya asili ilitaja vitabu hivi kama wasomaji wa kawaida. Gazeti hili linaelezea mkusanyo wa vitabu 104 vya Setswana. Hivi vinajumuisha Biblia, Agano Jipya na la Kale, vitabu vya nyimbo, vitabu vya sala, hadithi za watoto, vitabu vya sarufi, vitabu vya shule na riwaya.
+Hatua ya kwanza ilikuwa kuorodhesha mkusanyiko. Ilikuwa na orodha iliyopo tayari, lakini ilikuwa kwenye kadi za kimwili na, tuligundua, haikuwa kamili. Tuliondoa vitabu kutoka kwenye rafu na tukafanya orodha ya msingi. Tulijikita katika kuunda katalogi kamili ya vitabu katika lugha za Kusini mwa Afrika. Bado kuna mkusanyiko mkubwa katika lugha za Afrika nyingine mbalimbali unaosubiri utafiti zaidi. Mkusanyo kamili katika lugha za Kusini mwa Afrika unaelezwa kwingineko. Kisha tukakusanya metadata katika Dublin core (na tukajumuisha baadhi ya vipengele vya kumbukumbu) vya vitabu vya Setswana vyenye lahaja za lugha kutoka Botswana na Afrika Kusini. Orodha ya asili ilitaja vitabu hivi kama wasomaji wa kawaida. Makala hii inaelezea mkusanyo mdogo wa vitabu 104 vya Setswana. Hivi vinajumuisha Biblia, Agano Jipya na la Kale, vitabu vya nyimbo, vitabu vya sala, hadithi za watoto, vitabu vya sarufi, vitabu vya shule na riwaya.
 
 ## 3 Mbinu ya Uwekaji Dijiti
 
@@ -115,15 +115,15 @@ Aitchison, J., 1992. Teach yourself linguistics. Hodder & Stoughton., London.
 
 Alexander, N., 1999. English Unassailable but Unattainable: The Dilemma of Language Policy in South African Education. Individual papers available online at http://www.
 
-Atkins, S., 1991. Corpus design criteria. ICAME Journal 1-31.
+Atkins, S., 1991. Corpus design criteria. ICAME Journal 1–31.
 
 Berg, A.S., 2018. Computational syntactic analysis of Setswana (Thesis). North-West University (South Africa), Potchefstroom Campus.
 
 Bock, Z., Mheta, G., 2014. Language, society and communication an introduction.
 
-Brits, K., Pretorius, R., Van Huyssteen, G.B., 2005. Automatic lemmatization in Setswana: towards a prototype. South African Journal of African Languages 25, 37-47.
+Brits, K., Pretorius, R., Van Huyssteen, G.B., 2005. Automatic lemmatization in Setswana: towards a prototype. South African Journal of African Languages 25, 37–47.
 
-Butt, M., King, T.H., 2003. Grammar writing, testing, and evaluation, in: Farghaly, A. (Ed.), Handbook for Language Engineers. CSLI, Stanford, California., pp. 129-180.
+Butt, M., King, T.H., 2003. Grammar writing, testing, and evaluation, in: Farghaly, A. (Ed.), Handbook for Language Engineers. CSLI, Stanford, California., pp. 129–180.
 
 Evert, S., 2005. The statistics of word cooccurrences : word pairs and collocations (PhD Thesis). Universität Stuttgart, Stuttgart.
 
@@ -139,19 +139,19 @@ Marivate, V., Sefara, T., Chabalala, V., Makhaya, K., Mokgonyane, T., Mokoena, R
 
 Marivate, V., Sefara, T., Chabalala, V., Makhaya, K., Mokgonyane, T., Mokoena, R., Modupe, A., 2020b. Low resource language dataset creation, curation and classification: Setswana and Sepedi - - Extended Abstract. arXiv:2004.13842 [cs].
 
-Masoke-Kadenge, E., Kadenge, M., 2013. 'Declaration without implementation': An investigation into the progress made and challenges faced in implementing the Wits language policy. Language Matters 44, 33-50. https://doi.org/10.1080/10228195.2013.837949
+Masoke-Kadenge, E., Kadenge, M., 2013. 'Declaration without implementation': An investigation into the progress made and challenges faced in implementing the Wits language policy. Language Matters 44, 33–50. https://doi.org/10.1080/10228195.2013.837949
 
 Mogapi, K., 1998. The teaching of Setswana. Gaborone.
 
-Molosiwa, A., Ratsoma, N., Tsonope, J., 1996. A comprehensive report on the use of Setswana at all levels of Botswana's education system, in: Cross-Border Languages. Reports and Studies. Regional Workshop on Cross-Border Languages, NIED, Okahandja, Namibia. pp. 99-134.
+Molosiwa, A., Ratsoma, N., Tsonope, J., 1996. A comprehensive report on the use of Setswana at all levels of Botswana's education system, in: Cross-Border Languages. Reports and Studies. Regional Workshop on Cross-Border Languages, NIED, Okahandja, Namibia. pp. 99–134.
 
 Nfila, B.I., 2006. Standard in Setswana in Botswana (Dissertation). University of Pretoria.
 
-Nordlinger, R., Bresnan, J., 2011. LexicalFunctional Grammar: Interactions Between Morphology and Syntax 112-140.
+Nordlinger, R., Bresnan, J., 2011. Lexical-Functional Grammar: Interactions Between Morphology and Syntax 112–140.
 
-Otlogetswe, T., 2020. Beef cuts amongst the Bangwaketse: the case of motlhakanelwa. Anthropology Southern Africa 43,233-245. https://doi.org/10.1080/23323256.2020.1836667
+Otlogetswe, T., 2020. Beef cuts amongst the Bangwaketse: the case of motlhakanelwa. Anthropology Southern Africa 43,233–245. https://doi.org/10.1080/23323256.2020.1836667
 
-Otlogetswe, T., 2016. The design of Setswana Scrabble. South African Journal of African Languages 36,153-161-161.
+Otlogetswe, T., 2016. The design of Setswana Scrabble. South African Journal of African Languages 36,153-161–161.
 
 Otlogetswe, T., 2015. Treatment of Spelling Variants in Setswana Monolingual Dictionaries. LEXI 25. https://doi.org/10.5788/25-1-1299
 
@@ -169,15 +169,15 @@ Otlogetswe, T., 2009b. Populating sub-entries in dictionaries with multi-word un
 
 Otlogetswe, T., 2008. Corpus design for Setswana lexicography (Thesis). University of Pretoria.
 
-Otlogetswe, T., Chebanne, A., 2018. Setswana, in: Kamusella, T., Ndhlovu, F. (Eds.), The Social and Political History of Southern Africa's Languages. Palgrave Macmillan UK, London, pp. 187-221. https://doi.org/10.1057/978-1-137-01593-8_12
+Otlogetswe, T., Chebanne, A., 2018. Setswana, in: Kamusella, T., Ndhlovu, F. (Eds.), The Social and Political History of Southern Africa's Languages. Palgrave Macmillan UK, London, pp. 187–221. https://doi.org/10.1057/978-1-137-01593-8_12
 
 Otlogetswe, T., Ramaeba, G., 2014. Developing a Campus Slang Dictionary for the University of Botswana. Lex 24. https://doi.org/10.5788/24-1-1267
 
 Pollard, C., Sag, I.A., 1994. Head-Driven Phrase Structure Grammar. University of Chicago Press.
 
-Pravec, N.A., 2002. Survey of learner corpora. ICAME journal 26, 8-14.
+Pravec, N.A., 2002. Survey of learner corpora. ICAME journal 26, 8–14.
 
-Pretorius, R., 2014. The sequence and productivity of Setswana verbal suffixes. Stellenbosch Papers in Linguistics Plus 44, 49-70. https://doi.org/10.5842/44-0-644
+Pretorius, R., 2014. The sequence and productivity of Setswana verbal suffixes. Stellenbosch Papers in Linguistics Plus 44, 49–70. https://doi.org/10.5842/44-0-644
 
 Pretorius, R.S., Posthumus, L.C., Kr??ger, C.J.H., Potchefstroom University for Christian Higher Education, 1997. Auxiliary verbs as a subcategory of the verb in Tswana.
 
@@ -191,9 +191,9 @@ Speech and Language Processing, 2nd Edition [WWW Document], n.d. URL https://www
 
 UNIVERSITY OF THE WITWATERSRAND, JOHANNESBURG, 2003. LANGUAGE POLICY.
 
-Viljoen, B., Pretorius, L., Berg, A., Pretorius, R., 2008. Towards a computational morphological analysis of Setswana compounds. Literator : Journal of Literary Criticism, Comparative Linguistics and Literary Studies 29, 1-20.
+Viljoen, B., Pretorius, L., Berg, A., Pretorius, R., 2008. Towards a computational morphological analysis of Setswana compounds. Literator : Journal of Literary Criticism, Comparative Linguistics and Literary Studies 29, 1–20.
 
-Viambatisho - Hizi ni jedwali za mfano zinazolengwa kuanzisha aina za data zilizotengenezwa kutoka kwa Corpus.
+Viambatisho – Hivi ni vielelezo vya majedwali vinavyokusudiwa kutambulisha aina za data zilizoundwa kutoka kwenye Korasi.
 
 p07-01.png
 
@@ -201,11 +201,11 @@ Kiambatisho 1 ni mfano wa mienendo ya Biblia. Kuna pointi kumi za usambazaji. Ta
 
 p07-02.png
 
-## Appendix 3 - Correlation (mfano kutoka mashairi)
+## Kiambatisho 3 – Uwiano (mfano kutoka Ushairi)
 
 p08-01.png
 
-Kiambatisho 4 - Wingu la maneno la Cirrus - likijumuisha maneno 105 yanayotokea mara nyingi zaidi
+Kiambatisho 4 – Wingu la maneno la Cirrus – likijumuisha maneno 105 yanayotokea mara nyingi zaidi
 
 p08-02.png
 

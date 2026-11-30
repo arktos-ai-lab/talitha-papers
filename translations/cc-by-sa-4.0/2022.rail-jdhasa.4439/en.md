@@ -29,7 +29,7 @@ The next section provides general information about adjectives in Malagasy. Sect
 
 ## 2 Adjectives in Malagasy
 
-Language-independent definitions of adjectives, e.g. "a term used in grammatical classification of words to refer to the main set of items which specify the attributes of nouns" (Crystal, 2008: 11), are suitable for Malagasy, but not precise enough, for example, to distinguish adjectives from verbs with the m- prefix. For that matter, we follow Rajaona (1972: 404) and Ralalaoherivony (1995) who draw the line by using the following criterion: verbs have forms in the circumstantial voice, while adjectives do not. Refer to Rajaona (1972: 521), Keenan & Polinski (1998: 609), Dalrymple et al. (2005) about circumstantial voice. So, mandèha " walk" , mandrày "take" are verbs because the circumstantial forms andehánana, andráisana are in use; and elements as m-a-kòtroka, màtotra are adjectives because the circumstantial forms *akotróhana, *atórana are not attested. (Graphical accents in Malagasy are optional and indicate stress.)
+Language-independent definitions of adjectives, e.g. "a term used in grammatical classification of words to refer to the main set of items which specify the attributes of nouns" (Crystal, 2008: 11), are suitable for Malagasy, but not precise enough, for example, to distinguish adjectives from verbs with the m- prefix. For that matter, we follow Rajaona (1972: 404) and Ralalaoherivony (1995) who draw the line by using the following criterion: verbs have forms in the circumstantial voice, while adjectives do not. Refer to Rajaona (1972: 521), Keenan & Polinski (1998: 609), Dalrymple et al. (2005) about circumstantial voice. So, mandèha " walk" , mandrày "take" are verbs because the circumstantial forms andehánana, andráisana are in use; and elements as makòtroka, màtotra are adjectives because the circumstantial forms *akotróhana, *atórana are not attested. (Graphical accents in Malagasy are optional and indicate stress.)
 
 This section reports on the inflection of adjectives and on the distinction between derived and inflected adjectives that stem from nouns.
 
@@ -73,7 +73,7 @@ as for a- in m-a-tètika "frequent" , from tètika "ornamental scarification; cu
 
 as for m- in m-èndrika "fit, proper, worthy " , from èndrika "face, likeness, image" , m- is derivational, but in m-ànitra "fragrant" , from hànitra "fragrance" , m- is inflectional.
 
-Consequently, during the construction of the resource, we face difficult decisions in classifying denominal adjectives as derived or inflected, especially when the prefix forming the adjective is m-. In such cases, we analyse the adjective as an inflected form of a noun only when we identify a pair of syntactic constructions such as Misy hànitra N<sub>0</sub> "N0 has fragrance" = M-ànitra N<sub>0</sub> "N0 is fragrant" , where mìsy "there is" or mànana "have" is a support verb (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), and N<sub>0</sub> is an accepted subject noun. In the case of m-ày "on fire" , m-àfy "hard" , respectively from hày "burning" , hàfy "hardship" , there are no such pairs of syntactic constructions, since the nominal construction is not in use:
+Consequently, during the construction of the resource, we face difficult decisions in classifying denominal adjectives as derived or inflected, especially when the prefix forming the adjective is m-. In such cases, we analyse the adjective as an inflected form of a noun only when we identify a pair of syntactic constructions such as Misy hànitra N<sub>0</sub> "N0 has fragrance" = Mànitra N<sub>0</sub> "N0 is fragrant" , where mìsy "there is" or mànana "have" is a support verb (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), and N<sub>0</sub> is an accepted subject noun. In the case of m-ày "on fire" , m-àfy "hard" , respectively from hày "burning" , hàfy "hardship" , there are no such pairs of syntactic constructions, since the nominal construction is not in use:
 
 p03-patch01.png
 
@@ -93,7 +93,7 @@ The resources must be readable, so that they can be updated.
 
 Finally, modes of inflection are defined explicitly, so that the inflected forms of a stem can be generated automatically. A mode of inflection is the set of morphological changes underwent by a stem to generate its inflected forms. Several lexical entries can share the same inflectional mode, as ring and sing in English. The method requires that inflectional modes are defined independently of one another, in order to avoid constructing a hierarchy of general rules and exceptional rules, since such hierarchies are usually complex to maintain later, as the database undergoes updates. As each inflectional mode is independent, updating one does not require updating others. In consequence, we assign an identifier to each inflectional mode and we mark in each entry of the dictionary the identifier of the type of inflection applicable. Thus, knowing if a rule is applicable to a lexical entry does not require applying it. This contrasts with Two-level morphology (Koskenniemi, 1983), where rule scope is encoded in rules, so that knowing if a lexical entry is affected by a change in a rule requires applying both versions of the rule. In addition, two-level rules are ordered, so that knowing if a lexical entry is affected by a change in rule order requires applying both versions of all rules. These features are practical obstacles to updates, corrections and extensions of two-level databases.
 
-Thus, our approach encodes the generation of inflected forms from their stems, providing a formal link between them, e.g. between sing and singing in English. However, the approach does not do the same between derivatives and their bases, as speak and speech, since semantic and syntactic irregularities reduce the potential applications of such generation. Thus, derived words such as m-èndrika "fit, proper, worthy " , m-i-kodiadìa "big and fat (of a child)" are encoded as stems.
+Thus, our approach encodes the generation of inflected forms from their stems, providing a formal link between them, e.g. between sing and singing in English. However, the approach does not do the same between derivatives and their bases, as speak and speech, since semantic and syntactic irregularities reduce the potential applications of such generation. Thus, derived words such as mèndrika "fit, proper, worthy " , m-i-kodiadìa "big and fat (of a child)" are encoded as stems.
 
 Gross' approach, devised for inflectional languages, has been extended to agglutinative languages (Berlocher et al., 2006; Ranaivoarison et al., 2013) by distinguishing two levels of morphological changes:
 
@@ -155,7 +155,7 @@ We will now describe the other resources for lexical entries of adjectives, and 
 
 ## 5 Encoding lexical entries of adjectives
 
-Base adjectives such as àntitra "old" , àvo "high" , and derived adjectives such as makìkitra "determined" , m-a-kòtroka " warm" are all encoded in the lexical database as adjectival entries without distinction.
+Base adjectives such as àntitra "old" , àvo "high" , and derived adjectives such as makìkitra "determined" , makòtroka " warm" are all encoded in the lexical database as adjectival entries without distinction.
 
 We report on the different components of this resource: lexical entries and graphs of affixation, and we mention the main inflectional and derivational morphemes of adjectival entries.
 
@@ -171,7 +171,7 @@ Figure 3: Resource of adjectival entries.
 
 Graphs of affixation specify which combinations of grammatical and lexical morphemes make up inflected forms of adjectives. In the present state of the lexical database, the graphs of affixation take into account the tense prefixes m-:n-:h-, but not yet affixes for imperative.
 
-Take for example the lemmas m-arènina "deaf " , makàka "spacious" . The m- in the beginning is the prefix of present tense, so the stems are arènina, akàka, which are generated by the graph of allomorphy identified in their entries. The "ad1" graph of affixation (Fig. 4) specifies that this stem takes the three tense prefixes.
+Take for example the lemmas marènina "deaf " , makàka "spacious" . The m- in the beginning is the prefix of present tense, so the stems are arènina, akàka, which are generated by the graph of allomorphy identified in their entries. The "ad1" graph of affixation (Fig. 4) specifies that this stem takes the three tense prefixes.
 
 p06-02.png
 
@@ -227,7 +227,7 @@ p07-02.png
 
 Figure 5: Resource for adjectival inflected forms of nouns.
 
-This contrasts with m-arènina "deaf " , analysed as m-arènina in Subsection 5.2: as m-arènina is an adjectival lemma, it does not contain any inflectional prefix of formation of adjectives, and the first a is part of the stem. Thus, graphs of affixation for adjectival forms of nouns are different from those for adjectival entries.
+This contrasts with marènina "deaf " , analysed as m-arènina in Subsection 5.2: as marènina is an adjectival lemma, it does not contain any inflectional prefix of formation of adjectives, and the first a is part of the stem. Thus, graphs of affixation for adjectival forms of nouns are different from those for adjectival entries.
 
 ## 6.2 Graphs of affixation
 
@@ -257,7 +257,7 @@ Table 5: Inflectional morphemes of adjectives
 
 p08-01.png
 
-The inflectional adjectivizing prefix m- occurs in words as màizina "dark" from àizina "darkness" , m-ànitra "fragrant" from hànitra "fragrance" : in these forms, it does not take the role of tense prefix. They form a syntactic future with ho.
+The inflectional adjectivizing prefix m- occurs in words as màizina "dark" from àizina "darkness" , mànitra "fragrant" from hànitra "fragrance" : in these forms, it does not take the role of tense prefix. They form a syntactic future with ho.
 
 ## 7 Tests
 
@@ -311,7 +311,7 @@ Catz, I & Catz, S 2017, Standard Malagasy Grammar & List of 410+ Common Verb Con
 
 Crystal, D 2008, A dictionary of linguistics and phonetics, UK, Blackwell.
 
-Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83-94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
+Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83–94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
 
 Elia, A 1978 "Pour un lexique-grammaire de la langue italienne : les complétives objet" , Lingvisticae Investigationes 2 ( 2), pp. 233-276.
 

@@ -15,17 +15,17 @@ Turgay Celik3
 
 ## Résumé
 
-L'analyse des sentiments se concentre sur la détection et la classification automatiques des opinions exprimées dans les textes. Les emojis peuvent être utilisés pour déterminer les polarités de sentiment des textes (c'est-à-dire positives, négatives ou neutres). Plusieurs études ont démontré comment l'analyse des sentiments est précise lorsque les emojis sont utilisés (Kaity et Balakrishnan, 2020). Alors qu'ils ont utilisé les emojis comme caractéristiques pour améliorer les performances des systèmes d'analyse de sentiment, dans cet article, nous analysons l'utilisation des emojis pour réduire l'effort manuel dans l'étiquetage du texte pour l'entraînement de ces systèmes. De plus, nous étudions la réduction de l'effort manuel dans le processus d'étiquetage des sentiments à l'aide de mots porteurs de sentiments ainsi que de la combinaison de mots porteurs de sentiments et d'emojis. En plus de l'anglais, nous avons évalué les approches avec les langues africaines à ressources limitées Sepedi, Setswana et Sesotho. La combinaison des emojis et des mots dans le lexique des sentiments montre de meilleures performances par rapport aux lexiques basés uniquement sur les emojis et les lexiques basés sur les mots. Nos résultats montrent que notre approche de lexique du sentiment emoji est efficace, avec une précision de 75% de plus que les autres approches de lexique du sentiment, qui ont une précision moyenne de 69,1%. De plus, notre méthode de supervision à distance a obtenu une précision de 77,0 %. Nous anticipons que seulement 23 % des tweets devront être modifiés en conséquence de nos stratégies d'annotation.
+L'analyse des sentiments se concentre sur la détection et la classification automatiques des opinions exprimées dans les textes. Les emojis peuvent être utilisés pour déterminer les polarités de sentiment des textes (c'est-à-dire positives, négatives ou neutres). Plusieurs études ont démontré comment l'analyse des sentiments est précise lorsque les emojis sont utilisés (Kaity et Balakrishnan, 2020). Alors qu'ils ont utilisé les emojis comme caractéristiques pour améliorer les performances des systèmes d'analyse de sentiment, dans cet article, nous analysons l'utilisation des emojis pour réduire l'effort manuel dans l'étiquetage du texte pour l'entraînement de ces systèmes. De plus, nous étudions la réduction de l'effort manuel dans le processus d'étiquetage des sentiments à l'aide de mots porteurs de sentiments ainsi que de la combinaison de mots porteurs de sentiments et d'emojis. En plus de l'anglais, nous avons évalué les approches avec les langues africaines à ressources limitées Sepedi, Setswana et Sesotho. La combinaison des emojis et des mots dans le lexique des sentiments montre de meilleures performances par rapport aux lexiques basés uniquement sur les emojis et les lexiques basés sur les mots. Nos résultats montrent que notre approche de lexique de sentiment emoji est efficace, avec une exactitude de 75 % supérieure à celle des autres approches de lexique de sentiment, qui ont une exactitude moyenne de 69,1 %. De plus, notre méthode de supervision à distance a obtenu une exactitude de 77,0 %. Nous anticipons que seulement 23 % des tweets devront être modifiés en conséquence de nos stratégies d'annotation.
 
 ## 1 Introduction
 
-La population sud-africaine est largement diversifiée et très multilingue (c'est-à-dire origines, cultures, langues et religions) avec des groupes linguistiques distincts incluant l'anglais et l'afrikaans (Statista, 2022). Le groupe Nguni est le plus grand groupe qui comprend Seswati, isiNdebele, isiXhosa, et isiZulu. Dans ce cas, notre étude se concentre sur le deuxième plus grand groupe, le groupe Sotho-Tswana comprenant le Sepedi (Sotho du Nord) (Mabokela et Manamela, 2013), le Sesotho (Sotho du Sud) et le Setswana (Statista, 2022).
+La population sud-africaine est largement diversifiée et très multilingue (c'est-à-dire origines, cultures, langues et religions) avec des groupes linguistiques distincts incluant l'anglais et l'afrikaans (Statista, 2022). Le groupe Nguni est le plus grand groupe qui comprend Seswati, isiNdebele, isiXhosa, et isiZulu. Dans ce cas, notre étude se concentre sur le deuxième plus grand groupe — le groupe Sotho-Tswana comprenant le Sepedi (Sotho du Nord) (Mabokela et Manamela, 2013), le Sesotho (Sotho du Sud) et le Setswana (Statista, 2022).
 
 L'analyse des sentiments est une branche du traitement automatique du langage naturel (TALN) qui étudie l'émotion (opinions ou attitudes) d'un texte. Ce domaine a reçu beaucoup d'attention, ce qui a conduit à de nombreuses technologies TAL réussies dans divers domaines (Aguero-Torales et al., 2021 ; Mabokela et al., 2022a). Par exemple, son application populaire a été dans la surveillance des médias sociaux, la gestion du support, les retours clients (Wankhade et al., 2022) et l'IA pour le bien social (Mabokela et Schlippe, 2022a).
 
 Les emojis utilisés aux côtés des messages texte sur les médias sociaux sont devenus de plus en plus populaires (Jindal et Aron, 2021; Grover, 2021). Ces dernières années, davantage de travaux ont été réalisés sur l'analyse de sentiment avec l'utilisation d'emojis ou d'emoticônes (Grover, 2021; Hakami et al., 2021; Haak, 2021). Les emojis sont récemment devenus une alternative aux emoticônes, mais ils diffèrent des emoticônes en ce que ces dernières sont des représentations faciales typographiques (Gavilanes et al., 2018). Les emojis sont utilisés pour exprimer des sentiments, des humeurs et des émotions dans un message écrit avec des éléments non verbaux (Kralj Novak et al., 2015; Gavilanes et al., 2018).
 
-L’utilisation d’emojis comme une collection standardisée de minuscules pictogrammes visuels dépeint tout, des sourires heureux aux drapeaux du monde entier (Grover, 2021; Gavilanes et al., 2018). Les emojis modernes remontent aux salons de discussion des années 1990. Ils étaient utilisés dans les conversations pour signaler un sourire, une colère ou pour dépeindre une blague ou une déclaration sarcastique (kwan Yoo et Rayz, 2021). Selon Emoji Statistics, il y avait 3 633 emojis au total dans le standard Unicode en septembre 2021. Cela signifie que le lexique de sentiments doit être enrichi avec de nouveaux émojis fréquemment présents sur les médias sociaux (Kralj Novak et al., 2015). Il est donc nécessaire d'étendre les lexiques d'emojis existants pour le marquage du sentiment.
+L'utilisation des emojis — en tant que collection standardisée de minuscules pictogrammes visuels — dépeint tout, des sourires heureux aux drapeaux du monde entier (Grover, 2021; Gavilanes et al., 2018). Les emojis modernes remontent aux salons de discussion des années 1990. Ils étaient utilisés dans les conversations pour signaler un sourire, une colère ou pour dépeindre une blague ou une déclaration sarcastique (kwan Yoo et Rayz, 2021). Selon Emoji Statistics, il y avait 3 633 emojis au total dans le standard Unicode en septembre 2021. Cela signifie que le lexique de sentiments doit être enrichi avec de nouveaux émojis fréquemment présents sur les médias sociaux (Kralj Novak et al., 2015). Il est donc nécessaire d'étendre les lexiques d'emojis existants pour le marquage du sentiment.
 
 De nombreux systèmes de traitement automatique du langage naturel nécessitent un ensemble de données étiquetées pour que les algorithmes d'apprentissage automatique produisent de bons résultats. À cette fin, une méthode d'annotation qui ne nécessite pas beaucoup de main-d'œuvre et de temps est nécessaire. Les emojis ont reçu beaucoup d’attention en raison de leur utilisation généralisée et de leur popularité dans le traitement du langage naturel (NLP) (Kejriwal et al., 2021). Les lexiques de sentiment par emojis pour d'autres langues ont été explorés comme une méthode alternative qui a alors donné lieu à une amélioration significative de la classification de sentiment (Gavilanes et al., 2018; Haak, 2021; Kralj Novak et al., 2015). Cependant, l’annotation des sentiments et l’étude des sentiments via les emojis ont reçu peu d’attention pour les langues à faibles ressources (Hakami et al., 2021).
 
@@ -49,7 +49,7 @@ La structure du présent document est la suivante : Les travaux connexes seront 
 
 ## 2 Études connexes
 
-Des efforts récents ont été faits pour aborder les défis de l'analyse de sentiment pour les langues sous-dotées en ressources (Mabokela et al., 2022a ; Abdullah et Rusli, 2021). Par exemple, un petit nombre de langues africaines, y compris quelques langues nigérianes (c.-à-d. NaijaSenti Corpus) (Muhammad et al., 2022; Alabi et al., 2022) Swahili (Martin et al., 2021), dialectes tunisiens (Medhaffar et al., 2017) et Bambara (Diallo et al., 2021) ont été étudiés pour l’analyse des sentiments. Récemment, le corpus SAfriSenti (Mabokela et Schlippe, 2022b ; Mabokela et al., 2022b) a été créé — il s'agit d'un corpus de sentiments multilingue pour les langues sous-dotées d'Afrique du Sud. Le corpus SAfriSenti est le plus grand corpus de sentiment Twitter à ce jour, avec pour objectif de relever les défis de 11 langues sud-africaines.
+Des efforts récents ont été faits pour aborder les défis de l'analyse de sentiment pour les langues sous-dotées en ressources (Mabokela et al., 2022a ; Abdullah et Rusli, 2021). Par exemple, un petit nombre de langues africaines, y compris quelques langues nigérianes (c.-à-d. NaijaSenti Corpus) (Muhammad et al., 2022; Alabi et al., 2022) Swahili (Martin et al., 2021), dialectes tunisiens (Medhaffar et al., 2017) et Bambara (Diallo et al., 2021) ont été étudiés pour l’analyse des sentiments. Récemment, le corpus SAfriSenti (Mabokela et Schlippe, 2022b ; Mabokela et al., 2022b) a été créé — il s'agit d'un corpus de sentiments multilingue pour les langues sous-dotées sud-africaines. Le corpus SAfriSenti est le plus grand corpus de sentiment Twitter à ce jour, avec pour objectif de relever les défis de 11 langues sud-africaines.
 
 De nombreuses applications TAL actuelles sont employées pour les données des médias sociaux, qui reposent uniquement sur le jeu de données étiqueté, de préférence par annotation manuelle (Chakravarthi et al., 2022). Cependant, aucun travail n'a été fait pour ces langues à faibles ressources dans l'aspect de l'utilisation d'émoticônes ou d'emojis pour l'étiquetage des sentiments. De plus, des langues riches en ressources comme l’anglais, l’espagnol et l’arabe ont exploré l’analyse des sentiments basée sur les emoji ou les émoticônes avec des progrès prometteurs (Gavilanes et al., 2018; Hakami et al., 2021).
 
@@ -77,7 +77,7 @@ p04-patch01.png
 
 Figure 1: Exemples de tweets avec des emojis
 
-Le tableau 2 présente un résumé de la distribution des tweets de ce sous-ensemble annoté qui sont monolingues et à code commuté. Le total des tweets monolingues couvre 64,4 % (32 261) et 35,6 % (18 223) des tweets en commutation de code. Comme le montre le tableau 2, notre corpus comprend un grand nombre de tweets à code commuté pour Sepedi-anglais, Setswana-anglais et Sesotho-anglais. Le code-switching est fréquent entre l'anglais et les langues bantoues d'Afrique du Sud. 23,6 % de ces tweets contiennent des alternances codiques de Sepedi et d'Anglais. 5,7% de ces tweets contiennent des changements de code entre le Setswana et l’anglais. 6,3% de ces tweets contiennent des changements de code entre le sesotho et l’anglais. Sepedi, Setswana et Sesotho partagent quelques mots communs puisque les langues sont étroitement liées. Dans notre cas, un tweet est considéré comme un tweet à alternance codique s'il contient plus de 3 mots anglais dans les tweets en Sepedi, Setswana et Sesotho.
+Le tableau 2 présente un résumé de la distribution des tweets de ce sous-ensemble annoté qui sont monolingues et à code commuté. Le total des tweets monolingues couvre 64,4 % (32 261) et 35,6 % (18 223) des tweets en commutation de code. Comme le montre le Tableau 2, notre corpus se compose d'un grand nombre de tweets à code commuté pour le sepedi-anglais, le setswana-anglais et le sesotho-anglais. Le code-switching est fréquent entre l'anglais et les langues bantoues d'Afrique du Sud. 23,6 % de ces tweets contiennent des alternances codiques de Sepedi et d'Anglais. 5,7% de ces tweets contiennent des changements de code entre le Setswana et l’anglais. 6,3% de ces tweets contiennent des changements de code entre le sesotho et l’anglais. Sepedi, Setswana et Sesotho partagent quelques mots communs puisque les langues sont étroitement liées. Dans notre cas, un tweet est considéré comme un tweet à alternance codique s'il contient plus de 3 mots anglais dans les tweets en Sepedi, Setswana et Sesotho.
 
 p04-01.png
 
@@ -111,7 +111,7 @@ Nous extrayons automatiquement les caractères emoji du corpus SAfriSenti à l'a
 
 Nous créons une liste d'emojis uniques pour éviter la répétition dans les lexiques du sentiment emoji. Cela signifie qu'un emoji qui se répète n'apparaît qu'une seule fois dans le lexique.
 
-Ensuite, nous récupérons les descriptions des emojis à partir de la traduction des emojis Python et de la plateforme Emojipedia - un dictionnaire d'emojis en anglais avec des images d'emojis provenant de différentes plateformes. Cela se fait en recherchant le Unicode correspondant pour faire correspondre sa description.
+Ensuite, nous récupérons les descriptions des emojis à partir de la traduction des emojis en Python et de la plateforme Emojipedia — un dictionnaire d'emojis en anglais avec des images d'emojis provenant de différentes plateformes. Cela se fait en recherchant le Unicode correspondant pour faire correspondre sa description.
 
 Pour prédire si un emoji exprime un sentiment positif, négatif ou neutre, nous suivons l'approche de (Gavilanes et al., 2018) et effectuons également une recherche dans le lexique de sentiment des emojis existant et utilisons les lexiques de sentiment des mots pour rechercher les polarités des mots à partir de leur description sans intervention humaine.
 
@@ -181,9 +181,9 @@ Nous nous conformons aux métriques utilisées dans les travaux antérieurs (Gav
 
 Pour obtenir le score de sentiment des tweets associé à l’étiquette de sentiment (c.-à-d. négatif, neutre ou positif), nous avons utilisé la formule de distribution discrète des emoji utilisée dans (Kralj Novak et coll., 2015; Hakami et coll., 2021). n emoji peuvent apparaître dans plusieurs tweets, chacun ayant été étiqueté avec un sentiment. Cela crée une distribution discrète:
 
-Les composantes de la distribution (c'est-à-dire P-, P0, P+) désignent la classe de sentiment (négative, neutre ou positive) de l'emoji identifié. Ensuite, nous avons estimé les probabilités à partir des fréquences relatives :
-
 ∑N(c)= N, c ∈ {-1, 0, +1} qui enregistre la distribution de sentiment pour l'ensemble pertinent de tweets. Le N désigne le nombre de toutes les occurrences des emojis dans les tweets, et N(c) sont les occurrences dans les tweets avec l'étiquette de sentiment c. Nous avons considéré les occurrences multiples d’un emoji dans un seul tweet. De ce qui précède, nous avons formé une distribution de probabilité discrète: (P-, P0, P+), ∑P(c) = 1.
+
+Les composantes de la distribution (c'est-à-dire P-, P0, P+) désignent la classe de sentiment (négative, neutre ou positive) de l'emoji identifié. Ensuite, nous avons estimé les probabilités à partir des fréquences relatives :
 
 p08-02.png
 
@@ -203,7 +203,7 @@ De plus, une combinaison de lexique de sentiment basé sur les mots et d'étique
 
 ## 6 Conclusion
 
-Dans cet article, nous décrivons les différentes stratégies d'étiquetage des sentiments qui impliquent l'utilisation d'emojis et de mots pour pré-étiqueter automatiquement les tweets pour les langues à faibles ressources. De plus, nous avons utilisé SentiLexicon<sub>words+morph</sub> ainsi que les étiqueteurs de sentiment pour effectuer l'étiquetage de sentiment. Nous créons notre SentiEmojiLex<sub>emojis</sub> à partir des tweets annotés manuellement existants dans le corpus SAfriSenti — un corpus de sentiment Twitter multilingue pour les langues sud-africaines (c'est-à-dire le sepedi, le setswana, le sesotho et l'anglais) qui sera étendu ultérieurement à d'autres langues sud-africaines. Nous avons créé notre SentiEmojiLex<sub>emojis</sub> en extrayant uniquement les tweets qui contiennent des emojis et en convertissant les emojis en leurs descriptions textuelles correspondantes. En outre, nous tirons parti de l’approche de (Gavilanes et al., 2018) pour développer notre lexique du sentiment emoji. Nous avons obtenu une meilleure exactitude et un meilleur score F<sub>1</sub> avec notre DistSuper<sub>emojis+words</sub>. En comparant notre SentiLexicon<sub>words+morph</sub> avec le lexique des mots porteurs de sentiments, nos résultats montrent que la stratégie SentiEmojiLex<sub>emojis</sub> est plus efficace et fiable. De plus, en comparant nos stratégies d'étiquetage aux lexiques de sentiment existants par emojis, nous avons obtenu des résultats comparables avec une exactitude de 75 % pour SentiEmojiLex<sub>emojis</sub> et une exactitude de 77 % pour l'approche DistSuper<sub>emojis+words</sub>. De plus, nous avons utilisé les approches CombSentiLex<sub>emojis+words</sub> et DistSuper<sub>emojis+words</sub> pour étiqueter les tweets restants dans le corpus SAfriSenti (c'est-à-dire 32 % (16 215 tweets)). Par conséquent, le développement d’une stratégie d’annotation automatique des sentiments pour les tweets avec des emojis est plus susceptible de réduire l’effort d’annotation humaine. De plus, ces méthodologies peuvent être facilement adaptées à d'autres langues africaines sous-dotées, à condition que les données recueillies contiennent des emojis. Nos travaux futurs incluent l'exploitation du plongement d'emojis pour formuler des techniques d'étiquetage de sentiment sensibles au contexte pour des systèmes spécialisés. De plus, nous visons à améliorer la classification des sentiments en intégrant diverses approches d'apprentissage actif qui intègrent des emojis.
+Dans cet article, nous décrivons les différentes stratégies d'étiquetage des sentiments qui impliquent l'utilisation d'emojis et de mots pour pré-étiqueter automatiquement les tweets pour les langues à faibles ressources. De plus, nous avons utilisé SentiLexicon<sub>words+morph</sub> ainsi que les étiqueteurs de sentiment pour effectuer l'étiquetage de sentiment. Nous créons notre SentiEmojiLex<sub>emojis</sub> à partir des tweets annotés manuellement existants dans le corpus SAfriSenti — un corpus de sentiment Twitter multilingue pour les langues sud-africaines (c.-à-d. le sepedi, le setswana, le sesotho et l'anglais) qui sera étendu ultérieurement à d'autres langues sud-africaines. Nous avons créé notre SentiEmojiLex<sub>emojis</sub> en extrayant uniquement les tweets qui contiennent des emojis et en convertissant les emojis en leurs descriptions textuelles correspondantes. En outre, nous tirons parti de l’approche de (Gavilanes et al., 2018) pour développer notre lexique du sentiment emoji. Nous avons obtenu une meilleure exactitude et un meilleur score F<sub>1</sub> avec notre DistSuper<sub>emojis+words</sub>. En comparant notre SentiLexicon<sub>words+morph</sub> avec le lexique des mots porteurs de sentiments, nos résultats montrent que la stratégie SentiEmojiLex<sub>emojis</sub> est plus efficace et fiable. De plus, en comparant nos stratégies d'étiquetage aux lexiques de sentiment existants par emojis, nous avons obtenu des résultats comparables avec une exactitude de 75 % pour SentiEmojiLex<sub>emojis</sub> et une exactitude de 77 % pour l'approche DistSuper<sub>emojis+words</sub>. De plus, nous avons utilisé les approches CombSentiLex<sub>emojis+words</sub> et DistSuper<sub>emojis+words</sub> pour étiqueter les tweets restants dans le corpus SAfriSenti (c'est-à-dire 32 % (16 215 tweets)). Par conséquent, le développement d’une stratégie d’annotation automatique des sentiments pour les tweets avec des emojis est plus susceptible de réduire l’effort d’annotation humaine. De plus, ces méthodologies peuvent être facilement adaptées à d'autres langues africaines sous-dotées, à condition que les données recueillies contiennent des emojis. Nos travaux futurs incluent l'exploitation du plongement d'emojis pour formuler des techniques d'étiquetage de sentiment sensibles au contexte pour des systèmes spécialisés. De plus, nous visons à améliorer la classification des sentiments en intégrant diverses approches d'apprentissage actif qui intègrent des emojis.
 
 ## 7 Remerciements
 
@@ -233,79 +233,79 @@ Marvin M. Aguero-Torales, Jose I. Abreu Salas, and Antonio G. Lopez-Herrera. 202
 
 Jesujoba O. Alabi, David Ifeoluwa Adelani, Marius Mosbach, and Dietrich Klakow. 2022. Multilingual Language Model Adaptive Fine-Tuning: A Study on African Languages. arXiv e-prints, page arXiv:2204.06487.
 
-Serkan Ayvaz and Mohammed Shiha. 2017. The effects of emoji in sentiment analysis. International Journal of Computer and Electrical Engineering, 9:360-369.
+Serkan Ayvaz and Mohammed Shiha. 2017. The effects of emoji in sentiment analysis. International Journal of Computer and Electrical Engineering, 9:360–369.
 
-Bharathi Raja Chakravarthi, Ruba Priyadharshini, Vigneshwaran Muralidaran, Navya Jose, Shardul Suryawanshi, Elizabeth Sherly, and John P. McCrae. 2022. Dravidiancodemix: sentiment analysis and offensive language identification dataset for dravidian languages in code-mixed text. Language Resources and Evaluation, 56:765 - 806.
+Bharathi Raja Chakravarthi, Ruba Priyadharshini, Vigneshwaran Muralidaran, Navya Jose, Shardul Suryawanshi, Elizabeth Sherly, and John P. McCrae. 2022. Dravidiancodemix: sentiment analysis and offensive language identification dataset for dravidian languages in code-mixed text. Language Resources and Evaluation, 56:765 – 806.
 
 Yuxiao Chen, Jianbo Yuan, Quanzeng You, and Jiebo Luo. 2018. Twitter sentiment analysis via bi-sense emoji embedding and attention-based lstm. Proceedings of the 26th ACM international conference on Multimedia.
 
-Keith Cortis and Brian Davis. 2020. Over a decade of social opinion mining. Artificial Intelligence Review, abs/2012.03091:4873-4965.
+Keith Cortis and Brian Davis. 2020. Over a decade of social opinion mining. Artificial Intelligence Review, abs/2012.03091:4873–4965.
 
 Mountaga Diallo, Chayma Fourati, and Hatem Haddad. 2021. Bambara language dataset for sentiment analysis. In Practical ML for Developing Countries Workshop. ICLR 2021, Virtual Event.
 
 Ben Eisner, Tim Rocktäschel, Isabelle Augenstein, Matko Bosnjak, and Sebastian Riedel. 2016. emoji2vec: Learning emoji representations from their description. In SocialNLP@EMNLP.
 
-Milagros Fernández Gavilanes, Jonathan Juncal-Martínez, Silvia García-Méndez, Enrique Costa-Montenegro, and Francisco Javier González-Castaño. 2018. Creating emoji lexica from unsupervised sentiment analysis of their descriptions. Expert Syst. Appl., 103:74-91.
+Milagros Fernández Gavilanes, Jonathan Juncal-Martínez, Silvia García-Méndez, Enrique Costa-Montenegro, and Francisco Javier González-Castaño. 2018. Creating emoji lexica from unsupervised sentiment analysis of their descriptions. Expert Syst. Appl., 103:74–91.
 
 Alec Go, Richa Bhayani, and Lei Huang. 2009. Twitter sentiment classification using distant supervision. Processing, 150.
 
-Vandita Grover. 2021. Exploiting emojis in sentiment analysis: A survey. Journal of The Institution of Engineers : Series B, pages 1-14.
+Vandita Grover. 2021. Exploiting emojis in sentiment analysis: A survey. Journal of The Institution of Engineers : Series B, pages 1–14.
 
 Gaël Guibon, Magalie Ochs, and Patrice Bellot. 2016. From Emojis to Sentiment Analysis. In WACAI 2016, Brest, France. Lab-STICC and ENIB and LITIS.
 
-Fabian Haak. 2021. Emojis in lexicon-based sentiment analysis: Creating emoji sentiment lexicons from unlabeled corpora. In Proceedings of the LWDA 2021 Workshops: FGWM, KDML, FGWI-BIA, and FGIR, pages 279-286. CEUR-WS.
+Fabian Haak. 2021. Emojis in lexicon-based sentiment analysis: Creating emoji sentiment lexicons from unlabeled corpora. In Proceedings of the LWDA 2021 Workshops: FGWM, KDML, FGWI-BIA, and FGIR, pages 279–286. CEUR-WS.
 
-Shatha Ali A. Hakami, Robert Hendley, and Phillip Smith. 2021. Arabic emoji sentiment lexicon (ArabESL): A comparison between Arabic and European emoji sentiment lexicons. In Proceedings of the Sixth Arabic Natural Language Processing Workshop, pages 60-71, Kyiv, Ukraine (Virtual). Association for Computational Linguistics.
+Shatha Ali A. Hakami, Robert Hendley, and Phillip Smith. 2021. Arabic emoji sentiment lexicon (Arab-ESL): A comparison between Arabic and European emoji sentiment lexicons. In Proceedings of the Sixth Arabic Natural Language Processing Workshop, pages 60–71, Kyiv, Ukraine (Virtual). Association for Computational Linguistics.
 
-C.J. Hutto and Eric Gilbert. 2015. Vader: A parsimonious rule-based model for sentiment analysis of social media text. In Proceedings of the 8th International Conference on Weblogs and Social Media, ICWSM 2014, pages 218-225.
+C.J. Hutto and Eric Gilbert. 2015. Vader: A parsimonious rule-based model for sentiment analysis of social media text. In Proceedings of the 8th International Conference on Weblogs and Social Media, ICWSM 2014, pages 218–225.
 
 Kanika Jindal and Rajni Aron. 2021. A systematic study of sentiment analysis for social media data. Materials Today: Proceedings.
 
-Mohammed Kaity and Vimala Balakrishnan. 2020. Sentiment lexicons and non-English languages: A survey. Knowledge and Information Systems, 62:4445-4480.
+Mohammed Kaity and Vimala Balakrishnan. 2020. Sentiment lexicons and non-English languages: A survey. Knowledge and Information Systems, 62:4445–4480.
 
 Mayank Kejriwal, Qile Wang, Hongyu Li, and Lu Wang. 2021. An empirical study of emoji usage on twitter in linguistic and national contexts. Online Social Networks and Media, 24:100149.
 
-Mayu Kimura and Marie Katsurai. 2017. Automatic construction of an emoji sentiment lexicon. Proceedings of the 2017 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining 2017, page 1033-1036.
+Mayu Kimura and Marie Katsurai. 2017. Automatic construction of an emoji sentiment lexicon. Proceedings of the 2017 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining 2017, page 1033–1036.
 
 Petra Kralj Novak, Jasmina Smailovic, Borut Sluban, and Igor Mozetic. 2015. Sentiment of emojis. PloS one, 10.
 
-Janez Kranjc, Jasmina Smailovic, Vid Podpecan, Miha Grcar, Martin Znidari, and Nada Lavrac. 2015. Active learning for sentiment analysis on data streams: Methodology and workflow implementation in the clowdflows platform. Inf. Process. Manag., 51:187-203.
+Janez Kranjc, Jasmina Smailovic, Vid Podpecan, Miha Grcar, Martin Znidari, and Nada Lavrac. 2015. Active learning for sentiment analysis on data streams: Methodology and workflow implementation in the clowdflows platform. Inf. Process. Manag., 51:187–203.
 
 Byung kwan Yoo and Julia Taylor Rayz. 2021. Understanding emojis for sentiment analysis. In FLAIRS Conference.
 
-Chuchu Liu, Fan Fang, Xu Lin, Tie Cai, Xu Tan, Jianguo Liu, and Xin Lu. 2021. Improving sentiment analysis accuracy with emoji embedding. Journal of Safety Science and Resilience, 2:246-252.
+Chuchu Liu, Fan Fang, Xu Lin, Tie Cai, Xu Tan, Jianguo Liu, and Xin Lu. 2021. Improving sentiment analysis accuracy with emoji embedding. Journal of Safety Science and Resilience, 2:246–252.
 
-Koena Ronny Mabokela, Turgay Celik, and Mpho Raborife. 2022a. Multilingual Sentiment Analysis for Under-Resourced Languages: A Systematic Review of the Landscape. IEEE Access, 11:15996 - 16020.
+Koena Ronny Mabokela, Turgay Celik, and Mpho Raborife. 2022a. Multilingual Sentiment Analysis for Under-Resourced Languages: A Systematic Review of the Landscape. IEEE Access, 11:15996 – 16020.
 
-Koena Ronny Mabokela and Madimetja Jonas Manamela. 2013. An integrated language identification for code-switched speech using decoded-phonemes and support vector machine. In 2013 7th Conference on Speech Technology and Human - Computer Dialogue (SpeD), pages 1-6.
+Koena Ronny Mabokela and Madimetja Jonas Manamela. 2013. An integrated language identification for code-switched speech using decoded-phonemes and support vector machine. In 2013 7th Conference on Speech Technology and Human - Computer Dialogue (SpeD), pages 1–6.
 
 Koena Ronny Mabokela, Mpho Raborife, and Turgay Celik. 2022b. Safrisenti: Towards a creation of multilingual sentiment corpus for south african under-resourced languages. ACM Trans. Asian Low-Resour. Lang. Inf. Process.
 
 Koena Ronny Mabokela and Tim Schlippe. 2022a. AI for Social Good: Sentiment Analysis to Detect Social Challenges in South Africa. In The South African Conference for Artificial Intelligence Research (SACAIR 2022).
 
-Koena Ronny Mabokela and Tim Schlippe. 2022b. A Sentiment Corpus for South African Under-Resourced Languages in a Multilingual Context. In The 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages (SIGUL 2022), page 70-77.
+Koena Ronny Mabokela and Tim Schlippe. 2022b. A Sentiment Corpus for South African Under-Resourced Languages in a Multilingual Context. In The 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages (SIGUL 2022), page 70–77.
 
 Gati Lother Martin, Medard Edmund Mswahili, and Young-Seob Jeong. 2021. Sentiment Classification in Swahili Language Using Multilingual BERT. African NLP Workshop, EACL 2021, abs/2104.09006.
 
 Salima Medhaffar, Fethi Bougares, Y. Estève, and Lamia Hadrich Belguith. 2017. Sentiment analysis of tunisian dialects: Linguistic ressources and experiments. In WANLP@EACL.
 
-Saif M. Mohammad and Peter D. Turney. 2013. Crowdsourcing a word-emotion association lexicon. Computational Intelligence, 29(3):436-465.
+Saif M. Mohammad and Peter D. Turney. 2013. Crowdsourcing a word-emotion association lexicon. Computational Intelligence, 29(3):436–465.
 
 Shamsuddeen Hassan Muhammad, David Ifeoluwa Adelani, Sebastian Ruder, Ibrahim Said Ahmad, Idris Abdulmumin, Bello Shehu Bello, Monojit Choudhury, Chris Chinenye Emezue, Saheed Salahudeen Abdullahi, Anuoluwapo Aremu, Alipio Jeorge, and Pavel Brazdil. 2022. NaijaSenti: A Nigerian Sentiment Corpus for Multilingual Sentiment Analysis.
 
 Finn Årup Nielsen. 2011. A new ANEW: evaluation of a word list for sentiment analysis in microblogs. CoRR, abs/1103.2903.
 
-Alexander Pak and Patrick Paroubek. 2010. Twitter as a corpus for sentiment analysis and opinion mining. In LREc, pages 1320-1326.
+Alexander Pak and Patrick Paroubek. 2010. Twitter as a corpus for sentiment analysis and opinion mining. In LREc, pages 1320–1326.
 
-D.J. Prinsloo. 2020. Lexicographic treatment of negation in sepedi paper dictionaries. Lexikos, 30:1-25.
+D.J. Prinsloo. 2020. Lexicographic treatment of negation in sepedi paper dictionaries. Lexikos, 30:1–25.
 
-Abhishek Singh, Eduardo Blanco, and Wei Jin. 2019. Incorporating emoji descriptions improves tweet classification. In Proceedings of NAACL-HLT, page 2096-2101.
+Abhishek Singh, Eduardo Blanco, and Wei Jin. 2019. Incorporating emoji descriptions improves tweet classification. In Proceedings of NAACL-HLT, page 2096–2101.
 
 Statista. 2022. African countries with the largest population as of 2020.
 
-Hao Wang and Jorge A. Castanon. 2015. Sentiment expression via emoticons on social media. In 2015 IEEE International Conference on Big Data (Big Data), pages 2404-2408.
+Hao Wang and Jorge A. Castanon. 2015. Sentiment expression via emoticons on social media. In 2015 IEEE International Conference on Big Data (Big Data), pages 2404–2408.
 
-Mayur Wankhade, Annavarapu Rao, and Chaitanya Kulkarni. 2022. A Survey on Sentiment Analysis Methods, Applications, and Challenges. Artificial Intelligence Review, pages 1-50.
+Mayur Wankhade, Annavarapu Rao, and Chaitanya Kulkarni. 2022. A Survey on Sentiment Analysis Methods, Applications, and Challenges. Artificial Intelligence Review, pages 1–50.
 
 ## A Annexe : Informations linguistiques
 

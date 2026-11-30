@@ -189,7 +189,7 @@ Adda, G., Stüker, S., Adda-Decker, M., Ambouroue, O., Besacier, L., Blachon, D.
 
 Andrason, A. & Karani, M. (2023). Emotive interjections in Arusa Maasai. Italian Journal of Linguistics, 35(2), 75-118. https://doi.org/10.26346/1120-2726-212
 
-Andrason, A. and Karani, M. (2021). Conative calls to animals: From Arusa Maasai to a cross-linguistic prototype. Łódź Papers in Pragmatics, 17(1), 3-40. https://doi.org/10.1515/lpp-2021-0002
+Andrason, A. and Karani, M. (2021). Conative calls to animals: From Arusa Maasai to a cross-linguistic prototype. Łódź Papers in Pragmatics, 17(1), 3–40. https://doi.org/10.1515/lpp-2021-0002
 
 Blachon, D., Gauthier, E., Besacier, L., Kouarata, G.- N., Adda-Decker, M., & Rialland, A. (2016). Parallel Speech Collection for Under-resourced Language Studies Using the Lig-Aikuma Mobile Device App. Procedia Computer Science, 81, 61-66. https://doi.org/10.1016/j.procs.2016.04.030
 

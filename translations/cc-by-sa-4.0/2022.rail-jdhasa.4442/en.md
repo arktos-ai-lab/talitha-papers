@@ -33,7 +33,7 @@ This section reviews the characteristics that should, at a minimum, be included 
 
 ## Frequency
 
-Frequency is arguably the most important variable in studies of lexical processing (van Heuven et al. 2014), where more frequent words are processed more rapidly than less frequent words. This effect can be explained on the basis of lexical activation, whereby more frequently encountered words have higher resting activation levels and are thus accessed more quickly than their low-frequency counterparts. A word's frequency is calculated based on the number of its occurrences in a corpus. It can be expressed on the standardized Zipf frequency scale, where the lower half of the scale (1-3) represents low-frequency words and the upper half of the scale (4-6) represents high-frequency words (words with a Zipf frequency above 7 tend to be function words). Zipf frequency is calculated as log10 (frequency per million words) + 3 (van Heuven et al. 2014).
+Frequency is arguably the most important variable in studies of lexical processing (van Heuven et al. 2014), where more frequent words are processed more rapidly than less frequent words. This effect can be explained on the basis of lexical activation, whereby more frequently encountered words have higher resting activation levels and are thus accessed more quickly than their low-frequency counterparts. A word's frequency is calculated based on the number of its occurrences in a corpus. It can be expressed on the standardized Zipf frequency scale, where the lower half of the scale (1–3) represents low-frequency words and the upper half of the scale (4–6) represents high-frequency words (words with a Zipf frequency above 7 tend to be function words). Zipf frequency is calculated as log10 (frequency per million words) + 3 (van Heuven et al. 2014).
 
 ## Word length
 
@@ -91,13 +91,13 @@ p05-01.png
 
 There are several additional steps that can be taken to improve on and expand the database presented in this paper. For one, after compiling the corpus and before processing it to derive lexical statistics, it would be desirable to cross-reference the corpus word list with a word list from an official isiXhosa dictionary. This cross-referencing process would enable misspellings to be filtered out from the corpus, thus reducing the number of spurious neighbours identified, and also facilitate the removal of non-isiXhosa words. At the time of writing, no such dictionary word list could be obtained in a digital format, and so this step has not yet been taken.
 
-Another notable consideration is that all of the above calculations were based on word forms rather than roots or lemmas. This means that instead of, for example, -lala being treated as a lemma that surfaces in ukulala, uyalala, siyalala, and so forth, each of these word forms is treated as an individual item. This can also lead to inflation of neighbourhood density (however, the words affected by this issue - most notably, verbs - will tend to have their neighbourhood density inflated to the same extent). It remains an empirical question whether it is properties of the word form or the lemma that are better predictors of, for example, word recognition latency in languages such as isiXhosa. In order to address this question, lemmas could be obtained from corpus data using a morphological analyzer (e.g., du Toit & Puttkammer 2021).
+Another notable consideration is that all of the above calculations were based on word forms rather than roots or lemmas. This means that instead of, for example, -lala being treated as a lemma that surfaces in ukulala, uyalala, siyalala, and so forth, each of these word forms is treated as an individual item. This can also lead to inflation of neighbourhood density (however, the words affected by this issue – most notably, verbs – will tend to have their neighbourhood density inflated to the same extent). It remains an empirical question whether it is properties of the word form or the lemma that are better predictors of, for example, word recognition latency in languages such as isiXhosa. In order to address this question, lemmas could be obtained from corpus data using a morphological analyzer (e.g., du Toit & Puttkammer 2021).
 
 Lastly, the work presented here could also be expanded by deriving phonological statistics for isiXhosa, such as syllable number and phonological neighbourhood density. Such statistics can be obtained via LexiCAL if each word entry is paired with a phonetic transcription and would enable research on spoken word processing in the language.
 
 ## Conclusion
 
-Psycholinguistic techniques that can capture language processing as it unfolds in real time have yet to be leveraged to examine the processing of isiXhosa and related languages. This paper has discussed one kind of resource - a database of lexical statistics on the language, compiled based on a large-scale corpus - that is necessary to address this research gap and realize the considerable theoretical and practical benefits of doing so. Future collaboration between (computational) linguists and language specialists will allow for the refinement of this resource and the creation of others.
+Psycholinguistic techniques that can capture language processing as it unfolds in real time have yet to be leveraged to examine the processing of isiXhosa and related languages. This paper has discussed one kind of resource – a database of lexical statistics on the language, compiled based on a large-scale corpus – that is necessary to address this research gap and realize the considerable theoretical and practical benefits of doing so. Future collaboration between (computational) linguists and language specialists will allow for the refinement of this resource and the creation of others.
 
 ## Acknowledgements
 
@@ -105,63 +105,63 @@ This work was made by possible by an NRF Thuthuka grant (grant no. 138180) award
 
 ## References
 
-Alexeeva, S, Slioussar, N & Chernova, D 2018, 'StimulStat: A lexical database for Russian' , Behavior Research Methods, vol. 50, no. 6, pp. 2305-15.
+Alexeeva, S, Slioussar, N & Chernova, D 2018, 'StimulStat: A lexical database for Russian' , Behavior Research Methods, vol. 50, no. 6, pp. 2305–15.
 
-Andrews, S 1997, 'The effect of orthographic similarity on lexical retrieval: Resolving neighborhood conflicts' , Psychonomic Bulletin & Review, vol. 4, no. 4, pp. 439-61.
+Andrews, S 1997, 'The effect of orthographic similarity on lexical retrieval: Resolving neighborhood conflicts' , Psychonomic Bulletin & Review, vol. 4, no. 4, pp. 439–61.
 
-Boudelaa, S & Marslen-Wilson, WD 2010, 'Aralex: A lexical database for Modern Standard Arabic' , Behavior Research Methods, vol. 42, no. 2, pp. 481-7.
+Boudelaa, S & Marslen-Wilson, WD 2010, 'Aralex: A lexical database for Modern Standard Arabic' , Behavior Research Methods, vol. 42, no. 2, pp. 481–7.
 
-Boudelaa, S & Marslen-Wilson, WD 2011, 'Productivity and priming: Morphemic decomposition in Arabic' , Language and Cognitive Processes, vol. 26, 4-6, pp. 624-52.
+Boudelaa, S & Marslen-Wilson, WD 2011, 'Productivity and priming: Morphemic decomposition in Arabic' , Language and Cognitive Processes, vol. 26, 4-6, pp. 624–52.
 
-Brysbaert, M, Mandera, P & Keuleers, E 2018, 'The word frequency effect in word processing: An updated review ' , Current Directions in Psychological Science, vol. 27, no. 1, pp. 45-50.
+Brysbaert, M, Mandera, P & Keuleers, E 2018, 'The word frequency effect in word processing: An updated review ' , Current Directions in Psychological Science, vol. 27, no. 1, pp. 45–50.
 
 Bylund, E, Khafif, Z & Berghoff, R 2022, 'Linguistic and geographic diversity (or lack thereof) in research on second language acquisition and multilingualism' , Applied Linguistics. Manuscript submitted for publication.
 
 Chee, QW, Chow, KJ, Goh, WD, Yap, MJ & Miwa, K 2021, 'LexiCAL: A calculator for lexical variables' , PloS one, vol. 16, no. 4, pp. e0250891.
 
-Ciaccio, LA, Kgolo, N & Clahsen, H 2020, 'Morphological decomposition in Bantu: a masked priming study on Setswana prefixation' , Language, Cognition and Neuroscience, vol. 35, no. 10, pp. 1257-71.
+Ciaccio, LA, Kgolo, N & Clahsen, H 2020, 'Morphological decomposition in Bantu: a masked priming study on Setswana prefixation' , Language, Cognition and Neuroscience, vol. 35, no. 10, pp. 1257–71.
 
-Colé, P, Pynte, J & Andriamamonjy, P 2003, 'Effect of grammatical gender on visual word recognition: Evidence from lexical decision and eye movement experiments' , Perception & Psychophysics, vol. 65, no. 3, pp. 407-19.
+Colé, P, Pynte, J & Andriamamonjy, P 2003, 'Effect of grammatical gender on visual word recognition: Evidence from lexical decision and eye movement experiments' , Perception & Psychophysics, vol. 65, no. 3, pp. 407–19.
 
-Corral, S, Ferrero, M & Goikoetxea, E 2009, 'LEXIN: A lexical database from Spanish kindergarten and first-grade readers' , Behavior research methods, vol. 41, no. 4, pp. 1009-17.
+Corral, S, Ferrero, M & Goikoetxea, E 2009, 'LEXIN: A lexical database from Spanish kindergarten and first-grade readers' , Behavior research methods, vol. 41, no. 4, pp. 1009–17.
 
 du Toit, Jakobus S. & Puttkammer, MJ 2021, 'Developing core technologies for resource-scarce Nguni languages' , Information, vol. 12, no. 12, p. 520.
 
-Duchon, A, Perea, M, Sebastián-Gallés, N, Martí, A & Carreiras, M 2013, 'EsPal: One-stop shopping for Spanish word properties' , Behavior Research Methods, vol. 45, no. 4, pp. 1246-58.
+Duchon, A, Perea, M, Sebastián-Gallés, N, Martí, A & Carreiras, M 2013, 'EsPal: One-stop shopping for Spanish word properties' , Behavior Research Methods, vol. 45, no. 4, pp. 1246–58.
 
 Goldhahn, D, Eckart, T & Quasthoff, U 2012, 'Building large monolingual dictionaries at the Leipzig Corpora Collection: From 100 to 200 languages' , Proceedings of the 8th International Language Resources and Evaluation.
 
-Ktori, M, van Heuven, W & Pitchford, NJ 2008, 'GreekLex: A lexical database of Modern Greek' , Behavior Research Methods, vol. 40, no. 3, pp. 773-83.
+Ktori, M, van Heuven, W & Pitchford, NJ 2008, 'GreekLex: A lexical database of Modern Greek' , Behavior Research Methods, vol. 40, no. 3, pp. 773–83.
 
 Marian, V, Bartolotti, J, Chabal, S, Shook, A & White, SA 2012, 'CLEARPOND: Cross-Linguistic Easy-Access Resource for Phonological and Orthographic Neighborhood Densities' , PloS one, vol. 7, no. 8, pp. e43230.
 
-Masterson, J, Stuart, M, Dixon, M & Lovejoy, S 2010, 'Children's printed word database: Continuities and changes over time in children's early reading vocabulary ' , British Journal of Psychology, vol. 101, no. 2, pp. 221-42.
+Masterson, J, Stuart, M, Dixon, M & Lovejoy, S 2010, 'Children's printed word database: Continuities and changes over time in children's early reading vocabulary ' , British Journal of Psychology, vol. 101, no. 2, pp. 221–42.
 
-New, B, Ferrand, L, Pallier, C & Brysbaert, M 2006, 'Reexamining the word length effect in visual word recognition: New evidence from the English Lexicon Project' , Psychonomic Bulletin & Review, vol. 13, no. 1, pp. 45-52.
+New, B, Ferrand, L, Pallier, C & Brysbaert, M 2006, 'Reexamining the word length effect in visual word recognition: New evidence from the English Lexicon Project' , Psychonomic Bulletin & Review, vol. 13, no. 1, pp. 45–52.
 
-Norcliffe, E, Harris, AC & Jaeger, TF 2015, 'Cross-linguistic psycholinguistics and its critical role in theory development: early beginnings and recent advances' , Language, Cognition and Neuroscience, vol. 30, no. 9, pp. 1009-32.
+Norcliffe, E, Harris, AC & Jaeger, TF 2015, 'Cross-linguistic psycholinguistics and its critical role in theory development: early beginnings and recent advances' , Language, Cognition and Neuroscience, vol. 30, no. 9, pp. 1009–32.
 
-Perea, M, Urkia, M, Davis, CJ, Agirre, A, Laseka, E & Carreiras, M 2006, 'E-Hitz: A word frequency list and a program for deriving psycholinguistic statistics in an agglutinative language (Basque)' , Behavior Research Methods, vol. 38, no. 4, pp. 610-5.
+Perea, M, Urkia, M, Davis, CJ, Agirre, A, Laseka, E & Carreiras, M 2006, 'E-Hitz: A word frequency list and a program for deriving psycholinguistic statistics in an agglutinative language (Basque)' , Behavior Research Methods, vol. 38, no. 4, pp. 610–5.
 
-Pretorius, E 2019, 'Getting it right from the start' , in N Spaull & J Comings (eds), Improving Early Literacy Outcomes, BRILL, pp. 63-80.
+Pretorius, E 2019, 'Getting it right from the start' , in N Spaull & J Comings (eds), Improving Early Literacy Outcomes, BRILL, pp. 63–80.
 
 R Core Team 2022, R: A language and environment for statistical computing, <https://www.R-project.org/>.
 
-Schroeder, S, Würzner, K, Heister, J, Geyken, A & Kliegl, R 2015, 'childLex: a lexical database of German read by children' , Behavior Research Methods, vol. 47, no. 4, pp. 1085-94.
+Schroeder, S, Würzner, K, Heister, J, Geyken, A & Kliegl, R 2015, 'childLex: a lexical database of German read by children' , Behavior Research Methods, vol. 47, no. 4, pp. 1085–94.
 
 Silge, J & Robinson, D 2016, 'tidytext: Text Mining and Analysis Using Tidy Data Principles in R' , JOSS, vol. 1, no. 3, <http:// dx.doi.org/10.21105/joss.00037>.
 
-Soares, AP, Iriarte, Á, de Almeida, José João, Simões, A, Costa, A, Machado, J, França, P, Comesaña, M, Rauber, A, Rato, A & Perea, M 2018, 'Procura-PALavras (P-PAL): A Web-based interface for a new European Portuguese lexical database' , Behavior Research Methods, vol. 50, no. 4, pp. 1461-81.
+Soares, AP, Iriarte, Á, de Almeida, José João, Simões, A, Costa, A, Machado, J, França, P, Comesaña, M, Rauber, A, Rato, A & Perea, M 2018, 'Procura-PALavras (P-PAL): A Web-based interface for a new European Portuguese lexical database' , Behavior Research Methods, vol. 50, no. 4, pp. 1461–81.
 
-Spinner, P 2011, 'Review article: Second language acquisition of Bantu languages: A (mostly) untapped research opportunity ' , Second Language Research, vol. 27, no. 3, pp. 418-30.
+Spinner, P 2011, 'Review article: Second language acquisition of Bantu languages: A (mostly) untapped research opportunity ' , Second Language Research, vol. 27, no. 3, pp. 418–30.
 
-Sun, CC, Hendrix, P, Ma, J & Baayen, RH 2018, 'Chinese lexical database (CLD)' , Behavior Research Methods, vol. 50, no. 6, pp. 2606-29.
+Sun, CC, Hendrix, P, Ma, J & Baayen, RH 2018, 'Chinese lexical database (CLD)' , Behavior Research Methods, vol. 50, no. 6, pp. 2606–29.
 
-Terzopoulos, AR, Duncan, LG, Wilson, Mark A. J., Niolaki, GZ & Masterson, J 2017, 'HelexKids: A word frequency database for Greek and Cypriot primary school children' , Behavior Research Methods, vol. 49, no. 1, pp. 83-96.
+Terzopoulos, AR, Duncan, LG, Wilson, Mark A. J., Niolaki, GZ & Masterson, J 2017, 'HelexKids: A word frequency database for Greek and Cypriot primary school children' , Behavior Research Methods, vol. 49, no. 1, pp. 83–96.
 
 van de Velde, M, Bostoen, K, Nurse, D & Philippson, G (eds) 2019, The Bantu Languages, Routledge, New York.
 
-van Heuven, W, Mandera, P, Keuleers, E & Brysbaert, M 2014, 'Subtlex-UK: A new and improved word frequency database for British English' , Quarterly Journal of Experimental Psychology, vol. 67, no. 6, pp. 1176-90.
+van Heuven, W, Mandera, P, Keuleers, E & Brysbaert, M 2014, 'Subtlex-UK: A new and improved word frequency database for British English' , Quarterly Journal of Experimental Psychology, vol. 67, no. 6, pp. 1176–90.
 
 Wickham, H 2019, stringr: Simple, Consistent Wrappers for Common String Operations, <https://CRAN.R-project.org/package=stringr>.
 

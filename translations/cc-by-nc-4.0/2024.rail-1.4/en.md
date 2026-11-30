@@ -89,7 +89,7 @@ Wordnet data is normally divided into four parts of speech categories, nouns, ve
 
 ## 3.3 Translation
 
-The translations were conducted on a Microsoft Excel file. The Excel sheet contains a number of synsets in the source language to be translated into the target language. In this case, English was the source language, and Setswana was the target language. The file is organized in a pair-wise format (source language column - target language column). The translator fields consist of the following:
+The translations were conducted on a Microsoft Excel file. The Excel sheet contains a number of synsets in the source language to be translated into the target language. In this case, English was the source language, and Setswana was the target language. The file is organized in a pairwise format (source language column - target language column). The translator fields consist of the following:
 
 ## 3.3.1 Synset lemmas columns
 
@@ -189,7 +189,7 @@ Bourret, R. 1999. Xml And Databases.
 
 Kroeze, J. H., Bothma, T. J. D. & Matthee, M. C. 2010. Constructing An Xml Database Of Linguistics Data. Td: The Journal For Transdisciplinary Research In Southern Africa, 6,139-174.
 
-Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-GovMultilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
+Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-Gov-Multilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
 
 Marivate, V., Sefara, T., Chabalala, V., Makhaya, K., Mokgonyane, T., Mokoena, R. & Modupe, A. 2020. Low Resource Language Dataset Creation, Curation And Classification: Setswana And Sepedi. Arxiv Preprint Arxiv:2004.13842.
 
@@ -197,7 +197,7 @@ Mckellar, C. A. & Puttkammer, M. J. 2020. Dataset For Comparable Evaluation Of M
 
 Miller, G. A. 1995. Wordnet: A Lexical Database For English. Communications Of The Acm, 38, 39-41.
 
-Sebolela, F. 2009. The Compilation Of CorpusBased Setswana Dictionaries. University Of Pretoria.
+Sebolela, F. 2009. The Compilation Of Corpus-Based Setswana Dictionaries. University Of Pretoria.
 
 Suárez, O. S., Riudavets, F. J. C., Figueroa, Z. H. & Cabrera, A. C. G. 2007. Integration Of An Xml Electronic Dictionary With Linguistic Tools For Natural Language Processing. Information Processing & Management, 43,946-957.
 

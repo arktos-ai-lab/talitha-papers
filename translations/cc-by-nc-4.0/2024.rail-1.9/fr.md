@@ -25,7 +25,7 @@ IsiZulu et Siswati sont des langues bantoues du Sud qui appartiennent au groupe 
 
 Les langues nguni sont mutuellement intelligibles (Ndhlovu, 2022), et cette caractéristique permet une exploitation dans un contexte de langues sous-dotées. Bien que l'isiZulu soit une langue officielle d'Afrique du Sud et que le siswati soit une langue officielle d'Afrique du Sud et du Royaume d'Eswatini, elles sont toutes deux sous-dotées en ressources, le siswati beaucoup plus que l'isiZulu (Moors et al., 2018).
 
-Les travaux antérieurs de Bosch et coll. (2008) ont montré la faisabilité de l'amorçage d'analyseurs morphologiques à états finis suivant une approche systématique. Dans ce cas, l'isiZulu a servi de point de départ à partir duquel des ressources pour d'autres langues Nguni pouvaient être développées. L'une des principales conclusions de ce travail était que l'amorçage entre les langues Nguni réduit considérablement le temps de développement, ce qui peut être significatif dans le contexte des langues sous-dotées. Une approche de bootstrapping permet également de porter une attention particulière aux différences entre les langues : « En exploitant les correspondances et la parenté linguistique, plus d'efforts peuvent être consacrés aux aspects dans lesquels les langues diffèrent, garantissant des produits finaux de qualité supérieure, tant sur le plan linguistique que computationnel. » (Bosch et al., 2008, p. 85)
+Les travaux antérieurs de Bosch et coll. (2008) ont montré la faisabilité de l'amorçage d'analyseurs morphologiques à états finis suivant une approche systématique. Dans ce cas, l'isiZulu a servi de point de départ à partir duquel des ressources pour d'autres langues Nguni pouvaient être développées. L'une des principales conclusions de ce travail était que l'amorçage entre les langues Nguni réduit considérablement le temps de développement, ce qui peut être significatif dans le contexte des langues sous-dotées. Une approche d'amorçage permet également de porter une attention particulière aux différences entre les langues : « En exploitant les correspondances et la parenté linguistique, davantage d'efforts peuvent être consacrés aux aspects par lesquels les langues diffèrent, garantissant des produits finaux de qualité supérieure, tant sur le plan linguistique que computationnel. » (Bosch et al., 2008, p. 85)
 
 Une prochaine étape naturelle serait d'explorer l'application de l'approche bootstrapping au-delà de la morphologie à la syntaxe. Notre point de départ pour ce travail est la grammaire de ressource isiZulu du Grammatical Framework (GF), avec pour objectif principal de bootstraper une grammaire de ressource Siswati. Dans le processus, nous développons une banque d'arbres parallèles à la main, que nous augmentons ensuite en utilisant les grammaires de ressources parallèles pour obtenir une plus grande banque d'arbres semi-synthétique - une première pour Siswati. Nous évaluons les grammaires des ressources en évaluant manuellement un sous-ensemble des données augmentées pour nous assurer que les fonctions des grammaires se comportent comme prévu lorsqu'elles sont combinées de nouvelles manières.
 
@@ -33,7 +33,9 @@ Nous avons basé notre méthodologie de bootstrapping sur un ensemble de deux ma
 
 ## 2. Contexte
 
-Le bootstrapping de grammaires de ressources, en particulier de grammaires de ressources GF, a été réalisé pour diverses langues apparentées, les plus pertinentes étant les travaux sur le Runyankore et le Rukiga par Nabende et al. (2020), ainsi que les travaux sur les langues bantoues du Kenya (Ekegusii, Kikamba et Swahili) par Kituku et al. (2021). En raison du manque de ressources pour ces langues, il n'existe pas de corpus d'évaluation appropriés et ceux-ci doivent faire l'objet d'un développement particulier. Par conséquent, une évaluation complète des grammaires de ressources pour le runyankore et le rukiga n'a pas été rapportée. L'évaluation pour les langues bantoues du Kenya a été axée sur les aspects d'ingénierie logicielle du bootstrapping, sans mention spécifique de l'exactitude finale des grammaires. Les fragments de langue utilisés lors des tests itératifs pendant le développement ont été traduits à partir d'exemples en anglais illustrant le but de chaque fonction dans la grammaire. En termes de couverture, les grammaires de ressources linguistiques bantoues kenyanes ne sont pas aussi matures que la grammaire de ressources isiZulu. Par exemple, dans le dépôt Github de GF, le functor de la langue bantoue kényane ne contient qu'une seule fonction pour construire des phrases verbales, à savoir UseV, qui est utilisée pour les verbes intransitifs. Les grammaires des ressources isiZulu (et maintenant Siswati), en revanche, comprennent 21 fonctions pour construire des phrases verbales, couvrant également les verbes transitifs, la construction réflexive, les constructions copulatives, la modification adverbiale et les verbes avec des compléments de verbe et de phrase.
+Le bootstrapping de grammaires de ressources, en particulier de grammaires de ressources GF, a été réalisé pour diverses langues apparentées, les plus pertinentes étant les travaux sur le Runyankore et le Rukiga par Nabende et al. (2020), ainsi que les travaux sur les langues bantoues du Kenya (Ekegusii, Kikamba et Swahili) par Kituku et al. (2021). En raison du manque de ressources pour ces langues, il n'existe pas de corpus d'évaluation appropriés et ceux-ci doivent faire l'objet d'un développement particulier.
+
+Par conséquent, une évaluation complète des grammaires de ressources pour le runyankore et le rukiga n'a pas été rapportée. L'évaluation pour les langues bantoues du Kenya a été axée sur les aspects d'ingénierie logicielle du bootstrapping, sans mention spécifique de l'exactitude finale des grammaires. Les fragments de langue utilisés lors des tests itératifs pendant le développement ont été traduits à partir d'exemples en anglais illustrant le but de chaque fonction dans la grammaire. En termes de couverture, les grammaires de ressources linguistiques bantoues kenyanes ne sont pas aussi matures que la grammaire de ressources isiZulu. Par exemple, dans le dépôt Github de GF, le functor de la langue bantoue kényane ne contient qu'une seule fonction pour construire des phrases verbales, à savoir UseV, qui est utilisée pour les verbes intransitifs. Les grammaires des ressources isiZulu (et maintenant Siswati), en revanche, comprennent 21 fonctions pour construire des phrases verbales, couvrant également les verbes transitifs, la construction réflexive, les constructions copulatives, la modification adverbiale et les verbes avec des compléments de verbe et de phrase.
 
 Par conséquent, bien que des travaux antérieurs de GF existent pour d'autres langues bantoues, il est difficile de fournir une comparaison directe de notre travail à ces autres efforts.
 
@@ -221,33 +223,33 @@ Nous espérons ainsi continuer à nous appuyer sur la recherche linguistique com
 
 ## 10. Références bibliographiques
 
-Krasimir Angelov. 2015. Orthography engineering in Grammatical Framework. In Proceedings of the Grammar Engineering Across Frameworks (GEAF) 2015 Workshop, pages 33-40.
+Krasimir Angelov. 2015. Orthography engineering in Grammatical Framework. In Proceedings of the Grammar Engineering Across Frameworks (GEAF) 2015 Workshop, pages 33–40.
 
 Sonja Bosch, Laurette Pretorius, and Axel Fleisch. 2008. Experimental Bootstrapping of Morphological Analysers for Nguni Languages. Nordic Journal of African Studies, 17(2):23.
 
-Benson Kituku, Wanjiku Nganga, and Lawrence Muchemi. 2021. Leveraging on cross linguistic similarities to reduce grammar development effort for the under-resourced languages: a case of Kenyan Bantu languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 83-88. IEEE.
+Benson Kituku, Wanjiku Nganga, and Lawrence Muchemi. 2021. Leveraging on cross linguistic similarities to reduce grammar development effort for the under-resourced languages: a case of Kenyan Bantu languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 83–88. IEEE.
 
-Prasanth Kolachina and Aarne Ranta. 2019. Bootstrapping ud treebanks for delexicalized parsing. In Proceedings of the 22nd Nordic Conference on Computational Linguistics, pages 15-24.
+Prasanth Kolachina and Aarne Ranta. 2019. Bootstrapping ud treebanks for delexicalized parsing. In Proceedings of the 22nd Nordic Conference on Computational Linguistics, pages 15–24.
 
-Laurette Marais and Laurette Pretorius. 2023a. Extending the usage of adjectives in the Zulu AfWN. In Proceedings of the 12th Global Wordnet Conference, pages 303-314, Donostia, Spain.
+Laurette Marais and Laurette Pretorius. 2023a. Extending the usage of adjectives in the Zulu AfWN. In Proceedings of the 12th Global Wordnet Conference, pages 303–314, Donostia, Spain.
 
-Laurette Marais and Laurette Pretorius. 2023b. Parsing IsiZulu Text Using Grammatical Framework. In Distributed Computing and Artificial Intelligence, Special Sessions I, 20th International Conference, pages 167-177, Cham. Springer Nature Switzerland.
+Laurette Marais and Laurette Pretorius. 2023b. Parsing IsiZulu Text Using Grammatical Framework. In Distributed Computing and Artificial Intelligence, Special Sessions I, 20th International Conference, pages 167–177, Cham. Springer Nature Switzerland.
 
 Sthembiso Mkhwanazi and Laurette Marais. 2024. Generation of segmented isiZulu text. Journal of the Digital Humanities Association of Southern Africa, 5(1).
 
-Carmen Moors, Ilana Wilken, Karen Calteaux, and Tebogo Gumede. 2018. Human language technology audit 2018: analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, SAICSIT '18, page 296-304.
+Carmen Moors, Ilana Wilken, Karen Calteaux, and Tebogo Gumede. 2018. Human language technology audit 2018: analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, SAICSIT '18, page 296–304.
 
-Owen G. Mordaunt, Paul A. Williams, and Z.T. Motsa Madikane. 2023. What sets Siswati apart from isiZulu? American International Journal of Humanities and Social Science, 8(1):47-55.
+Owen G. Mordaunt, Paul A. Williams, and Z.T. Motsa Madikane. 2023. What sets Siswati apart from isiZulu? American International Journal of Humanities and Social Science, 8(1):47–55.
 
 Peter Nabende, David Bamutura, and Peter Ljunglöf. 2020. Towards Computational Resource Grammars for Runyankore and Rukiga. In Proceedings of the 12th Conference on Language Resources and Evaluation (LREC).
 
-Finex Ndhlovu. 2022. Pan-African identities and literacies: The orthographic harmonisation debate revisited. South African Journal of African Languages, 42(2):207-215.
+Finex Ndhlovu. 2022. Pan-African identities and literacies: The orthographic harmonisation debate revisited. South African Journal of African Languages, 42(2):207–215.
 
 Aarne Ranta. 2009. The GF resource grammar library. Linguistic Issues in Language Technology, 2.
 
 Aarne Ranta. 2011. Grammatical framework: Programming with multilingual grammars, volume 173. CSLI Publications.
 
-Aarne Ranta, Krasimir Angelov, Normunds Gruzitis, and Prasanth Kolachina. 2020. Abstract Syntax as Interlingua: Scaling Up the Grammatical Framework from Controlled Languages to Robust Pipelines. Computational Linguistics, 46(2):425-486.
+Aarne Ranta, Krasimir Angelov, Normunds Gruzitis, and Prasanth Kolachina. 2020. Abstract Syntax as Interlingua: Scaling Up the Grammatical Framework from Controlled Languages to Robust Pipelines. Computational Linguistics, 46(2):425–486.
 
 P.C. Taljaard and S.E. Bosch. 1988. Handbook of IsiZulu. J.L. Van Schaik.
 

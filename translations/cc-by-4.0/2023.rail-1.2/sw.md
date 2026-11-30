@@ -14,7 +14,7 @@ Derwin Ngomane1, Vukosi Marivate1,2,3, Jade Abbott2,3, Rooweither Mabuya3,4
 
 ## Muhtasari
 
-Katika utafiti huu, tunachunguza ufanisi wa kutumia upachikaji wa neno kati ya lugha kwa ajili ya Ujifunzaji hamishi wa zero-shot kati ya lugha yenye rasilimali nyingi, Kiingereza, na lugha yenye rasilimali chache, isiZulu. IsiZulu ni sehemu ya familia ya lugha ya Nguni ya Afrika Kusini, ambayo ina sifa ya mofolojia changamano ya kuambatanisha. Tunatumia VecMap, zana ya Programu huria, kupata upachikaji wa neno kati ya lugha. Ili kufanya tathmini ya nje ya ufanisi wa upachikaji, tunafunza kiainishi cha habari kwenye data ya Kiingereza iliyo na lebo ili kuainisha data ya isiZulu isiyo na lebo kwa kutumia Ujifunzaji hamishi wa zero-shot. Katika utafiti wetu, tuligundua kuwa modeli yetu ina wastani wa uzani wa alama ya F1 ya 0.34. Matokeo yetu yanaonyesha kuwa VecMap inazalisha upachikaji wa neno wa moduli katika nafasi ya kati ya lugha ambayo ina athari kwenye kiainishi cha mkondo wa chini kinachotumika kwa Ujifunzaji hamishi wa zero-shot.
+Katika utafiti huu, tunachunguza ufanisi wa kutumia upachikaji wa neno kati ya lugha kwa ajili ya ujifunzaji hamishi wa zero-shot kati ya lugha yenye rasilimali nyingi, Kiingereza, na lugha yenye rasilimali chache, isiZulu. IsiZulu ni sehemu ya familia ya lugha ya Nguni ya Afrika Kusini, ambayo ina sifa ya mofolojia changamano ya kuambatanisha. Tunatumia VecMap, zana ya programu huria, kupata upachikaji wa neno kati ya lugha. Ili kufanya tathmini ya nje ya ufanisi wa upachikaji, tunafunza kiainishi cha habari kwenye data ya Kiingereza iliyo na lebo ili kuainisha data ya isiZulu isiyo na lebo kwa kutumia ujifunzaji hamishi wa zero-shot. Katika utafiti wetu, tuligundua kuwa modeli yetu ina wastani wa uzani wa alama ya F1 ya 0.34. Matokeo yetu yanaonyesha kuwa VecMap inazalisha upachikaji wa neno wa moduli katika nafasi ya kati ya lugha ambayo ina athari kwenye kiainishi cha mkondo wa chini kinachotumika kwa ujifunzaji hamishi wa zero-shot.
 
 ## 1 Utangulizi
 
@@ -46,7 +46,7 @@ Sehemu iliyobaki ya kazi imepangwa kama ifuatavyo: Sehemu ya 2 itajadili usuli n
 
 Mbinu maarufu ambazo zimetumika kuwakilisha tokeni kama vekta zimekuwa Mfuko wa Maneno (BoW), TF-IDF na Taarifa za Pamoja za Pointi (PMI). Hata hivyo, mbinu hizi huunda matriki yenye vijenzi vingi vya sifuri na makubwa na pia huunda vekta ambazo hazinasi semantiki (Villegas et al., 2016).
 
-Maendeleo ya kibunifu yamesababisha kuibuka kwa mbinu mpya zinazotumia mitandao ya neva. Mbinu hizi zinajumuisha miundo maarufu ya Word2Vec (Mikolov et al., 2013) na miundo inayotegemea uangalifu (Vaswani et al., 2017). Miundo hii imepata utendaji wa hali ya juu kwenye kazi za urekebishaji na Ujifunzaji hamishi katika NLP (Devlin et al., 2018).
+Maendeleo ya kibunifu yamesababisha kuibuka kwa mbinu mpya zinazotumia mitandao ya neva. Mbinu hizi zinajumuisha miundo maarufu ya Word2Vec (Mikolov et al., 2013) na miundo inayotegemea uangalifu (Vaswani et al., 2017). Miundo hii imepata utendaji wa hali ya juu kwenye kazi za urekebishaji na ujifunzaji hamishi katika NLP (Devlin et al., 2018).
 
 Hasara ya upachikaji wa maneno wa lugha moja ni kwamba wanatatizika kuhamisha kati ya lugha ambazo hazifanani (Ruder et al., 2019b). Upachikaji wa maneno wa lugha nyingi uliofunzwa kwa lugha nyingi pia umeonyesha kufanya vibaya kwa lugha zenye rasilimali chache (Wu and Dredze, 2020).
 
@@ -66,7 +66,7 @@ Tunajadili mbinu ya ukuzaji wa upachikaji wa maneno kati ya lugha na kiainishaji
 
 Data iliyotumiwa katika utafiti huu inatoka kwenye hazina ya Kituo cha Afrika Kusini cha Rasilimali za Lugha za Kidijitali. Tunatumia data hii kwa madhumuni ya kufunza modeli yetu ya upachikaji kati ya lugha. Data inajumuisha data ya maandishi pekee kwa Kiingereza na isiZulu. Kwa mujibu wa nyaraka za kiufundi, korasi ya Kiingereza ya lugha moja ina tokeni 35 686 791 huku korasi ya Kizulu ikiwa na tokeni 451 154. Tutazingatia tu kategoria za chanzo ambazo ni sawa kati ya lugha hizo.
 
-Pia tunatumia korasi sambamba ya Kiingereza-Kizulu ya Umsuka (Mabuya et al., 2021) ambayo ni korasi sambamba ya Kizulu ya Programu huria, yenye ubora wa juu kutoka mchanganyiko wa vikoa, ikizingatia muktadha wa Kusini mwa Afrika na kimataifa. Nusu ya seti ya data ilikuwa sampuli nasibu ya seti ya data ya News Crawl ambayo kisha ilitafsiriwa katika Kizulu. Nusu nyingine ya seti ya data ilichukuliwa sampuli kutoka magazeti ya Kizulu (machapisho ya Isolezwe, Ilanga na Ezasegagasini Metro), kuanzia 2012 hadi 2016, pamoja na riwaya na hadithi fupi, ambazo kisha zilitafsiriwa katika Kiingereza. Watafsiri wa kitaalamu walitumiwa kuunda seti ya data. Utafiti wa awali wa majaribio wa sentensi 500 ulifanywa na uhakikisho wa ubora ukifanywa na mwanaisimu wa Kizulu ili kuhakikisha kwamba mahitaji ya ubora yanaeleweka.
+Pia tunatumia korasi sambamba ya Kiingereza-Kizulu ya Umsuka (Mabuya et al., 2021) ambayo ni korasi sambamba ya Kizulu ya programu huria, yenye ubora wa juu kutoka mchanganyiko wa vikoa, ikizingatia muktadha wa Kusini mwa Afrika na kimataifa. Nusu ya seti ya data ilikuwa sampuli nasibu ya seti ya data ya News Crawl ambayo kisha ilitafsiriwa katika Kizulu. Nusu nyingine ya seti ya data ilichukuliwa sampuli kutoka magazeti ya Kizulu (machapisho ya Isolezwe, Ilanga na Ezasegagasini Metro), kuanzia 2012 hadi 2016, pamoja na riwaya na hadithi fupi, ambazo kisha zilitafsiriwa katika Kiingereza. Watafsiri wa kitaalamu walitumiwa kuunda seti ya data. Utafiti wa awali wa majaribio wa sentensi 500 ulifanywa na uhakikisho wa ubora ukifanywa na mwanaisimu wa Kizulu ili kuhakikisha kwamba mahitaji ya ubora yanaeleweka.
 
 Jedwali la 1 linawasilisha vyanzo vilivyotumika na idadi ya tokeni. Kwa jumla, tuna tokeni 1 320 393 na 2 121 127 kwa isiZulu na Kiingereza mtawalia.
 
@@ -126,7 +126,7 @@ Tunatumia 75% ya data kwa mafunzo na 25% kwa madhumuni ya tathmini katika data y
 
 ## 4.2.2 Matokeo
 
-Mfano wa LightGBM unapata Usahihi wa 76.4% kwenye seti ya tathmini. Kiainishaji kilipata Usahihi wa zaidi ya 70% kwa madarasa mengi, isipokuwa burudani ambayo ilipata Usahihi wa 68%.
+Mfano wa LightGBM unapata usahihi wa 76.4% kwenye seti ya tathmini. Kiainishaji kilipata usahihi wa zaidi ya 70% kwa madarasa mengi, isipokuwa burudani ambayo ilipata usahihi wa 68%.
 
 p05-01.png
 
@@ -158,7 +158,7 @@ Pia tunabainisha kuwa modeli ya chini ya mkondo ilifunzwa kwa kutumia vichwa vya
 
 ## Mchango wa Mwandishi
 
-Derwin Ngomane: Ukusanyaji wa data; uchambuzi rasmi; uchunguzi; mbinu; uandishi - rasimu ya awali; uandishi - mapitio na uhariri. Vukosi Marivate: Uwekaji dhana; ukusanyaji wa data; rasilimali; usimamizi; uthibitishaji; uandishi - mapitio na uhariri. Jade Abbott: Usimamizi; ukusanyaji wa data; uthibitishaji; uandishi - mapitio na uhariri. Rooweither Mabuya: Usimamizi; ukusanyaji wa data; uandishi - mapitio na uhariri.
+Derwin Ngomane: Usimamizi wa data; uchambuzi rasmi; uchunguzi; mbinu; uandishi – rasimu ya awali; uandishi – mapitio na uhariri. Vukosi Marivate: Uwekaji dhana; usimamizi wa data; rasilimali; usimamizi; uthibitishaji; uandishi – mapitio na uhariri. Jade Abbott: Usimamizi; usimamizi wa data; uthibitishaji; uandishi – mapitio na uhariri. Rooweither Mabuya: Usimamizi; usimamizi wa data; uandishi – mapitio na uhariri.
 
 ## Shukrani
 
@@ -188,33 +188,33 @@ Tungependa kutambua ufadhili kutoka Facebook (Zawadi ya Tafsiri ya Mashine), Uen
 
 ## Marejeo
 
-Mikel Artetxe, Gorka Labaka, and Eneko Agirre. 2018. A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 789-798, Melbourne, Australia. Association for Computational Linguistics.
+Mikel Artetxe, Gorka Labaka, and Eneko Agirre. 2018. A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 789–798, Melbourne, Australia. Association for Computational Linguistics.
 
 Enkhbold Bataa and Joshua Wu. 2019. An investigation of transfer learning-based sentiment analysis in japanese. arXiv preprint arXiv:1905.09642.
 
-Piotr Bojanowski, Edouard Grave, Armand Joulin, and Tomas Mikolov. 2017. Enriching word vectors with subword information. Transactions of the association for computational linguistics, 5:135-146.
+Piotr Bojanowski, Edouard Grave, Armand Joulin, and Tomas Mikolov. 2017. Enriching word vectors with subword information. Transactions of the association for computational linguistics, 5:135–146.
 
-Alexis Conneau and Guillaume Lample. 2019. Cross-lingual language model pre-training. Advances in Neural Information Processing Systems, 32:7059-7069.
+Alexis Conneau and Guillaume Lample. 2019. Cross-lingual language model pretraining. Advances in Neural Information Processing Systems, 32:7059–7069.
 
-Jeanne E Daniel, Willie Brink, Ryan Eloff, and Charles Copley. 2019. Towards automating healthcare question answering in a noisy multilingual low-resource setting. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 948-953.
+Jeanne E Daniel, Willie Brink, Ryan Eloff, and Charles Copley. 2019. Towards automating healthcare question answering in a noisy multilingual low-resource setting. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 948–953.
 
 Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. arXiv.
 
-Sibonelo Dlamini, Edgar Jembere, Anban Pillay, and Brett van Niekerk. 2021. isizulu word embeddings. In 2021 Conference on Information Communications Technology and Society (ICTAS), pages 121-126. IEEE.
+Sibonelo Dlamini, Edgar Jembere, Anban Pillay, and Brett van Niekerk. 2021. isizulu word embeddings. In 2021 Conference on Information Communications Technology and Society (ICTAS), pages 121–126. IEEE.
 
-Meluleki Dube and Hussein Suleman. 2019. Language identification for south african bantu languages using rank order statistics. In International Conference on Asian Digital Libraries, pages 283-289. Springer.
+Meluleki Dube and Hussein Suleman. 2019. Language identification for south african bantu languages using rank order statistics. In International Conference on Asian Digital Libraries, pages 283–289. Springer.
 
-Luis Espinosa-Anke, Geraint Palmer, Padraig Corcoran, Maxim Filimonov, Irena Spasić, and Dawn Knight. 2021. English-welsh cross-lingual embeddings. Applied Sciences, 11(14):6541.
+Luis Espinosa-Anke, Geraint Palmer, Padraig Corcoran, Maxim Filimonov, Irena Spasić, and Dawn Knight. 2021. English–welsh cross-lingual embeddings. Applied Sciences, 11(14):6541.
 
 Yoshinari Fujinuma, Jordan Boyd-Graber, and Michael J. Paul. 2019. A resource-free evaluation metric for cross-lingual word embeddings based on graph modularity. arXiv.
 
-Luis Gutiérrez and Brian Keith. 2018. A systematic literature review on word embeddings. In International Conference on Software Process Improvement, pages 132-141. Springer.
+Luis Gutiérrez and Brian Keith. 2018. A systematic literature review on word embeddings. In International Conference on Software Process Improvement, pages 132–141. Springer.
 
 C. Maria Keet and Langa Khumalo. 2016. Grammar rules for the isiZulu complex verb. arXiv.
 
-Joo-Kyung Kim, Young-Bum Kim, Ruhi Sarikaya, and Eric Fosler-Lussier. 2017. Cross-lingual transfer learning for pos tagging without cross-lingual resources. In Proceedings of the 2017 conference on empirical methods in natural language processing, pages 2832-2838.
+Joo-Kyung Kim, Young-Bum Kim, Ruhi Sarikaya, and Eric Fosler-Lussier. 2017. Cross-lingual transfer learning for pos tagging without cross-lingual resources. In Proceedings of the 2017 conference on empirical methods in natural language processing, pages 2832–2838.
 
-Omer Levy and Yoav Goldberg. 2014. Dependencybased word embeddings. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 302-308, Baltimore, Maryland. Association for Computational Linguistics.
+Omer Levy and Yoav Goldberg. 2014. Dependencybased word embeddings. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 302–308, Baltimore, Maryland. Association for Computational Linguistics.
 
 Rooweither Mabuya, Jade Abbott, and Vukosi Marivate. 2021. Umsuka english - isizulu parallel corpus. Https://doi.org/10.5281/zenodo.5035171.
 
@@ -226,26 +226,26 @@ Leland McInnes, John Healy, Nathaniel Saul, and Lukas Grossberger. 2018. Umap: U
 
 Tomas Mikolov, Ilya Sutskever, Kai Chen, Greg S Corrado, and Jeff Dean. 2013. Distributed representations of words and phrases and their compositionality. In Advances in Neural Information Processing Systems, volume 26. Curran Associates, Inc.
 
-George A Miller. 1995. Wordnet: a lexical database for english. Communications of the ACM, 38(11):39-41.
+George A Miller. 1995. Wordnet: a lexical database for english. Communications of the ACM, 38(11):39–41.
 
-Dorrit Posel and Jochen Zeller. 2020. Language use and language shift in post-apartheid South Africa, pages 288-309. Cambridge University Press Cambridge.
+Dorrit Posel and Jochen Zeller. 2020. Language use and language shift in post-apartheid South Africa, pages 288–309. Cambridge University Press Cambridge.
 
-Ryokan Ri and Yoshimasa Tsuruoka. 2020. Revisiting the context window for cross-lingual word embeddings. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 995-1005, Online. Association for Computational Linguistics.
+Ryokan Ri and Yoshimasa Tsuruoka. 2020. Revisiting the context window for cross-lingual word embeddings. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 995–1005, Online. Association for Computational Linguistics.
 
-Sebastian Ruder, Anders Søgaard, and Ivan Vulić. 2019a. Unsupervised cross-lingual representation learning. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Tutorial Abstracts, pages 31-38, Florence, Italy. Association for Computational Linguistics.
+Sebastian Ruder, Anders Søgaard, and Ivan Vulić. 2019a. Unsupervised cross-lingual representation learning. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Tutorial Abstracts, pages 31–38, Florence, Italy. Association for Computational Linguistics.
 
-Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2019b. A survey of cross-lingual word embedding models. Journal of Artificial Intelligence Research, 65:569-631.
+Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2019b. A survey of cross-lingual word embedding models. Journal of Artificial Intelligence Research, 65:569–631.
 
-Anders Søgaard, Sebastian Ruder, and Ivan Vulić. 2018. On the limitations of unsupervised bilingual dictionary induction. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 778-788, Melbourne, Australia. Association for Computational Linguistics.
+Anders Søgaard, Sebastian Ruder, and Ivan Vulić. 2018. On the limitations of unsupervised bilingual dictionary induction. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 778–788, Melbourne, Australia. Association for Computational Linguistics.
 
 Statistics South Africa (Stats SA). 2012. The South Africa I know, The Home I understand. https://www.statssa.gov.za/census/census_2011/census_products/NW_Municipal_Report.pdf.pdf.
 
-Duyu Tang, Furu Wei, Nan Yang, Ming Zhou, Ting Liu, and Bing Qin. 2014. Learning sentiment-specific word embedding for Twitter sentiment classification. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1555-1565, Baltimore, Maryland. Association for Computational Linguistics.
+Duyu Tang, Furu Wei, Nan Yang, Ming Zhou, Ting Liu, and Bing Qin. 2014. Learning sentiment-specific word embedding for Twitter sentiment classification. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1555–1565, Baltimore, Maryland. Association for Computational Linguistics.
 
 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. Advances in neural information processing systems, 30.
 
 María Paula Villegas, María José Garciarena Ucelay, Juan Pablo Fernández, Miguel A Álvarez Carmona, Marcelo Luis Errecalde, and Leticia Cagnina. 2016. Vector-based word representations for sentiment analysis: a comparative study. In XXII Congreso Argentino de Ciencias de la Computación (CACIC 2016).
 
-Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth. 2020. Extending multilingual BERT to low-resource languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2649-2656, Online. Association for Computational Linguistics.
+Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth. 2020. Extending multilingual BERT to low-resource languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2649–2656, Online. Association for Computational Linguistics.
 
 Shijie Wu and Mark Dredze. 2020. Are all languages created equal in multilingual BERT? arXiv preprint arXiv:2005.09093.

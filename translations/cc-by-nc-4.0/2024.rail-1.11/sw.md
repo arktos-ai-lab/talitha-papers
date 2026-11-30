@@ -53,7 +53,7 @@ Moja ya maeneo maarufu zaidi ya utafiti katika NLP ni uchunguzi wa visanisi vya 
 
 ENGLEX ilitengenezwa ili kuzalisha na kutambua maneno ya Kiingereza kwa kutumia TLM katika PC-KIMMO. Ina vipengele vitatu muhimu, vikiwemo seti ya kanuni za kifonolojia (au kiothografia), leksika (mashina na viambishi), na vipengele vya sarufi vya neno. Jenereta hupokea maumbo ya kileksika kama vile spy + s kama ingizo na kurejesha neno la uso spies. Msimbo wa chanzo mtandaoni unapatikana hapa.
 
-Jabalín ilitengenezwa kwa ajili ya kuchanganua na kuzalisha maumbo ya vitenzi vya Kiarabu kwa kutumia Python. Waliunda leksika ya viingizo 15,453. Hii iliundwa kwa kutumia mbinu inayotegemea sheria inayoitwa mofolojia ya mzizi-muundo. Jenereta ya kimofolojia inapokea lemma za vitenzi ili kutoa maumbo ya maneno yaliyonyambulishwa na ilipata Usahihi wa 99.52% kwa maneno sahihi (González Martínez et al., 2013).
+Jabalín ilitengenezwa kwa ajili ya kuchanganua na kuzalisha maumbo ya vitenzi vya Kiarabu kwa kutumia Python. Waliunda leksika ya viingizo 15,453. Hii iliundwa kwa kutumia mbinu inayotegemea sheria inayoitwa mofolojia ya mzizi-muundo. Jenereta ya kimofolojia inapokea lemma za vitenzi ili kutoa maumbo ya maneno yaliyonyambulishwa na ilipata usahihi wa 99.52% kwa maneno sahihi (González Martínez et al., 2013).
 
 Kwa kutumia mbinu inayotegemea dhana-mfano, Kichambuzi na Kisanisi cha Kimofolojia kwa Vitenzi vya Kimalayalam pia kiliendelezwa na (Saranya, 2008). Hii inasaidia katika kuunda mfumo wa tafsiri ya mashine wa Kiingereza-Kimalayalam.
 
@@ -167,7 +167,7 @@ p05-patch01.png
 
 ## 5.1. Mbinu ya Kimaendeleo
 
-Mbinu kadhaa zingeweza kutumika katika kutengeneza mifumo ya uzalishaji wa kimofolojia kwa lugha tofauti. Kama ilivyojadiliwa na (Kazakov na Manandhar, 2001), mbinu hizi zinaweza kuainishwa kama mbinu za kikanuni na mbinu za kikorasi. Utafiti huu ulitumia mbinu ya kikanuni iitwayo Mfano wa Ngazi Mbili (TLM) wa mofolojia kutengeneza mfano wa awali. TLM inatumika kushughulikia michakato ya kifonolojia na kimofofonolojia (ikijumuisha mabadiliko ya uimilishaji) inayohusika katika uundaji wa neno (Gasser, 2011; Koskenniemi, 1984). Kimsingi, tulichagua mbinu ya TLM ili kuoanisha viingizi vya kileksika na maumbo ya vitenzi vya uso. Tulitumia mbinu ya kikanuni kutengeneza kisanisi cha kimofolojia cha lugha kwa sababu mbinu hii ina mchakato wa kimaendeleo wa haraka wenye Usahihi bora, ni rahisi zaidi kurekebishwa, na inafikika zaidi kwa kuunda kanuni kulingana na kanuni za lugha (Beesley na Karttunen; Shaalan et al., 2007). Zaidi ya hayo, njia inayotegemea kanuni ni ya vitendo kwa lugha zenye rasilimali chache, kama vile Ge'ez, ambayo inakumbwa na upatikanaji wa korasi na ukosefu wa data (Shaalan et al., 2010). Hivyo, tulipendelea mbinu inayotegemea kanuni, ambapo neno fulani hutolewa kama ingizo kwa kisanisi cha kimofolojia, na ikiwa mofimu au neno la mzizi linalolingana ni halali, basi mfumo utazalisha maumbo ya neno la uso.
+Mbinu kadhaa zingeweza kutumika katika kutengeneza mifumo ya uzalishaji wa kimofolojia kwa lugha tofauti. Kama ilivyojadiliwa na (Kazakov na Manandhar, 2001), mbinu hizi zinaweza kuainishwa kama mbinu za kikanuni na mbinu za kikorasi. Utafiti huu ulitumia mbinu ya kikanuni iitwayo Mfano wa Ngazi Mbili (TLM) wa mofolojia kutengeneza mfano wa awali. TLM inatumika kushughulikia michakato ya kifonolojia na kimofofonolojia (ikijumuisha mabadiliko ya uimilishaji) inayohusika katika uundaji wa neno (Gasser, 2011; Koskenniemi, 1984). Kimsingi, tulichagua mbinu ya TLM ili kuoanisha viingizi vya kileksika na maumbo ya vitenzi vya uso. Tulitumia mbinu ya kikanuni kutengeneza kisanisi cha kimofolojia cha lugha kwa sababu mbinu hii ina mchakato wa kimaendeleo wa haraka wenye usahihi bora, ni rahisi zaidi kurekebishwa, na inafikika zaidi kwa kuunda kanuni kulingana na kanuni za lugha (Beesley na Karttunen; Shaalan et al., 2007). Zaidi ya hayo, njia inayotegemea kanuni ni ya vitendo kwa lugha zenye rasilimali chache, kama vile Ge'ez, ambayo inakumbwa na upatikanaji wa korasi na ukosefu wa data (Shaalan et al., 2010). Hivyo, tulipendelea mbinu inayotegemea kanuni, ambapo neno fulani hutolewa kama ingizo kwa kisanisi cha kimofolojia, na ikiwa mofimu au neno la mzizi linalolingana ni halali, basi mfumo utazalisha maumbo ya neno la uso.
 
 p06-01.png
 
@@ -179,7 +179,7 @@ Ukadiriaji wa utaratibu wa mfumo huo ni tata kwa kuwa hakuna maneno yaliyokusany
 
 1. Katika awamu ya awali, tulitathmini mfumo kwa kuingiza shina la majaribio lililotolewa kutoka kwa vitenzi vya sampuli katika leksimu, kuzalisha maneno, na kuyalinganisha na maumbo yao ya neno yanayotarajiwa. Tathmini hii ilifanyika kwa kurudia katika kipindi chote cha uundaji wa kisanisi cha kimofolojia ili kuboresha utendaji wake. Makosa yoyote yaliyotambuliwa wakati wa jaribio hili, hasa yanayohusiana na kanuni zilizokosekana, yalirekebishwa ipasavyo. Marudio yaliyofuata ya jaribio hili yalifanyika hadi matokeo ya kuridhisha yalipopatikana.
 
-2.Kisha, utendaji wa mfumo uliokamilishwa ulijaribiwa kwa kuingiza vitenzi vya mfano (vikiwemo vile vyenye herufi za glotali au irabu-nusu katika nafasi tofauti) vilivyochaguliwa na wanaisimu.
+2.Kisha, utendakazi wa mfumo uliokamilishwa ulijaribiwa kwa kuingiza vitenzi vya sampuli (vikiwemo vile vyenye alfabeti za glotali au irabu-nusu katika nafasi tofauti) vilivyochaguliwa na wanaisimu.
 
 ## 5.3. Taratibu za Tathmini
 
@@ -197,7 +197,7 @@ Tathmini ya usahihi wa mfumo uliotengenezwa ilihusisha kuingiza seti za data za 
 
 ## 7. Mjadala
 
-Mfumo huu mara kwa mara huzalisha maneno sahihi, ingawa kuna makosa ya mara kwa mara. Kama Kiambatisho I kinavyoeleza kwa kina, vitenzi visivyo vya kawaida hufanya kazi chini ya vitenzi vya kawaida, hasa kutokana na unyumbufu wao wa asili katika michakato ya uundaji wa maneno. Kutawala kwa vitenzi visivyo vya kawaida katika seti ya data ya tathmini kunachangia kupungua kwa usahihi kulikoonekana. Kama sehemu kubwa zaidi ya vitenzi vya kawaida ingejumuishwa katika tathmini, Usahihi ungetarajiwa kuzidi 97.4%, kutokana na kiwango cha juu cha Usahihi cha 99.6% kilichozingatiwa kwa maneno yanayozalishwa kutoka kwa vitenzi vya kawaida.
+Mfumo huu mara kwa mara huzalisha maneno sahihi, ingawa kuna makosa ya mara kwa mara. Kama Kiambatisho I kinavyoeleza kwa kina, vitenzi visivyo vya kawaida hufanya kazi chini ya vitenzi vya kawaida, hasa kutokana na unyumbufu wao wa asili katika michakato ya uundaji wa maneno. Kutawala kwa vitenzi visivyo vya kawaida katika seti ya data ya tathmini kunachangia kupungua kwa usahihi kulikoonekana. Kama sehemu kubwa zaidi ya vitenzi vya kawaida ingejumuishwa katika tathmini, usahihi ungetarajiwa kuzidi 97.4%, kutokana na kiwango cha juu cha usahihi cha 99.6% kilichozingatiwa kwa maneno yanayozalishwa kutoka kwa vitenzi vya kawaida.
 
 ## 7.1. Mambo Yanayopelekea Utendaji wa Juu.
 
@@ -207,7 +207,7 @@ Licha ya kukumbana na baadhi ya makosa, kisanisi kinaonyesha utendaji wa juu san
 
 2. Kushughulikia sheria wakati mofimu zinaunganishwa kwa kila mmoja Maneno sahihi huzalishwa wakati mashina na viambishi vinaunganishwa ipasavyo. Kwa sababu hii, uteuzi wa viambishi kwa shina husika ulishughulikiwa ipasavyo. Kwa hiyo, kushughulikia seti ya kanuni za uundaji wa neno ipasavyo kutazalisha maneno sahihi.
 
-3. Kushughulikia kanuni za uundaji wa neno usio wa kawaida Lugha ya Ge'ez ina vitenzi vingi visivyo vya kawaida. Vitenzi visivyo vya kawaida ni vile ambavyo vina mabadiliko kidogo katika muundo wao wa kimofolojia ikilinganishwa na vitenzi vya kawaida. Hii inatokea zaidi kutokana na kuwepo kwa mojawapo ya alfabeti za kooni, yaani ሀ/he/, ሐ/He/, ኀ/H/, አ/a/ na ዐ/A/ ama katika nafasi zao za mwanzo au za kati, au kuwepo kwa alfabeti za nusu-vokali, yaani የ/ye/ na ወ/we/ katika nafasi yoyote ya vitenzi. Vitenzi visivyo vya kawaida vina kanuni mbalimbali za kuzalisha maumbo sahihi ya neno. Kanuni hizi zina tofauti ndogo kutoka kwa kanuni hizi za uundaji wa neno za kawaida. Kushughulikia kanuni hizi za uundaji wa neno kunakupa Usahihi bora. Kwa hiyo, tumejaribu kushughulikia sheria za uundaji wa neno kadiri inavyowezekana.
+3. Kushughulikia kanuni za uundaji wa neno usio wa kawaida Lugha ya Ge'ez ina vitenzi vingi visivyo vya kawaida. Vitenzi visivyo vya kawaida ni vile ambavyo vina mabadiliko kidogo katika muundo wao wa kimofolojia ikilinganishwa na vitenzi vya kawaida. Hii inatokea zaidi kutokana na kuwepo kwa mojawapo ya alfabeti za kooni, yaani ሀ/he/, ሐ/He/, ኀ/H/, አ/a/ na ዐ/A/ ama katika nafasi zao za mwanzo au za kati, au kuwepo kwa alfabeti za nusu-vokali, yaani የ/ye/ na ወ/we/ katika nafasi yoyote ya vitenzi. Vitenzi visivyo vya kawaida vina kanuni mbalimbali za kuzalisha maumbo sahihi ya neno. Kanuni hizi zina tofauti ndogo kutoka kwa kanuni hizi za uundaji wa neno za kawaida. Kushughulikia kanuni hizi za uundaji wa neno kunakupa usahihi bora. Kwa hiyo, tumejaribu kushughulikia sheria za uundaji wa neno kadiri inavyowezekana.
 
 ## 7.2. Uchambuzi wa Makosa
 
@@ -251,13 +251,13 @@ Yitayal Abate. 2014. Morphological analysis of ge'ez verbs using memory based le
 
 A. Abebe. 2010. Automatic morphological synthesizer for afaan oromoo. A thesis Submitted to School of Graduate Studies of addis ababa University in Partial fulfillment for degree masters of Science in Computer Science.
 
-Abebe Abeshu. 2013. Analysis of rule based approach for afan oromo automatic morphological synthesizer. Science, Technology and Arts Research Journal, 2(4):94-97.
+Abebe Abeshu. 2013. Analysis of rule based approach for afan oromo automatic morphological synthesizer. Science, Technology and Arts Research Journal, 2(4):94–97.
 
 Abebe Belay Adege and Yibeltal Chanie Mannie. 2017. Designing a Stemmer for Ge'ez Text Using Rule based Approach. LAP LAMBERT Academic Publishing.
 
 James Allen. 1995. Natural language understanding. Benjamin-Cummings Publishing Co., Inc.
 
-Kenneth R Beesley and Lauri Karttunen. Finite-state morphology: Xerox tools and techniques. CSLI, Stanford, pages 359-375.
+Kenneth R Beesley and Lauri Karttunen. Finite-state morphology: Xerox tools and techniques. CSLI, Stanford, pages 359–375.
 
 Wendy Laura Belcher. 2012. Abyssinia's Samuel Johnson: Ethiopian Thought in the Making of an English Author. OUP USA.
 
@@ -269,29 +269,29 @@ August Dillmann and Carl Bezold. 2003. Ethiopic grammar. Wipf and Stock Publishe
 
 Sasi Raja Sekhar Dokkara, Suresh Varma Penumathsa, and Somayajulu G Sripada. 2017. Verb morphological generator for telugu. Indian Journal of Science and Technology, 10:13.
 
-Roald Eiselen and Tanja Gaustad. 2023. Deep learning and low-resource languages: How much data is enough? a case study of three linguistically distinct south african languages. In Proceedings of the Fourth workshop on Resources for African Indigenous Languages (RAIL 2023), pages 42-53.
+Roald Eiselen and Tanja Gaustad. 2023. Deep learning and low-resource languages: How much data is enough? a case study of three linguistically distinct south african languages. In Proceedings of the Fourth workshop on Resources for African Indigenous Languages (RAIL 2023), pages 42–53.
 
-Fitsum Gaim, Wonsuk Yang, and Jong C Park. 2022. Geezswitch: Language identification in typologically related low-resourced east african languages. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 6578-6584.
+Fitsum Gaim, Wonsuk Yang, and Jong C Park. 2022. Geezswitch: Language identification in typologically related low-resourced east african languages. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 6578–6584.
 
 Madhavi Ganapathiraju and Lori Levin. 2006. Telmore: Morphological generator for telugu nouns and verbs. In Proceedings of the Second International Conference on Digital Libraries.
 
-Michael Gasser. 2011. Hornmorpho: a system for morphological processing of amharic, oromo, and tigrinya. In Conference on Human Language Technology for Development, Alexandria, Egypt, pages 94-99.
+Michael Gasser. 2011. Hornmorpho: a system for morphological processing of amharic, oromo, and tigrinya. In Conference on Human Language Technology for Development, Alexandria, Egypt, pages 94–99.
 
 Michael Gasser. 2012. Hornmorpho 2.5 user's guide. Indiana University, Indiana.
 
-Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G Arques, and Antonio Moreno Sandoval. 2013. Jabalín: a comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology: Third International Workshop, SFCM 2013, Berlin, Germany, September 6, 2013 Proceedings 3, pages 35-52. Springer.
+Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G Arques, and Antonio Moreno Sandoval. 2013. Jabalín: a comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology: Third International Workshop, SFCM 2013, Berlin, Germany, September 6, 2013 Proceedings 3, pages 35–52. Springer.
 
-Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G. Arques, and Antonio Moreno Sandoval. 2013. Jabalín: A comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology, pages 35-52, Berlin, Heidelberg. Springer Berlin Heidelberg.
+Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G. Arques, and Antonio Moreno Sandoval. 2013. Jabalín: A comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology, pages 35–52, Berlin, Heidelberg. Springer Berlin Heidelberg.
 
-Vishal Goyal and Gurpreet Singh Lehal. 2008. Hindi morphological analyzer and generator. In 2008 First International Conference on Emerging Trends in Engineering and Technology, pages 1156-1159. IEEE.
+Vishal Goyal and Gurpreet Singh Lehal. 2008. Hindi morphological analyzer and generator. In 2008 First International Conference on Emerging Trends in Engineering and Technology, pages 1156–1159. IEEE.
 
 B. Hailay. 2013. Design and development of tigrigna search engine. A thesis Submitted to School of Graduate Studies of addis ababa University in Partial fulfillment for the Degree of Master of Science in Computer Science.
 
-Levon Haroutunian. 2022. Ethical considerations for low-resourced machine translation. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 44-54.
+Levon Haroutunian. 2022. Ethical considerations for low-resourced machine translation. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 44–54.
 
-Dimitar Kazakov and Suresh Manandhar. 2001. Unsupervised learning of word segmentation rules with genetic algorithms and inductive logic programming. Machine Learning, 43:121-162.
+Dimitar Kazakov and Suresh Manandhar. 2001. Unsupervised learning of word segmentation rules with genetic algorithms and inductive logic programming. Machine Learning, 43:121–162.
 
-Mikhail Korobov. 2015. Morphological analyzer and generator for russian and ukrainian languages. In Analysis of Images, Social Networks and Texts: 4th International Conference, AIST 2015, Yekaterinburg, Russia, April 9-11, 2015, Revised Selected Papers 4, pages 320-332. Springer.
+Mikhail Korobov. 2015. Morphological analyzer and generator for russian and ukrainian languages. In Analysis of Images, Social Networks and Texts: 4th International Conference, AIST 2015, Yekaterinburg, Russia, April 9–11, 2015, Revised Selected Papers 4, pages 320–332. Springer.
 
 Kimmo Koskenniemi. 1983. Two-level morphology: A general computational model for word-form recognition and production. University of Helsinki. Department of General Linguistics.
 
@@ -307,15 +307,15 @@ SK Saranya. 2008. Morphological analyzer for malayalam verbs. Unpublished M. Tec
 
 Gabriella F Scelta and Pilar Quezzaire-Belle. 2001. The comparative origin and usage of the ge'ez writing system of ethiopia. Unpublished manuscript, Boston University, Boston. Retrieved July, 25:2009.
 
-Khaled Shaalan, Azza Abdel Monem, and Ahmed Rafea. 2007. Arabic morphological generation from interlingua: A rule-based approach. In Intelligent Information Processing III: IFIP TC12 International Conference on Intelligent Information Processing (IIP 2006), September 20-23, Adelaide, Australia 3, pages 441-451. Springer.
+Khaled Shaalan, Azza Abdel Monem, and Ahmed Rafea. 2007. Arabic morphological generation from interlingua: A rule-based approach. In Intelligent Information Processing III: IFIP TC12 International Conference on Intelligent Information Processing (IIP 2006), September 20–23, Adelaide, Australia 3, pages 441–451. Springer.
 
-Khaled Shaalan et al. 2010. Rule-based approach in arabic natural language processing. The International Journal on Information and Communication Technologies (IJICT), 3(3):11-19.
+Khaled Shaalan et al. 2010. Rule-based approach in arabic natural language processing. The International Journal on Information and Communication Technologies (IJICT), 3(3):11–19.
 
 Muluken Andualem Siferew. 2013. Comparative classification of Ge'ez verbs in the three traditional schools of the Ethiopian Orthodox Church, volume 17 of Semitica et Semitohamitica Berolinensia. Shaker Verlag, Aachen.
 
 R Sunil, Nimtha Manohar, V Jayan, and KG Sulochana. 2012. Morphological analysis and synthesis of verbs in malayalam. ICTAM-2012.
 
-Shuly Wintner. 2014. Morphological processing of semitic languages. In Natural language processing of Semitic languages, pages 43-66. Springer.
+Shuly Wintner. 2014. Morphological processing of semitic languages. In Natural language processing of Semitic languages, pages 43–66. Springer.
 
 A. Zeradawit. 2017. ልሳናተ ሴም, 1st edition. ትንሳኤ ማተምያ ድርጅት, Addis Ababa, Ethiopia.
 

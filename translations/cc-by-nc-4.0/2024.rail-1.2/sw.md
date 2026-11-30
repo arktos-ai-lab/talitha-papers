@@ -24,7 +24,7 @@ Wakati teknolojia ya habari na mawasiliano ni muhimu kwa wengi kustawi, watu bil
 
 Kiwango cha kusoma na kuandika kinahusiana na lugha rasmi ya nchi. Nchini Senegal, lugha rasmi ni Kifaransa lakini haizungumzwi sana na idadi ya watu katika maisha yao ya kila siku. Watu wa Senegal kimsingi hutumia lugha zao za asili au Kiwolofu, kama lugha ya mawasiliano, kuwasiliana. Benki ya Dunia (2021) inaripoti kwamba karibu 65% ya Wasenegal ambao hawatumii Intaneti wanakwamishwa na ukosefu wa ujuzi wa kidijitali. Hii kwa kiasi fulani inatokana na upatikanaji mdogo (kama sio kutokuwepo kabisa) wa maudhui katika lugha wanayozungumza. Kwa sasa, kuna upungufu mkubwa wa maudhui yanayoweza kufikiwa kwa wale ambao hawazungumzi lugha rasmi barani Afrika. Uendelezaji wa teknolojia na zana kwa lugha zinazozungumzwa zaidi ungewezesha sehemu kubwa zaidi ya watu wa Senegal kutumia simu janja na programu, na kufikia maudhui ambayo bado hayapatikani leo.
 
-Kazi za utafiti kama Medhi et al. (2011) na mafanikio ya mawasiliano ya sauti ya WhatsApp yanaonyesha kwamba uendelezaji wa huduma za mazungumzo ya sauti katika lugha za kienyeji ni njia ya kuaminika na yenye matumaini ya kufanya huduma ziweze kufikiwa zaidi. Aker (2011) pia alipendekeza wakati huo kwamba kuchanganya mbinu inayotegemea sauti na taarifa zinazoweza kupatikana kupitia majibu ya maswali ya kawaida ya wakulima kungeshinda changamoto za kusoma na kuandika kutokana na njia za kawaida za kutuma ujumbe mfupi. Ili kufanya maendeleo katika eneo hilo, mifumo imara ya kutambua usemi inahitaji kubuniwa kwa ajili ya lugha hizo. Ingawa teknolojia za utambuzi wa usemi wa kiotomatiki (ASR) huwa zimekomaa katika lugha zinazopatikana zaidi kwenye Wavuti, bado kuna suluhu chache sana zinazohusu Lugha za Afrika.
+Kazi za utafiti kama Medhi et al. (2011) na mafanikio ya mawasiliano ya sauti ya WhatsApp yanaonyesha kwamba uendelezaji wa huduma za mazungumzo ya sauti katika lugha za kienyeji ni njia ya kuaminika na yenye matumaini ya kufanya huduma ziweze kufikiwa zaidi. Aker (2011) pia alipendekeza wakati huo kwamba kuchanganya mbinu inayotegemea sauti na taarifa zinazoweza kupatikana kupitia majibu ya maswali ya kawaida ya wakulima kungeshinda changamoto za kusoma na kuandika kutokana na njia za kawaida za kutuma ujumbe mfupi. Ili kufanya maendeleo katika eneo hilo, mifumo imara ya kutambua usemi inahitaji kubuniwa kwa ajili ya lugha hizo. Ingawa teknolojia za utambuzi wa usemi wa kiotomatiki (ASR) huwa zimekomaa katika lugha zinazopatikana zaidi kwenye Wavuti, bado kuna suluhu chache sana zinazohusu lugha za Afrika.
 
 Nchini Senegal, lugha za Wolof, Sereer, Pulaar, Joola, Malinké na Soninké zinatambuliwa kama lugha za kitaifa katika Katiba, lakini hakuna hata moja kati ya lugha hizi sita inayonufaika kwa umakini na maendeleo makubwa ya kiteknolojia yanayotokana na AI. Juhudi zimefanywa kuendeleza rasilimali na teknolojia za usemi katika Wolof (tazama sehemu ya 4) lakini hakuna rasilimali zinazopatikana kwa utambuzi wa usemi endelevu wa msamiati mkubwa (LVCSR) katika Pulaar wala Sereer. Hata hivyo, lugha za Wolof, Pulaar na Sereer zinazungumzwa katika zaidi ya theluthi mbili ya nchi ya Senegal (Leclerc, 2023).
 
@@ -54,11 +54,11 @@ Data zinazozalishwa ni matamko ya asili, ya hiari, yenye msamiati katika muktadh
 
 Makampuni kadhaa na ya ndani na waanzishaji katika sekta ya TEHAMA wanazidi kuanza uzalishaji wa suluhu za AI zinazozingatia lugha za kitaifa. Hizi kimsingi ni suluhu za tafsiri ya moja kwa moja ya maandishi au ya sauti, zinazowawezesha kupanua wigo wa wateja wao na kutoa huduma zao kwa Kifaransa au Kiingereza kwa watumiaji wanaopendelea Wolof, Pulaar, Sereer, au lugha nyingine. Mipango mikubwa pia imetambuliwa katika maendeleo ya chatbots za lugha nyingi na voicebots. Hata hivyo, kutokana na uhaba wa data ya lugha asilia katika lugha za kienyeji, nyingi kati yao hutegemea data sanisi kutoka kwa mifumo ya tafsiri ya mashine. Aidha, miundo ya AI bado inashughulikia kilimo kwa kiasi kidogo tu. Hata hivyo, suluhu za kidijitali kwa kazi ya ugani wa kilimo hushughulikia mahitaji mbalimbali, ikiwa ni pamoja na huduma za utoaji taarifa, zana za usimamizi wa biashara ndogo, mafunzo na uimarishaji wa ujuzi, na huduma za kifedha (Zelezny-Green et al., 2018).
 
-Seti ya data ya Kallaama inachangia ukuaji wa sekta ya kilimo nchini Senegal. Inaweza kuimarisha usalama wa chakula kwa kutoa taarifa muhimu moja kwa moja katika lugha ya asili ya wakulima, kupitia utengenezaji wa huduma zinazotegemea sauti kama vile ushauri wa kibinafsi wa kilimo na kifedha kwa wakulima wadogo. Aidha, maandishi yaliyotolewa huongeza seti za data zilizopo katika lugha za Senegal, na yatachochea maendeleo yanayotegemea AI kwa kilimo, kama vile kuanzisha misingi ya maarifa, wasaidizi wa mazungumzo, mifumo ya mapendekezo na mifumo ya usaidizi wa maamuzi.
+Seti ya data ya Kallaama inachangia ukuaji wa sekta ya kilimo nchini Senegal. Inaweza kuimarisha usalama wa chakula kwa kutoa taarifa muhimu moja kwa moja katika lugha ya asili ya wakulima, kupitia uundaji wa huduma zinazotegemea sauti kama vile ushauri wa kibinafsi wa kilimo na kifedha kwa wakulima wadogo. Aidha, maandishi yaliyotolewa huongeza seti za data zilizopo katika lugha za Senegal, na yatachochea maendeleo yanayotegemea AI kwa kilimo, kama vile kuanzisha misingi ya maarifa, wasaidizi wa mazungumzo, mifumo ya mapendekezo na mifumo ya usaidizi wa maamuzi.
 
 ## 3. Kuzingatia lugha zilizolengwa
 
-Lugha za Wolof, Pulaar na Sereer zinazungumzwa na karibu 80% ya wazungumzaji asilia nchini Senegal. Cissé (2005) anaonyesha 43,7% ya wazungumzaji asilia wa Wolof, 23,2% ya wazungumzaji asilia wa Pulaar na 14,8% ya wazungumzaji asilia wa Sereer. Lugha hizi tatu ni za jamii ya Lugha za Kiniger-Kongo na ni sehemu ya kundi la familia ya Atlantiki ya Kaskazini. Hazina toni, tofauti na lugha nyingi za Kiniger-Kongo. Kwa kuwa na hadhi ya kitaifa, lugha hizo tatu zilipokea mfumo rasmi wa tahajia. Unategemea herufi za Kilatini.
+Lugha za Wolof, Pulaar na Sereer zinazungumzwa na karibu 80% ya wazungumzaji asilia nchini Senegal. Cissé (2005) anaonyesha 43,7% ya wazungumzaji asilia wa Wolof, 23,2% ya wazungumzaji asilia wa Pulaar na 14,8% ya wazungumzaji asilia wa Sereer. Lugha hizi tatu ni za jamii ya lugha za Kiniger-Kongo na ni sehemu ya kundi la familia ya Atlantiki ya Kaskazini. Hazina toni, tofauti na lugha nyingi za Kiniger-Kongo. Kwa kuwa na hadhi ya kitaifa, lugha hizo tatu zilipokea mfumo rasmi wa tahajia. Unategemea herufi za Kilatini.
 
 p03-01.png
 
@@ -158,7 +158,7 @@ Kwa lengo la kujenga mifumo ya ASR, tunatoa pia kamusi ya matamshi kwa Kiwolofu.
 
 ## 7. Changamoto zilizojitokeza
 
-Wanukuu walitatizika kuandika baadhi ya maneno kwa sababu ya kukosekana kwa herufi fulani kwenye kibodi za kawaida, kama vile ɓ (b-hook), ƈ (c-hook), ɗ (d-hook), ƥ (p-hook), ƭ (t-hook) ambazo zipo katika tahajia ya Lugha za Afrika, hasa katika Kipulaar na Kiseereer. Programu ya kibodi ya kuona ya SenLangEdit, iliyotengenezwa mahususi kuandika lugha za kitaifa za Senegal, bado ilifanya mchakato wa unukuzi kuwa rahisi.
+Wanukuu walitatizika kuandika baadhi ya maneno kwa sababu ya kukosekana kwa herufi fulani kwenye kibodi za kawaida, kama vile ɓ (b-hook), ƈ (c-hook), ɗ (d-hook), ƥ (p-hook), ƭ (t-hook) ambazo zipo katika tahajia ya lugha za Afrika, hasa katika Kipulaar na Kiseereer. Programu ya kibodi ya kuona ya SenLangEdit, iliyotengenezwa mahususi kuandika lugha za kitaifa za Senegal, bado ilifanya mchakato wa unukuzi kuwa rahisi.
 
 ## 7.1. Kanuni za uandishi
 
@@ -194,7 +194,7 @@ Waandishi pia wangependa kuwashukuru na kuwatambua wanaisimu na wanafunzi wa kaz
 
 ## Maelezo
 
-1 Kama ilivyotajwa na Creissels (2019), lugha zisizo za toni huzungumzwa hasa katika lugha za Kiatlantiki za magharibi mwa Senegal na Lugha za Kibantu za mashariki mwa Kenya na Tanzania (kama Kiswahili).
+1 Kama ilivyotajwa na Creissels (2019), lugha zisizo za toni huzungumzwa hasa katika lugha za Kiatlantiki za magharibi mwa Senegal na lugha za Kibantu za mashariki mwa Kenya na Tanzania (kama Kiswahili).
 
 2 Lahaja nyingine ya Kiwolofu inazungumzwa nchini Gambia, ambayo msimbo wake wa ISO ni "wof".
 
@@ -228,13 +228,13 @@ Waandishi pia wangependa kuwashukuru na kuwatambua wanaisimu na wanafunzi wa kaz
 
 ## 11. Marejeo
 
-Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814-3841, Dublin, Ireland. Association for Computational Linguistics.
+Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814–3841, Dublin, Ireland. Association for Computational Linguistics.
 
-Jenny C Aker. 2011. Dial "A" for agriculture: a review of information and communication technologies for agricultural extension in developing countries. Agricultural economics, 42(6):631-647.
+Jenny C Aker. 2011. Dial "A" for agriculture: a review of information and communication technologies for agricultural extension in developing countries. Agricultural economics, 42(6):631–647.
 
 ANSD. 2021. Enquête harmonisée sur les conditions de vie des ménages (EHCVM). Technical report, Agence Nationale de la Statistique et de la Démographie (ANSD).
 
-Mamadou Cissé. 2005. Langues, état et société au Sénégal. SudLangues. Revue électronique internationale de Sciences du langage, 5(1):99-133.
+Mamadou Cissé. 2005. Langues, état et société au Sénégal. SudLangues. Revue électronique internationale de Sciences du langage, 5(1):99–133.
 
 Denis Creissels. 2019. Morphology in Niger-Congo languages. In Oxford Research Encyclopedia of Linguistics.
 
@@ -242,11 +242,11 @@ DAPSA. 2023. Rapport de l'Enquête Agricole Annuelle (EAA) 2022-2023. Technical 
 
 Amadou Dione. 2016. Contacts et valorisation du sérère et du wolof, langues nationales du Sénégal: Pratiques langagières et usages en ligne. Ph.D. thesis, Université Grenoble Alpes (ComUE).
 
-Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282-6293.
+Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282–6293.
 
 Jacques Leclerc. 2023. Sénégal. L'aménagement linguistique dans le monde.
 
-Indrani Medhi, Somani Patnaik, Emma Brunskill, SN Nagasena Gautama, William Thies, and Kentaro Toyama. 2011. Designing mobile interfaces for novice and low-literacy users. ACM Transactions on Computer-Human Interaction (TOCHI), 18(1):1-28.
+Indrani Medhi, Somani Patnaik, Emma Brunskill, SN Nagasena Gautama, William Thies, and Kentaro Toyama. 2011. Designing mobile interfaces for novice and low-literacy users. ACM Transactions on Computer-Human Interaction (TOCHI), 18(1):1–28.
 
 OIF. 2022. La langue française dans le monde. Technical report, Organisation International de la Francophonie.
 
@@ -254,11 +254,11 @@ Marie Renaudier. 2012. Dérivation et valence en sereer. Variété de Mar Lodj (
 
 Stéphane Robert. 2022. Wolof: a grammatical sketch. In Friederike Lüpke, editor, The Oxford guide to the Atlantic languages of West Africa. Oxford University Press, Oxford.
 
-Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2022. Square one bias in NLP: Towards a multidimensional exploration of the research manifold. In Findings of the Association for Computational Linguistics: ACL 2022, pages 2340-2354, Dublin, Ireland. Association for Computational Linguistics.
+Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2022. Square one bias in NLP: Towards a multidimensional exploration of the research manifold. In Findings of the Association for Computational Linguistics: ACL 2022, pages 2340–2354, Dublin, Ireland. Association for Computational Linguistics.
 
 UNESCO Institute for Statistics. 2023. Education: Number of illiterates. Last consulted on 13 Feb 2024 07:49 UTC (GMT).
 
-Daan van Esch, Tamar Lucassen, Sebastian Ruder, Isaac Caswell, and Clara Rivera. 2022. Writing system and speaker metadata for 2,800+ language varieties. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 5035-5046.
+Daan van Esch, Tamar Lucassen, Sebastian Ruder, Isaac Caswell, and Clara Rivera. 2022. Writing system and speaker metadata for 2,800+ language varieties. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 5035–5046.
 
 World Bank. 2021. World development report 2021: Data for better lives.
 
@@ -334,7 +334,7 @@ Maelezo ya safu mlalo ya Jedwali 4 na Jedwali 5:
 
 "#Files" ni jumla ya idadi ya rekodi na manukuu katika seti ya data ya hotuba.
 
-Muda wa "Total speech" , "Female speech" , "Male speech" na "#Turn-taking" umekokotolewa kutoka faili za Transcriber (.trs). Taarifa hii inapaswa kuchukuliwa kwa tahadhari, kwani inategemea Usahihi wa maelezo yaliyofanywa na wanukuu. Taarifa nyingine zote katika jedwali zimekokotolewa kutoka faili za sauti (.wav).
+Muda wa "Total speech" , "Female speech" , "Male speech" na "#Turn-taking" umekokotolewa kutoka faili za Transcriber (.trs). Taarifa hii inapaswa kuchukuliwa kwa tahadhari, kwani inategemea usahihi wa maelezo yaliyofanywa na wanukuu. Taarifa nyingine zote katika jedwali zimekokotolewa kutoka faili za sauti (.wav).
 
 ## B.1. Seti nzima
 

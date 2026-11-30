@@ -36,9 +36,9 @@ Makala hii inapendekeza tafsiri kwa kiwango kikubwa kama mbadala wa uzalishaji w
 
 ## 2 Usuli
 
-Majaribio ya awali ya kutafsiri kazi za NLP na seti za data kutoka lugha zenye rasilimali nyingi kwenda lugha zenye rasilimali chache yamekumbana na changamoto mbalimbali zinazohusiana na tofauti kati ya lugha chanzi na lugha lengwa. Kwa mfano, wakati wa uundaji wa WordNet ya Afrika, iligundulika kuwa dhana nyingi katika WordNet zilizopo hazikuwa zimewekwa katika msamiati wa Lugha za Afrika Kusini (Griesel & Bosch 2020). Tofauti hii ilitatuliwa kwa kutumia SIL Comparative African Wordlist (SILCAWL) iliyoanzishwa na Snider & Roberts (2004) kama mwongozo wa kuongeza synseti mpya kwenye WordNet ya Afrika. Orodha hii ina uteuzi mkubwa wa maneno yanayohusiana na mambo mbalimbali, kama vile sehemu za mwili, hisia na hatua za maisha katika Kiingereza na Kifaransa. Maudhui ya viingizo katika orodha hii - kwa kiasi kikubwa - yamewekwa katika msamiati wa lugha rasmi za Afrika Kusini. Kutumia SILCAWL kama hatua ya mwanzo kuna faida ya ziada kwamba hakuendelezi rasilimali za lugha zenye upendeleo wa kitamaduni na kiakili.
+Majaribio ya awali ya kutafsiri kazi za NLP na seti za data kutoka lugha zenye rasilimali nyingi kwenda lugha zenye rasilimali chache yamekumbana na changamoto mbalimbali zinazohusiana na tofauti kati ya lugha chanzi na lugha lengwa. Kwa mfano, wakati wa uundaji wa WordNet ya Afrika, iligundulika kuwa dhana nyingi katika WordNet zilizopo hazikuwa zimewekwa katika msamiati wa lugha za Afrika Kusini (Griesel & Bosch 2020). Tofauti hii ilitatuliwa kwa kutumia SIL Comparative African Wordlist (SILCAWL) iliyoanzishwa na Snider & Roberts (2004) kama mwongozo wa kuongeza synseti mpya kwenye WordNet ya Afrika. Orodha hii ina uteuzi mkubwa wa maneno yanayohusiana na mambo mbalimbali, kama vile sehemu za mwili, hisia na hatua za maisha katika Kiingereza na Kifaransa. Maudhui ya viingizo katika orodha hii – kwa kiasi kikubwa – yamekwisha kuwa maneno katika lugha rasmi za Afrika Kusini. Kutumia SILCAWL kama hatua ya mwanzo kuna faida ya ziada kwamba hakuendelezi rasilimali za lugha zenye upendeleo wa kitamaduni na kiakili.
 
-Mfano mwingine wa rasilimali ya NLP iliyoundwa kwa tafsiri ni seti ya data ya FLORES, rasilimali ya lugha nyingi iliyokusanywa ili kuwezesha upimaji katika tafsiri ya mashine ya lugha zenye rasilimali chache na lugha nyingi (Goyal et al. 2022). Seti ya data ina sentensi 3001 zilizotafsiriwa katika - wakati wa kuandika - lugha 200, lakini idadi hii inaendelea kupanuka. Afikaans, Sepedi, SiSwati, Xitsonga, Setswana, isiXhosa na isiZulu tayari zimejumuishwa katika seti ya FLORES. Tafsiri katika Sesotho itatolewa hivi karibuni, ikifuatiwa na isiNdebele na Tshivenda.
+Mfano mwingine wa rasilimali ya NLP iliyoundwa kwa tafsiri ni seti ya data ya FLORES, rasilimali ya lugha nyingi iliyokusanywa ili kuwezesha upimaji katika tafsiri ya mashine ya lugha zenye rasilimali chache na lugha nyingi (Goyal et al. 2022). Seti ya data ina sentensi 3001 zilizotafsiriwa katika – wakati wa kuandika – lugha 200, lakini idadi hii inaendelea kupanuka. Afikaans, Sepedi, SiSwati, Xitsonga, Setswana, isiXhosa na isiZulu tayari zimejumuishwa katika seti ya FLORES. Tafsiri katika Sesotho itatolewa hivi karibuni, ikifuatiwa na isiNdebele na Tshivenda.
 
 Sentensi za FLORES zilichaguliwa kutoka makala 842 za Wikipedia ya Kiingereza. Makala yalichaguliwa kuwakilisha mada mbalimbali ikiwemo uhalifu, majanga, burudani, jiografia, afya, asili, siasa, sayansi, michezo, na usafiri. Mtu anaweza kusema kwamba tafsiri zaidi zinapaswa kuzalishwa kwa kupanua orodha iliyopo ya makala kwa makala zaidi juu ya mada sawa au zinazofanana. Hata hivyo, mada ziliwekwa kwa mikono kwa sentensi katika mkusanyiko wa FLORES jambo ambalo linamaanisha kwamba kupanua au kurudia mchakato huo haiwezekani. Aidha, ukaguzi zaidi wa seti ya data ya FLORES ulifichua kwamba vikoa vya chanzo, Wikinews, Wikijunior na WikiVoyage, vina makala nyingi ambazo huenda zisiwe muhimu kila wakati katika muktadha wa Kiafrika na ambazo pengine zingesababisha masuala yale yale ya uwekaji wa kileksika yaliyojitokeza wakati wa mradi wa African Wordnet.
 
@@ -134,7 +134,7 @@ Katika awamu inayofuata ya utafiti tutalenga kupata vigezo vya upogoaji ambavyo 
 
 [2] Katika makala hii, uzalishaji wa maandishi unarejelea tu maandishi yaliyotengenezwa na binadamu. Uzalishaji wa maandishi wa kiotomatiki hautazingatiwa kwa sababu mbinu yenyewe inategemea upatikanaji wa data ya maandishi, rasilimali ambayo haipatikani katika mazingira yanayohusiana na utafiti huu.
 
-[3] https://radimrehurek.com/gensim/au
+[3] https://radimrehurek.com/gensim/auto_examples/index.html
 
 [4] Perplexity hupima uwezo wa mfano wa kutabiri data mpya. Alama ya chini ya perplexity inachukuliwa kuashiria utendaji mzuri wa mfano.
 
@@ -152,24 +152,24 @@ Ujanibishaji wa jukwaa la Mozilla Common Voice nchini Afrika Kusini unasaidiwa n
 
 ## Marejeo
 
-Blei, D. M., Ng, A. Y. & Jordan, M. I. (2003), 'Latent dirichlet allocation', Journal of machine Learning research 3(Jan), 993-1022.
+Blei, D. M., Ng, A. Y. & Jordan, M. I. (2003), 'Latent dirichlet allocation', Journal of machine Learning research 3(Jan), 993–1022.
 
-Boyd-Graber, J., Hu, Y., Mimno, D. et al. (2017), 'Applications of topic models', Foundations and Trends® in Information Retrieval 11(2-3), 143-296.
+Boyd-Graber, J., Hu, Y., Mimno, D. et al. (2017), 'Applications of topic models', Foundations and Trends® in Information Retrieval 11(2-3), 143–296.
 
 Chang, J., Gerrish, S., Wang, C., Boyd-Graber, J. & Blei, D. (2009), 'Reading tea leaves: How humans interpret topic models', Advances in neural information processing systems 22.
 
-Eiselen, R. & Puttkammer, M. (2014), Developing text resources for ten South African languages, in 'Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)', European Language Resources Association (ELRA), Reykjavik, Iceland, pp. 3698-3703. URL: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1151 Paper.pdf
+Eiselen, R. & Puttkammer, M. (2014), Developing text resources for ten South African languages, in 'Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)', European Language Resources Association (ELRA), Reykjavik, Iceland, pp. 3698–3703. URL: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1151 Paper.pdf
 
-Goyal, N., Gao, C., Chaudhary, V., Chen, P.-J., Wenzek, G., Ju, D., Krishnan, S., Ranzato, M., Guzman, F. & Fan, A. (2022), 'The FLORES-101 evaluation benchmark for low-resource and multilingual machine translation', Transactions of the Association for Computational Linguistics 10,522-538.
+Goyal, N., Gao, C., Chaudhary, V., Chen, P.-J., Wenzek, G., Ju, D., Krishnan, S., Ranzato, M., Guzman, F. & Fan, A. (2022), 'The FLORES-101 evaluation benchmark for low-resource and multilingual machine translation', Transactions of the Association for Computational Linguistics 10,522–538.
 
-Griesel, M. & Bosch, S. (2020), Navigating challenges of multilingual resource development for under-resourced languages: The case of the African wordnet project, in 'Proceedings of the first workshop on Resources for African Indigenous Languages', pp. 45-50.
+Griesel, M. & Bosch, S. (2020), Navigating challenges of multilingual resource development for under-resourced languages: The case of the African wordnet project, in 'Proceedings of the first workshop on Resources for African Indigenous Languages', pp. 45–50.
 
-Mimno, D., Wallach, H., Talley, E., Leenders, M. & McCallum, A. (2011), Optimizing semantic coherence in topic models, in 'Proceedings of the 2011 conference on empirical methods in natural language processing', pp. 262-272.
+Mimno, D., Wallach, H., Talley, E., Leenders, M. & McCallum, A. (2011), Optimizing semantic coherence in topic models, in 'Proceedings of the 2011 conference on empirical methods in natural language processing', pp. 262–272.
 
-NLLB Team, Costa-jussà, M. R., Cross, J., Ç elebi, O., Elbayad, M., Heafield, K., Heffernan, K., Kalbassi, E., Lam, J., Licht, D., Maillard, J., Sun, A., Wang, S., Wenzek, G., Youngblood, A., Akula, B., Barrault, L., Gonzalez, G. M., Hansanti, P., Hoffman, J., Jarrett, S., Sadagopan, K. R., Rowe, D., Spruit, S., Tran, C., Andrews, P., Ayan, N. F., Bhosale, S., Edunov, S., Fan, A., Gao, C., Goswami, V., Guzmán, F., Koehn, P., Mourachko, A., Ropers, C., Saleem, S., Schwenk, H. & Wang, J. (2022), 'No language left behind: Scaling human-centered machine translation'.
+NLLB Team, Costa-jussà, M. R., Cross, J., Çelebi, O., Elbayad, M., Heafield, K., Heffernan, K., Kalbassi, E., Lam, J., Licht, D., Maillard, J., Sun, A., Wang, S., Wenzek, G., Youngblood, A., Akula, B., Barrault, L., Gonzalez, G. M., Hansanti, P., Hoffman, J., Jarrett, S., Sadagopan, K. R., Rowe, D., Spruit, S., Tran, C., Andrews, P., Ayan, N. F., Bhosale, S., Edunov, S., Fan, A., Gao, C., Goswami, V., Guzmán, F., Koehn, P., Mourachko, A., Ropers, C., Saleem, S., Schwenk, H. & Wang, J. (2022), 'No language left behind: Scaling human-centered machine translation'.
 
-Pretorius, L. & Wolff, F. (2020), Wikipedia as a Transformative Multilingual Knowledge Resource, Cambridge University Press, p. 232-246.
+Pretorius, L. & Wolff, F. (2020), Wikipedia as a Transformative Multilingual Knowledge Resource, Cambridge University Press, p. 232–246.
 
 Rana, T. A., Cheah, Y.-N. & Letchmunan, S. (2016), 'Topic modeling in sentiment analysis: A systematic review.', Journal of ICT Research & Applications 10(1).
 
-Snider, K. & Roberts, J. (2004), 'SIL comparative African wordlist (SILCAWL)', Journal of West African Languages 31(2), 73-122.
+Snider, K. & Roberts, J. (2004), 'SIL comparative African wordlist (SILCAWL)', Journal of West African Languages 31(2), 73–122.

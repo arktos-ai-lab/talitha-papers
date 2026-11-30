@@ -43,7 +43,7 @@ Katika makala ya Mubarak et al. (2022), waandishi wanawasilisha mbinu ya kiotoma
 
 Jukumu la makala lililoelezwa na Alsafari et al. (2020) lilikuwa kuunda korasi ya maandishi ya Kiarabu inayotegemeka. Data ilitolewa kutoka Twitter kwa kuzingatia orodha ya maneno muhimu ya Kiarabu yanayohusiana na kila moja ya kategoria nne zilizokuwa zikichunguzwa: dini, kabila, utaifa na jinsia. Waandishi walichagua kwa nasibu machapisho 200,000 kwa kila kategoria, na jumla ya sampuli 800,000. Ufafanuzi umefanywa na wazungumzaji asilia watatu wa Ghuba, wanawake wawili na mwanamume mmoja.
 
-Makala ya Mubarak et al. (2020) inaongeza darasa la ziada kwa yale ambayo kwa kawaida huchunguzwa, ambapo waandishi hawa pia wanatambua maoni ya kihuni pamoja na maoni yanayojumuisha chuki. API za Twitter zilitumika kukusanya twiti za Kiarabu 660k kati ya Aprili 15 - Mei 6, 2019. Twiti zilifafanuliwa, na kuishia na twiti 1,915 za kukera. Kila twiti ilipewa jina la matusi, ambalo linaweza kuitwa pia usemi mchafu na wa chuki, au safi.
+Makala ya Mubarak et al. (2020) inaongeza darasa la ziada kwa yale ambayo kwa kawaida huchunguzwa, ambapo waandishi hawa pia wanatambua maoni ya kihuni pamoja na maoni yanayojumuisha chuki. API za Twitter zilitumika kukusanya twiti za Kiarabu 660k kati ya Aprili 15 – Mei 6, 2019. Twiti zilifafanuliwa, na kuishia na twiti 1,915 za kukera. Kila twiti ilipewa jina la matusi, ambalo linaweza kuitwa pia usemi mchafu na wa chuki, au safi.
 
 Wazo kuu la Chowdhury et al. (2020) lilikuwa kuanzisha seti mpya ya data ya maoni ya habari kwa Kiarabu cha lahaja, iliyokusanywa kutoka kwa mitandao mingi ya kijamii, ikiwa ni pamoja na Twitter, Facebook, na YouTube. Kuanzia 2011 hadi 2019, zaidi ya maoni 100k kutoka kwa mitandao tofauti ya kijamii yalikusanywa. Yaliyomo kutoka kwa kila jukwaa yalikusanywa kupitia API yake mwenyewe (YouTube, Facebook, na Twitter). Ufafanuzi wa data (Amazon Mechanical Turk (AMT), jukwaa la umati wa kompyuta, lilitumika kupata ufafanuzi wa kwa mikono. Maoni yalifafanuliwa kwa kategoria za matamshi ya chuki na matusi (lakini si chuki). Waandishi walichambua maudhui bainifu ya kileksika pamoja na matumizi ya emoji katika maoni ya kukera.
 
@@ -55,7 +55,7 @@ Makala ya Boucherit na Abainia (2022) inashughulikia tatizo la kugundua maudhui 
 
 Katika makala ya Mulki et al. (2019), waandishi walianzisha seti ya data ya Twitter ya Levantine Hate Speech and Abusive (L-HSAB) ili kuwa seti ya data ya kigezo cha utambuzi wa kiotomatiki wa maudhui yenye sumu ya Kilevanti mtandaoni. Wafafanuzi watatu waliweka lebo kwenye twiti kwa mikono wakifuata kategoria 3: Kawaida, Matusi na Chuki. Waseem et al. (Waseem and Hovy, 2016) walifafanua kwa mikono seti ya data iliyokuwa na twiti 16,914 ambapo twiti 3,383 zilikuwa za maudhui ya ubaguzi wa kijinsia, 1,972 za maudhui ya ubaguzi wa rangi, na 11,559 hazikuwa za ubaguzi wa kijinsia wala wa rangi. Kwa ajili ya kutengeneza seti ya data, waandishi walitumia API ya Twitter kutoa twiti zilizokuwa na baadhi ya maneno muhimu yanayohusiana na wanawake. Kazi ya Waseem et al. (Waseem and Hovy, 2016) inachukuliwa kuwa kigezo na watafiti wengi (Al-Hassan and Al-Dossari, 2019; Pitsilis et al., 2018; Kshirsagar et al., 2018).
 
-Hatimaye, kazi yetu ya hivi karibuni Guellil et al. (2022), pia ilizingatia YouTube kwa ajili ya kuunda mkusanyiko wa maoni 5,000 yaliyotolewa kwa ajili ya utambuzi wa ubaguzi wa kijinsia. Hata hivyo, tulizingatia lebo mbili tu kwa ajili ya kufafanua seti yao ya data: Maoni ya chuki na yasiyo ya chuki.
+Hatimaye, kazi yetu ya hivi karibuni Guellil et al. (2022), pia ilizingatia YouTube kwa ajili ya kuunda korasi ya maoni 5,000 yaliyotolewa kwa ajili ya utambuzi wa ubaguzi wa kijinsia. Hata hivyo, tulizingatia lebo mbili tu kwa ajili ya kufafanua seti yao ya data: Maoni ya chuki na yasiyo ya chuki.
 
 ## 4. Ukusanyaji wa data na ufafanuzi
 
@@ -67,7 +67,7 @@ maoni yaliyotolewa, tunauita korasi hii Corpus_Youtube_women_10000.
 
 ## 4.2. Ufafanuzi wa data
 
-Kwa ajili ya ufafanuzi, tumechagua kwa nasibu maoni 10,000 yanayojumuisha lahaja za MSA na Algeria zilizoandikwa kwa Kiarabu na Arabizi. Kundi hili la data pia lina baadhi ya maoni kwa Kifaransa na mengine kwa Kiingereza (Kwa kuwa watu wengi wa Kiarabu wana lugha mbili). Ufafanuzi ulifanywa na wafafanuzi watatu, wazungumzaji asilia wa Kiarabu na lahaja zake (wanawake 2 na mwanamume mmoja). Wafafanuzi walitengwa na walikuwa na wiki 3 kufafanua kwa mikono maoni yaliyochaguliwa kwa kutumia lebo tofauti. Mwongozo wa ufafanuzi ulitayarishwa kwa kusudi hili na ulishirikishwa na wafafanuzi. Mambo makuu ya mwongozo huu ni:
+Kwa ajili ya ufafanuzi, tumechagua kwa nasibu maoni 10,000 yanayojumuisha lahaja za MSA na Algeria zilizoandikwa kwa Kiarabu na Arabizi. Korasi hii pia ina baadhi ya maoni kwa Kifaransa na mengine kwa Kiingereza (Kwa kuwa watu wengi wa Kiarabu wana lugha mbili). Ufafanuzi ulifanywa na wafafanuzi watatu, wazungumzaji asilia wa Kiarabu na lahaja zake (wanawake 2 na mwanamume mmoja). Wafafanuzi walitengwa na walikuwa na wiki 3 kufafanua kwa mikono maoni yaliyochaguliwa kwa kutumia lebo tofauti. Mwongozo wa ufafanuzi ulitayarishwa kwa kusudi hili na ulishirikishwa na wafafanuzi. Mambo makuu ya mwongozo huu ni:
 
 Thamani ya safu ya chuki inaweza kupewa thamani nyingi: 0 (maoni yasiyo na chuki, yasiyo na tusi, yasiyo na neno chafu), i (kama maoni yana matusi, kwa mfano, ya kalba ikimaanisha mbwa, ya hmara ikimaanisha punda, n.k.), v (kama maoni yana maneno machafu), h (kama maoni yana chuki, kwa mfano allah ya3tik elmoutI want ikimaanisha ufe, au tutacheza juu ya kaburi lako, n.k).
 
@@ -79,7 +79,7 @@ Kwa vile maoni yalitolewa kiotomatiki, inawezekana pia kupata baadhi ya maoni ya
 
 Waliombwa kuweka herufi p (tatizo) Walipokuwa wanakabiliwa na hali ambapo hawakuweza kuamua cha kuweka. Hata hivyo, waliombwa kutumia chaguo hili tu wakati inapobidi.
 
-Kwa vile tunapanga kutumia mkusanyiko huu kwa madhumuni ya uchambuzi wa hisia pia, wafafanuzi waliombwa pia kuweka b kwa maoni chanya.
+Kwa vile tunapanga kutumia korasi hii kwa madhumuni ya uchambuzi wa hisia pia, wafafanuzi waliombwa pia kuweka b kwa maoni chanya.
 
 Maoni yanayojumuisha emojis pekee bila maandishi yanapaswa kufafanuliwa kwa lebo e
 
@@ -109,7 +109,9 @@ Kwa jumla, maoni 10,000 yaliyochaguliwa kwa nasibu yalifafanuliwa na wafafanuzi 
 
 Lengo kuu la makala hii ni kupendekeza rasilimali kwa ajili ya utambuzi wa kina wa matamshi ya chuki. Hata hivyo, rasilimali hii inaweza pia kutumika kwa uainishaji wa namna mbili (wakati utafiti unalenga kutambua tu matamshi ya chuki dhidi ya wanawake). Ili kufanya hivyo, tunahitaji kwanza kutenganisha lebo katika makundi mawili ili kutofautisha kati ya maoni yenye chuki na yasiyo na chuki. Tunaamua kutambua lebo 0, s, b, p, e, c kama zisizo na chuki na zile nyingine (i, v, h, iv, ih, vh, ivh) kama zenye chuki. Pia tunasuluhisha baadhi ya makosa ya wazi ya uwekaji lebo kama vile lile linalohusiana na lebo "other" ambayo tunaitambua kama isiyo na chuki. Katika hali hiyo, tunaona kwamba wafafanuzi watatu wanakubaliana kwenye maoni 1165 ya chuki na kwenye maoni 6219 yasiyo ya chuki (jumla ya maoni 7384). Makubaliano ya ndani miongoni mwa wafafanuzi yanaonyeshwa katika Kielelezo 2. Tunaona katika kielelezo hiki kwamba Kappa inaboresha kwa kiasi kikubwa, hasa kati ya mfafanuzi wa pili na wa tatu ambapo Kappa yenye madarasa mawili inafikia 0.68 (inachukuliwa kuwa kiwango kizuri cha makubaliano (Salkind, 2010)). Hivyo, katika hali zote, tunaona kwamba Rater2 anatoa makubaliano ya juu zaidi.
 
-Changamoto kuu wakati wa kufafanua mkusanyiko wenye lebo nyingi ni uthabiti wa miongozo ya ufafanuzi. Wafafanuzi wana maswali tofauti mwanzoni mwa awamu ya ufafanuzi. Njia bora ya kufanya hivi itakuwa kuwa na majaribio ya ufafanuzi kwa kuchagua nyaraka chache tu (karibu 20) na kuzifanya zifafanuliwe na wafafanuzi watatu na kuwa na mjadala wa kutatua kutokubaliana kabla ya kuanza ufafanuzi. Suala jingine ni ukosefu wa uthabiti miongoni mwa wafafanuzi. Baadhi ya wafafanuzi waliunda madarasa mapya wakati wengine hawakuheshimu muundo wa ufafanuzi. Njia moja ya kutatua hili itakuwa ni kugundua kiotomatiki kutopatana huku na kuifanya ipitiwe upya kwa mikono na wafafanuzi.
+Changamoto kuu wakati wa kufafanua korasi yenye lebo nyingi ni uthabiti wa miongozo ya ufafanuzi.
+
+Wafafanuzi wana maswali tofauti mwanzoni mwa awamu ya ufafanuzi. Njia bora ya kufanya hivi itakuwa kuwa na majaribio ya ufafanuzi kwa kuchagua nyaraka chache tu (karibu 20) na kuzifanya zifafanuliwe na wafafanuzi watatu na kuwa na mjadala wa kutatua kutokubaliana kabla ya kuanza ufafanuzi. Suala jingine ni ukosefu wa uthabiti miongoni mwa wafafanuzi. Baadhi ya wafafanuzi waliunda madarasa mapya wakati wengine hawakuheshimu muundo wa ufafanuzi. Njia moja ya kutatua hili itakuwa ni kugundua kiotomatiki kutopatana huku na kuifanya ipitiwe upya kwa mikono na wafafanuzi.
 
 Korasi hii inaweza kutumika kwa njia tofauti. Ya kwanza itakuwa ni kufunza kiainishaji cha namna mbili kwa ajili ya kugundua maoni yenye chuki na yasiyo na chuki. Tunaweza kuona kwamba makubaliano kwa uainishaji wa namna mbili ni mazuri kabisa. Hata hivyo, lengo kuu la korasi hii ni kufunza kiainishaji cha madarasa mengi ili kutofautisha kiotomatiki kati ya maoni ya chuki, matusi na uchafu yanayotumiwa dhidi ya wanawake katika mitandao ya kijamii. Changamoto kuu nyuma ya hili itakuwa ni ukosefu wa uwiano wa madarasa tofauti. Tunaweza kufikiria uongezaji wa baadhi ya madarasa. Tunaweza pia kuzingatia algoriti zilizojitolea kushughulikia korasi zisizo na uwiano kama vile Mbinu ya Uongezaji Nafasi wa Wachache Sanisi (SMOTE)
 
@@ -119,7 +121,7 @@ Kielelezo 2: Makubaliano ya ndani miongoni mwa wafafanuzi
 
 ## 6. Hitimisho
 
-Katika makala hii tumejenga korasi ya kwanza yenye viwango vya kina kwa ajili ya kugundua matamshi ya chuki dhidi ya wanawake katika lahaja ya Kiarabu/Kialjeria. Tunazingatia lahaja ya Kiarabu/Algeria lakini tuna mpango wa kupanua ujenzi huu kwa lahaja nyingine kama vile ya Moroko au Tunisia. Tunapanga kupanua ujenzi huu kwa Lugha za Afrika nyingine pia. Korasi hii inajumuisha lebo 14 na inatofautishwa kati ya chuki ya jumla, matusi na maoni machafu. Mustakabali wetu utakuwa ni kupitia kiotomatiki baadhi ya kutokubaliana kunakohusiana na kutolingana kwa lebo, herufi kubwa, n.k. Tunapanga pia kuwa na ufafanuzi huu ukaguliwe na mfafanuzi wa nne ambaye atapata ufikiaji wa lebo tofauti zilizokabidhiwa pamoja na maoni. Pia tunapanga kutumia korasi iliyojengwa ili kufunza algoriti za ML kwa uainishaji wa kina.
+Katika makala hii tumejenga korasi ya kwanza yenye viwango vya kina kwa ajili ya kugundua matamshi ya chuki dhidi ya wanawake katika lahaja ya Kiarabu/Kialjeria. Tunazingatia lahaja ya Kiarabu/Algeria lakini tuna mpango wa kupanua ujenzi huu kwa lahaja nyingine kama vile ya Moroko au Tunisia. Tunapanga kupanua ujenzi huu kwa lugha za Afrika nyingine pia. Korasi hii inajumuisha lebo 14 na inatofautishwa kati ya chuki ya jumla, matusi na maoni machafu. Mustakabali wetu utakuwa ni kupitia kiotomatiki baadhi ya kutokubaliana kunakohusiana na kutolingana kwa lebo, herufi kubwa, n.k. Tunapanga pia kuwa na ufafanuzi huu ukaguliwe na mfafanuzi wa nne ambaye atapata ufikiaji wa lebo tofauti zilizokabidhiwa pamoja na maoni. Pia tunapanga kutumia korasi iliyojengwa ili kufunza algoriti za ML kwa uainishaji wa kina.
 
 ## Shukrani
 
@@ -141,37 +143,37 @@ Albadi, Nuha and Kurdi, Maram and Mishra, Shivakant. 2018. Are they our brothers
 
 Dina Almanea and Massimo Poesio. Armis-the arabic misogyny and sexism corpus with annotator subjective disagreements.
 
-Sattam Almatarneh, Pablo Gamallo, Francisco J Ribadas Pena, and Alexey Alexeev. 2019. Supervised classifiers to identify hate speech on english and spanish tweets. In International Conference on Asian Digital Libraries, pages 23-30. Springer.
+Sattam Almatarneh, Pablo Gamallo, Francisco J Ribadas Pena, and Alexey Alexeev. 2019. Supervised classifiers to identify hate speech on english and spanish tweets. In International Conference on Asian Digital Libraries, pages 23–30. Springer.
 
 Safa Alsafari, Samira Sadaoui, and Malek Mouhoub. 2020. Hate and offensive speech detection on arabic social media. Online Social Networks and Media, 19:100096.
 
-Oussama Boucherit and Kheireddine Abainia. 2022. Offensive language detection in underresourced algerian dialectal arabic language. arXiv preprint arXiv:2203.10024.
+Oussama Boucherit and Kheireddine Abainia. 2022. Offensive language detection in under-resourced algerian dialectal arabic language. arXiv preprint arXiv:2203.10024.
 
-Manuela Caiani, Benedetta Carlotti, and Enrico Padoan. 2021. Online hate speech and the radical right in times of pandemic: The italian and english cases. Javnost-The Public, 28(2):202-218.
+Manuela Caiani, Benedetta Carlotti, and Enrico Padoan. 2021. Online hate speech and the radical right in times of pandemic: The italian and english cases. Javnost-The Public, 28(2):202–218.
 
-Shammur Absar Chowdhury, Hamdy Mubarak, Ahmed Abdelali, Soon-gyo Jung, Bernard J Jansen, and Joni Salminen. 2020. A multiplatform arabic news comment dataset for offensive language detection. In Proceedings of the 12th language resources and evaluation conference, pages 6203-6212.
+Shammur Absar Chowdhury, Hamdy Mubarak, Ahmed Abdelali, Soon-gyo Jung, Bernard J Jansen, and Joni Salminen. 2020. A multi-platform arabic news comment dataset for offensive language detection. In Proceedings of the 12th language resources and evaluation conference, pages 6203–6212.
 
 Angel Felipe Magnossão de Paula, Roberto Fray da Silva, and Ipek Baris Schlicht. 2021. Sexism prediction in spanish and english tweets using monolingual and multilingual bert and ensemble models. arXiv preprint arXiv:2111.04551.
 
-Zineb El Abboubi, Ahmadou Bouylmani, and Mohammed Derdar. 2020. Sexism in moroccan arabic: Gender differences in perceptions and use of language. Journal of Applied Language and Culture Studies, 3:215-230.
+Zineb El Abboubi, Ahmadou Bouylmani, and Mohammed Derdar. 2020. Sexism in moroccan arabic: Gender differences in perceptions and use of language. Journal of Applied Language and Culture Studies, 3:215–230.
 
 Karima Benatchba Prof President ESI. 2016. A Sentiment analysis approach for Arabic dialects texts analysis based on automatic translation: Application to the Algerian dialect. Ph.D. thesis, ESI Algeria.
 
-Imane Guellil, Ahsan Adeel, Faical Azouaou, Mohamed Boubred, Yousra Houichi, and Akram Abdelhaq Moumna. 2022. Ara-women-hate: An annotated corpus dedicated to hate speech detection against women in the arabic community. page 68-75.
+Imane Guellil, Ahsan Adeel, Faical Azouaou, Mohamed Boubred, Yousra Houichi, and Akram Abdelhaq Moumna. 2022. Ara-women-hate: An annotated corpus dedicated to hate speech detection against women in the arabic community. page 68–75.
 
-Imane Guellil, Faical Azouaou, Fodil Benali, Ala Eddine Hachani, and Marcelo Mendoza. 2020a. The role of transliteration in the process of arabizi translation/sentiment analysis. Recent Advances in NLP: The Case of Arabic Language, pages 101-128.
+Imane Guellil, Faical Azouaou, Fodil Benali, Ala Eddine Hachani, and Marcelo Mendoza. 2020a. The role of transliteration in the process of arabizi translation/sentiment analysis. Recent Advances in NLP: The Case of Arabic Language, pages 101–128.
 
 Imane Guellil, Faical Azouaou, Fodil Benali, alaeddine Hachani, and Houda Saadane. 2018. Approche hybride pour la translitération de l'arabizi algérien : une étude préliminaire. In Conference: 25e conférence sur le Traitement Automatique des Langues Naturelles (TALN), May 2018, Rennes, FranceAt: Rennes, France. https://www.researchgate.net/publication. . . .
 
-Imane Guellil, Faical Azouaou, and Francisco Chiclana. 2020b. Arautosenti: automatic annotation and new tendencies for sentiment classification of arabic messages. Social Network Analysis and Mining, 10:1-20.
+Imane Guellil, Faical Azouaou, and Francisco Chiclana. 2020b. Arautosenti: automatic annotation and new tendencies for sentiment classification of arabic messages. Social Network Analysis and Mining, 10:1–20.
 
 Imane Guellil and Azouaou Faical. 2017. Bilingual lexicon for algerian arabic dialect treatment in social media. In WiNLP: Women & Underrepresented Minorities in Natural Language Processing (co-located with ACL 2017).
 
 Imane Guellil, Houda Saâdane, Faical Azouaou, Billel Gueni, and Damien Nouvel. 2021. Arabic natural language processing: An overview.
 
-Journal of King Saud University-Computer and Information Sciences, 33(5):497-507.
+Journal of King Saud University-Computer and Information Sciences, 33(5):497–507.
 
-Bushr Haddad, Zoher Orabe, Anas Al-Abood, and Nada Ghneim. 2020. Arabic offensive language detection with attention-based deep neural networks. In Proceedings of the 4th workshop on open-source Arabic corpora and processing tools, with a shared task on offensive language detection, pages 76-81.
+Bushr Haddad, Zoher Orabe, Anas Al-Abood, and Nada Ghneim. 2020. Arabic offensive language detection with attention-based deep neural networks. In Proceedings of the 4th workshop on open-source Arabic corpora and processing tools, with a shared task on offensive language detection, pages 76–81.
 
 Fatemah Husain. 2020. Arabic offensive language detection using machine learning and ensemble machine learning approaches. arXiv preprint arXiv:2005.08946.
 
@@ -183,14 +185,14 @@ Hamdy Mubarak, Sabit Hassan, and Shammur Absar Chowdhury. 2022. Emojis as anchor
 
 Hamdy Mubarak, Ammar Rashed, Kareem Darwish, Younes Samih, and Ahmed Abdelali. 2020. Arabic offensive language on twitter: Analysis and experiments. arXiv preprint arXiv:2004.02192.
 
-Hala Mulki, Hatem Haddad, Chedi Bechikh Ali, and Halima Alshabani. 2019. L-hsab: A levantine twitter dataset for hate speech and abusive language. In Proceedings of the third workshop on abusive language online, pages 111-118.
+Hala Mulki, Hatem Haddad, Chedi Bechikh Ali, and Halima Alshabani. 2019. L-hsab: A levantine twitter dataset for hate speech and abusive language. In Proceedings of the third workshop on abusive language online, pages 111–118.
 
-Endang Wahyu Pamungkas, Alessandra Teresa Cignarella, Valerio Basile, Viviana Patti, et al. 2018. Automatic identification of misogyny in english and italian tweets at evalita 2018 with a multilingual hate lexicon. In Sixth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian (EVALITA 2018), volume 2263, pages 1-6. CEUR-WS.
+Endang Wahyu Pamungkas, Alessandra Teresa Cignarella, Valerio Basile, Viviana Patti, et al. 2018. Automatic identification of misogyny in english and italian tweets at evalita 2018 with a multilingual hate lexicon. In Sixth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian (EVALITA 2018), volume 2263, pages 1–6. CEUR-WS.
 
 Georgios K Pitsilis, Heri Ramampiaro, and Helge Langseth. 2018. Detecting offensive language in tweets using deep learning. arXiv preprint arXiv:1801.04433.
 
 Neil Salkind. 2010. Cohen's kappa. pages 188-189.
 
-Fatima Shannaq, Bassam Hammo, Hossam Faris, and Pedro A Castillo-Valdivieso. 2022. Offensive language detection in arabic social networks using evolutionary-based classifiers learned from fine-tuned embeddings. IEEE Access, 10:75018-75039.
+Fatima Shannaq, Bassam Hammo, Hossam Faris, and Pedro A Castillo-Valdivieso. 2022. Offensive language detection in arabic social networks using evolutionary-based classifiers learned from fine-tuned embeddings. IEEE Access, 10:75018–75039.
 
-Zeerak Waseem and Dirk Hovy. 2016. Hateful symbols or hateful people? predictive features for hate speech detection on twitter. In Proceedings of the NAACL student research workshop, pages 88-93.
+Zeerak Waseem and Dirk Hovy. 2016. Hateful symbols or hateful people? predictive features for hate speech detection on twitter. In Proceedings of the NAACL student research workshop, pages 88–93.

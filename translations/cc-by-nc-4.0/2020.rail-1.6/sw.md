@@ -110,7 +110,7 @@ Njia moja ya kupunguza ugumu wa kujifunza mfumo wa metadata wa ODK ni kuunda set
 
 ## 6. Hitimisho
 
-Mfumo wa metadata ya lugha ya ODK unatoa faida kadhaa ikilinganishwa na mbinu za kuingia data kwa mikono. Kuondolewa kwa uwekaji dijiti na matumizi ya msamiati funge huongeza Usahihi na kasi ya uingizaji wa metadata. Hii ni muhimu kwa sababu inaruhusu uundaji wa seti kubwa na zinazowakilisha data, ambazo ni lengo kuu la nyaraka za lugha (Himmelmann 1998; Himmelmann 2006; Woodbury 2003). Uwezo wa kupanuka wa mfumo wa ODK pia unaruhusu timu za wakusanyaji data kufanya kazi pamoja, jambo ambalo linaweza kuruhusu ongezeko la ushirikishwaji wa jamii na ushirikiano.
+Mfumo wa metadata ya lugha ya ODK unatoa faida kadhaa ikilinganishwa na mbinu za kuingia data kwa mikono. Kuondolewa kwa uwekaji dijiti na matumizi ya msamiati funge huongeza usahihi na kasi ya uingizaji wa metadata. Hii ni muhimu kwa sababu inaruhusu uundaji wa seti kubwa na zinazowakilisha data, ambazo ni lengo kuu la nyaraka za lugha (Himmelmann 1998; Himmelmann 2006; Woodbury 2003). Uwezo wa kupanuka wa mfumo wa ODK pia unaruhusu timu za wakusanyaji data kufanya kazi pamoja, jambo ambalo linaweza kuruhusu ongezeko la ushirikishwaji wa jamii na ushirikiano.
 
 Mfumo uliobuniwa hasa kwa ajili ya miradi ya nyaraka za lugha za jamii ya Hadza na Ihanzu unategemea istilahi zilizofungwa na thamani thabiti maalum kwa mradi na hifadhidata, lakini sifa hizi maalum zinaelekeza muundo wa zana za kuingiza metadata za matumizi ya jumla. Inatumainiwa kwamba zana hizi zitafanya uwezekano wa uundaji wa metadata ya kidijitali kuwa ukweli kwa watafiti wanaofanya kazi katika maeneo ya mbali ya Afrika.
 

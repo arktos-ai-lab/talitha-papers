@@ -26,7 +26,7 @@ Given the global linguistic diversity, an ability to distinguish between the lan
 
 Through language, individuals not only communicate but also articulate their origins, making it a fundamental dimension of cultural identity. In this, and many other ways, language and identity are intricately linked (Bucholtz and Hall, 2004). This aspect of language use extends beyond oral expression to also encompass written interactions and specifically so in colloquial contexts which allow for a more spontaneous and free use of language - for example, social media platforms. A tool which has the ability to accurately identify the languages used in a multilingual text could carry numerous benefits and play an important role in a linguistically diverse society. This would be especially true in terms of research focused on the actual use of language by those fluent in more than one language and the manner in which their language use expresses their cultural identity.
 
-Identity, in its simplest form, is an expression of individuality and reflects the uniqueness of every human being (Buckingham, 2008). However, identity is also influenced to a large extent by the social groups to which an individual belongs (Baxter, 2016). This is particularly so in terms of the cultural and linguistic background into which one is born as this is the context in which one first learns about - and learns how to express - aspects of the world (Praeg, 2014). Linguistic and cultural identity are generally conflated and language use is often reflective of these aspects - along with other 'hints' about a speaker's identity (Bucholtz and Hall, 2005). For this reason, the relationship between language usage and cultural/linguistic identity is rife with possibilities.
+Identity, in its simplest form, is an expression of individuality and reflects the uniqueness of every human being (Buckingham, 2008). However, identity is also influenced to a large extent by the social groups to which an individual belongs (Baxter, 2016). This is particularly so in terms of the cultural and linguistic background into which one is born as this is the context in which one first learns about – and learns how to express – aspects of the world (Praeg, 2014). Linguistic and cultural identity are generally conflated and language use is often reflective of these aspects – along with other 'hints' about a speaker's identity (Bucholtz and Hall, 2005). For this reason, the relationship between language usage and cultural/linguistic identity is rife with possibilities.
 
 Research on the link between language use and cultural or linguistic identity in a multilingual context assumes the ability to discern between the languages employed by the language users in that community. This is indeed the case with the research project of which this paper forms a component. The broader study aims to investigate linguistic strategies employed by isiXhosa language users to express their language identities on YouTube through the use of comments.
 
@@ -38,7 +38,7 @@ This paper aims to evaluate the reliability of the South African Language Identi
 
 ## 2.1. The isiXhosa Language
 
-While there are between 24 and 30 spoken languages in South Africa (Finlayson and Madiba, 2002), the constitution of the Republic of South Africa recognises 12 of these as official languages (Republic of South Africa, 1996, 2023). These official languages are typically grouped into six language groups, including: (i) South African Sign Language, (ii) Sotho-Tswana, which includes Sesotho, Setswana, and Sepedi, (iii) Sotho-Makua-Venda, which includes Tshivenḓa, (iv) West Germanic, which includes Afrikaans and English, (v) NguniTsonga, which includes Xitsonga, and (vi) Nguni, which includes isiZulu, Siswati, siNdebele and isiXhosa.
+While there are between 24 and 30 spoken languages in South Africa (Finlayson and Madiba, 2002), the constitution of the Republic of South Africa recognises 12 of these as official languages (Republic of South Africa, 1996, 2023). These official languages are typically grouped into six language groups, including: (i) South African Sign Language, (ii) Sotho-Tswana, which includes Sesotho, Setswana, and Sepedi, (iii) Sotho-Makua-Venda, which includes Tshivenḓa, (iv) West Germanic, which includes Afrikaans and English, (v) Nguni-Tsonga, which includes Xitsonga, and (vi) Nguni, which includes isiZulu, Siswati, siNdebele and isiXhosa.
 
 The Nguni language group occupies a significant position as the largest language group in South Africa. IsiXhosa, the second-most prominent Nguni language within South Africa, (Wheeler, 2018), is predominantly spoken in the Eastern Cape and the Western Cape Provinces. Notably, it is also officially recognised in Zimbabwe (Republic of Zimbabwe, 2021). According to Wheeler (2018), isiXhosa has much in common with isiZulu in terms of their linguistic roots. In fact, as discussed later in Section 4.3, isiXhosa demonstrates close linguistic ties and mutual intelligibility with other languages in the Nguni group as well (Dyers, 2000). Additionally, isiXhosa stands out for its use of clicks, a feature present in only about 0.5% of the world's languages (Brenzinger and Shah, 2023), including a few Bantu languages. These clicks are represented by the use of three consonants: /c, q, and x/ (Nogwina et al., 2013; Gxowa-Dlayedwa, 2015, 2018; Wheeler, 2018).
 
@@ -188,95 +188,95 @@ Our findings contribute to the ongoing discourse on language use and identity in
 
 Ife Adebara, AbdelRahim Elmadany, Muhammad Abdul-Mageed, and Alcides Alcoba Inciarte. 2022. Afrolid: A neural language identification tool for african languages. arXiv preprint arXiv:2210.11744.
 
-David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D'souza, Julia Kreutzer, Constantine Lignos, Chester Palen-Michel, Happy Buzaaba, Shruti Rijhwani, Sebastian Ruder, et al. 2021. Masakhaner: Named entity recognition for african languages. Transactions of the Association for Computational Linguistics, 9:1116-1131.
+David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D'souza, Julia Kreutzer, Constantine Lignos, Chester Palen-Michel, Happy Buzaaba, Shruti Rijhwani, Sebastian Ruder, et al. 2021. Masakhaner: Named entity recognition for african languages. Transactions of the Association for Computational Linguistics, 9:1116–1131.
 
 DOSULÁFRICA. 2020. Constitution of the republic of south africa, 1996. As adopted, 704:705.
 
 Milind Agarwal, Md Mahfuz Ibn Alam, and Antonios Anastasopoulos. 2023. Limit: Language identification, misidentification, and translation using hierarchical models in 350+ languages. arXiv preprint arXiv:2305.14263.
 
-Jean Aitchison. 2005. Language change. In The Routledge Companion to Semiotics and Linguistics, pages 111-120. Routledge.
+Jean Aitchison. 2005. Language change. In The Routledge Companion to Semiotics and Linguistics, pages 111–120. Routledge.
 
-Reima Al-Jarf et al. 2022. Text-to-speech software for promoting efl freshman students' decoding skills and pronunciation accuracy. Journal of Computer Science and Technology Studies, 4(2):19-30.
+Reima Al-Jarf et al. 2022. Text-to-speech software for promoting efl freshman students' decoding skills and pronunciation accuracy. Journal of Computer Science and Technology Studies, 4(2):19–30.
 
-Eliathamby Ambikairajah, Haizhou Li, Liang Wang, Bo Yin, and Vidhyasaharan Sethu. 2011. Language identification: A tutorial. IEEE Circuits and Systems Magazine, 11(2):82-108.
+Eliathamby Ambikairajah, Haizhou Li, Liang Wang, Bo Yin, and Vidhyasaharan Sethu. 2011. Language identification: A tutorial. IEEE Circuits and Systems Magazine, 11(2):82–108.
 
-Arun Babhulgaonkar and Shefali Sonavane. 2020. Language identification for multilingual machine translation. In 2020 International Conference on Communication and Signal Processing (ICCSP), pages 401-405. IEEE.
+Arun Babhulgaonkar and Shefali Sonavane. 2020. Language identification for multilingual machine translation. In 2020 International Conference on Communication and Signal Processing (ICCSP), pages 401–405. IEEE.
 
-Judith Baxter. 2016. Positioning language and identity: Poststructuralist perspectives. The Routledge handbook of language and identity, pages 34-49.
+Judith Baxter. 2016. Positioning language and identity: Poststructuralist perspectives. The Routledge handbook of language and identity, pages 34–49.
 
 Kenneth R Beesley. 1988. Language identifier: A computer program for automatic natural-language identification of on-line text. In Proceedings of the 29th annual conference of the American Translators Association, volume 47, page 54.
 
-Shane Bergsma, Paul McNamee, Mossaab Bagdouri, Clayton Fink, and Theresa Wilson. 2012. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pages 65-74.
+Shane Bergsma, Paul McNamee, Mossaab Bagdouri, Clayton Fink, and Theresa Wilson. 2012. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pages 65–74.
 
-Matthias Brenzinger and Sheena Shah. 2023. A typology of the use of clicks. Stellenbosch Papers in Linguistics Plus, 67(1):59-77.
+Matthias Brenzinger and Sheena Shah. 2023. A typology of the use of clicks. Stellenbosch Papers in Linguistics Plus, 67(1):59–77.
 
-Mary Bucholtz and Kira Hall. 2004. Language and identity. A companion to linguistic anthropology, 1:369-394.
+Mary Bucholtz and Kira Hall. 2004. Language and identity. A companion to linguistic anthropology, 1:369–394.
 
-Mary Bucholtz and Kira Hall. 2005. Identity and interaction: A sociocultural linguistic approach. Discourse studies, 7(4-5):585-614.
+Mary Bucholtz and Kira Hall. 2005. Identity and interaction: A sociocultural linguistic approach. Discourse studies, 7(4-5):585–614.
 
 David Buckingham. 2008. Introducing identity. MacArthur Foundation Digital Media and Learning Initiative.
 
-Rafael A Calvo, David N Milne, M Sazzad Hussain, and Helen Christensen. 2017. Natural language processing in mental health applications using non-clinical texts. Natural Language Engineering, 23(5):649-685.
+Rafael A Calvo, David N Milne, M Sazzad Hussain, and Helen Christensen. 2017. Natural language processing in mental health applications using non-clinical texts. Natural Language Engineering, 23(5):649–685.
 
 Deepti Deshwal, Pardeep Sangwan, and Divya Kumar. 2020. A language identification system using hybrid features and back-propagation neural network. Applied Acoustics, 164:107289.
 
 Bernardt Duvenhage. 2019. Short text language identification for under resourced languages. arXiv preprint arXiv:1911.07555.
 
-Bernardt Duvenhage, Mfundo Ntini, and Phala Ramonyai. 2017. Improved text language identification for the south african languages. In 2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech), pages 214-218.
+Bernardt Duvenhage, Mfundo Ntini, and Phala Ramonyai. 2017. Improved text language identification for the south african languages. In 2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech), pages 214–218.
 
 Charlyn Dyers. 2000. Language, identity and nationhood: Language use and attitudes among Xhosa students at the University of the Western Cape, South Africa. Ph.D. thesis, University of the Western Cape.
 
 John Edwards. 2009. Language and identity: An introduction. Cambridge University Press, New York.
 
-Moyra Sweetnam Evans. 2015. Language use and language attitudes in multilingual and multicultural south africa. Heritage and exchanges: Multilingual and intercultural approaches in training context, pages 43-62.
+Moyra Sweetnam Evans. 2015. Language use and language attitudes in multilingual and multicultural south africa. Heritage and exchanges: Multilingual and intercultural approaches in training context, pages 43–62.
 
-Rosalie Finlayson and Mbulungeni Madiba. 2002. The intellectualisation of the indigenous languages of South Africa: Challenges and prospects. Current issues in language planning, 3(1):40-61.
+Rosalie Finlayson and Mbulungeni Madiba. 2002. The intellectualisation of the indigenous languages of South Africa: Challenges and prospects. Current issues in language planning, 3(1):40–61.
 
 Joshua A Fishman, Monica Barni, and Guus Extra. 2008. Mapping linguistic diversity in multicultural contexts. Mouton de Gruyter.
 
-Ntombizodwa Gxowa-Dlayedwa. 2018. Investigating click clusters in isixhosa syllables. South African Journal of African Languages, 38(3):317-325.
+Ntombizodwa Gxowa-Dlayedwa. 2018. Investigating click clusters in isixhosa syllables. South African Journal of African Languages, 38(3):317–325.
 
-Ntombizodwa Cynthia Gxowa-Dlayedwa. 2015. Ukufundisa izicuku zeziqhakancu emagameni. Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 31(3):32-48.
+Ntombizodwa Cynthia Gxowa-Dlayedwa. 2015. Ukufundisa izicuku zeziqhakancu emagameni. Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 31(3):32–48.
 
-Abdalmaujod A Hardan. 2013. Language learning strategies: A general overview. Procedia-Social and Behavioral Sciences, 106:1712-1726.
+Abdalmaujod A Hardan. 2013. Language learning strategies: A general overview. Procedia-Social and Behavioral Sciences, 106:1712–1726.
 
-Jürgen Jaspers. 2015. Modelling linguistic diversity at school: the excluding impact of inclusive multilingualism. Language Policy, 14:109-129.
+Jürgen Jaspers. 2015. Modelling linguistic diversity at school: the excluding impact of inclusive multilingualism. Language Policy, 14:109–129.
 
-Tommi Jauhiainen, Marco Lui, Marcos Zampieri, Timothy Baldwin, and Krister Lindén. 2019. Automatic language identification in texts: A survey. Journal of Artificial Intelligence Research, 65:675-782.
+Tommi Jauhiainen, Marco Lui, Marcos Zampieri, Timothy Baldwin, and Krister Lindén. 2019. Automatic language identification in texts: A survey. Journal of Artificial Intelligence Research, 65:675–782.
 
-Tommi Jauhiainen, Marcos Zampieri, Timothy Baldwin, and Krister LindÚn. 2024. Introduction to language identification. In Automatic Language Identification in Texts, pages 1-17. Springer.
+Tommi Jauhiainen, Marcos Zampieri, Timothy Baldwin, and Krister LindÚn. 2024. Introduction to language identification. In Automatic Language Identification in Texts, pages 1–17. Springer.
 
 Otto Jespersen. 1922. Language: Its Nature, Development, and Origin. Allen and Unwin.
 
-Liz Johanson Botha. 2009. 'them and us': Constructions of identity in the life history of a trilingual white south african. African Identities, 7(4):463-476.
+Liz Johanson Botha. 2009. 'them and us': Constructions of identity in the life history of a trilingual white south african. African Identities, 7(4):463–476.
 
-Celeste Kinginger. 2004. Alice doesn't live here anymore: Foreign language learning and identity reconstruction. Negotiation of identities in multilingual contexts, 21(2):219-242.
+Celeste Kinginger. 2004. Alice doesn't live here anymore: Foreign language learning and identity reconstruction. Negotiation of identities in multilingual contexts, 21(2):219–242.
 
 Michael J Kyeyune. 2015. Isixhosa search engine development report. Technical report, University of Cape Town.
 
-Joseph Lo Bianco. 2010. The importance of language policies and multilingualism for cultural diversity. International Social Science Journal, 61(199):37-67.
+Joseph Lo Bianco. 2010. The importance of language policies and multilingualism for cultural diversity. International Social Science Journal, 61(199):37–67.
 
-Marco Lui and Timothy Baldwin. 2012. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pages 25-30.
+Marco Lui and Timothy Baldwin. 2012. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pages 25–30.
 
-Marco Lui and Timothy Baldwin. 2014. Accurate language identification of Twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pages 17-25.
+Marco Lui and Timothy Baldwin. 2014. Accurate language identification of Twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pages 17–25.
 
 Thembinkosi Mtonjeni. 2013. An investigation of discriminatory language used in communicating with South Africans born in Tanzania and Zambia. Ph.D. thesis, Stellenbosch: Stellenbosch University.
 
-Kavi Narayana Murthy and G Bharadwaja Kumar. 2006. Language identification from small text samples. Journal of Quantitative Linguistics, 13(01):57-80.
+Kavi Narayana Murthy and G Bharadwaja Kumar. 2006. Language identification from small text samples. Journal of Quantitative Linguistics, 13(01):57–80.
 
-Jirı Navrátil. 2006. Automatic language identification. Multilingual speech processing, pages 233-272.
+Jirı Navrátil. 2006. Automatic language identification. Multilingual speech processing, pages 233–272.
 
-Mohammad M Alyan Nezhadi, Majid Forghani, and Hamid Hassanpour. 2017. Text language identification using signal processing techniques. In 2017 3rd Iranian Conference on Intelligent Systems and Signal Processing (ICSPIS), pages 147-151. IEEE.
+Mohammad M Alyan Nezhadi, Majid Forghani, and Hamid Hassanpour. 2017. Text language identification using signal processing techniques. In 2017 3rd Iranian Conference on Intelligent Systems and Signal Processing (ICSPIS), pages 147–151. IEEE.
 
 Mnoneleli Nogwina, Zelalem Shibeshi, and Zoliswa Mali. 2013. Towards developing a stemmer for the isixhosa. In WIP. SATNAC Conference.
 
-Bonny Norton. 2010. Language and identity. Sociolinguistics and language education, 23(3):349-369.
+Bonny Norton. 2010. Language and identity. Sociolinguistics and language education, 23(3):349–369.
 
 Jacobus Christiaan Oosthuysen. 2016. The grammar of isiXhosa. African Sun Media.
 
 Leonhard Praeg. 2014. A report on Ubuntu. University of KwaZulu-Natal Press Pietermaritzburg.
 
-Martin Puttkammer, Roald Eiselen, Justin Hocking, and Frederik Koen. 2018. Nlp web services for resource-scarce languages. In Proceedings of ACL 2018, System Demonstrations, pages 43-49.
+Martin Puttkammer, Roald Eiselen, Justin Hocking, and Frederik Koen. 2018. Nlp web services for resource-scarce languages. In Proceedings of ACL 2018, System Demonstrations, pages 43–49.
 
 Republic of South Africa. 1996. Constitution of the Republic of South Africa. Department of Justice, Pretoria.
 
@@ -284,15 +284,15 @@ Republic of South Africa. 2023. Constitution Eighteenth Amendment Bill. Departme
 
 Republic of Zimbabwe. 2021. The Constitution of Zimbabwe. Veritas, Harare.
 
-Lourdes C Rovira. 2008. The relationship between language and identity. the use of the home language as a human right of the immigrant. REMHU-Revista Interdisciplinar da Mobilidade Humana, 16(31):63-81.
+Lourdes C Rovira. 2008. The relationship between language and identity. the use of the home language as a human right of the immigrant. REMHU-Revista Interdisciplinar da Mobilidade Humana, 16(31):63–81.
 
 Ami Katherine Saji, Laura Morales, and Meredith Winn. 2022. Feasibility report on setting up a collection on questionnaires realting to Ethnic and Migrant Minorities in the European Question Bank (Version 1.0). Ph.D. thesis, Sciences Po, CEE.
 
 NE Sithole. 2015. The functional viability of Indigenous African Languages in South Africa: challenges and prospects of their survival. Ph.D. thesis, University of Zululand.
 
-Thamar Solorio, Elizabeth Blair, Suraj Maharjan, Steven Bethard, Mona Diab, Mahmoud Ghoneim, Abdelati Hawwari, Fahad AlGhamdi, Julia Hirschberg, Alison Chang, et al. 2014. Overview for the first shared task on language identification in code-switched data. In Proceedings of the First Workshop on Computational Approaches to Code Switching, pages 62-72.
+Thamar Solorio, Elizabeth Blair, Suraj Maharjan, Steven Bethard, Mona Diab, Mahmoud Ghoneim, Abdelati Hawwari, Fahad AlGhamdi, Julia Hirschberg, Alison Chang, et al. 2014. Overview for the first shared task on language identification in code-switched data. In Proceedings of the First Workshop on Computational Approaches to Code Switching, pages 62–72.
 
-Bandeh Ali Talpur and Declan O'Sullivan. 2020. Multi-class imbalance in text classification: A feature engineering approach to detect cyberbullying in Twitter. Informatics, 7(4):52-74.
+Bandeh Ali Talpur and Declan O'Sullivan. 2020. Multi-class imbalance in text classification: A feature engineering approach to detect cyberbullying in Twitter. Informatics, 7(4):52–74.
 
 Robert Lawrence Trask. 2003. Language: the basics. Routledge.
 

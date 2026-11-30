@@ -54,7 +54,7 @@ Des approches d'apprentissage de représentations interlingues ont été propos�
 
 Il a été prouvé que les tâches de TAL en aval bénéficient des plongements lexicaux interlingues. Par exemple, les plongements lexicaux interlingues ont augmenté les performances des tâches de traduction automatique (Conneau et Lample, 2019) et d'étiquetage de catégories grammaticales (POS) (Kim et al., 2017) en tant que stratégie d'apprentissage par transfert.
 
-VecMap a été utilisé pour créer une correspondance entre l'anglais et le gallois et les embeddings résultants ont été utilisés pour entraîner un classificateur de sentiment gallois en apprentissage zéro-shot et few-shot (Espinosa-Anke et al., 2021). Dans le contexte sud-africain, VecMap a été utilisé pour développer un plongement lexical interlingue sepedi-setswana et a adopté une méthode d'évaluation sémantique pour analyser la similarité entre des paires de termes setswana et sepedi (Makgatho et al., 2021) et utilisé dans un défi de systèmes de questions-réponses multilingue bruité pour entraîner un modèle de classification LSTM (Daniel et al., 2019).
+VecMap a été utilisé pour créer une correspondance entre l'anglais et le gallois et les plongements résultants ont été utilisés pour entraîner un classifieur de sentiment gallois en apprentissage zero-shot et few-shot (Espinosa-Anke et al., 2021). Dans le contexte sud-africain, VecMap a été utilisé pour développer un plongement lexical interlingue sepedi-setswana et a adopté une méthode d'évaluation sémantique pour analyser la similarité entre des paires de termes setswana et sepedi (Makgatho et al., 2021) et utilisé dans un défi de systèmes de questions-réponses multilingue bruité pour entraîner un modèle de classification LSTM (Daniel et al., 2019).
 
 L'apprentissage par transfert à coup zéro n'a pas été largement utilisé pour la classification des nouvelles sud-africaines. Marivate et coll. (2020) ont utilisé un corpus annoté de nouvelles locales pour créer un classificateur de nouvelles en setswana et en sepedi. Au lieu d'utiliser des plongements lexicaux statiques comme ceux utilisés par VecMap, l'utilisation de plongements lexicaux contextuels issus d'un modèle BERT affiné a obtenu des résultats impressionnants pour une tâche de reconnaissance d'entités nommées (NER) en apprentissage zero-shot pour l'isiZulu (Wang et al., 2020). Cependant, ce travail nécessiterait un calcul important et n'a pas été appliqué à la classification des nouvelles. À notre connaissance, ceci est le premier travail qui utilise des plongements lexicaux interlingues générés à partir de VecMap pour créer un classifieur d'articles de presse de l'anglais vers l'isiZulu.
 
@@ -126,7 +126,7 @@ Nous utilisons 75 % des données pour l'entraînement et 25 % à des fins d'éva
 
 ## 4.2.2 Résultats
 
-Le modèle LightGBM atteint une précision de 76,4% sur l'ensemble d'évaluation. Le classificateur a atteint une précision supérieure à 70% pour la plupart des classes, à l'exception du divertissement qui a obtenu une précision de 68%.
+Le modèle LightGBM atteint une exactitude de 76,4 % sur l'ensemble d'évaluation. Le classifieur a atteint une exactitude supérieure à 70 % pour la plupart des classes, à l'exception du divertissement qui a obtenu une exactitude de 68 %.
 
 p05-01.png
 
@@ -158,7 +158,7 @@ Nous notons également que le modèle en aval a été entraîné en utilisant de
 
 ## Contributions de l'auteur
 
-Derwin Ngomane : préparation des données ; analyse formelle ; investigation ; méthodologie ; rédaction de la première version ; révision et édition du texte. Vukosi Marivate : conceptualisation ; préparation des données ; ressources ; supervision ; validation ; révision et édition du texte. Jade Abbott : supervision ; préparation des données ; validation ; révision et édition du texte. Rooweither Mabuya : supervision ; préparation des données ; révision et édition du texte.
+Derwin Ngomane : préparation des données ; analyse formelle ; investigation ; méthodologie ; rédaction – version originale ; rédaction – révision et édition. Vukosi Marivate : conceptualisation ; préparation des données ; ressources ; supervision ; validation ; révision et édition du texte. Jade Abbott : supervision ; préparation des données ; validation ; révision et édition du texte. Rooweither Mabuya : supervision ; préparation des données ; rédaction – révision et édition.
 
 ## Remerciements
 
@@ -188,33 +188,33 @@ Nous aimerions remercier le financement de Facebook (Machine Translation Gift), 
 
 ## Références
 
-Mikel Artetxe, Gorka Labaka, and Eneko Agirre. 2018. A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 789-798, Melbourne, Australia. Association for Computational Linguistics.
+Mikel Artetxe, Gorka Labaka, and Eneko Agirre. 2018. A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 789–798, Melbourne, Australia. Association for Computational Linguistics.
 
 Enkhbold Bataa and Joshua Wu. 2019. An investigation of transfer learning-based sentiment analysis in japanese. arXiv preprint arXiv:1905.09642.
 
-Piotr Bojanowski, Edouard Grave, Armand Joulin, and Tomas Mikolov. 2017. Enriching word vectors with subword information. Transactions of the association for computational linguistics, 5:135-146.
+Piotr Bojanowski, Edouard Grave, Armand Joulin, and Tomas Mikolov. 2017. Enriching word vectors with subword information. Transactions of the association for computational linguistics, 5:135–146.
 
-Alexis Conneau and Guillaume Lample. 2019. Cross-lingual language model pre-training. Advances in Neural Information Processing Systems, 32:7059-7069.
+Alexis Conneau and Guillaume Lample. 2019. Cross-lingual language model pretraining. Advances in Neural Information Processing Systems, 32:7059–7069.
 
-Jeanne E Daniel, Willie Brink, Ryan Eloff, and Charles Copley. 2019. Towards automating healthcare question answering in a noisy multilingual low-resource setting. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 948-953.
+Jeanne E Daniel, Willie Brink, Ryan Eloff, and Charles Copley. 2019. Towards automating healthcare question answering in a noisy multilingual low-resource setting. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 948–953.
 
 Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. arXiv.
 
-Sibonelo Dlamini, Edgar Jembere, Anban Pillay, and Brett van Niekerk. 2021. isizulu word embeddings. In 2021 Conference on Information Communications Technology and Society (ICTAS), pages 121-126. IEEE.
+Sibonelo Dlamini, Edgar Jembere, Anban Pillay, and Brett van Niekerk. 2021. isizulu word embeddings. In 2021 Conference on Information Communications Technology and Society (ICTAS), pages 121–126. IEEE.
 
-Meluleki Dube and Hussein Suleman. 2019. Language identification for south african bantu languages using rank order statistics. In International Conference on Asian Digital Libraries, pages 283-289. Springer.
+Meluleki Dube and Hussein Suleman. 2019. Language identification for south african bantu languages using rank order statistics. In International Conference on Asian Digital Libraries, pages 283–289. Springer.
 
-Luis Espinosa-Anke, Geraint Palmer, Padraig Corcoran, Maxim Filimonov, Irena Spasić, and Dawn Knight. 2021. English-welsh cross-lingual embeddings. Applied Sciences, 11(14):6541.
+Luis Espinosa-Anke, Geraint Palmer, Padraig Corcoran, Maxim Filimonov, Irena Spasić, and Dawn Knight. 2021. English–welsh cross-lingual embeddings. Applied Sciences, 11(14):6541.
 
 Yoshinari Fujinuma, Jordan Boyd-Graber, and Michael J. Paul. 2019. A resource-free evaluation metric for cross-lingual word embeddings based on graph modularity. arXiv.
 
-Luis Gutiérrez and Brian Keith. 2018. A systematic literature review on word embeddings. In International Conference on Software Process Improvement, pages 132-141. Springer.
+Luis Gutiérrez and Brian Keith. 2018. A systematic literature review on word embeddings. In International Conference on Software Process Improvement, pages 132–141. Springer.
 
 C. Maria Keet and Langa Khumalo. 2016. Grammar rules for the isiZulu complex verb. arXiv.
 
-Joo-Kyung Kim, Young-Bum Kim, Ruhi Sarikaya, and Eric Fosler-Lussier. 2017. Cross-lingual transfer learning for pos tagging without cross-lingual resources. In Proceedings of the 2017 conference on empirical methods in natural language processing, pages 2832-2838.
+Joo-Kyung Kim, Young-Bum Kim, Ruhi Sarikaya, and Eric Fosler-Lussier. 2017. Cross-lingual transfer learning for pos tagging without cross-lingual resources. In Proceedings of the 2017 conference on empirical methods in natural language processing, pages 2832–2838.
 
-Omer Levy and Yoav Goldberg. 2014. Dependencybased word embeddings. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 302-308, Baltimore, Maryland. Association for Computational Linguistics.
+Omer Levy and Yoav Goldberg. 2014. Dependencybased word embeddings. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 302–308, Baltimore, Maryland. Association for Computational Linguistics.
 
 Rooweither Mabuya, Jade Abbott, and Vukosi Marivate. 2021. Umsuka english - isizulu parallel corpus. Https://doi.org/10.5281/zenodo.5035171.
 
@@ -226,26 +226,26 @@ Leland McInnes, John Healy, Nathaniel Saul, and Lukas Grossberger. 2018. Umap: U
 
 Tomas Mikolov, Ilya Sutskever, Kai Chen, Greg S Corrado, and Jeff Dean. 2013. Distributed representations of words and phrases and their compositionality. In Advances in Neural Information Processing Systems, volume 26. Curran Associates, Inc.
 
-George A Miller. 1995. Wordnet: a lexical database for english. Communications of the ACM, 38(11):39-41.
+George A Miller. 1995. Wordnet: a lexical database for english. Communications of the ACM, 38(11):39–41.
 
-Dorrit Posel and Jochen Zeller. 2020. Language use and language shift in post-apartheid South Africa, pages 288-309. Cambridge University Press Cambridge.
+Dorrit Posel and Jochen Zeller. 2020. Language use and language shift in post-apartheid South Africa, pages 288–309. Cambridge University Press Cambridge.
 
-Ryokan Ri and Yoshimasa Tsuruoka. 2020. Revisiting the context window for cross-lingual word embeddings. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 995-1005, Online. Association for Computational Linguistics.
+Ryokan Ri and Yoshimasa Tsuruoka. 2020. Revisiting the context window for cross-lingual word embeddings. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 995–1005, Online. Association for Computational Linguistics.
 
-Sebastian Ruder, Anders Søgaard, and Ivan Vulić. 2019a. Unsupervised cross-lingual representation learning. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Tutorial Abstracts, pages 31-38, Florence, Italy. Association for Computational Linguistics.
+Sebastian Ruder, Anders Søgaard, and Ivan Vulić. 2019a. Unsupervised cross-lingual representation learning. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Tutorial Abstracts, pages 31–38, Florence, Italy. Association for Computational Linguistics.
 
-Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2019b. A survey of cross-lingual word embedding models. Journal of Artificial Intelligence Research, 65:569-631.
+Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2019b. A survey of cross-lingual word embedding models. Journal of Artificial Intelligence Research, 65:569–631.
 
-Anders Søgaard, Sebastian Ruder, and Ivan Vulić. 2018. On the limitations of unsupervised bilingual dictionary induction. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 778-788, Melbourne, Australia. Association for Computational Linguistics.
+Anders Søgaard, Sebastian Ruder, and Ivan Vulić. 2018. On the limitations of unsupervised bilingual dictionary induction. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 778–788, Melbourne, Australia. Association for Computational Linguistics.
 
 Statistics South Africa (Stats SA). 2012. The South Africa I know, The Home I understand. https://www.statssa.gov.za/census/census_2011/census_products/NW_Municipal_Report.pdf.pdf.
 
-Duyu Tang, Furu Wei, Nan Yang, Ming Zhou, Ting Liu, and Bing Qin. 2014. Learning sentiment-specific word embedding for Twitter sentiment classification. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1555-1565, Baltimore, Maryland. Association for Computational Linguistics.
+Duyu Tang, Furu Wei, Nan Yang, Ming Zhou, Ting Liu, and Bing Qin. 2014. Learning sentiment-specific word embedding for Twitter sentiment classification. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1555–1565, Baltimore, Maryland. Association for Computational Linguistics.
 
 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. Advances in neural information processing systems, 30.
 
 María Paula Villegas, María José Garciarena Ucelay, Juan Pablo Fernández, Miguel A Álvarez Carmona, Marcelo Luis Errecalde, and Leticia Cagnina. 2016. Vector-based word representations for sentiment analysis: a comparative study. In XXII Congreso Argentino de Ciencias de la Computación (CACIC 2016).
 
-Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth. 2020. Extending multilingual BERT to low-resource languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2649-2656, Online. Association for Computational Linguistics.
+Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth. 2020. Extending multilingual BERT to low-resource languages. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 2649–2656, Online. Association for Computational Linguistics.
 
 Shijie Wu and Mark Dredze. 2020. Are all languages created equal in multilingual BERT? arXiv preprint arXiv:2005.09093.

@@ -13,7 +13,7 @@ p01-02.png
 
 ## Muhtasari
 
-Utafiti wa hivi karibuni katika uchakataji wa lugha asilia (NLP) umepata utendaji wa kuvutia katika kazi kama vile tafsiri ya mashine (MT), uainishaji wa habari, na kujibu maswali katika lugha zenye rasilimali nyingi. Hata hivyo, utendaji wa MT bado hauridhishi kwa lugha zenye rasilimali chache. Hii inatokana na ukubwa mdogo wa korasi sambamba zinazopatikana katika lugha hizi, ikiwa korasi hizo zinapatikana kabisa. NLP katika lugha za Ethiopia inakabiliwa na matatizo yale yale kutokana na kutopatikana kwa seti za data zinazopatikana kwa umma kwa kazi za NLP, ikiwemo MT. Ili kusaidia jumuiya ya watafiti na kukuza utafiti kwa lugha za Ethiopia, tunatanguliza EthioMT - korasi mpya sambamba kwa lugha 15. Pia tunaunda kigezo kipya kwa kukusanya seti ya data kwa lugha zilizofanyiwa utafiti zaidi nchini Ethiopia. Tunatathmini korasi mpya iliyokusanywa na seti ya data ya kigezo kwa lugha 23 za Ethiopia kwa kutumia mbinu za Transformer na uboreshaji modeli.
+Utafiti wa hivi karibuni katika uchakataji wa lugha asilia (NLP) umepata utendaji wa kuvutia katika kazi kama vile tafsiri ya mashine (MT), uainishaji wa habari, na kujibu maswali katika lugha zenye rasilimali nyingi. Hata hivyo, utendaji wa MT bado hauridhishi kwa lugha zenye rasilimali chache. Hii inatokana na ukubwa mdogo wa korasi sambamba zinazopatikana katika lugha hizi, ikiwa korasi hizo zinapatikana kabisa. NLP katika lugha za Ethiopia inakabiliwa na matatizo yale yale kutokana na kutopatikana kwa seti za data zinazopatikana kwa umma kwa kazi za NLP, ikiwemo MT. Ili kusaidia jumuiya ya watafiti na kukuza utafiti kwa lugha za Ethiopia, tunatanguliza EthioMT – korasi mpya sambamba kwa lugha 15. Pia tunaunda kigezo kipya kwa kukusanya seti ya data kwa lugha zilizofanyiwa utafiti zaidi nchini Ethiopia. Tunatathmini korasi mpya iliyokusanywa na seti ya data ya kigezo kwa lugha 23 za Ethiopia kwa kutumia mbinu za Transformer na uboreshaji modeli.
 
 ## Maneno Muhimu
 
@@ -21,13 +21,13 @@ Korasi sambamba, EthioMT, tafsiri ya mashine, lugha yenye rasilimali chache, lug
 
 ## 1. Utangulizi
 
-Katika miaka ya hivi karibuni, kutokana na maendeleo katika mbinu za Ujifunzajikina kama vile utengenezaji wa Transformer (Vaswani et al., 2017), tafsiri ya mashine (MT), kazi ya msingi katika uchakataji wa lugha asilia (NLP), imeonyesha maboresho makubwa katika upanuzi na ubora wa tafsiri (Wang et al., 2021). Inajulikana vyema kwamba hitaji muhimu la kuendeleza MT ni upatikanaji wa korasi sambamba. Upatikanaji wa korasi sambamba pia ni muhimu ili kuwezesha ujumuishaji wa lugha katika programu za MT kama vile Google Translation, Bing, na DeepL (Van der Meer, 2019). Idadi kubwa ya lugha duniani hazina ufikiaji wa zana kama hizo za tafsiri kwa kuwa ni lugha chache tu zenye rasilimali nyingi zimepokea uangalizi mkubwa (Tonja et al., 2023b).
+Katika miaka ya hivi karibuni, kutokana na maendeleo katika mbinu za ujifunzajikina kama vile utengenezaji wa Transformer (Vaswani et al., 2017), tafsiri ya mashine (MT), kazi ya msingi katika uchakataji wa lugha asilia (NLP), imeonyesha maboresho makubwa katika upanuzi na ubora wa tafsiri (Wang et al., 2021). Inajulikana vyema kwamba hitaji muhimu la kuendeleza MT ni upatikanaji wa korasi sambamba. Upatikanaji wa korasi sambamba pia ni muhimu ili kuwezesha ujumuishaji wa lugha katika programu za MT kama vile Google Translation, Bing, na DeepL (Van der Meer, 2019). Idadi kubwa ya lugha duniani hazina ufikiaji wa zana kama hizo za tafsiri kwa kuwa ni lugha chache tu zenye rasilimali nyingi zimepokea uangalizi mkubwa (Tonja et al., 2023b).
 
 Miundo na mbinu nyingi zilizotengenezwa kwa ajili ya lugha zenye rasilimali nyingi hazifanyi kazi vizuri katika mazingira ya rasilimali chache (Costa-jussà et al., 2022; Tonja et al., 2023b; King, 2015). Lugha zenye rasilimali chache pia zimetaabika kutokana na miundo ya teknolojia ya lugha (Joshi et al., 2019; Tonja et al., 2022). Kuunda mbinu mpya zenye nguvu kwa ajili ya programu za lugha ni changamoto wakati rasilimali ni chache na kiasi kidogo tu cha hata data isiyo na lebo kinapatikana. Tatizo linazidishwa wakati hakuna seti ya data sambamba iliyopo kwa lugha maalum (Joshi et al., 2020; Ranathunga et al., 2023; Adebara na Abdul-Mageed, 2022).
 
 Ethiopia ni nchi inayojitokeza kwa utofauti wake wa ajabu wa kitamaduni na wa lugha, ikiwa na zaidi ya lugha 85 zinazozungumzwa (Woldemariam, 2007). Ni lugha chache tu za Ethiopia zimepokea uangalizi katika eneo la utafiti wa NLP na uundaji wa matumizi. Lugha nyingi zimeachwa nyuma kutokana na ukomo wa rasilimali (Costa-jussà et al., 2022; Tonja et al., 2023b). Ni vigumu kupata seti za data zinazopatikana kwa umma kwa ajili ya lugha za Ethiopia ili kuendeleza utafiti wa NLP kwa sababu watafiti wengi hawafanyi seti zao za data kupatikana kwa umma (Tonja et al., 2023b). Kutopatikana kwa seti za data za kigezo na matokeo kwa kazi za NLP, ikiwa ni pamoja na MT, hufanya utafiti kwa wageni na pande zenye nia kuwa mgumu sana. Hili kwa wazi ni gumu zaidi kwa lugha zenye data chache katika aina mbalimbali za kidijitali.
 
-Makala haya yanatanguliza EthioMT: korasi sambamba ya lugha za Ethiopia zenye rasilimali chache zilizooanishwa na Kiingereza, na seti ya data ya kigezo na matokeo ya majaribio kwa lugha 23 za Ethiopia. Michango yetu ni ifuatayo: (1) Tunaunda korasi mpya sambamba ya lugha 15 za Ethiopia zilizooanishwa na Kiingereza. (2) Tunawasilisha seti ya kwanza ya vigezo vya data na matokeo kwa lugha za Ethiopia (Amharic, Afaan Oromo, Tigrinya na Kisomali) zenye rasilimali za kutosha. (3) Tunatathmini utendaji wa MT kwa kutumia korasi mpya na kuwasilisha matokeo ya kigezo. (4) Tunafanya korasi sambamba kuwa Programu huria ili kukuza ushirikiano na kuwezesha utafiti na maendeleo katika lugha za Kiethiopia zenye rasilimali chache.
+Makala haya yanatanguliza EthioMT: korasi sambamba ya lugha za Ethiopia zenye rasilimali chache zilizooanishwa na Kiingereza, na seti ya data ya kigezo na matokeo ya majaribio kwa lugha 23 za Ethiopia. Michango yetu ni ifuatayo: (1) Tunaunda korasi mpya sambamba ya lugha 15 za Ethiopia zilizooanishwa na Kiingereza. (2) Tunawasilisha seti ya kwanza ya vigezo vya data na matokeo kwa lugha za Ethiopia (Amharic, Afaan Oromo, Tigrinya na Kisomali) zenye rasilimali za kutosha. (3) Tunatathmini utendaji wa MT kwa kutumia korasi mpya na kuwasilisha matokeo ya kigezo. (4) Tunafanya korasi sambamba kuwa programu huria ili kukuza ushirikiano na kuwezesha utafiti na maendeleo katika lugha za Kiethiopia zenye rasilimali chache.
 
 ## 2. Kazi Zinazohusiana
 
@@ -41,7 +41,7 @@ Afaan Oromo - Vilevile, kumekuwa na majaribio ya kuunda seti za data za MT za Af
 
 Kitigrinya - Kwa MT ya Kitigrinya-Kiingereza, watafiti wamejaribu kuunda seti za data sambamba (Tedla na Yamamoto, 2016, 2017; Berihu et al., 2020; Azath na Kiros, 2020; Kidane et al., 2021).
 
-MT ya lugha nyingi Baadhi ya watafiti wamejumuisha lugha za Ethiopia pamoja na lugha nyingine katika mifumo ya MT ya lugha nyingi. Lakew et al. (2020) walikusanya na kuunda matokeo ya vigezo kwa Lugha tano za Afrika, zikiwemo zile zilizotajwa hapo juu kutoka Ethiopia. Costa-jussà et al. (2022), Goyal et al. (2022) na Fan et al. (2021) walijumuisha lugha za Ethiopia katika mifano yao ya MT ya lugha nyingi na seti za majaribio za vigezo. Vegi et al. (2022) walikusanya seti ya data sambamba ya lugha nyingi kwa ajili ya Lugha za Afrika, ikiwemo Kiamhari na Afaan Oromo kutoka Ethiopia.
+MT ya lugha nyingi Baadhi ya watafiti wamejumuisha lugha za Ethiopia pamoja na lugha nyingine katika mifumo ya MT ya lugha nyingi. Lakew et al. (2020) walikusanya na kuunda matokeo ya vigezo kwa Lugha tano za Afrika, zikiwemo zile zilizotajwa hapo juu kutoka Ethiopia. Costa-jussà et al. (2022), Goyal et al. (2022) na Fan et al. (2021) walijumuisha lugha za Ethiopia katika mifano yao ya MT ya lugha nyingi na seti za majaribio za vigezo. Vegi et al. (2022) walikusanya seti ya data sambamba ya lugha nyingi kwa ajili ya lugha za Afrika, ikiwemo Kiamhari na Afaan Oromo kutoka Ethiopia.
 
 Lugha nyingine Kumekuwa na juhudi za kuunda na kukusanya seti za data za MT kwa lugha nyingine za Ethiopia. Kwa mfano, Tonja et al. (2021) waliwasilisha korasi sambamba kwa lugha nne za Kiethiopia zenye rasilimali chache (Wolaita, Gamo, Gofa, na Dawuro).
 
@@ -53,7 +53,7 @@ Katika sehemu hii, tunaorodhesha lugha zilizojumuishwa katika korasi ya EthioMT.
 
 ## 3.1.1. Familia ya lugha ya Afro-Asiatic
 
-Familia ya lugha ya Afro-Asiatic inajumuisha takriban lugha 250 zinazozungumzwa Afrika Kaskazini, sehemu za Afrika Kusini mwa Jangwa la Sahara, na Mashariki ya Kati. Lugha zinazohusika na familia hii zimepangwa katika vikundi vidogo sita: Berber, Chadic, Cushitic, Egyptian, Omotic, na Semitic (Epstein na Kole, 1998). EthioMT ina lugha zinazohusika na vikundi vidogo vya Omotic, Cushitic, na Semitic.
+Familia ya lugha ya Afro-Asiatic inajumuisha takriban lugha 250 zinazozungumzwa Afrika Kaskazini, sehemu za Afrika kusini mwa Jangwa la Sahara, na Mashariki ya Kati. Lugha zinazohusika na familia hii zimepangwa katika vikundi vidogo sita: Berber, Chadic, Cushitic, Egyptian, Omotic, na Semitic (Epstein na Kole, 1998). EthioMT ina lugha zinazohusika na vikundi vidogo vya Omotic, Cushitic, na Semitic.
 
 1) Lugha za Omotic ni kikundi cha lugha zinazozungumzwa kusini - magharibi mwa Ethiopia, katika eneo la Mto Omo. Hati ya Kige'ez hutumika kuandika baadhi ya lugha za Kiomoti na hati ya Kilatini kwa nyinginezo (Amha, 2017). Lugha zinazomilikiwa na kundi hili ambazo tulizijumuisha katika EthioMT zimetolewa hapa chini.
 
@@ -145,7 +145,7 @@ p05-01.png
 
 Jedwali la 2: Vigezo vilivyotumika kwa mafunzo ya Transformer
 
-Uboreshaji modeli ni mchakato wa kutumia modeli ya MT iliyofunzwa awali na kuirekebisha kwa kazi maalum ya utafsiri, kama vile kutafsiri kati ya jozi fulani ya lugha au katika kikoa maalum. Mchakato wa Uboreshaji modeli unahusisha kuchukua modeli iliyofunzwa awali, ambayo tayari imejifunza uwakilishi wa maneno na vishazi kutoka kwenye korasi kubwa ya maandishi, na kuifunza kwenye seti ndogo ya data ya mifano mahususi ya kazi. Hii inahusisha kusasisha vigezo vya modeli iliyofunzwa awali ili kunasa vyema mifumo na miundo katika kazi lengwa ya tafsiri.
+Uboreshaji modeli ni mchakato wa kutumia modeli ya MT iliyofunzwa awali na kuirekebisha kwa kazi maalum ya utafsiri, kama vile kutafsiri kati ya jozi fulani ya lugha au katika kikoa maalum. Mchakato wa uboreshaji modeli unahusisha kuchukua modeli iliyofunzwa awali, ambayo tayari imejifunza uwakilishi wa maneno na vishazi kutoka kwenye korasi kubwa ya maandishi, na kuifunza kwenye seti ndogo ya data ya mifano mahususi ya kazi. Hii inahusisha kusasisha vigezo vya modeli iliyofunzwa awali ili kunasa vyema mifumo na miundo katika kazi lengwa ya tafsiri.
 
 Uboreshaji modeli unaweza kusaidia katika MT kwa sababu unaruhusu modeli iliyofunzwa awali kuzoea kazi mpya haraka bila kulazimika kufunza modeli mpya kutoka mwanzo. Hii ni ya manufaa hasa wakati wa kufanya kazi na data chache au kunapokuwa na haja ya kuzoea haraka mahitaji yanayobadilika ya tafsiri. Tulitumia M2M100-48, modeli ya lugha nyingi ya kisimbuzi-kifumbuzi (seq-to-seq) iliyofunzwa kwa tafsiri ya lugha nyingi-kwa-nyingi (Fan et al., 2021). Tulitumia modeli yenye vigezo vya 48M kutokana na vikwazo vya rasilimali za kompyuta. Tulitumia vigezo vifuatavyo kuboresha modeli ya m2m100.
 
@@ -159,7 +159,7 @@ Tulitathmini mbinu zilizo hapo juu katika tafsiri ya pande mbili kutoka lugha za
 
 ## 6.1. Kutumia Kiingereza kama lugha chanzo
 
-Jedwali la 4 linaonyesha matokeo ya tafsiri kutoka Kiingereza kwenda lugha za Ethiopia. Tunapolinganisha matokeo ya mbinu hizo mbili, tunaona utendakazi duni wakati wa kutumia Transformer badala ya Uboreshaji modeli wa m2m100. Kama tunavyoweza kuona kutoka kwenye matokeo, utendakazi wa modeli ya Transformer pia unatofautiana katika masafa ya 0.01 - 17.8 spBLEU kutoka lugha hadi lugha kwa ukubwa tofauti wa korasi. Hii inaonyesha kuwa modeli ya tafsiri ya lugha mbili iliyofunzwa kutoka mwanzo inafanya kazi vibaya kwa mafunzo ya lugha yenye rasilimali chache ikilinganishwa na mbinu nyingine kama Uboreshaji modeli ya modeli za tafsiri za lugha nyingi. Uboreshaji modeli ya modeli ya lugha nyingi unaonyesha matokeo bora kuliko modeli iliyojengwa kutoka mwanzo kwa tafsiri ya Kiingereza kwenda lugha za Ethiopia. Katika mbinu ya Uboreshaji modeli, tunaweza pia kuona tofauti ya wazi ya alama kati ya lugha zenye korasi kubwa (amh, orm, tir, som) na nyingine (k.m. awn, aar, bst, n.k.). Hii inaonyesha kuwa Uboreshaji modeli wa modeli ya lugha nyingi utafanya kazi vizuri kwa lugha zenye ukubwa mkubwa zaidi wa korasi (k.m. orm, amh) kuliko lugha zenye ukubwa mdogo wa korasi (k.m. awn, bst, n.k.). Tunaweza pia kuona kutoka kwa matokeo kuwa mbinu zote mbili zinafanya kazi vizuri kwa lugha zenye maandishi ya vikoa mchanganyiko ikilinganishwa na kikoa kimoja (dini).
+Jedwali la 4 linaonyesha matokeo ya tafsiri kutoka Kiingereza kwenda lugha za Ethiopia. Tunapolinganisha matokeo ya mbinu hizo mbili, tunaona utendakazi duni wakati wa kutumia Transformer badala ya uboreshaji modeli wa m2m100. Kama tunavyoweza kuona kutoka kwenye matokeo, utendakazi wa modeli ya Transformer pia unatofautiana katika masafa ya 0.01 – 17.8 spBLEU kutoka lugha hadi lugha kwa ukubwa tofauti wa korasi. Hii inaonyesha kuwa modeli ya tafsiri ya lugha mbili iliyofunzwa kutoka mwanzo inafanya kazi vibaya kwa mafunzo ya lugha yenye rasilimali chache ikilinganishwa na mbinu nyingine kama uboreshaji modeli ya modeli za tafsiri za lugha nyingi. Uboreshaji modeli ya modeli ya lugha nyingi unaonyesha matokeo bora kuliko modeli iliyojengwa kutoka mwanzo kwa tafsiri ya Kiingereza kwenda lugha za Ethiopia. Katika mbinu ya uboreshaji modeli, tunaweza pia kuona tofauti ya wazi ya alama kati ya lugha zenye korasi kubwa (amh, orm, tir, som) na nyingine (k.m. awn, aar, bst, n.k.). Hii inaonyesha kuwa kuuboresha modeli ya lugha nyingi kutafanya kazi vizuri kwa lugha zenye ukubwa mkubwa zaidi wa korasi (k.m. orm, amh) kuliko lugha zenye ukubwa mdogo wa korasi (k.m. awn, bst, n.k.). Tunaweza pia kuona kutoka kwa matokeo kuwa mbinu zote mbili zinafanya kazi vizuri kwa lugha zenye maandishi ya vikoa mchanganyiko ikilinganishwa na kikoa kimoja (dini).
 
 p06-01.png
 
@@ -181,7 +181,7 @@ Jedwali la 5 linaonyesha matokeo ya tafsiri wakati wa kutumia Kiingereza kama lu
 
 Makala hii inawasilisha EthioMT, korasi mpya ya MT kwa lugha za Ethiopia zenye rasilimali chache zilizooanishwa na Kiingereza, na inajadili majaribio ya MT pamoja na matokeo.
 
-Pia tunawasilisha seti mpya ya data ya kigezo kwa lugha nne za Ethiopia zilizokusanywa kutoka hazina za umma. Tulipata matokeo ya kigezo kwa mgawanyo mpya wa seti za mafunzo, uthibitishaji, na majaribio na tukatathmini korasi mpya na seti mpya ya data ya kigezo kwa kutumia Transformer na Uboreshaji modeli wa mifano ya tafsiri ya lugha nyingi. Kutoka kwa mbinu hizo mbili, uboreshaji modeli wa mfano wa lugha nyingi ulifanya vizuri zaidi kuliko mbinu ya Transformer katika pande zote mbili za tafsiri.
+Pia tunawasilisha seti mpya ya data ya kigezo kwa lugha nne za Ethiopia zilizokusanywa kutoka hazina za umma. Tulipata matokeo ya kigezo kwa mgawanyo mpya wa seti za mafunzo, uthibitishaji, na majaribio na tukatathmini korasi mpya na seti mpya ya data ya kigezo kwa kutumia Transformer na uboreshaji modeli wa mifano ya tafsiri ya lugha nyingi. Kutoka kwa mbinu hizo mbili, uboreshaji modeli wa mfano wa lugha nyingi ulifanya vizuri zaidi kuliko mbinu ya Transformer katika pande zote mbili za tafsiri.
 
 Katika siku zijazo, tutafanya kazi ili kuongeza ukubwa wa korasi za lugha zenye rasilimali chache kwa kutoa maandishi kutoka nyaraka zilizochanganuliwa na vyanzo tofauti. Aidha, tutatathmini mbinu tofauti za MT kwa lugha zenye rasilimali chache ili kuboresha utendaji.
 
@@ -195,9 +195,9 @@ Katika siku zijazo, tutafanya kazi ili kuongeza ukubwa wa korasi za lugha zenye 
 
 Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021a. Extended parallel corpus for amharic-english machine translation. arXiv preprint arXiv:2104.03543.
 
-Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021b. Neural machine translation for amharic-english translation. In ICAART (1), pages 526-532.
+Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021b. Neural machine translation for amharic-english translation. In ICAART (1), pages 526–532.
 
-Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. The Journal of Machine Learning Research, 22(1):4839-4886.
+Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. The Journal of Machine Learning Research, 22(1):4839–4886.
 
 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. Advances in neural information processing systems, 30.
 
@@ -205,9 +205,9 @@ Asmelash Teka Hadgu, Adam Beaudoin, and Abel Aregawi. 2020. Evaluating amharic m
 
 Atnafu Lambebo Tonja, Christian MaldonadoSifuentes, David Alejandro Mendoza Castillo, Olga Kolesnikova, Noé Castro-Sánchez, Grigori Sidorov, and Alexander Gelbukh. 2023a. Parallel corpus for indigenous language translation: Spanishmazatec and spanish-mixtec. arXiv preprint arXiv:2305.17404.
 
-Atnafu Lambebo Tonja, Michael Melese Woldeyohannis, and Mesay Gemeda Yigezu. 2021. A parallel corpora for bi-directional neural machine translation for low resourced ethiopian languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 71-76. IEEE.
+Atnafu Lambebo Tonja, Michael Melese Woldeyohannis, and Mesay Gemeda Yigezu. 2021. A parallel corpora for bi-directional neural machine translation for low resourced ethiopian languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 71–76. IEEE.
 
-Atnafu Lambebo Tonja, Olga Kolesnikova, Muhammad Arif, Alexander Gelbukh, and Grigori Sidorov. 2022. Improving neural machine translation for low resource languages using mixed training: The case of ethiopian languages. In Mexican International Conference on Artificial Intelligence, pages 30-40. Springer.
+Atnafu Lambebo Tonja, Olga Kolesnikova, Muhammad Arif, Alexander Gelbukh, and Grigori Sidorov. 2022. Improving neural machine translation for low resource languages using mixed training: The case of ethiopian languages. In Mexican International Conference on Artificial Intelligence, pages 30–40. Springer.
 
 Atnafu Lambebo Tonja, Tadesse Destaw Belay, Israel Abebe Azime, Abinew Ali Ayele, Moges Ahmed Mehamed, Olga Kolesnikova, and Seid Muhie Yimam. 2023b. Natural language processing in ethiopian languages: Current state, challenges, and opportunities. arXiv preprint arXiv:2303.14406.
 
@@ -215,37 +215,37 @@ Azeb Amha. 2017. The omotic language family. Cambridge University Press.
 
 Benjamin Philip King. 2015. Practical Natural Language Processing for Low-Resource Languages. Ph.D. thesis.
 
-Bernard Comrie. 2002. Languages of the world: who speaks what. In An encyclopedia of language, pages 529-543. Routledge.
+Bernard Comrie. 2002. Languages of the world: who speaks what. In An encyclopedia of language, pages 529–543. Routledge.
 
-Dorothy Kenny. 2018. Machine translation. In The Routledge handbook of translation and philosophy, pages 428-445. Routledge.
+Dorothy Kenny. 2018. Machine translation. In The Routledge handbook of translation and philosophy, pages 428–445. Routledge.
 
-Ebisa A Gemechu and GR Kanagachidambaresan. 2021. Machine learning approach to english-afaan oromo text-text translation: Using attention based neural machine translation. In 2021 4th International Conference on Computing and Communications Technologies (ICCCT), pages 80-85. IEEE.
+Ebisa A Gemechu and GR Kanagachidambaresan. 2021. Machine learning approach to english-afaan oromo text-text translation: Using attention based neural machine translation. In 2021 4th International Conference on Computing and Communications Technologies (ICCCT), pages 80–85. IEEE.
 
 Edmund L Epstein and Robert Kole. 1998. The language of African literature. Africa World Press.
 
-Gerrit J Dimmendaal, Colleen Ahland, Angelika Jakobi, and Constance Kutsch Lojenga. 2019. Linguistic features and typologies in languages commonly referred to as 'nilo-saharan'. Cambridge Handbook of African Languages, pages 326-381.
+Gerrit J Dimmendaal, Colleen Ahland, Angelika Jakobi, and Constance Kutsch Lojenga. 2019. Linguistic features and typologies in languages commonly referred to as 'nilo-saharan'. Cambridge Handbook of African Languages, pages 326–381.
 
 Haifeng Wang, Hua Wu, Zhongjun He, Liang Huang, and Kenneth Ward Church. 2021. Progress in machine translation. Engineering.
 
-Hirut Woldemariam. 2007. The challenges of mothertongue education in ethiopia: The case of north omo area. Language Matters, 38(2):210-235.
+Hirut Woldemariam. 2007. The challenges of mother-tongue education in ethiopia: The case of north omo area. Language Matters, 38(2):210–235.
 
-Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814-3841, Dublin, Ireland. Association for Computational Linguistics.
+Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814–3841, Dublin, Ireland. Association for Computational Linguistics.
 
 Lidia Kidane, Sachin Kumar, and Yulia Tsvetkov. 2021. An exploration of data augmentation techniques for improving english to tigrinya translation. arXiv preprint arXiv:2103.16789.
 
-M Azath and Tsegay Kiros. 2020. Statistical machine translator for english to tigrigna translation. Int. J. Sci. Technol. Res, 9(1):2095-2099.
+M Azath and Tsegay Kiros. 2020. Statistical machine translator for english to tigrigna translation. Int. J. Sci. Technol. Res, 9(1):2095–2099.
 
 Marta R Costa-jussà, James Cross, Onur Çelebi, Maha Elbayad, Kenneth Heafield, Kevin Heffernan, Elahe Kalbassi, Janice Lam, Daniel Licht, Jean Maillard, et al. 2022. No language left behind: Scaling human-centered machine translation. arXiv preprint arXiv:2207.04672.
 
-Matt Post. 2018. A call for clarity in reporting BLEU scores. In Proceedings of the Third Conference on Machine Translation: Research Papers, pages 186-191, Belgium, Brussels. Association for Computational Linguistics.
+Matt Post. 2018. A call for clarity in reporting BLEU scores. In Proceedings of the Third Conference on Machine Translation: Research Papers, pages 186–191, Belgium, Brussels. Association for Computational Linguistics.
 
 Million Meshesha and Yitayew Solomon. 2018. English-afaan oromo statistical machine translation. International Journal of Computational Linguistic (IJCL), 9(1).
 
 Mulu Gebreegziabher Teshome and Laurent Besacier. 2012. Preliminary experiments on english-amharic statistical machine translation. In Spoken Language Technologies for Under-Resourced Languages.
 
-Naman Goyal, Cynthia Gao, Vishrav Chaudhary, Peng-Jen Chen, Guillaume Wenzek, Da Ju, Sanjana Krishnan, Marc'Aurelio Ranzato, Francisco Guzmán, and Angela Fan. 2022. The flores-101 evaluation benchmark for low-resource and multilingual machine translation. Transactions of the Association for Computational Linguistics, 10:522-538.
+Naman Goyal, Cynthia Gao, Vishrav Chaudhary, Peng-Jen Chen, Guillaume Wenzek, Da Ju, Sanjana Krishnan, Marc'Aurelio Ranzato, Francisco Guzmán, and Angela Fan. 2022. The flores-101 evaluation benchmark for low-resource and multilingual machine translation. Transactions of the Association for Computational Linguistics, 10:522–538.
 
-Pavanpankaj Vegi, J Sivabhavani, Biswajit Paul, Abhinav Mishra, Prashant Banjare, KR Prasanna, and Chitra Viswanathan. 2022. Webcrawl african: A multilingual parallel corpora for african languages. In Proceedings of the Seventh Conference on Machine Translation (WMT), pages 1076-1089.
+Pavanpankaj Vegi, J Sivabhavani, Biswajit Paul, Abhinav Mishra, Prashant Banjare, KR Prasanna, and Chitra Viswanathan. 2022. Webcrawl african: A multilingual parallel corpora for african languages. In Proceedings of the Seventh Conference on Machine Translation (WMT), pages 1076–1089.
 
 Pratik Joshi, Christain Barnes, Sebastin Santy, Simran Khanuja, Sanket Shah, Anirudh Srinivasan, Satwik Bhattamishra, Sunayana Sitaram, Monojit Choudhury, and Kalika Bali. 2019. Unsung challenges of building and deploying language technologies for low resource language communities. arXiv preprint arXiv:1912.03457.
 
@@ -255,26 +255,26 @@ Sisay Adugna and Andreas Eisele. 2010. English-oromo machine translation: An exp
 
 Sisay Chala, Bekele Debisa, Amante Diriba, Silas Getachew, Chala Getu, and Solomon Shiferaw. 2021. Crowdsourcing parallel corpus for english-oromo neural machine translation using community engagement platform. arXiv preprint arXiv:2102.07539.
 
-Solomon Teferra Abate, Michael Melese, Martha Yifiru Tachbelie, Million Meshesha, Solomon Atinafu, Wondwossen Mulugeta, Yaregal Assabie, Hafte Abera, Biniyam Ephrem, Tewodros Gebreselassie, et al. 2019. English-ethiopian languages statistical machine translation. In Proceedings of the 2019 Workshop on Widening NLP, pages 27-30.
+Solomon Teferra Abate, Michael Melese, Martha Yifiru Tachbelie, Million Meshesha, Solomon Atinafu, Wondwossen Mulugeta, Yaregal Assabie, Hafte Abera, Biniyam Ephrem, Tewodros Gebreselassie, et al. 2019. English-ethiopian languages statistical machine translation. In Proceedings of the 2019 Workshop on Widening NLP, pages 27–30.
 
 Surafel M Lakew, Matteo Negri, and Marco Turchi. 2020. Low resource neural machine translation: A benchmark for five african languages. arXiv preprint arXiv:2003.14402.
 
-Surangika Ranathunga, En-Shiun Annie Lee, Marjana Prifti Skenduli, Ravi Shekhar, Mehreen Alam, and Rishemjit Kaur. 2023. Neural machine translation for low-resource languages: A survey. ACM Computing Surveys, 55(11):1-37.
+Surangika Ranathunga, En-Shiun Annie Lee, Marjana Prifti Skenduli, Ravi Shekhar, Mehreen Alam, and Rishemjit Kaur. 2023. Neural machine translation for low-resource languages: A survey. ACM Computing Surveys, 55(11):1–37.
 
-Tadesse Destaw Belay, Atnafu Lambebo Tonja, Olga Kolesnikova, Seid Muhie Yimam, Abinew Ali Ayele, Silesh Bogale Haile, Grigori Sidorov, and Alexander Gelbukh. 2022. The effect of normalization for bi-directional amharic-english neural machine translation. In 2022 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 84-89. IEEE.
+Tadesse Destaw Belay, Atnafu Lambebo Tonja, Olga Kolesnikova, Seid Muhie Yimam, Abinew Ali Ayele, Silesh Bogale Haile, Grigori Sidorov, and Alexander Gelbukh. 2022. The effect of normalization for bi-directional amharic-english neural machine translation. In 2022 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 84–89. IEEE.
 
-Jaap Van der Meer. 2019. Translation technology–past, present and future. The Bloomsbury companion to language industry studies, pages 285-310.
+Jaap Van der Meer. 2019. Translation technology–past, present and future. The Bloomsbury companion to language industry studies, pages 285–310.
 
-Yeabsira Asefa Ashengo, Rosa Tsegaye Aga, and Surafel Lemma Abebe. 2021. Context based machine translation with recurrent neural network for english-amharic translation. Machine Translation, 35(1):19-36.
+Yeabsira Asefa Ashengo, Rosa Tsegaye Aga, and Surafel Lemma Abebe. 2021. Context based machine translation with recurrent neural network for english-amharic translation. Machine Translation, 35(1):19–36.
 
-Yemane Tedla and Kazuhide Yamamoto. 2016. The effect of shallow segmentation on english-tigrinya statistical machine translation. In 2016 International Conference on Asian Language Processing (IALP), pages 79-82. IEEE.
+Yemane Tedla and Kazuhide Yamamoto. 2016. The effect of shallow segmentation on english-tigrinya statistical machine translation. In 2016 International Conference on Asian Language Processing (IALP), pages 79–82. IEEE.
 
-Yemane Tedla and Kazuhide Yamamoto. 2017. Morphological segmentation for english-to-tigrinya statistical machinetranslation. Int. J. Asian Lang. Process, 27(2):95-110.
+Yemane Tedla and Kazuhide Yamamoto. 2017. Morphological segmentation for english-to-tigrinya statistical machinetranslation. Int. J. Asian Lang. Process, 27(2):95–110.
 
-Yitayew Solomon, Million Meshesha, and Wendewesen Endale. 2017. Optimal alignment for bidirectional afaan oromo-english statistical machine translation. vol, 3:73-77.
+Yitayew Solomon, Million Meshesha, and Wendewesen Endale. 2017. Optimal alignment for bidirectional afaan oromo-english statistical machine translation. vol, 3:73–77.
 
-Yohanens Biadgligne and Kamel Smaïli. 2021. Parallel corpora preparation for english-amharic machine translation. In Advances in Computational Intelligence: 16th International Work-Conference on Artificial Neural Networks, IWANN 2021, Virtual Event, June 16-18, 2021, Proceedings, Part I 16, pages 443-455. Springer.
+Yohanens Biadgligne and Kamel Smaïli. 2021. Parallel corpora preparation for english-amharic machine translation. In Advances in Computational Intelligence: 16th International Work-Conference on Artificial Neural Networks, IWANN 2021, Virtual Event, June 16–18, 2021, Proceedings, Part I 16, pages 443–455. Springer.
 
-Yohannes Biadgligne and Kamel Smaïli. 2022. Offline corpus augmentation for english-amharic machine translation. In 2022 5th International Conference on Information and Computer Technologies (ICICT), pages 128-135. IEEE.
+Yohannes Biadgligne and Kamel Smaïli. 2022. Offline corpus augmentation for english-amharic machine translation. In 2022 5th International Conference on Information and Computer Technologies (ICICT), pages 128–135. IEEE.
 
 Zemicheal Berihu, Gebremariam Mesfin Assres, Mulugeta Atsbaha, and Tor-Morten Grønli. 2020. Enhancing bi-directional english-tigrigna machine translation using hybrid approach. In Norsk IKT-konferanse for forskning og utdanning, 1.

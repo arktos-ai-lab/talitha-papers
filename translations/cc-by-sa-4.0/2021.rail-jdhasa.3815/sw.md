@@ -22,7 +22,7 @@ Uendelezaji wa rasilimali, lugha za Nguni, korasi zilizo na maelezo ya kiisimu, 
 
 ## 1 Utangulizi
 
-Lengo la mradi ulioelezwa hapa lilikuwa la pande mbili: kwanza kujenga korasi zilizo na maelezo kwa lugha nne za Afrika Kusini na pili kuendeleza teknolojia za msingi kulingana na data zilizo na maelezo, yaani vichanganuzi vya mofolojia vinavyojitegemea, vitambulishi vya aina za maneno na virekebishaji vya lemma. Katika makala haya tutazingatia tu uundaji wa mkusanyiko wa maandishi. Kwa maelezo kuhusu maendeleo na tathmini ya teknolojia za msingi, angalia (du Toit & Puttkammer 2021).
+Lengo la mradi ulioelezwa hapa lilikuwa la pande mbili: kwanza kujenga korasi zilizo na maelezo kwa lugha nne za Afrika Kusini na pili kuendeleza teknolojia za msingi kulingana na data zilizo na maelezo, yaani vichanganuzi vya mofolojia vinavyojitegemea, vitambulishi vya aina za maneno na virekebishaji vya lemma. Katika makala haya tutazingatia tu uundaji wa korasi. Kwa maelezo kuhusu maendeleo na tathmini ya teknolojia za msingi, angalia (du Toit & Puttkammer 2021).
 
 Kwanza tutaelezea kwa kifupi asili ya lugha katika sehemu ya 2 ikifuatiwa na muhtasari wa vipengele muhimu kwa ajili ya maendeleo ya mafanikio ya rasilimali zilizopendekezwa (sehemu ya 3). Kila moja ya vipengele hivi kisha vitatajwa kwa maelezo zaidi: data (sehemu 4), mahitaji ya awali ya uainishaji wa lugha (sehemu 5) pamoja na mchakato wa uainishaji wenyewe (sehemu 6). Sehemu ya 7 inatoa mfano wa data ya mwisho. Hitimisho na kazi za baadaye zinajadiliwa katika sehemu ya 8.
 
@@ -30,9 +30,9 @@ Kwanza tutaelezea kwa kifupi asili ya lugha katika sehemu ya 2 ikifuatiwa na muh
 
 Afrika Kusini ina lugha rasmi kumi na moja zinazojumuisha lugha tisa za Kibantu na lugha mbili za Kijerumani (Kiingereza na Afrikaans). Lugha za Kibantu za Afrika Kusini kwa ujumla zinaweza kuainishwa katika makundi matatu ya familia ya lugha: Lugha nne za Kinguni zinazoandikwa kwa kuunganisha (isiNdebele, isiXhosa, isiZulu, na Siswati); lugha tano zinazoandikwa kwa kutenganisha zikiwemo lugha nne za Kisotho (Sepedi, Sesotho, Setswana, na Tshivenḓa) na lugha moja ya Kitwa-Ronga (Xitsonga). Angalau tisa kati ya lugha hizi kumi na moja zinachukuliwa kuwa na uhaba wa rasilimali.
 
-Lugha za Kibantu zina sifa chache za kuvutia za lugha ambazo hufanya kuwa vigumu kuzishughulikia kwa njia ya kompyuta: ni lugha za toni, zina mfumo mzuri wa uainishaji wa majina (hadi madaraja 21), na mofolojia ya maneno ni tata na yenye mchanganyiko mkubwa. Hasa asili ya uambishaji ya Lugha za Kibantu ndiyo inayochangia uchangamano wake (Doke 1950): Maneno huundwa kwa kuunganisha mofimu (vipashio bainifu vyenye kubeba maana), kwa kawaida mzizi (kwa vitenzi) au shina (kwa ngeli nyingine za maneno), pamoja na kiambishi kimoja au zaidi. Viambishi hivi ni morfemi vilivyoshikamana na kazi moja ndani ya neno. Hasa vitenzi ni vyenye tija sana kupitia mofolojia ya uambishaji, na hivyo kusababisha msamiati mkubwa.
+Lugha za Kibantu zina sifa chache za kuvutia za lugha ambazo hufanya kuwa vigumu kuzishughulikia kwa njia ya kompyuta: ni lugha za toni, zina mfumo mzuri wa uainishaji wa majina (hadi madaraja 21), na mofolojia ya maneno ni tata na yenye mchanganyiko mkubwa. Hasa asili ya uambishaji ya lugha za Kibantu ndiyo inayochangia uchangamano wake (Doke 1950): Maneno huundwa kwa kuunganisha mofimu (vipashio bainifu vyenye kubeba maana), kwa kawaida mzizi (kwa vitenzi) au shina (kwa ngeli nyingine za maneno), pamoja na kiambishi kimoja au zaidi. Viambishi hivi ni morfemi vilivyoshikamana na kazi moja ndani ya neno. Hasa vitenzi ni vyenye tija sana kupitia mofolojia ya uambishaji, na hivyo kusababisha msamiati mkubwa.
 
-Kipengele kingine cha kuzingatia ni mfumo wa kuandika unaoitumika kwa lugha tofauti za Kibantu. Tofauti inafanywa kati ya maneno ya kiisimu na maneno ya kiothografia kwani hivi vitu viwili havilingani kila wakati. Kwa Lugha za Kibantu zinazoandikwa kwa njia ya kutenganisha, maneno kadhaa ya kiothografia yanaweza kulingana na neno moja la kiisimu (Louwrens & Poulos 2006), ilhali kwa Lugha za Kibantu zinazoandikwa kwa njia ya kuunganisha (ambazo tunashughulikia hapa) kwa ujumla neno moja la kiothografia linalingana na neno moja au zaidi ya kiisimu.
+Kipengele kingine cha kuzingatia ni mfumo wa kuandika unaoitumika kwa lugha tofauti za Kibantu. Tofauti inafanywa kati ya maneno ya kiisimu na maneno ya kiothografia kwani hivi vitu viwili havilingani kila wakati. Kwa lugha za Kibantu zinazoandikwa kwa njia ya kutenganisha, maneno kadhaa ya kiothografia yanaweza kulingana na neno moja la kiisimu (Louwrens & Poulos 2006), ilhali kwa lugha za Kibantu zinazoandikwa kwa njia ya kuunganisha (ambazo tunashughulikia hapa) kwa ujumla neno moja la kiothografia linalingana na neno moja au zaidi ya kiisimu.
 
 Tazama mfano ufuatao uliochukuliwa kutoka (Prinsloo & de Schryver 2002) kwa mfano wa uandishi wa kutenga (Sepedi) dhidi ya uandishi wa kuunganisha (isiZulu):
 
@@ -68,7 +68,7 @@ Baada ya uteuzi wa mwisho na usafishaji, data ilitenganishwa kuwa sentensi na ku
 
 Kando na ukusanyaji wa data, lengo lingine la mradi lilikuwa kufafanua kila mkusanyiko wa lugha kwa aina tatu tofauti za taarifa za kiisimu: mofolojia, aina za maneno (POS) na lemmas.
 
-Data iliyofafanuliwa kwa mofolojia huwawezesha watafiti kuchunguza matukio ya kimofolojia katika mkusanyiko halisi wa lugha. Uchunguzi wa michakato ya uundaji wa maneno unaweza kusababisha uelewa bora wa michakato hii au hata maarifa mapya ya kiisimu.
+Data iliyofafanuliwa kwa mofolojia huwawezesha watafiti kuchunguza matukio ya kimofolojia katika korasi halisi za lugha. Uchunguzi wa michakato ya uundaji wa maneno unaweza kusababisha uelewa bora wa michakato hii au hata maarifa mapya ya kiisimu.
 
 Kugawa kategoria kwa maneno kulingana na kazi yao ya kisintaksia katika sentensi kunaitwa uwekaji tagi wa POS. Mara nyingi hutumika kama hatua ya kwanza katika uchambuzi wa sintaksia na pia inaweza kutumika kwa mafanikio kwa mfano uchambuzi wa uandishi au utambuzi wa mtindo wa kuandika.
 
@@ -92,7 +92,7 @@ Hasa kwa ufafanuzi wa kimofolojia, maarifa ya kina ya kiisimu yanahitajika ili k
 
 ## 5.3 Vifaa
 
-Wataalamu wa kiisimu walifanya kazi katika zana ya ufafanuzi ya Lara II[1] kwa ngazi zote tatu za ufafanuzi wa kiisimu. Lara II, iliyotengenezwa na Centre for Text Technology (CTexT®), ni programu maalum ya kikoa kwa ajili ya ufafanuzi wa tokeni, lemma, lebo za POS, na mofolojia. Lengo la zana hii ni kuwawezesha watumiaji walio na ujuzi mdogo au wa msingi wa kompyuta kuunda korasi zilizofafanuliwa na zinazoweza kusomeka kwa mashine. Zana hiyo imeonyesha kuongeza Usahihi wa ufafanuzi huku wakati huo huo ikipunguza muda wa ufafanuzi (Puttkammer 2014).
+Wataalamu wa kiisimu walifanya kazi katika zana ya ufafanuzi ya Lara II[1] kwa ngazi zote tatu za ufafanuzi wa kiisimu. Lara II, iliyotengenezwa na Centre for Text Technology (CTexT®), ni programu maalum ya kikoa kwa ajili ya ufafanuzi wa tokeni, lemma, lebo za POS, na mofolojia. Lengo la zana hii ni kuwawezesha watumiaji walio na ujuzi mdogo au wa msingi wa kompyuta kuunda korasi zilizofafanuliwa na zinazoweza kusomeka kwa mashine. Zana hiyo imeonyesha kuongeza usahihi wa ufafanuzi huku wakati huo huo ikipunguza muda wa ufafanuzi (Puttkammer 2014).
 
 p04-01.png
 
@@ -140,7 +140,7 @@ Kama ilivyoelezwa katika hatua za uchakataji wa ufafanuzi hapo juu, data ilitole
 
 Ufafanuzi wa awali wa mofolojia ulihusisha kutumia vitenganishi vya kimofolojia vya NCHLT (Eiselen & Puttkammer 2014) vinavyopatikana kwa lugha zetu nne ili kuzalisha uchanganuzi wote unaowezekana wa kimofolojia wa tokeni zilizotambuliwa. Wataalamu wa lugha wangeweza kisha kuchagua uchanganuzi uliopendekezwa ulio sahihi zaidi na kufanya mabadiliko badala ya kufafanua kila tokeni kutoka mwanzo.
 
-Takwimu za idadi ya uchanganuzi wa kimofolojia uliozalishwa pamoja na wastani na idadi ya juu zaidi ya uchanganuzi wa kimofolojia kwa kila tokeni zinaweza kupatikana katika jedwali la 2. Nambari hizi zinaonyesha vizuri uchangamano wa kimofolojia wa Lugha za Kibantu zilizofafanuliwa katika mradi huu. Kwa kawaida vitenzi vitakuwa na uchanganuzi mwingi zaidi unaowezekana uliozalishwa na maneno ya tabaka funge kama viunganishi yatakuwa na uchanganuzi mmoja tu. Kwa ujumla, wastani wa idadi ya uchambuzi wa kimorfolojia ni wa juu kidogo.
+Takwimu za idadi ya uchanganuzi wa kimofolojia uliozalishwa pamoja na wastani na idadi ya juu zaidi ya uchanganuzi wa kimofolojia kwa kila tokeni zinaweza kupatikana katika jedwali la 2. Nambari hizi zinaonyesha vizuri uchangamano wa kimofolojia wa lugha za Kibantu zilizofafanuliwa katika mradi huu. Kwa kawaida vitenzi vitakuwa na uchanganuzi mwingi zaidi unaowezekana uliozalishwa na maneno ya tabaka funge kama viunganishi yatakuwa na uchanganuzi mmoja tu. Kwa ujumla, wastani wa idadi ya uchambuzi wa kimorfolojia ni wa juu kidogo.
 
 Kwa ufafanuzi wa awali wa POS, hati iliyotegemea kanuni ilizalisha lebo ya kina ya POS kwa kila tokeni kwa kutumia ufafanuzi wa kimofolojia kama ingizo. Wakati makosa yanayowezekana katika uchanganuzi wa kimofolojia yalipopatikana, tokeni ilikuwa imewekwa lebo kama NERR (kosa la nomino), VERR (kosa la kitenzi), au ERR (kosa la jumla). Katika visa hivi, wataalamu wa isimu waliombwa kwanza kusahihisha uchanganuzi wenye kasoro wa kimofolojia na kisha kuongeza tagi sahihi ya POS.
 
@@ -168,7 +168,7 @@ Baada ya kila aina ya ufafanuzi kukamilika, tulikagua uzingatiaji wa itifaki na 
 
 Mara tu ufafanuzi wa data ulipokamilika kwa viwango vyote vya kiisimu, QC ilifanywa ili kuhakikisha kwamba kuna makubaliano ya 99% kati ya ufafanuzi wa mofolojia, POS na lemma. Ili kuwa na uwezo wa kuhesabu matokeo, jenereta inayotegemea sheria ilitoa POS na lemma moja kwa moja kutoka kwa uchambuzi wa mofolojia. POS na lemma hizi zilizozalishwa zililinganishwa kisha na ufafanuzi katika data yetu iliyothibitishwa kwa mikono. Tofauti zote kati ya hizo mbili zilichunguzwa na kusahihishwa na wataalamu wa lugha. Mchakato huu ulirudiwa hadi vigezo vya tathmini vilipotimizwa.
 
-Kwa bahati mbaya, hatukuweza kutumia makubaliano kati ya wafafanuzi kupima Usahihi wa ufafanuzi (Artstein & Poesio 2008) kwa sababu mtaalamu mmoja tu wa kiisimu kwa kila lugha iliyojumuishwa katika mradi huu alipatikana. Hata hivyo, tulitumia ulinganisho wa njia tatu ulioelezwa hapo juu katika juhudi za kuzalisha takwimu zenye ubora bora kwa kutumia rasilimali watu tulizonazo.
+Kwa bahati mbaya, hatukuweza kutumia makubaliano kati ya wafafanuzi kupima usahihi wa ufafanuzi (Artstein & Poesio 2008) kwa sababu mtaalamu mmoja tu wa kiisimu kwa kila lugha iliyojumuishwa katika mradi huu alipatikana. Hata hivyo, tulitumia ulinganisho wa njia tatu ulioelezwa hapo juu katika juhudi za kuzalisha takwimu zenye ubora bora kwa kutumia rasilimali watu tulizonazo.
 
 ## 7 Seti ya mwisho ya data
 
@@ -186,7 +186,7 @@ Wakati ujao, lingekuwa jambo la kupendeza kukusanya habari kutoka kwa vyanzo mba
 
 Pia tulijifunza kuwa ni muhimu kuwa na mizunguko ya maoni ya haraka kati ya marekebisho yaliyofanywa kwenye tabaka la uainishaji na ukaguzi wa ubora (QC) uliofanywa kwenye data. Hii inasaidia kufikia kiwango kizuri cha ubora mapema katika awamu ya ufafanuzi na inapunguza hitaji la kufafanua upya na/au kurekebisha zaidi data iliyokwisha fafanuliwa.
 
-Jambo moja la kutaja ni kwamba ni vigumu sana kupata wataalamu wa lugha kwa Lugha za Afrika Kusini ambao wanapatikana na wana sifa za kufanya ufafanuzi kwa mradi kama wetu. Katika siku zijazo, huenda tukahitaji kuwafunza wataalamu wapya wa lugha jambo ambalo kwa hakika litaathiri ratiba pamoja na bajeti za jumla za miradi ya ufafanuzi. Hitimisho la kuchukua kutokana na hili ni kwamba Lugha za Kibantu za Afrika Kusini sio tu kwamba hazina rasilimali za kutosha kuhusiana na data, bali pia maendeleo ya rasilimali watu ni kipengele muhimu cha ukuzaji wa rasilimali kwa lugha hizi.
+Jambo moja la kutaja ni kwamba ni vigumu sana kupata wataalamu wa lugha kwa lugha za Afrika Kusini ambao wanapatikana na wana sifa za kufanya ufafanuzi kwa mradi kama wetu. Katika siku zijazo, huenda tukahitaji kuwafunza wataalamu wapya wa lugha jambo ambalo kwa hakika litaathiri ratiba pamoja na bajeti za jumla za miradi ya ufafanuzi. Hitimisho la kuchukua kutokana na hili ni kwamba lugha za Kibantu za Afrika Kusini sio tu kwamba hazina rasilimali za kutosha kuhusiana na data, bali pia maendeleo ya rasilimali watu ni kipengele muhimu cha ukuzaji wa rasilimali kwa lugha hizi.
 
 Tunatumai kwamba korasi hizi sambamba zilizofafanuliwa kiisimu zitavutia watafiti kutoka asili tofauti na zitasaidia kupata ufahamu zaidi kuhusu utendaji kazi wa lugha hizi nne za Kinguni, iwe ni michakato ya kimofolojia, maswali ya ulematishaji au miundo ya kisintaksia.
 
@@ -204,9 +204,9 @@ Utafiti huu uliwezekana kwa msaada wa Kituo cha Afrika Kusini cha Rasilimali za 
 
 ## Marejeo
 
-Artstein, R. & Poesio, M. (2008), 'Survey article: Inter-coder agreement for computational linguistics', Computational Linguistics 34(4), 555-596.
+Artstein, R. & Poesio, M. (2008), 'Survey article: Inter-coder agreement for computational linguistics', Computational Linguistics 34(4), 555–596.
 
-Doke, C. (1950), 'Bantu languages, inflexional with a tendency towards agglutination', African Studies 9(1), 1-19.
+Doke, C. (1950), 'Bantu languages, inflexional with a tendency towards agglutination', African Studies 9(1), 1–19.
 
 du Toit, J. S. & Puttkammer, M. J. (2021), 'Developing core technologies for resource-scarce Nguni languages', Manuscript under review for publication.
 
@@ -216,18 +216,18 @@ Eiselen, R. & Puttkammer, M. J. (2014), Developing text resources for ten South 
 
 Gaustad, T. & Puttkammer, M. J. (2021), 'Linguistically annotated dataset for four official South African languages with a conjunctive orthography: isiNdebele, isiXhosa, isiZulu, and Siswati', Manuscript under review for publication.
 
-Lingren, T., Deleger, L., Molnar, K., Zhai, H., Meinzen-Derr, J., Kaiser, M., Stoutenborough, L., Li, Q. & Solti, I. (2014), 'Evaluating the impact of pre-annotation on annotation speed and potential bias: natural language processing gold standard development for clinical named entity recognition in clinical trial announcements', Journal of the American Medical Informatics Association 21:3,406-413.
+Lingren, T., Deleger, L., Molnar, K., Zhai, H., Meinzen-Derr, J., Kaiser, M., Stoutenborough, L., Li, Q. & Solti, I. (2014), 'Evaluating the impact of pre-annotation on annotation speed and potential bias: natural language processing gold standard development for clinical named entity recognition in clinical trial announcements', Journal of the American Medical Informatics Association 21:3,406–413.
 
-Louwrens, L. J. & Poulos, G. (2006), 'The status of the word in selected conventional writing systems - the case of disjunctive writing', Southern African Linguistics and Applied Language Studies 24(3), 389-401.
+Louwrens, L. J. & Poulos, G. (2006), 'The status of the word in selected conventional writing systems - the case of disjunctive writing', Southern African Linguistics and Applied Language Studies 24(3), 389–401.
 
-Prinsloo, D. (2009), 'Current lexicography practice in Bantu with specific reference to the Oxford Northern Sotho school dictionary', International Journal of Lexicography 22(2), 151-178.
+Prinsloo, D. (2009), 'Current lexicography practice in Bantu with specific reference to the Oxford Northern Sotho school dictionary', International Journal of Lexicography 22(2), 151–178.
 
-Prinsloo, D. J. & de Schryver, G.-M. (2002), 'Towards an 11x11 array for the degree of conjunctivism / disjunctivism of the South African languages', Nordic Journal of African Studies 11(2), 249-265.
+Prinsloo, D. J. & de Schryver, G.-M. (2002), 'Towards an 11x11 array for the degree of conjunctivism / disjunctivism of the South African languages', Nordic Journal of African Studies 11(2), 249–265.
 
 Pustejovsky, J. & Stubbs, A. (2012), Natural Language Annotation for Machine Learning, O'Reilly Media, Inc.
 
 Puttkammer, M. J. (2014), Efficient development of human language technology resources for resource-scarce languages, PhD thesis, North-West University.
 
-Rehbein, I., Ruppenhofer, J. & Sporleder, C. (2012), 'Is it worth the effort? assessing the benefits of partial automatic pre-labeling for frame-semantic annotation', Language Resources and Evaluation 46:1, 1-23.
+Rehbein, I., Ruppenhofer, J. & Sporleder, C. (2012), 'Is it worth the effort? assessing the benefits of partial automatic pre-labeling for frame-semantic annotation', Language Resources and Evaluation 46:1, 1–23.
 
 Zaidan, O. F. (2012), Crowdsourcing annotation for Machine Learning in Natural Language Processing tasks, PhD thesis, Johns Hopkins University.

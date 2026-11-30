@@ -18,7 +18,7 @@ Des données suffisantes dans la langue cible restent un facteur important dans 
 
 ## Mots-clés
 
-langages à faibles ressources, récolte de données, reconnaissance automatique de la parole, TDNN-F, adaptation de domaine
+langues peu dotées, collecte de données, reconnaissance automatique de la parole, TDNN-F, adaptation de domaine
 
 ## 1 Introduction
 

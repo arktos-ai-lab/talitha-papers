@@ -1,6 +1,6 @@
 > Machine translation (fr) of "A novel method for redefining language ecology and endangerment in Nigeria : – towards a geospatial solution" by Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo, https://upjournals.up.ac.za/index.php/dhasa/article/view/3817, licensed Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, madlad-7b, mistral-small3.2-24b, opus-mt, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
 
-## Une méthode novatrice pour redéfinir l'écologie linguistique et la menace de disparition des langues au Nigeria - vers une solution géospatiale
+## Une méthode novatrice pour redéfinir l'écologie linguistique et la menace de disparition des langues au Nigeria – vers une solution géospatiale
 
 Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo
 
@@ -22,15 +22,15 @@ La mise en péril d'une langue peut être décrite comme un processus par lequel
 
 L’état de mise en danger d’une langue peut être classé en cinq niveaux comme suit (Udoh et Urua, 2015 après Connell 1994) :
 
-Moribundes - ne sont plus utilisées, ni transmises, ou sont menacées.
+Moribundes – ne sont plus utilisées, ni transmises, ou sont menacées.
 
-Reculant - mourant dans une zone mais florissant dans une autre zone : frontières inter-pays.
+Reculant – mourant dans une zone mais florissant dans une autre zone : frontières inter-pays.
 
-Sous-développé - sans orthographes, littérature écrite, méta-langage.
+Sous-développé – sans orthographes, littérature écrite, méta-langage.
 
-En développement - avec des orthographes assez développées, et dont la tradition littéraire et la méta-langue sont en cours de développement.
+En développement – avec des orthographes assez développées, et dont la tradition littéraire et la méta-langue sont en cours de développement.
 
-Infiltré ou pidgin (Blench, Spriggs et Connell 1999) - principalement utilisé dans les conversations informelles.
+Infiltration ou pidgin (Blench, Spriggs et Connell 1999) – principalement utilisé dans les conversations informelles.
 
 L'intégrité d'une langue est encore renforcée lorsque son statut pénètre significativement de nouveaux domaines, se développe en langue de la classe éduquée et adopte de nouvelles valeurs sociétales (Urua et Ekpenyong, 2018).
 
@@ -38,7 +38,7 @@ Divers indices permettent de déterminer l'état de mise en danger d'une langue.
 
 Les intérêts pour la poursuite d'une solution spatiale au développement des infrastructures linguistiques ont grandement diminué. Alors que la plupart des études se concentrent sur l'utilisation des SIG pour les études littéraires (Kretzschmar, 2013), seulement trois études, à notre connaissance, sont situées dans le contexte de notre étude et sont discutées comme suit.
 
-En 2009, le projet de géographie linguistique de la Thaïlande basé sur les SIG a été lancé sous le parrainage de l'Université Chulalongkorn avec pour objectif principal de promouvoir l'utilisation du système d'information géographique (SIG) en linguistique. Le projet a permis à des chercheurs de différents domaines de connaissances de travailler ensemble, en l'occurrence des géographes et des linguistes. Une série de travaux de recherche a été menée depuis lors. Le premier de la série était le travail de recherche du projet des cartes géographiques de mots de la Thaïlande, produisant une base de données géographique de 170 vocabulaires de dialectes thaïlandais basée sur la collecte de données en 2002-2003 (Teerarojanarat et Tingsabadh, 2008). Le second était le travail d'extension du premier projet - la création de la carte des limites des dialectes thaïlandais centraux et non centraux par superposition de 170 couches de carte (Teerarojanarat et Tingsabadh, 2011).
+En 2009, le projet de géographie linguistique de la Thaïlande basé sur les SIG a été lancé sous le parrainage de l'Université Chulalongkorn avec pour objectif principal de promouvoir l'utilisation du système d'information géographique (SIG) en linguistique. Le projet a permis à des chercheurs de différents domaines de connaissances de travailler ensemble, en l'occurrence des géographes et des linguistes. Une série de travaux de recherche a été menée depuis lors. Le premier de la série était le travail de recherche du projet des cartes géographiques de mots de la Thaïlande, produisant une base de données géographique de 170 vocabulaires de dialectes thaïlandais basée sur la collecte de données en 2002-2003 (Teerarojanarat et Tingsabadh, 2008). Le second était le travail d'extension du premier projet – la création de la carte des limites des dialectes thaïlandais centraux et non centraux par superposition de 170 couches cartographiques (Teerarojanarat et Tingsabadh, 2011).
 
 Un travail récent a été les cartes géographiques des mots du dialecte thaïlandais du nord-est. Dans ce travail, les vocabulaires dialectaux thaïlandais dans la région nord-est de la Thaïlande, basés sur la collecte de données en 1979, ont été convertis et transformés dans un environnement SIG pour être disponibles sur une carte numérique.
 
@@ -50,7 +50,7 @@ Alors que les travaux connexes précédents se concentrent sur des aspects de la
 
 Les langues nigérianes n'ont pas été suffisamment exploitées. Bien que quelques-unes d'entre elles se développent, plusieurs sont encore en danger de disparition et de mort. Les langues autochtones archivent les riches valeurs culturelles des peuples et les précieux systèmes de connaissances, qui sont importants pour le développement. La mort des langues entraîne la perte du riche patrimoine culturel du peuple. Beaucoup de ces langues ne sont pas vitales car elles sont utilisées dans des domaines plutôt restreints, et beaucoup ont même perdu le privilège du transfert intergénérationnel, une menace sérieuse pour les langues, leurs locuteurs et l'humanité. En outre, nous manquons d'informations correctes sur le nombre de langues, pour ne pas parler de mises à jour à leur sujet. Il n'existe pas de correspondance absolue biunivoque entre les langues et l'augmentation des données sur les langues dominantes sur le Web, car il semble exister une relation déséquilibrée entre les langues, alors que le niveau de menace de disparition s'aggrave sans que l'on s'en aperçoive. De plus, il n’existe pas de critères/modèles définis pour donner une image immédiate et précise (en temps réel) de la situation de ces langues et du moment où elles sont menacées.
 
-Les méthodes d'archivage traditionnelles (par exemple, l'utilisation de supports statiques - textes, images non animées, cartes) ne pouvaient pas offrir un traitement et une visualisation en temps réel des ressources par le biais de services basés sur la localisation (ou spatiaux), car elles sont limitées par les opportunités de développement linguistique et d'internalisation. De plus, le fait de ne pas rendre les produits de la recherche à la communauté linguistique a provoqué une perte d’intérêt à les préserver et à les propager à l’avenir. Par conséquent, le besoin urgent de caractériser les connaissances et ressources linguistiques existantes, afin d'influencer de manière cruciale une éventuelle réutilisation ou abandon des structures et variétés linguistiques, est poursuivi dans ce projet.
+Les méthodes d'archivage traditionnelles (par exemple, l'utilisation de supports statiques – textes, images non animées, cartes) ne pouvaient pas offrir un traitement et une visualisation en temps réel des ressources par le biais de services basés sur la localisation (ou spatiaux), car elles sont limitées par les possibilités de développement linguistique et d'internalisation. De plus, le fait de ne pas rendre les produits de la recherche à la communauté linguistique a provoqué une perte d’intérêt à les préserver et à les propager à l’avenir. Par conséquent, le besoin urgent de caractériser les connaissances et ressources linguistiques existantes, afin d'influencer de manière cruciale une éventuelle réutilisation ou abandon des structures et variétés linguistiques, est poursuivi dans ce projet.
 
 ## 1.2 Objectifs du projet
 
@@ -84,7 +84,7 @@ Ce projet sera mené dans les 3 Zones du Nigeria du Sud, composées de 17 États
 
 Population de recherche: La population de recherche couvre le nombre de personnes dans une communauté qui seront visitées par les assistants de terrain dans chaque LGA, tel que fourni par le recensement de 2006.
 
-Échantillon et Procédure d'Échantillonnage : un échantillonnage multi-étapes sera adopté. Une méthode d'échantillonnage systématique sera utilisée pour sélectionner les maisons, où chaque dixième maison sur le côté droit de la rue sera sélectionnée. Un échantillonnage aléatoire stratifié sera ensuite utilisé pour sélectionner parmi une gamme de répondants au sein des foyers - les personnes âgées, les jeunes, les hommes, les femmes, les enfants des ménages de la communauté.
+Échantillon et Procédure d'Échantillonnage : un échantillonnage multi-étapes sera adopté. Une méthode d'échantillonnage systématique sera utilisée pour sélectionner les maisons, où chaque dixième maison sur le côté droit de la rue sera sélectionnée. Un échantillonnage aléatoire stratifié sera ensuite utilisé pour sélectionner parmi un éventail de destinataires au sein des maisons – aînés, jeunes, hommes, femmes, enfants des ménages de la communauté.
 
 Les données primaires: Les données primaires sont les langues parlées par les communautés dans les 355 zones de gouvernement local (LGA).
 
@@ -114,7 +114,7 @@ Preuves tirées du travail sur le terrain et de l'observation directe.
 
 Preuves provenant d'autres sources fiables.
 
-Très peu de preuves - une « meilleure supposition ».
+Très peu de preuves – une « meilleure supposition ».
 
 Aucune donnée disponible.
 
@@ -202,6 +202,6 @@ Podobnikar, T., Skofic, J. and Horvat, M., 2009. Mapping and analysing the local
 
 Teerarojanarat, S. and Tingsabadh, K., 2011. Using GIS for linguistic study: a case of dialect change in the northeastern region of Thailand. Procedia-Social and Behavioral Sciences, 21, pp.362-371.
 
-Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21 st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
+Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
 
 Urua, E-A., Ekpenyong, M, 2018, Strengthening Language Documentation in Africa through Effective Cooperative Research. In: Leonard, J. L. and Rialland, A. (eds). Linguistique Africaine - Perspectives Croisees. Journees scientifiques de la societe de linguistique de paris, 113-142.

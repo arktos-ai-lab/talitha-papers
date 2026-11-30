@@ -96,7 +96,7 @@ L'une de nos motivations initiales pour cette recherche était d'examiner si le 
 
 ## 4.1 Analogies : Évaluation quantitative
 
-En utilisant l'ensemble de données d'analogies pour l'afrikaans décrit précédemment, la précision pour chaque type de tâche est calculée séparément. Les études précédentes ne rapportent pour la plupart que l'exactitude du mot ayant la plus petite distance euclidienne. Notre évaluation, cependant, comprend deux scores de précision: un pour les correspondances à partir du mot le plus proche (position 1) et un pour les correspondances à partir des mots dans les quatre positions suivantes (position 2-5). Inclure plus que les seuls correspondants les plus proches nous donne davantage d'aperçus sur les différentes représentations par plongement pour les diverses tâches d'analogie. De plus, lors du calcul des précisions, tous les mots de question d'entrée ont été exclus des résultats. L'omission de cette adaptation a entraîné des résultats beaucoup plus mauvais (un effet également noté dans Linzen (2016)). Le tableau 2 montre les résultats pour les différentes catégories linguistiques (agrégées au niveau des sous-catégories) et types d'embeddings.
+En utilisant l'ensemble de données d'analogies pour l'afrikaans décrit précédemment, la précision pour chaque type de tâche est calculée séparément. Les études précédentes ne rapportent pour la plupart que l'exactitude du mot ayant la plus petite distance euclidienne. Notre évaluation, cependant, comprend deux scores d'exactitude : un pour les correspondances à partir du mot le plus proche (position 1) et un pour les correspondances à partir des mots dans les quatre positions suivantes (position 2-5). Inclure plus que les seuls correspondants les plus proches nous donne davantage d'aperçus sur les différentes représentations par plongement pour les diverses tâches d'analogie. De plus, lors du calcul des précisions, tous les mots de question d'entrée ont été exclus des résultats. L'omission de cette adaptation a entraîné des résultats beaucoup plus mauvais (un effet également noté dans Linzen (2016)). Le tableau 2 montre les résultats pour les différentes catégories linguistiques (agrégées au niveau des sous-catégories) et types d'embeddings.
 
 Dans nos expériences pour l'afrikaans, la tâche et le type de plongement globalement les plus performants sont GloVe sur les tâches sémantiques avec 51,11% d'exactitude, tandis que les pires résultats sont également obtenus avec GloVe, mais sur les tâches de morphologie dérivationnelle (1,11%). Comparés aux résultats pour l'anglais sur le jeu de données Google (allant de près de 60 % (Mikolov et al. 2013a) jusqu'au haut de la fourchette des 60 % (Levy & Goldberg 2014)), il est remarquable de constater à quel point tous les types de plongement performent mal sur toutes les tâches pour l'afrikaans. En comparant nos résultats GloVe avec ceux de Gladkova et al. (2016), plus détaillés, sur BATS, la performance sur l'afrikaans est à nouveau un peu plus faible.
 
@@ -152,7 +152,7 @@ Nos explorations des embeddings en afrikaans ont montré que, de manière simila
 
 En cas de diversité/complexité linguistique, cela signifierait que plus une langue diffère de l'anglais, par exemple d'autres langues sud-africaines comme l'isiZulu ou le Setswana, plus les embeddings de mots doivent être entraînés avec soin et plus ils doivent être évalués de manière critique. Si la rareté des données est en cause (même si 250 millions représente un niveau intermédiaire en termes de ressources), cela n'augure rien de bon pour les langues à ressources limitées lors de la construction puis de l'utilisation de plongements pour des tâches de TAL et/ou pour tenter de comprendre ce qu'ils représentent.
 
-Dans l'ensemble, comme les plongements pour les langues à composition morphologiquement complexes sont substantiellement différents de l'anglais, la façon d'entraîner ces plongements ainsi que la façon dont nous les analysons doivent être repensées, en particulier pour les langues à ressources limitées.
+Dans l'ensemble, comme les plongements pour les langues à morphologie complexe et à composition sont substantiellement différents de l'anglais, la façon d'entraîner ces plongements ainsi que la façon dont nous les analysons doivent être repensées, en particulier pour les langues sous-dotées.
 
 Les travaux futurs incluent la construction d'un ensemble complet d'analogies couvrant plus de catégories linguistiques pertinentes pour l'afrikaans. Étendre ces explorations aux autres langues sud-africaines est également un défi intéressant, surtout compte tenu de leur productivité morphologique élevée en conjonction avec très peu de données.
 
@@ -170,7 +170,7 @@ Ce travail a été rendu possible grâce au soutien financier du National Centre
 
 Allen, C & Hospedales, T 2019, 'Analogies explained: Towards understanding word embeddings' , In: Proceedings of the 36th International Conference on Machine Learning, Long Beach, CA, PMLR, pp. 223-231.
 
-Bengio, Y, Ducharme, R, Vincent, P & Jauvin, C 2003, 'A neural probabilistic language model' , Journal of Machine Learning Research, vol. 3, pp. 1137-1155.
+Bengio, Y, Ducharme, R, Vincent, P & Jauvin, C 2003, 'A neural probabilistic language model' , Journal of Machine Learning Research, vol. 3, pp. 1137–1155.
 
 Bojanowski, P, Grave, E, Joulin, A & Mikolov, T 2017, 'Enriching word vectors with subword information' , Transactions of the Association for Computational Linguistics, vol. 5, pp. 135-146.
 
@@ -182,7 +182,7 @@ Dlamini, S, Jembere, E, Pillay, A & van Niekerk, B 2021, 'isiZulu Word Embedding
 
 Eiselen, R 2022, 'Afrikaans Text Embeddings for Sequence Labelling with Deep Neural Networks' , In: Proceedings of the Southern African Conference for Artificial Intelligence Research 2022, Stellenbosch, South Africa, SACAIR.
 
-Eiselen, R & Puttkammer, MJ 2014, 'Developing Text Resources for Ten South African Languages' , In: Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland, ELRA, pp. 3698-3703.
+Eiselen, R & Puttkammer, MJ 2014, 'Developing Text Resources for Ten South African Languages' , In: Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland, ELRA, pp. 3698–3703.
 
 Gladkova, A, Drozd, A & Matsuoka, S 2016, 'Analogy-based detection of morphological and semantic relations with word embeddings: what works and what doesn't' , In: Proceedings of the NAACL Student Research Workshop, San Diego, CA, ACL, pp. 8-15.
 
@@ -202,13 +202,13 @@ Miaschi, A & Dell'Orletta, F 2020, 'Contextual and non-contextual word embedding
 
 Mikolov, T, Chen, K, Corrado, G & Dean, J 2013a, 'Efficient estimation of word representations in vector space' , In: Proceedings of the International Conference on Learning Representations 2013, Scottsdale, AZ.
 
-Mikolov, T, Sutskever, I, Chen, K, Corrado, GS & Dean, J 2013b, 'Distributed representations of words and phrases and their compositionality ' , Advances in Neural Information Processing Systems, vol. 26, pp. 3111-3119.
+Mikolov, T, Sutskever, I, Chen, K, Corrado, GS & Dean, J 2013b, 'Distributed representations of words and phrases and their compositionality ' , Advances in Neural Information Processing Systems, vol. 26, pp. 3111–3119.
 
-Mikolov, T, Yih, W & Zweig, G 2013c, 'Linguistic regularities in continuous space word representations' , In: Proceedings of the 2013 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Atlanta, GA, ACL, pp. 746-751.
+Mikolov, T, Yih, W & Zweig, G 2013c, 'Linguistic regularities in continuous space word representations' , In: Proceedings of the 2013 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Atlanta, GA, ACL, pp. 746–751.
 
-Pennington, J, Socher, R & Manning, CD 2014, 'Glove: Global vectors for word representation' , In: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), Doha, Qatar, ACL, pp. 1532-1543.
+Pennington, J, Socher, R & Manning, CD 2014, 'Glove: Global vectors for word representation' , In: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), Doha, Qatar, ACL, pp. 1532–1543.
 
-Puttkammer, MJ, Eiselen, R, Hocking, J & Koen, F 2018, 'NLP Web Services for Resource-Scarce Languages' , In: Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics: System Demonstrations, Melbourne, Australia, ACL, pp. 43-49.
+Puttkammer, MJ, Eiselen, R, Hocking, J & Koen, F 2018, 'NLP Web Services for Resource-Scarce Languages' , In: Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics: System Demonstrations, Melbourne, Australia, ACL, pp. 43–49.
 
 Ralethe, S 2020, 'Adaptation of deep bidirectional transformers for Afrikaans language' , In: Proceedings of the 12th Language Resources and Evaluation Conference, Marseille, France, ELRA, pp. 2475-2478.
 

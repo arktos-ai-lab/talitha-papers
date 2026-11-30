@@ -32,7 +32,7 @@ Utafiti huu unajengwa juu ya utafiti wa awali uliofanywa na Kituo cha Ustahimili
 
 Utafiti huu ulitumia ufafanuzi wa Serikali ya Ethiopia wa matamshi ya chuki, kama ulivyowekwa ndani ya Tangazo la Kuzuia na Kukandamiza Matamshi ya Chuki na Taarifa Potofu (Na.1185/2020) (Federal Democratic Republic of Ethiopia, 2020), ambalo linafafanua kama "matamshi ambayo kwa makusudi yanakuza chuki, ubaguzi au mashambulizi dhidi ya mtu au kikundi kinachotambulika cha utambulisho, kwa misingi ya kabila, dini, rangi, jinsia au ulemavu. "
 
-Katika utafiti wetu, tulichunguza matamshi ya chuki katika mitandao ya kijamii inayotumika sana nchini Ethiopia. Tulizingatia kwa uangalifu ufafanuzi wa matamshi ya chuki uliotolewa na Serikali ya Ethiopia, kama ilivyoelezwa hapo juu. Ethiopia ina utofauti mkubwa kwa upande wa lugha zinazotumika, ikiwa na zaidi ya lugha 80 zinazozungumzwa (Leyew, 2020). Kwa sababu za uwezekano na vikwazo vya rasilimali, tuliamua kuzingatia kuchambua maudhui katika lugha nne tu kuu - Kiamhari, Kiafaan Oromo, Kiingereza na Kitigrinya. Uteuzi wa lugha hizi ulitokana na umaarufu wake katika mitandao ya kijamii nchini (Zelalem, 2010).
+Katika utafiti wetu, tulichunguza matamshi ya chuki katika mitandao ya kijamii inayotumika sana nchini Ethiopia. Tulizingatia kwa uangalifu ufafanuzi wa matamshi ya chuki uliotolewa na Serikali ya Ethiopia, kama ilivyoelezwa hapo juu. Ethiopia ina utofauti mkubwa kwa upande wa lugha zinazotumika, ikiwa na zaidi ya lugha 80 zinazozungumzwa (Leyew, 2020). Kwa sababu za uwezekano na vikwazo vya rasilimali, tuliamua kuzingatia kuchambua maudhui katika lugha nne tu kuu—Kiamhari, Kiafaan Oromo, Kiingereza na Kitigrinya. Uteuzi wa lugha hizi ulitokana na umaarufu wake katika mitandao ya kijamii nchini (Zelalem, 2010).
 
 Wakati huo huo, majukwaa matatu tofauti ya mtandaoni yalichaguliwa kama chanzo cha maudhui kwa uchambuzi, yaani X (zamani Twitter), Telegram na Facebook. Majukwaa haya yalichaguliwa kwa kuzingatia matumizi yake makubwa nchini Ethiopia (Daracho, 2020; Asale, 2020), pamoja na uwezo unaotolewa na sera zake kuhusu ukusanyaji wa data na usindikaji (Sosa na Sharoff, 2022; Giglietto et al., 2012). Zaidi ya hayo, hizi zilikuwa tovuti tatu ambazo ziliripotiwa na wahojiwa (katika utafiti wa awali wa CIR) kama mazingira ambayo walikumbana na unyanyasaji mtandaoni (Centre for Information Resilience, 2023).
 
@@ -118,7 +118,7 @@ Kwa kuzingatia wingi mkubwa wa machapisho ya mitandao ya kijamii yanayochapishwa
 
 Leksimu ilitengenezwa kupitia utafiti wa dawati uliotumia utambuzi na uboreshaji wa leksimu zilizopo za matamshi ya chuki (Minale, 2022; Degu, 2022; Getachew, 2020; James, 1998; Jha and Mamidi, 2017; Gashe, 2022; Gao et al., 2017; Peace Tech Lab, 2023; Hatebase.org, 2023; Thalikir, 2016; Centre, 2021; Shariatmadari, 2016; Center for the Advancement of Rights and Democracy, 2023), utambuzi wa maneno muhimu na masimulizi mengine wakati wa mahojiano ya ana kwa ana, yaliyopangwa nusu yaliyofanywa wakati wa utafiti wa awali wa CIR (Centre for Information Resilience, 2023) na mjadala wa meza ya duara uliowaleta pamoja watu 21 kutoka kwa anuwai ya mashirika ya kiraia, mashirika ya Umoja wa Mataifa, na vikundi vya utetezi wa haki za wanawake na wasichana.
 
-Rasimu ya kwanza ya leksikoni ilishirikiwa na washirika, wadau na waliohudhuria mjadala wa meza duara nchini Ethiopia kwa ajili ya maoni. Ilionekana wazi katika hatua hii kwamba kulikuwa na mkanganyiko kuhusu kwa nini baadhi ya maneno yalikuwa yamejumuishwa katika leksikoni, kwani huenda yenyewe pekee yasiwe ni matamshi ya chuki. Ilielezwa kwa wadau kwamba maneno muhimu yatatumika tu kukusanya machapisho mengi iwezekanavyo (mbinu ya kumbuko tambuzi ya juu lakini ushabaha wa chini), na ukaguzi wa kibinadamu bado ni muhimu, kwani tunatambua kwamba—kama ilivyo kwa mbinu yoyote inayotegemea kamusi—maneno mengi muhimu yana utata na hivyo uwepo wake katika chapisho haimaanishi lazima kwamba chapisho hilo lina matamshi ya chuki. Kwa hiyo, wafafanuzi binadamu watachambua ikiwa maudhui kwa hakika yana matamshi ya chuki, kulingana na mpango wa kuweka lebo uliotengenezwa.
+Rasimu ya kwanza ya leksikoni ilishirikiwa na washirika, wadau na waliohudhuria mjadala wa meza duara nchini Ethiopia kwa ajili ya maoni. Ilionekana wazi katika hatua hii kwamba kulikuwa na mkanganyiko kuhusu kwa nini baadhi ya maneno yalikuwa yamejumuishwa katika leksikoni, kwani huenda yenyewe pekee yasiwe ni matamshi ya chuki. Ilielezwa kwa wadau kuwa maneno muhimu yatatumika tu kukusanya machapisho mengi iwezekanavyo (mbinu yenye kiwango cha juu cha urejeshaji lakini usahihi wa chini), na ukaguzi wa kibinadamu bado ni muhimu, kwani tunatambua kuwa—kama ilivyo kwa mbinu yoyote inayotegemea kamusi—maneno mengi muhimu yana utata na hivyo uwepo wake katika chapisho haimaanishi lazima kwamba chapisho hilo lina matamshi ya chuki. Kwa hiyo, wafafanuzi binadamu watachambua ikiwa maudhui kwa hakika yana matamshi ya chuki, kulingana na mpango wa kuweka lebo uliotengenezwa.
 
 Leksikoni iliyopatikana ina maneno muhimu ya uchochezi 2,058 katika lugha nne zilizo katika upeo wa utafiti huu. Tunaamini kwamba, hadi sasa, hii ndiyo leksikoni pana zaidi kwa muktadha wa Ethiopia. Kielelezo 2 na 3 kwa mtiririko huo vinaonyesha idadi na usambazaji wa maneno muhimu yaliyokusanywa kwa kila sifa inayolindwa.
 
@@ -172,7 +172,7 @@ Kutokana na vikwazo vilivyoletwa na rasilimali watu chache zilizopo kwa ufafanuz
 
 ## 5.2. Kazi ya Ufafanuzi
 
-Kazi ya ufafanuzi inahusisha kuandikisha wafafanuzi binadamu stadi ambao wanafahamu kikoa cha maslahi ili kutumia mpango wa kuweka lebo uliotengenezwa kwa ajili ya kubaini kama machapisho katika seti ya data iliyokusanywa yana matamshi ya chuki. Wafafanuzi walitumia Doccano (Nakayama et al., 2018), zana ya ufafanuzi ya Programu huria ambayo tuliitumia kuweka lebo kwenye machapisho katika seti zetu za data kulingana na mpango wetu wa ufafanuzi, yaani, kufafanua walengwa wa matamshi ya chuki (sifa zinazolindwa), aina na asili ya matamshi ya chuki.
+Kazi ya ufafanuzi inahusisha kuandikisha wafafanuzi binadamu stadi ambao wanafahamu kikoa cha maslahi ili kutumia mpango wa kuweka lebo uliotengenezwa kwa ajili ya kubaini kama machapisho katika seti ya data iliyokusanywa yana matamshi ya chuki. Wafafanuzi walitumia Doccano (Nakayama et al., 2018), zana ya ufafanuzi ya programu huria ambayo tuliitumia kuweka lebo kwenye machapisho katika seti zetu za data kulingana na mpango wetu wa ufafanuzi, yaani, kufafanua walengwa wa matamshi ya chuki (sifa zinazolindwa), aina na asili ya matamshi ya chuki.
 
 p06-01.png
 
@@ -252,7 +252,7 @@ Nyenzo hii imefadhiliwa na Maendeleo ya Kimataifa ya Uingereza kutoka kwa serika
 
 Moges Ayele Asale. 2020. The Tributes and Perils of Social Media Use Practices in Ethiopian Sociopolitical Landscape. In Proceedings of the 22nd HCI International Conference, volume 12427, page 199, Copenhagen, Denmark. Springer Nature.
 
-Abinew Ali Ayele, Skadi Dinter, Tadesse Destaw Belay, Tesfa Tegegne Asfaw, Seid Muhie Yimam, and Chris Biemann. 2022. The 5Js in Ethiopia: Amharic Hate Speech Data Annotation using Toloka Crowdsourcing Platform. In Proceedings of the 2022 International Conference on Information and Communication Technology for Development for Africa, pages 114-120. IEEE.
+Abinew Ali Ayele, Skadi Dinter, Tadesse Destaw Belay, Tesfa Tegegne Asfaw, Seid Muhie Yimam, and Chris Biemann. 2022. The 5Js in Ethiopia: Amharic Hate Speech Data Annotation using Toloka Crowdsourcing Platform. In Proceedings of the 2022 International Conference on Information and Communication Technology for Development for Africa, pages 114–120. IEEE.
 
 Weldemariam Bahre. 2022. Hate speech detection from Facebook social media posts and comments in Tigrigna language. Ph.D. thesis, St. Mary's University.
 
@@ -264,37 +264,37 @@ The Wilson Centre. 2021. Malign Creativity: How Gender, Sex, and Lies are Weapon
 
 Centre for Information Resilience. 2023. Silenced, shamed, and threatened: The online abuse of women who participate in Ethiopian public life.
 
-Lisanu Damene Daracho. 2020. Social Media Impact on Social Life of Public Servant in Mari Mansa District, Dawuro Zone, Southern Region, Ethiopia. New Media and Mass Communication, 93:1-7.
+Lisanu Damene Daracho. 2020. Social Media Impact on Social Life of Public Servant in Mari Mansa District, Dawuro Zone, Southern Region, Ethiopia. New Media and Mass Communication, 93:1–7.
 
-NB Defersha and KK Tune. 2021. Detection of Hate Speech Text in Afan Oromo Social Media Using Machine Learning Approach. Indian J Sci Technol, 14(31):2567-78.
+NB Defersha and KK Tune. 2021. Detection of Hate Speech Text in Afan Oromo Social Media Using Machine Learning Approach. Indian J Sci Technol, 14(31):2567–78.
 
 Mekuanent Degu. 2022. Amharic dataset for hate speech detection. Mendeley Data.
 
 Misganaw Delelegn. 2021. Hate Speech Regulation in Ethiopia: Lessons to Be Learned From Other Jurisdictions. Ph.D. thesis, Bahir Dar University.
 
-Mahmoud El-Haj, Udo Kruschwitz, and Chris Fox. 2015. Creating language resources for underresourced languages: methodologies, and experiments with Arabic. Language Resources and Evaluation, 49:549-580.
+Mahmoud El-Haj, Udo Kruschwitz, and Chris Fox. 2015. Creating language resources for under-resourced languages: methodologies, and experiments with Arabic. Language Resources and Evaluation, 49:549–580.
 
 Federal Democratic Republic of Ethiopia. 2020. Hate Speech and Disinformation Prevention and Suppression Proclamation (No. 1185/2020).
 
-Lei Gao, Alexis Kuppersmith, and Ruihong Huang. 2017. Recognizing Explicit and Implicit Hate Speech Using a Weakly Supervised Two-path Bootstrapping Approach. In Proceedings of the 8th International Joint Conference on Natural Language Processing, pages 774-782, Taipei, Taiwan. Asian Federation of Natural Language Processing.
+Lei Gao, Alexis Kuppersmith, and Ruihong Huang. 2017. Recognizing Explicit and Implicit Hate Speech Using a Weakly Supervised Two-path Bootstrapping Approach. In Proceedings of the 8th International Joint Conference on Natural Language Processing, pages 774–782, Taipei, Taiwan. Asian Federation of Natural Language Processing.
 
 S. M. Gashe. 2022. Hate Speech Detection and Classification System in Amharic Text with Deep Learning. List of Amharic Hate Speech Keywords (Lexicons).
 
 Surafel Getachew. 2020. Amharic Facebook Dataset for Hate Speech detection. Mendeley Data.
 
-Fabio Giglietto, Luca Rossi, and Davide Bennato. 2012. The Open Laboratory: Limits and Possibilities of Using Facebook, Twitter, and YouTube as a Research Data Source. Journal of Technology in Human Services, 30(3-4):145-159.
+Fabio Giglietto, Luca Rossi, and Davide Bennato. 2012. The Open Laboratory: Limits and Possibilities of Using Facebook, Twitter, and YouTube as a Research Data Source. Journal of Technology in Human Services, 30(3-4):145–159.
 
 Hatebase.org. 2023. Hatebase.org.
 
-Deborah James. 1998. Gender-linked derogatory terms and their use by women and men. American Speech, 73(4):399-420.
+Deborah James. 1998. Gender-linked derogatory terms and their use by women and men. American Speech, 73(4):399–420.
 
-Akshita Jha and Radhika Mamidi. 2017. When does a compliment become sexist? Analysis and classification of ambivalent sexism using twitter data. In Proceedings of the 2nd Workshop on NLP and Computational Social Science, pages 7-16.
+Akshita Jha and Radhika Mamidi. 2017. When does a compliment become sexist? Analysis and classification of ambivalent sexism using twitter data. In Proceedings of the 2nd Workshop on NLP and Computational Social Science, pages 7–16.
 
-Lata Guta Kanessa and Solomon Gizaw Tulu. 2021. Automatic Hate and Offensive speech detection framework from social media: the case of Afaan Oromoo language. In Proceedings of the 2021 International Conference on Information and Communication Technology for Development for Africa, pages 42-47. IEEE.
+Lata Guta Kanessa and Solomon Gizaw Tulu. 2021. Automatic Hate and Offensive speech detection framework from social media: the case of Afaan Oromoo language. In Proceedings of the 2021 International Conference on Information and Communication Technology for Development for Africa, pages 42–47. IEEE.
 
-György Kovács, Pedro Alonso, and Rajkumar Saini. 2021. Challenges of hate speech detection in social media: Data scarcity, and leveraging external resources. SN Computer Science, 2:1-15.
+György Kovács, Pedro Alonso, and Rajkumar Saini. 2021. Challenges of hate speech detection in social media: Data scarcity, and leveraging external resources. SN Computer Science, 2:1–15.
 
-J. Richard Landis and Gary G. Koch. 1977. The measurement of observer agreement for categorical data. Biometrics, 33(1):159-174.
+J. Richard Landis and Gary G. Koch. 1977. The measurement of observer agreement for categorical data. Biometrics, 33(1):159–174.
 
 Zelealem Leyew. 2020. Language and society in Ethiopia. Bulletin of the Department of Linguistics and Philology 40 years, page 64.
 
@@ -304,15 +304,15 @@ Hiroki Nakayama, Takahiro Kubo, Junya Kamura, Yasufumi Taniguchi, and Xu Liang. 
 
 Peace Tech Lab. 2023. Hateful Speech and Conflict in the Federal Democratic Republic of Ethiopia: A lexicon of hateful of inflammatory words and Phrases.
 
-Thomas Poell and José Van Dijck. 2015. Social media and activist communication. The Routledge companion to alternative and community media, pages 527-537.
+Thomas Poell and José Van Dijck. 2015. Social media and activist communication. The Routledge companion to alternative and community media, pages 527–537.
 
 David Shariatmadari. 2016. Eight words that reveal the sexism at the heart of the English language.
 
-Jose Sosa and Serge Sharoff. 2022. Multimodal Pipeline for Collection of Misinformation Data from Telegram. In Proceedings of the 13th Language Resources and Evaluation Conference, pages 1480-1489, Marseille, France. European Language Resources Association.
+Jose Sosa and Serge Sharoff. 2022. Multimodal Pipeline for Collection of Misinformation Data from Telegram. In Proceedings of the 13th Language Resources and Evaluation Conference, pages 1480–1489, Marseille, France. European Language Resources Association.
 
-Ayisha Tabassum and Rajendra R Patil. 2020. A Survey on Text Pre-Processing & Feature Extraction Techniques in Natural Language Processing. International Research Journal of Engineering and Technology, 7(06):4864-4867.
+Ayisha Tabassum and Rajendra R Patil. 2020. A Survey on Text Pre-Processing & Feature Extraction Techniques in Natural Language Processing. International Research Journal of Engineering and Technology, 7(06):4864–4867.
 
-Tordue Simon Targema and Joseph M Lucas. 2018. Hate speech in readers' comments and the challenge of democratic consolidation in Nigeria: A critical analysis. Jurnal Pengajian Media Malaysia, 20(2):23-38.
+Tordue Simon Targema and Joseph M Lucas. 2018. Hate speech in readers' comments and the challenge of democratic consolidation in Nigeria: A critical analysis. Jurnal Pengajian Media Malaysia, 20(2):23–38.
 
 Thalikir. 2016. Everyday misogyny: 122 subtly sexist words about women and girls (and what to do about them).
 

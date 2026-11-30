@@ -1,6 +1,6 @@
 > Source text of "A novel method for redefining language ecology and endangerment in Nigeria : – towards a geospatial solution" by Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo, https://upjournals.up.ac.za/index.php/dhasa/article/view/3817, licensed https://creativecommons.org/licenses/by-sa/4.0/. Segmented for translation; layout, figures and tables are not reproduced. The original PDF is the reference version.
 
-## A novel method for redefining language ecology and endangerment in Nigeria - towards a geospatial solution
+## A novel method for redefining language ecology and endangerment in Nigeria – towards a geospatial solution
 
 Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo
 
@@ -22,15 +22,15 @@ Language endangerment can be described as a process whereby the vitality of a la
 
 The endangerment status of a language can be classified into five levels as follows (Udoh and Urua, 2015 after Connell 1994):
 
-Moribund - no longer in use, nor transmitted, or are threatened.
+Moribund – no longer in use, nor transmitted, or are threatened.
 
-Retreating - dying in an area but flourishing in another area: intercountry boundaries.
+Retreating – dying in an area but flourishing in another area: inter-country boundaries.
 
-Under-developed - without orthographies, written literature, meta-language.
+Under-developed – without orthographies, written literature, meta-language.
 
-Developing - with fairly-developed orthographies, and which literature tradition and meta-language are in the process of development.
+Developing – with fairly-developed orthographies, and which literature tradition and meta-language are in the process of development.
 
-Infiltrated or pidgin (Blench, Spriggs and Connell 1999) - mostly used in informal conversation.
+Infiltrated or pidgin (Blench, Spriggs and Connell 1999) – mostly used in informal conversation.
 
 The integrity of a language is further enhanced when its status significantly permeates new domains, develops into a language of the educated class, and adopts new societal values (Urua and Ekpenyong, 2018).
 
@@ -38,7 +38,7 @@ Various indices permit the determination of the endangerment status of a languag
 
 Interests in pursuing a spatial solution to language infrastructure development have greatly declined. While most studies concentrate on the use of GIS for literary studies (Kretzschmar, 2013), only three studies to the best of our knowledge are situated within the context of our study and are discussed as follows.
 
-In 2009, the GIS-based Linguistic Geography of Thailand Project was initiated under the sponsorship of Chulalongkorn University with its key aim to promote the use of Geographic Information System (GIS) in linguistics. The project enabled scholars from different fields of knowledge to work together, in this case, geographers and linguists. A series of research work has been conducted since then. The first in the series was the research work of the Word Geography Maps of Thailand project, producing a geographic database of 170 Thai dialect vocabularies based on the data collection in 2002-2003 (Teerarojanarat and Tingsabadh, 2008). The second was the extension work of the first project - the creation of the boundary map of Central and Non-Central Thai Dialects by overlaying 170 map layers (Teerarojanarat and Tingsabadh, 2011).
+In 2009, the GIS-based Linguistic Geography of Thailand Project was initiated under the sponsorship of Chulalongkorn University with its key aim to promote the use of Geographic Information System (GIS) in linguistics. The project enabled scholars from different fields of knowledge to work together, in this case, geographers and linguists. A series of research work has been conducted since then. The first in the series was the research work of the Word Geography Maps of Thailand project, producing a geographic database of 170 Thai dialect vocabularies based on the data collection in 2002-2003 (Teerarojanarat and Tingsabadh, 2008). The second was the extension work of the first project – the creation of the boundary map of Central and Non-Central Thai Dialects by overlaying 170 map layers (Teerarojanarat and Tingsabadh, 2011).
 
 A recent work was the Word Geography Maps of the Northeastern Thai Dialect. In this work, Thai dialect vocabularies in the northeastern region of Thailand based on data collection in 1979 was converted and transformed under a GIS environment to be available in a digital map.
 
@@ -50,7 +50,7 @@ While the foregoing related works concentrate on aspects of map production and a
 
 Nigerian languages have not been adequately harnessed. Although a few of them are developing, several are still at risk of endangerment and death. The indigenous languages archive the rich cultural values of the people and valuable knowledge systems, which are important for development. The death of the languages leads to the loss of the rich cultural heritage of the people. Many of the languages are non-vital because they are used in rather restricted domains, and many have even lost the privilege of intergenerational transfer, a serious threat to the languages, their speakers and humanity. Besides, we lack correct information on the number of languages, not to talk of updates on them. There is no absolute one-to-one mapping between languages and the increasing amount of data on dominant languages on the Web, as there appears to be an unbalanced relationship between languages, as the level of endangerment further widens without notice. Also, no defined criteria/models exist to give immediate and precise picture (in real-time) of how these languages fare and when endangerment happens.
 
-Traditional archiving methods (e.g., use of static media - texts, non-animated images, maps) could not offer real-time processing and visualization of resources through location-based (or spatial) services, as they are limited by the opportunities for language development and internalization. Furthermore, not giving back the products of research to the language community has caused loss of interest in preserving and propagating them into the future. Hence, the urgent need to characterize existing linguistic knowledge and resources, to crucially influence a possible revived use or abandonment of linguistic structures and varieties is pursued in this project.
+Traditional archiving methods (e.g., use of static media – texts, non-animated images, maps) could not offer real-time processing and visualization of resources through location-based (or spatial) services, as they are limited by the opportunities for language development and internalization. Furthermore, not giving back the products of research to the language community has caused loss of interest in preserving and propagating them into the future. Hence, the urgent need to characterize existing linguistic knowledge and resources, to crucially influence a possible revived use or abandonment of linguistic structures and varieties is pursued in this project.
 
 ## 1.2 Project Objectives
 
@@ -84,7 +84,7 @@ This project will be conducted in the 3 Zones of Southern Nigeria made up of 17 
 
 The Research Population: The research population covers the number of people in a community that will be visited by the field assistants in each LGA, as provided by the 2006 census.
 
-Sample and Sampling Procedure: a multi-stage sampling will be adopted. A systematic sampling method will be used to select houses, where every tenth house on the right side of the street will be selected. A stratified random sampling will then be used to select from a range of recipients within the houses - elders, youths, men, women, children from households in the community.
+Sample and Sampling Procedure: a multi-stage sampling will be adopted. A systematic sampling method will be used to select houses, where every tenth house on the right side of the street will be selected. A stratified random sampling will then be used to select from a range of recipients within the houses – elders, youths, men, women, children from households in the community.
 
 The Primary Data: The primary data are the languages spoken by the communities in the 355 local government areas (LGAs).
 
@@ -114,7 +114,7 @@ Evidence from field work and direct observation.
 
 Evidence from other reliable sources.
 
-Very little evidence - a 'best guess'.
+Very little evidence – a 'best guess'.
 
 No data available.
 
@@ -202,6 +202,6 @@ Podobnikar, T., Skofic, J. and Horvat, M., 2009. Mapping and analysing the local
 
 Teerarojanarat, S. and Tingsabadh, K., 2011. Using GIS for linguistic study: a case of dialect change in the northeastern region of Thailand. Procedia-Social and Behavioral Sciences, 21, pp.362-371.
 
-Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21 st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
+Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
 
 Urua, E-A., Ekpenyong, M, 2018, Strengthening Language Documentation in Africa through Effective Cooperative Research. In: Leonard, J. L. and Rialland, A. (eds). Linguistique Africaine - Perspectives Croisees. Journees scientifiques de la societe de linguistique de paris, 113-142.

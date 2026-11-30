@@ -26,7 +26,7 @@ Kwa hiyo, inakuwa muhimu kuchunguza marudio ya maneno kwa ajili ya kuunda vipimo
 
 Kuelewa usomaji wa maandishi ni muhimu nchini Afrika Kusini, ambako viwango vya ujuzi wa kusoma na kuandika miongoni mwa wanafunzi wa lugha ni vya chini mara kwa mara katika lugha mbalimbali, katika madarasa ya lugha ya nyumbani na ya ziada. Wasiwasi huu wa ujuzi duni wa kusoma na kuandika unasisitizwa hasa miongoni mwa wanafunzi wa lugha kama vile wale walio katika madarasa ya Setswana ambao wanaonyesha ustadi mkubwa katika ujuzi wa mazungumzo kuliko wa kusoma (Lekgoko na Winskel, 2008). Kulingana na Mophosho et al. (2019), kulenga katika kuimarisha ustadi wa kusoma, hasa miongoni mwa wanafunzi wa Setswana, ni muhimu.
 
-Ingawa utafiti umefanywa kuhusu uwezo wa kusoma katika Setswana, kama vile kazi ya Pule na Theledi (2023), ambayo inachunguza changamoto katika ustadi wa kusoma na kusisitiza ushawishi wa vipengele vya prosodi katika ufahamu wa Setswana, na utafiti wa Probert (2019), ambao unatetea utafiti unaolengwa kuhusu ujuzi wa kusoma katika Lugha za Afrika, ukibainisha silabi kama vipashio muhimu kwa usomaji uliounganishwa katika isiXhosa na Setswana, bado kuna ukosefu unaoonekana wa maarifa kuhusu mikakati ya kupata ustadi wa kusoma katika Lugha za Afrika ikilinganishwa na lugha zenye rasilimali nyingi kama Kiingereza.
+Ingawa utafiti umefanywa kuhusu uwezo wa kusoma katika Setswana, kama vile kazi ya Pule na Theledi (2023), ambayo inachunguza changamoto katika ustadi wa kusoma na kusisitiza ushawishi wa vipengele vya prosodi katika ufahamu wa Setswana, na utafiti wa Probert (2019), ambao unatetea utafiti unaolengwa kuhusu ujuzi wa kusoma katika lugha za Afrika, ukibainisha silabi kama vipashio muhimu kwa usomaji uliounganishwa katika isiXhosa na Setswana, bado kuna ukosefu unaoonekana wa maarifa kuhusu mikakati ya kupata ustadi wa kusoma katika lugha za Afrika ikilinganishwa na lugha zenye rasilimali nyingi kama Kiingereza.
 
 Katika makala haya, tunatumia korasi kutengeneza orodha ya maneno yanayotumika mara kwa mara katika Setswana. Lengo kuu la kutengeneza orodha hii ni kuwezesha urekebishaji wa faharisi ya usomaji ya Dale-Chall kwa ajili ya Setswana.
 
@@ -44,7 +44,7 @@ Katika mapitio ya vipimo vya usomaji, DuBay (2004) anabainisha kuwa zaidi ya vip
 
 Tunazingatia ufafanuzi wa usomaji wa maandishi uliopendekezwa na Bailin na Grafstein (2001), ambao wanaufafanua kama urahisi wa maandishi kusomwa. Mkazo wetu kwenye usomaji hauenei kwenye ufahamu wa maandishi, uelewekaji, sifa za nje ya maandishi au tabia za msomaji.
 
-Utafutaji wetu wa vipimo vya usomaji kwa lugha za asili za Kiafrika ulifichua angalau vipimo vitatu vya usomaji kwa Kiafrikana. Uchunguzi wa kina wa vipimo vitatu vya usomaji vya Kiafrikana unawasilishwa katika (McDermid Heyns, 2007). Kimsingi, vipimo vitatu vya usomaji kwa Kiafrikana vilipata msukumo kutoka kwa kipimo cha Kiingereza cha FleschReading Ease.
+Utafutaji wetu wa vipimo vya usomaji kwa lugha za asili za Kiafrika ulifichua angalau vipimo vitatu vya usomaji kwa Kiafrikana. Uchunguzi wa kina wa vipimo vitatu vya usomaji vya Kiafrikana unawasilishwa katika (McDermid Heyns, 2007). Kimsingi, vipimo vitatu vya usomaji kwa Kiafrikana vilichota msukumo kutoka kwa kipimo cha Kiingereza cha Flesch-Reading Ease.
 
 Zaidi ya hayo, maendeleo ya hivi karibuni yanaonyesha mipango ya kuunda vipimo tisa vya usomaji kwa Kisotho (Sibeko, 2023; Sibeko na Van Zaanen, 2022). Vipimo hivi vinajumuisha metriki nne zenye msingi wa taarifa za silabi, metriki nne zenye msingi wa urefu wa neno, na metriki moja yenye msingi wa orodha ya marudio. Kwa kusudi hili, Sibeko na De Clercq (2023) walitengeneza orodha ya maneno yanayotumika mara kwa mara katika Kisotho, iliyokusudiwa kuingizwa katika uundaji wa faharisi ya Dale-Chall kwa Kisotho. Vivyo hivyo, juhudi katika makala hii zinaelekezwa kwenye uundaji wa orodha ya marudio ili kujumuishwa katika faharisi ya Dale-Chall kwa Setswana.
 
@@ -152,7 +152,7 @@ Zaidi ya hayo, ingawa vokali fulani za Setswana zinaweza kuunda maneno katika mu
 
 Kuna makubaliano ya jumla kwamba lugha za Sotho-Tswana hazina sheria mahususi za kudhibiti tahajia ya maneno ya mkopo (Chokoe, 2020). Ukosefu huu wa kanuni wazi ulijidhihirisha katika orodha yetu ya awali, na kusababisha tahajia mbalimbali za neno 'Afrika.' Tulibaini angalau tofauti nne za tahajia, zikiwemo 'Africa,' 'Aferika,' 'Aforika,' na 'Afrika,' huku tahajia ya 'Afrika' ikionyesha marudio ya juu zaidi. Tahajia hizi mbalimbali pia zinahusishwa na istilahi zinazohusiana kama vile 'Afrikaborwa,' 'Afrikan,' 'Pan-Afrikan,' 'MoAfrikan,' 'MaAfrikan,' na nyinginezo. Vivyo hivyo, tofauti za ziada za tahajia huzalisha maneno yanayofanana, kama inavyoonekana kwa 'MoAforikaborwa' na 'MaAforikaborwa,' yote mawili yakiwepo kwenye orodha. Kama Sibeko na De Clercq (2023), tulihifadhi tofauti zote za tahajia mradi tu zilikuwa sehemu ya orodha ya awali ya maneno yaliyotumiwa mara kwa mara.
 
-Tulishangaa kukutana na neno lililoandikwa vibaya, yaani 'bosetphaba', ambalo, baada ya uchambuzi wa kimuktadha, lilibainika kuwa linatokana na mkusanyiko wa NCHLT. Umbo sahihi ni 'bosetšhaba', lenye maana ya 'kitaifa'. Kwa kulitambua kama kosa la uchapaji, tumeondoa ingizo hili kutoka kwenye orodha yetu ya sasa.
+Tulishangaa kukutana na neno lililoandikwa vibaya, yaani 'bosetphaba', ambalo, baada ya uchambuzi wa kimuktadha, lilibainika kuwa linatokana na korasi ya NCHLT. Umbo sahihi ni 'bosetšhaba', lenye maana ya 'kitaifa'. Kwa kulitambua kama kosa la uchapaji, tumeondoa ingizo hili kutoka kwenye orodha yetu ya sasa.
 
 Zaidi ya hayo, tuliona ujumuishaji wa maneno yaliyounganishwa kwa kistari kama vile 'ba-na-le' na 'bokonebophirima'. Ili kudumisha mkazo katika maneno binafsi, tumeamua kuondoa viingizo vya maneno ambatani kutoka kwenye orodha yetu.
 
@@ -190,7 +190,7 @@ Ingawa utafiti wetu ulizuiliwa na ukosefu wa maandishi asilia yaliyoandikwa kwa 
 
 Kwa kujenga juu ya kazi yetu ya sasa, tunabuni njia kadhaa za utafiti wa baadaye ambao utachangia katika maendeleo yanayoendelea ya vipimo vya usomaji wa Setswana na tafiti pana za kiisimu. Tafiti linganishi na lugha nyingine za Kisotho-Tswana, kama vile Sepedi na Sesotho, zitatambua mifumo ya kiisimu inayoshirikishwa na kutathmini uwezo wa kujumlisha wa orodha za maneno za kawaida na vipimo vya usomaji katika lugha hizi.
 
-Zaidi ya hayo, kupanua uchanganuzi wa orodha ya marudio kama ile iliyopendekezwa katika makala hii ili kujumuisha aina mbalimbali za maandiko, ikiwemo nyenzo za kielimu, makala ya habari, na kazi za fasihi, kutachukua upana wa matumizi ya lugha ya Setswana na kuhakikisha utumikaji wa vipimo vya usomaji katika miktadha mbalimbali. Hata hivyo, uchunguzi wa mbinu za ustadi wa kusoma katika Lugha za Afrika, kama inavyotetewa na Probert (2019), unasalia kuwa wa lazima.
+Zaidi ya hayo, kupanua uchanganuzi wa orodha ya marudio kama ile iliyopendekezwa katika makala hii ili kujumuisha aina mbalimbali za maandiko, ikiwemo nyenzo za kielimu, makala ya habari, na kazi za fasihi, kutachukua upana wa matumizi ya lugha ya Setswana na kuhakikisha utumikaji wa vipimo vya usomaji katika miktadha mbalimbali. Hata hivyo, uchunguzi wa mbinu za ustadi wa kusoma katika lugha za Afrika, kama inavyotetewa na Probert (2019), unasalia kuwa wa lazima.
 
 ## Maelezo
 
@@ -200,41 +200,41 @@ Zaidi ya hayo, kupanua uchanganuzi wa orodha ya marudio kama ile iliyopendekezwa
 
 ## 7. Marejeo
 
-Željko Agic and Ivan Vulic. 2019. Jw300: A widecoverage parallel corpus for low-resource languages. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 3204-3210. Association for Computational Linguistics.
+Željko Agic and Ivan Vulic. 2019. Jw300: A wide-coverage parallel corpus for low-resource languages. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 3204–3210. Association for Computational Linguistics.
 
 Jaco Badenhorst and Febe De Wet. 2022. NCHLT auxiliary speech data for ASR technology development in South Africa. Data in Brief, 41:107860.
 
-Alan Bailin and Ann Grafstein. 2001. The linguistic assumptions underlying readability formulae: A critique. Language & Communication, 21(3):285-301.
+Alan Bailin and Ann Grafstein. 2001. The linguistic assumptions underlying readability formulae: A critique. Language & Communication, 21(3):285–301.
 
-William. G Bennett, Maxine Diemer, Justine Kerford, Tracy Probert, and Tsholofelo Wesi. 2016. Setswana (South African). Journal of the International Phonetic Association, 46:235-246.
+William. G Bennett, Maxine Diemer, Justine Kerford, Tracy Probert, and Tsholofelo Wesi. 2016. Setswana (South African). Journal of the International Phonetic Association, 46:235–246.
 
 Marc Brysbaert, Matthias Buchmeier, Markus Conrad, Arthur M Jacobs, Jens Bölte, and Andrea Böhl. 2011. The word frequency effect. Experimental psychology.
 
-Xiaobin Chen and Detmar Meurers. 2016. Characterizing text difficulty with word frequencies. In Proceedings of the 11th workshop on innovative use of nlp for building educational applications, pages 84-94.
+Xiaobin Chen and Detmar Meurers. 2016. Characterizing text difficulty with word frequencies. In Proceedings of the 11th workshop on innovative use of nlp for building educational applications, pages 84–94.
 
-Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130-138.
+Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130–138.
 
-Kevyn Collins-Thompson. 2014. Computational assessment of text readability: A survey of current and future research. ITL-International Journal of Applied Linguistics, 165(2):97-135.
+Kevyn Collins-Thompson. 2014. Computational assessment of text readability: A survey of current and future research. ITL-International Journal of Applied Linguistics, 165(2):97–135.
 
 Scott A Crossley, Aron Heintz, Joon Choi, Jordan Batchelor, Mehrnoush Karimi, and Agnes Malatinszky. 2021. The commonlit ease of readability (clear) corpus. In EDM.
 
-Edgar Dale and Jeanne Sternlicht Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37-54.
+Edgar Dale and Jeanne Sternlicht Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37–54.
 
-Orphée De Clercq and Véronique Hoste. 2016. All mixed up? Finding the optimal feature set for general readability prediction and its application to English and Dutch. Computational Linguistics, 42(3):457-490.
+Orphée De Clercq and Véronique Hoste. 2016. All mixed up? Finding the optimal feature set for general readability prediction and its application to English and Dutch. Computational Linguistics, 42(3):457–490.
 
 William H DuBay. 2004. The principles of readability. Technical report, Impact Information, Costa Mesa.
 
 Bernardt Duvenhage. 2019. Short text language identification for under resourced languages. arXiv preprint arXiv:1911.07555.
 
-Roald Eiselen and Martin Puttkamer. 2014. Developing text resources for ten South African languages. In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland, pages 3698-3703, Paris. European Language Resources Association (ELRA).
+Roald Eiselen and Martin Puttkamer. 2014. Developing text resources for ten South African languages. In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland, pages 3698–3703, Paris. European Language Resources Association (ELRA).
 
 Luke Fraser. 2023. These are the most spoken languages in South Africa. Technical report, BusinessTech. Accessed: 11 Jan 2024.
 
-Revathi Gopal, Mahendran Maniam, Noor Alhusna Madzlan, Siti Shuhaida binti Shukor, and Kanmani Neelamegam. 2021. Readability formulas: An analysis into reading index of prose forms. Studies in English Language and Education, 8(3):972-985.
+Revathi Gopal, Mahendran Maniam, Noor Alhusna Madzlan, Siti Shuhaida binti Shukor, and Kanmani Neelamegam. 2021. Readability formulas: An analysis into reading index of prose forms. Studies in English Language and Education, 8(3):972–985.
 
 Geoffrey Leech, Paul Rayson, et al. 2014. Word frequencies in written and spoken English: Based on the British National Corpus. Routledge.
 
-Olemme Lekgoko and Heather Winskel. 2008. Learning to read Setswana and English: Crosslanguage transference of letter knowledge, phonological awareness and word reading skills. Perspectives in Education, 26(4):57-73.
+Olemme Lekgoko and Heather Winskel. 2008. Learning to read Setswana and English: Crosslanguage transference of letter knowledge, phonological awareness and word reading skills. Perspectives in Education, 26(4):57–73.
 
 Vukosi Marivate, Moseli Mots'Oehli, Valencia Wagner, Richard Lastrucci, and Isheanesu Dzingirai. 2023. Puoberta: Training and evaluation of a curated language model for setswana. In Artificial Intelligence Research. SACAIR 2023. Communications in Computer and Information Science.
 
@@ -246,31 +246,31 @@ Cindy McKellar. 2022. Autshumato Monolingual Sesotho Corpus. ONLINE. South Afric
 
 Cindy Mckellar. 2023. Autshumato English-Sesotho Parallel Corpora. Southern African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500. 12185/577[Lastmodified:15Dec.2022].
 
-Munyane Mophosho, Lesedi L Sebole, and Katijah Khoza-Shangase. 2019. The reading comprehension of grade 5 Setswana-speaking learners in rural schools in South Africa: Does home language matter? Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 35(3):59-73.
+Munyane Mophosho, Lesedi L Sebole, and Katijah Khoza-Shangase. 2019. The reading comprehension of grade 5 Setswana-speaking learners in rural schools in South Africa: Does home language matter? Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 35(3):59–73.
 
 Neil Newbold and Lee Gillam. 2010. Populating a framework for readability analysis: Word frequency = word difficulty.
 
 Thapelo Otlogetswe. 2001. The BNC design as a model for a setswana language corpus. extraction, page 1.
 
-Tracy N Probert. 2019. A comparison of the early reading strategies of isiXhosa and Setswana first language learners. South African Journal of Childhood Education, 9(1):1-12.
+Tracy N Probert. 2019. A comparison of the early reading strategies of isiXhosa and Setswana first language learners. South African Journal of Childhood Education, 9(1):1–12.
 
-Violet Maphefo Sefolaro Pule and Kgomotso Theledi. 2023. The impact of the presence of prosodic features (tone markings) on comprehending Setswana words in reading. African Journal of Inter/Multidisciplinary Studies, 5(1):1-12.
+Violet Maphefo Sefolaro Pule and Kgomotso Theledi. 2023. The impact of the presence of prosodic features (tone markings) on comprehending Setswana words in reading. African Journal of Inter/Multidisciplinary Studies, 5(1):1–12.
 
-Luz Rello, Ricardo Baeza-Yates, Laura DempereMarco, and Horacio Saggion. 2013. Frequent words improve readability and short words improve understandability for people with dyslexia. In Human-Computer Interaction–INTERACT 2013: 14th IFIP TC 13 International Conference, Cape Town, South Africa, September 2-6, 2013, Proceedings, Part IV 14, pages 203-219. Springer.
+Luz Rello, Ricardo Baeza-Yates, Laura DempereMarco, and Horacio Saggion. 2013. Frequent words improve readability and short words improve understandability for people with dyslexia. In Human-Computer Interaction–INTERACT 2013: 14th IFIP TC 13 International Conference, Cape Town, South Africa, September 2-6, 2013, Proceedings, Part IV 14, pages 203–219. Springer.
 
 Johannes Sibeko. 2023. Using classical readability formulas to measure text readability in Sesotho. In Tomaž Erjavec and Maria Eskevich, editors, Selected papers from the CLARIN Annual Conference 2022, volume 198, pages 120--132. Linköping Electronic Conference Proceedings, Prague, Czechia.
 
-Johannes Sibeko and Orphée De Clercq. 2023. A corpus-based list of frequently used words in Sesotho. In Proceedings of the Fourth workshop on Resources for African Indigenous Language (RAIL 2023), Dubrovnik, Croatia, pages 32-41, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
+Johannes Sibeko and Orphée De Clercq. 2023. A corpus-based list of frequently used words in Sesotho. In Proceedings of the Fourth workshop on Resources for African Indigenous Language (RAIL 2023), Dubrovnik, Croatia, pages 32–41, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
 
-Johannes Sibeko and Menno Van Zaanen. 2022. Developing a text readability system for Sesotho based on classical readability metrics. In Digital Humanities Conference: Responding to Asian diversity, Book of Abstracts, volume 2022, pages 571-572. Short Paper. Available at: https://dh-abstracts.library.virginia.edu/works?keywords=11133
+Johannes Sibeko and Menno Van Zaanen. 2022. Developing a text readability system for Sesotho based on classical readability metrics. In Digital Humanities Conference: Responding to Asian diversity, Book of Abstracts, volume 2022, pages 571–572. Short Paper. Available at: https://dh-abstracts.library.virginia.edu/works?keywords=11133
 
 Accessed: 15 Apr. 2023.
 
-Terry Smith. 2016. The problems with current readability methods and formulas: missing that usability design. In 2016 IEEE International Professional Communication Conference (IPCC), pages 1-4. IEEE.
+Terry Smith. 2016. The problems with current readability methods and formulas: missing that usability design. In 2016 IEEE International Professional Communication Conference (IPCC), pages 1–4. IEEE.
 
-George Spache. 1953. A new readability formula for primary-grade reading materials. The Elementary School Journal, 53(7):410-413.
+George Spache. 1953. A new readability formula for primary-grade reading materials. The Elementary School Journal, 53(7):410–413.
 
-Walter JB Van Heuven, Pawel Mandera, Emmanuel Keuleers, and Marc Brysbaert. 2014. Subtlex-uk: A new and improved word frequency database for british english. Quarterly journal of experimental psychology, 67(6):1176-1190.
+Walter JB Van Heuven, Pawel Mandera, Emmanuel Keuleers, and Marc Brysbaert. 2014. Subtlex-uk: A new and improved word frequency database for british english. Quarterly journal of experimental psychology, 67(6):1176–1190.
 
 ## 8. Marejeo ya Rasilimali za Lugha
 

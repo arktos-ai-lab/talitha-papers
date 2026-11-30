@@ -14,7 +14,7 @@ Université du Québec à Montréal
 
 ## Muhtasari
 
-Makala hii inawasilisha kikagua tahajia na zana ya usahihishaji iliyoundwa mahsusi kwa Wolof, lugha inayozungumzwa isiyowakilishwa vya kutosha barani Afrika. Kikagua tahajia kinachopendekezwa kinatumia mchanganyiko wa muundo wa data wa trie, upangaji programu shirikishi, na umbali wa Levenshtein uliopimwa ili kutoa mapendekezo kwa maneno yaliyoandikwa vibaya. Tuliunda nyenzo mpya za kiisimu kwa Wolof, kama vile leksimu na korasi ya maneno yaliyoandikwa vibaya, kwa kutumia mbinu ya nusu-otomatiki inayochanganya mbinu za ufafanuzi wa kibinadamu na za kiotomatiki. Licha ya data chache inayopatikana kwa lugha ya Wolof, utendaji wa kikagua tahajia ulionyesha Usahihi wa utabiri wa 98.31% na Usahihi wa pendekezo wa 93.33%.
+Makala hii inawasilisha kikagua tahajia na zana ya usahihishaji iliyoundwa mahsusi kwa Wolof, lugha inayozungumzwa isiyowakilishwa vya kutosha barani Afrika. Kikagua tahajia kinachopendekezwa kinatumia mchanganyiko wa muundo wa data wa trie, upangaji programu shirikishi, na umbali wa Levenshtein uliopimwa ili kutoa mapendekezo kwa maneno yaliyoandikwa vibaya. Tuliunda nyenzo mpya za kiisimu kwa Wolof, kama vile leksimu na korasi ya maneno yaliyoandikwa vibaya, kwa kutumia mbinu ya nusu-otomatiki inayochanganya mbinu za ufafanuzi wa kibinadamu na za kiotomatiki. Licha ya data chache inayopatikana kwa lugha ya Wolof, utendaji wa kikagua tahajia ulionyesha usahihi wa utabiri wa 98.31% na usahihi wa pendekezo wa 93.33%.
 
 Lengo letu kuu linasalia kuwa ufufuaji na uhifadhi wa Wolof kama lugha ya Kiasili na inayozungumzwa barani Afrika, ikitoa juhudi zetu za kuunda nyenzo mpya za kiisimu. Kazi hii inawakilisha mchango muhimu kwa ukuaji wa zana na nyenzo za kikompyuta kwa lugha ya Wolof na inatoa msingi imara kwa tafiti za baadaye katika uwanja wa kikagua tahajia na usahihishaji kiotomatiki.
 
@@ -22,7 +22,7 @@ Lengo letu kuu linasalia kuwa ufufuaji na uhifadhi wa Wolof kama lugha ya Kiasil
 
 Utofauti wa kiisimu katika Uchakataji wa Lugha Asilia (NLP) ni muhimu ili kuwezesha mawasiliano kati ya watumiaji tofauti na hivyo ukuzaji wa zana za kiisimu zitakazohudumia ujumuishaji wa jamii mbalimbali. Tafiti kadhaa za utafiti kwa lugha yenye rasilimali chache zimeibuka; hata hivyo lugha za Asili na Zinazotishiwa Kutoweka barani Afrika zimepuuzwa, ingawa utajiri wa kitamaduni na kilugha unaozihifadhi hauna kifani.
 
-Lugha ya Wolof, lugha maarufu katika Afrika Magharibi inayozungumzwa na karibu watu milioni 10 duniani kote, ni lingua franca maarufu sana katika nchi za bara la Afrika, kama vile Senegal, Gambia na Mauritania. Inatumika kama lahaja kuu ya Senegal (Diouf et al., 2017), ikitokea katika tawi la Senegambia la familia ya lugha pana ya Lugha za Kiniger-Kongo. Zaidi ya hayo, lugha hiyo imetambuliwa rasmi katika Afrika Magharibi (Eberhard et al., 2019). Kwa hiyo haishangazi kwamba matumizi makubwa ya Wolof ndani ya eneo hilo yameifanya itambuliwe kuwa ya umuhimu mkubwa.
+Lugha ya Wolof, lugha maarufu katika Afrika Magharibi inayozungumzwa na karibu watu milioni 10 duniani kote, ni lingua franca maarufu sana katika nchi za bara la Afrika, kama vile Senegal, Gambia na Mauritania. Inatumika kama lahaja kuu ya Senegal (Diouf et al., 2017), ikitokea katika tawi la Senegambia la familia ya lugha pana ya lugha za Kiniger-Kongo. Zaidi ya hayo, lugha hiyo imetambuliwa rasmi katika Afrika Magharibi (Eberhard et al., 2019). Kwa hiyo haishangazi kwamba matumizi makubwa ya Wolof ndani ya eneo hilo yameifanya itambuliwe kuwa ya umuhimu mkubwa.
 
 Kama lugha kadhaa za Asili na zinazozungumzwa za Afrika, Wolof inatoa changamoto na masuala mengi, miongoni mwake ni ukosefu wa rasilimali na zana za kilugha. Aidha, inatofautishwa na mfumo wake tofauti wa toni unaotumia vokali za puani. Mwandiko wa Wolof unajumuisha jumla ya fonimu konsonanti 45, ambazo zimegawanywa zaidi katika kategoria (Cissé, 2004). Jedwali la 1 linaonyesha konsonanti mbalimbali za Kiwolofu na uainishaji wake husika.
 
@@ -38,7 +38,7 @@ p02-01.png
 
 Jedwali la 2: Irabu za Kiwolofu na Uainishaji
 
-Mchango wetu mkuu katika makala haya, ni uundaji wa nyenzo mpya kwa ajili ya lugha ya Wolof. Hasa, tumeunda kikagua tahajia kwa ajili ya usahihishaji otomatiki wa maandishi ya Wolof, pamoja na mkusanyiko wa maneno yaliyoandikwa vibaya ambao utawawezesha watafiti kutathmini utendaji wa mifumo ya usahihishaji otomatiki ya baadaye. Zaidi ya hayo, tumeunda leksimu ya Wolof ambayo inaweza kutumika kwa aina mbalimbali za kazi zaidi ya usahihishaji otomatiki, kama vile tafsiri ya mashine ya neva, utambuzi wa usemi otomatiki, n.k.
+Mchango wetu mkuu katika makala haya, ni uundaji wa nyenzo mpya kwa ajili ya lugha ya Wolof. Hasa, tumeunda kikagua tahajia kwa ajili ya usahihishaji otomatiki wa maandishi ya Wolof, pamoja na korasi ya maneno yaliyoandikwa vibaya ambayo itawawezesha watafiti kutathmini utendaji wa mifumo ya usahihishaji otomatiki ya baadaye. Zaidi ya hayo, tumeunda leksimu ya Wolof ambayo inaweza kutumika kwa aina mbalimbali za kazi zaidi ya usahihishaji otomatiki, kama vile tafsiri ya mashine ya neva, utambuzi wa usemi otomatiki, n.k.
 
 Nyenzo ambazo zimeundwa katika kipindi chote cha utafiti huu zinafanywa kupatikana kwa umma kwenye GitHub, hivyo kuwezesha usambazaji mpana na kuwezesha uzalishwaji tena wa matokeo ya utafiti.
 
@@ -96,7 +96,7 @@ Awamu ya usawazishaji katika hatua yetu ya uchakataji wa awali hubadilisha maand
 
 Ubadilishaji wa herufi kubwa kuwa ndogo ni muhimu kwa sababu mbinu nyingi za NLP huchukulia maneno yaliyoandikwa kwa herufi tofauti kama vitu tofauti, na kubadilisha maandishi kuwa na herufi ndogo hufuta athari ya utofauti wa herufi kwenye uchambuzi (HaCohen-Kerner et al., 2020).
 
-Kwa kuondoa maneno kutoka lugha za kigeni, tunalenga kuhakikisha kwamba maandishi yanayochambuliwa yako katika lugha lengwa pekee na kupunguza athari za maneno ambayo huenda yasiwe na umuhimu wa semantiki katika muktadha wa lugha ya Kiwolofu. Hii huongeza Usahihi wa uchambuzi na kupunguza uwezekano wa kuingiza makosa katika matokeo.
+Kwa kuondoa maneno kutoka lugha za kigeni, tunalenga kuhakikisha kwamba maandishi yanayochambuliwa yako katika lugha lengwa pekee na kupunguza athari za maneno ambayo huenda yasiwe na umuhimu wa semantiki katika muktadha wa lugha ya Kiwolofu. Hii huongeza usahihi wa uchambuzi na kupunguza uwezekano wa kuingiza makosa katika matokeo.
 
 ## 3.2.3 Ugawaji wa Maneno
 
@@ -106,7 +106,7 @@ Kuna mbinu mbalimbali zinazotumika kwa ugawaji wa tokeni ambazo hutofautiana kul
 
 Mchakato wa ugawaji wa tokeni husababisha vipashio vinavyoweza kuanzia herufi binafsi au maneno hadi vishazi au hata sentensi kamili. Hata hivyo, ugawaji wa maneno ndio aina inayotumika zaidi ya ugawaji katika mifumo ya kikagua tahajia, kwani hutenganisha maandishi kuwa maneno binafsi na hutoa msingi imara wa utambuzi wa makosa ya tahajia (Mosavi Miangah, 2013; Rahman et al., 2021; Abdulrahman and Hassani, 2022).
 
-Ugawaji wa maneno sio tu unaboresha Usahihi na ufanisi wa mchakato wa kikagua tahajia bali pia unaruhusu uchambuzi wa muktadha ambamo kila neno linatokea. Hii inawezesha mfumo wa kikagua tahajia kutoa mapendekezo yenye taarifa zaidi kwa masahihisho sahihi ya tahajia, hatimaye kuboresha Usahihi wa matokeo.
+Ugawaji wa maneno sio tu unaboresha usahihi na ufanisi wa mchakato wa kikagua tahajia bali pia unaruhusu uchambuzi wa muktadha ambamo kila neno linatokea. Hii inawezesha mfumo wa kikagua tahajia kutoa mapendekezo yenye taarifa zaidi kwa masahihisho sahihi ya tahajia, hatimaye kuboresha usahihi wa matokeo.
 
 Katika uchunguzi wa sasa, tunatekeleza mchakato wa ugawaji wa tokeni kwa kuzingatia ugawaji katika kiwango cha neno.
 
@@ -168,11 +168,11 @@ Katika awamu ifuatayo ya mbinu yetu, maneno yanayowezekana kuwa sahihi yaliyozal
 
 ## 4 Tathmini
 
-Ili kutathmini utendaji wa mfumo wetu wa kikagua tahajia, kwanza tuliunda mkusanyiko wa maneno yaliyoandikwa vibaya, kisha tukachagua vipimo vya tathmini vinavyofaa, na hatimaye, tukatekeleza vipimo vilivyochaguliwa ili kutathmini utendaji wa mfumo.
+Ili kutathmini utendaji wa mfumo wetu wa kikagua tahajia, kwanza tuliunda korasi ya maneno yaliyoandikwa vibaya, kisha tukachagua vipimo vya tathmini vinavyofaa, na hatimaye, tukatekeleza vipimo vilivyochaguliwa ili kutathmini utendaji wa mfumo.
 
-## 4.1 Uundaji wa Mkusanyiko wa Maneno Yaliyoandikwa Vibaya
+## 4.1 Uzalishaji wa Korasi ya Maneno Yaliyoandikwa Vibaya
 
-Uundaji wa Mkusanyiko wa Maneno Yaliyoandikwa Vibaya ulifuata mbinu sawa na uundaji wa leksimu ya Kiwolofu. Tulitumia mbinu mseto ya ufafanuzi kwa mkono na wa kiotomatiki, ikifuatiwa na usahihishaji. Mbinu hiyo ilihusisha uteuzi wa maneno ya Kiwolofu yanayoandikwa vibaya kwa kawaida yaliyogunduliwa kupitia mitandao ya kijamii, tovuti za kidini, na tovuti za habari. Kwa kila makosa ya kuandika, tuliongeza marekebisho yake kwa mkono. Mchakato huu ulisababisha kuundwa kwa korasi inayojumuisha maneno 3070, ikiwa na maneno sahihi 1075 na maneno batili 1995. Umbali wa uhariri kati ya maneno yaliyoandikwa vibaya na maumbo yake yaliyosahihishwa umewasilishwa katika Jedwali la 5.
+Uundaji wa Korasi ya Maneno Yaliyoandikwa Vibaya ulifuata mbinu sawa na uundaji wa leksimu ya Kiwolofu. Tulitumia mbinu mseto ya ufafanuzi kwa mkono na wa kiotomatiki, ikifuatiwa na usahihishaji. Mbinu hiyo ilihusisha uteuzi wa maneno ya Kiwolofu yanayoandikwa vibaya kwa kawaida yaliyogunduliwa kupitia mitandao ya kijamii, tovuti za kidini, na tovuti za habari. Kwa kila makosa ya kuandika, tuliongeza marekebisho yake kwa mkono. Mchakato huu ulisababisha kuundwa kwa korasi inayojumuisha maneno 3070, ikiwa na maneno sahihi 1075 na maneno batili 1995. Umbali wa uhariri kati ya maneno yaliyoandikwa vibaya na maumbo yake yaliyosahihishwa umewasilishwa katika Jedwali la 5.
 
 p06-02.png
 
@@ -180,7 +180,7 @@ Jedwali la 5: Umbali wa uhariri wa makosa ya tahajia dhidi ya masahihisho yake
 
 ## 4.2 Uchaguzi wa Vipimo vya Tathmini
 
-Kuna vigezo mbalimbali vinavyohitaji kuzingatiwa wakati wa kutathmini vyombo vya kusahihisha herufi. Vipimo vya kawaida, vikijumuisha Kumbuko tambuzi na Ushabaha, vimetumika sana kwa muda mrefu kupima ustadi wa kiisimu wa zana hizo. hata hivyo, kwa mtazamo unaozingatia matumizi, vigezo hivi vya tathmini vina mapungufu kutokana na kukosekana kwa vigeu fulani vya kimsingi katika tathmini ya vikagua tahajia ndani ya vipimo hivi.
+Kuna vigezo mbalimbali vinavyohitaji kuzingatiwa wakati wa kutathmini vyombo vya kusahihisha herufi. Vipimo vya kawaida, vikijumuisha kumbuko tambuzi na ushabaha, vimetumika sana kwa muda mrefu kupima ustadi wa kiisimu wa zana hizo. hata hivyo, kwa mtazamo unaozingatia matumizi, vigezo hivi vya tathmini vina mapungufu kutokana na kukosekana kwa vigeu fulani vya kimsingi katika tathmini ya vikagua tahajia ndani ya vipimo hivi.
 
 Ili kubaini uaminifu wa kikagua tahajia chetu, tulitumia vipimo vilivyopendekezwa katika (Starlander and Popescu-Belis, 2002), (Voorhees and Garofolo, 2000), (Paggio and Music, 1998), (Paggio and Underwood, 1998), (King, 1999) pamoja na hatua zifuatazo:
 
@@ -262,13 +262,13 @@ Jedwali 6: Vipimo vya utendaji wa kifaa cha kusahihisha herufi
 
 Alama ya kumbuko tambuzi ya 95.16% (R<sub>c</sub>) na 100% (R<sub>i</sub>) inaonyesha asili kamili ya leksimu inayotumiwa na kikagua tahajia, pamoja na hali yake isiyoharibika kwa kiasi.
 
-Kikagua tahajia kinaonyesha kiwango cha kipekee cha Ushabaha, kikiwa na alama ya 100% (P<sub>c</sub>) na 97.46% (P<sub>i</sub>), ikionyesha utegemevu wake katika kutambua kwa usahihi makosa ya tahajia pamoja na maneno halali. Alama za kipimo cha F za 97.52% (F mc) na 98.71% (F mi) zinaonyesha kwamba kikagua tahajia kinaepuka mikakati rahisi, na hivyo kuhakikisha ufanisi wake.
+Kikagua tahajia kinaonyesha kiwango cha kipekee cha ushabaha, kikiwa na alama ya 100% (P<sub>c</sub>) na 97.46% (P<sub>i</sub>), ikionyesha utegemevu wake katika kutambua kwa usahihi makosa ya tahajia pamoja na maneno halali. Alama za kipimo cha F za 97.52% (F mc) na 98.71% (F mi) zinaonyesha kwamba kikagua tahajia kinaepuka mikakati rahisi, na hivyo kuhakikisha ufanisi wake.
 
-Alama ya Usahihi wa pendekezo (SA) ya kikagua tahajia ya 93.33% inathibitisha ufaafu na ukweli wa mbadala unaowezekana zaidi kwa neno lililoandikwa vibaya linalowasilishwa kwa mtumiaji wa mwisho.
+Alama ya usahihi wa pendekezo (SA) ya kikagua tahajia ya 93.33% inathibitisha ufaafu na ukweli wa mbadala unaowezekana zaidi kwa neno lililoandikwa vibaya linalowasilishwa kwa mtumiaji wa mwisho.
 
 Alama ya wastani wa cheo cha usawa (MRR) ya 96.04% inaangazia ubora wa mpangilio wa mapendekezo yanayowasilishwa na kikagua tahajia.
 
-Hatimaye, utendaji wa jumla wa kiisimu wa kikagua tahajia, kama unavyoonyeshwa na alama yake ya Usahihi wa utabiri (P A) ya 98.31%, uko katika kiwango cha kuridhisha sana.
+Hatimaye, utendaji wa jumla wa kiisimu wa kikagua tahajia, kama unavyoonyeshwa na alama yake ya usahihi wa utabiri (P A) ya 98.31%, uko katika kiwango cha kuridhisha sana.
 
 ## 4.3.2 Uchambuzi wa makosa
 
@@ -278,7 +278,7 @@ p08-03.png
 
 Jedwali la 7: Umbali wa uhariri wa makosa ya tahajia yenye mapendekezo yasiyo sahihi
 
-Baada ya uchunguzi wa kina wa matokeo yaliyoonyeshwa, tuligundua kwa mshangao kwamba hakukuwa na uwiano muhimu wa mstari kati ya umbali wa uhariri wa neno lililoandikwa vibaya na uwezekano wa kikagua tahajia kutoa mapendekezo yasiyo sahihi. Matokeo haya yanapatana na yale yaliyoonyeshwa katika Jedwali la 5. Idadi kubwa ya maneno katika mkusanyiko wetu wa maneno yaliyoandikwa vibaya ilikuwa na umbali wa uhariri wa 3, jambo ambalo liliongeza uwezekano wa kikagua tahajia kutoa pendekezo lisilo sahihi kwa maneno yaliyoandikwa vibaya yenye umbali wa uhariri wa 3. Zaidi ya hayo, kwa kuwa maneno yaliyoandikwa vibaya yenye umbali wa uhariri wa 11, 12, na 13 yalikuwa na uwakilishi mdogo katika mkusanyiko wetu, mapendekezo ya kikagua tahajia kwa maneno haya yote yalikuwa sahihi. Hii inaimarisha hitimisho letu kwamba kadiri marudio ya maneno yaliyoandikwa vibaya yenye umbali maalum wa uhariri yanavyokuwa juu, ndivyo uwezekano wa kikagua tahajia kutoa mapendekezo yasiyo sahihi kwa maneno yaliyoandikwa vibaya yenye umbali huo huo wa uhariri unavyoongezeka.
+Baada ya uchunguzi wa kina wa matokeo yaliyoonyeshwa, tuligundua kwa mshangao kwamba hakukuwa na uwiano muhimu wa mstari kati ya umbali wa uhariri wa neno lililoandikwa vibaya na uwezekano wa kikagua tahajia kutoa mapendekezo yasiyo sahihi. Matokeo haya yanapatana na yale yaliyoonyeshwa katika Jedwali la 5. Idadi kubwa ya maneno katika korasi yetu ya maneno yaliyoandikwa vibaya ilikuwa na umbali wa uhariri wa 3, jambo ambalo liliongeza uwezekano wa kikagua tahajia kutoa pendekezo lisilo sahihi kwa maneno yaliyoandikwa vibaya yenye umbali wa uhariri wa 3. Zaidi ya hayo, kwa kuwa maneno yaliyoandikwa vibaya yenye umbali wa uhariri wa 11, 12, na 13 yalikuwa na uwakilishi mdogo katika korasi yetu, mapendekezo ya kikagua tahajia kwa maneno haya yote yalikuwa sahihi. Hii inaimarisha hitimisho letu kwamba kadiri marudio ya maneno yaliyoandikwa vibaya yenye umbali maalum wa uhariri yanavyokuwa juu, ndivyo uwezekano wa kikagua tahajia kutoa mapendekezo yasiyo sahihi kwa maneno yaliyoandikwa vibaya yenye umbali huo huo wa uhariri unavyoongezeka.
 
 ## 5 Mapungufu
 
@@ -294,7 +294,7 @@ Makala hii iliwasilisha kikagua tahajia kipya kwa lugha ya Wolof, ambacho kimeon
 
 Matokeo ya utafiti huu yanatoa ushahidi thabiti wa uwezo wa kifaa cha kusahihisha herufi kwa lugha ya Wolof, na kufungua njia za uboreshaji zaidi na uchunguzi.
 
-Kwa utafiti wa baadaye, itakuwa ya manufaa kuchunguza athari za kuongeza leksika na korasi ya maneno yaliyoandikwa vibaya kwenye utendaji wa kikagua tahajia. Zaidi ya hayo, ulinganisho wa utendaji wa kikagua tahajia na mbinu nyingine za kukagua tahajia zinazotumiwa katika lugha zenye rasilimali chache, kama vile Lugha za Afrika za Asili, unaweza kutoa maarifa muhimu kuhusu nguvu na udhaifu wa mkabala wa sasa. Ujumuishaji wa mbinu za kisasa, ukizingatia muktadha, kama zile zinazotegemea ujifunzaji wa mashine na Mitandao ya Neva ya Kina, ndani ya kikagua tahajia unaweza pia kuchunguzwa ili kuongeza zaidi uwezo wake.
+Kwa utafiti wa baadaye, itakuwa ya manufaa kuchunguza athari za kuongeza leksika na korasi ya maneno yaliyoandikwa vibaya kwenye utendaji wa kikagua tahajia. Zaidi ya hayo, ulinganisho wa utendaji wa kikagua tahajia na mbinu nyingine za kukagua tahajia zinazotumiwa katika lugha zenye rasilimali chache, kama vile lugha za Afrika za Asili, unaweza kutoa maarifa muhimu kuhusu nguvu na udhaifu wa mkabala wa sasa. Ujumuishaji wa mbinu za kisasa, ukizingatia muktadha, kama zile zinazotegemea ujifunzaji wa mashine na Mitandao ya Neva ya Kina, ndani ya kikagua tahajia unaweza pia kuchunguzwa ili kuongeza zaidi uwezo wake.
 
 ## Shukrani
 
@@ -314,23 +314,23 @@ Pia tunawashukuru washiriki wa jamii ya Wolof kwa kutoa muda wao, hekima, na uta
 
 ## Marejeo
 
-Roshna Omer Abdulrahman and Hossein Hassani. 2022. A language model for spell checking of educational texts in kurdish (sorani). 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages, SIGUL 2022 - Held in Conjunction with the International Conference on Language Resources and Evaluation, LREC 2022 - Proceedings, pages 189-198.
+Roshna Omer Abdulrahman and Hossein Hassani. 2022. A language model for spell checking of educational texts in kurdish (sorani). 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages, SIGUL 2022 - Held in Conjunction with the International Conference on Language Resources and Evaluation, LREC 2022 - Proceedings, pages 189–198.
 
-Anthony Almudevar. 2001. A dynamic programming algorithm for the optimal control of piecewise deterministic markov processes. SIAM Journal on Control and Optimization, 40(2):525-539.
+Anthony Almudevar. 2001. A dynamic programming algorithm for the optimal control of piecewise deterministic markov processes. SIAM Journal on Control and Optimization, 40(2):525–539.
 
-Yukino Baba and Hisami Suzuki. 2012. How are spelling errors generated and corrected? A study of corrected and uncorrected spelling errors using keystroke logs. In Proceedings of the 50th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 373-377, Jeju Island, Korea. Association for Computational Linguistics.
+Yukino Baba and Hisami Suzuki. 2012. How are spelling errors generated and corrected? A study of corrected and uncorrected spelling errors using keystroke logs. In Proceedings of the 50th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 373–377, Jeju Island, Korea. Association for Computational Linguistics.
 
-Jon L. Bentley and Robert Sedgewick. 1997. Fast algorithms for sorting and searching strings. Proceedings of the Annual ACM-SIAM Symposium on Discrete Algorithms, pages 360-369.
+Jon L. Bentley and Robert Sedgewick. 1997. Fast algorithms for sorting and searching strings. Proceedings of the Annual ACM-SIAM Symposium on Discrete Algorithms, pages 360–369.
 
-Burton H. Bloom. 1970. Space/Time trade-offs in hash coding with allowable errors. Communications of the ACM, 13(7):422-426.
+Burton H. Bloom. 1970. Space/Time trade-offs in hash coding with allowable errors. Communications of the ACM, 13(7):422–426.
 
 Boago Okgetheng, G. Malema, Ariq Ahmer, Boemo Lenyibi, and Ontiretse Ishmael. 2022. Bantu Spell Checker and Corrector using Modified Edit Distance Algorithm (MEDA). Data Science and Machine Learning.
 
 Mamadou Cissé. 2004. Dictionnaire Francais-Wolof, 2.éd. révisée et augmentée edition. Dictionnaires des Langues O. Langues et MOndes, L'Asiatheque, Paris.
 
-Mary Dalrymple, Maria Liakata, and Lisa Mackie. 2006. Tokenization and morphological analysis for Malagasy. In International Journal of Computational Linguistics & Chinese Language Processing, Volume 11, Number 4, December 2006, pages 315-332.
+Mary Dalrymple, Maria Liakata, and Lisa Mackie. 2006. Tokenization and morphological analysis for Malagasy. In International Journal of Computational Linguistics & Chinese Language Processing, Volume 11, Number 4, December 2006, pages 315–332.
 
-Ibrahima Diouf, Cheikh Tidiane Ndiaye, and Ndèye Binta Dieme. 2017. Dynamique et transmission linguistique au Sénégal au cours des 25 dernières années. Cahiers québécois de démographie, 46(2):197-217.
+Ibrahima Diouf, Cheikh Tidiane Ndiaye, and Ndèye Binta Dieme. 2017. Dynamique et transmission linguistique au Sénégal au cours des 25 dernières années. Cahiers québécois de démographie, 46(2):197–217.
 
 Jean Léopold Diouf and Tōkyō Gaikokugo Daigaku. Ajia Afurika Gengo Bunka Kenkyūjo. 2001. Dictionnaire wolof : wolof-français, français-wolof. 39. Institute for the Study of Languages and Cultures of Asia and Africa (ILCAA), Tokyo University of Foreign Studies, Tokyo.
 
@@ -338,11 +338,11 @@ David Eberhard, Gary Simons, and Chuck Fennig. 2019. Ethnologue: Languages of th
 
 A. Fal, R. Santos, and J.L. Doneux. 1990. Dictionnaire Wolof-Français: Suivi d'un Index Français-Wolof. Karthala, 22-24, boulevard Arago, 75013 Paris.
 
-Jianhua Feng, Jiannan Wang, and Guoliang Li. 2012. Trie-join: A trie-based method for efficient string similarity joins. The VLDB Journal, 21(4):437-461.
+Jianhua Feng, Jiannan Wang, and Guoliang Li. 2012. Trie-join: A trie-based method for efficient string similarity joins. The VLDB Journal, 21(4):437–461.
 
-Hendri Gayo and Pratomo Widodo. 2018. An Analysis of Morphological and Syntactical Errors on the English Writing of Junior High School Indonesian Students. International Journal of Learning, Teaching and Educational Research, 17(4):58-70.
+Hendri Gayo and Pratomo Widodo. 2018. An Analysis of Morphological and Syntactical Errors on the English Writing of Junior High School Indonesian Students. International Journal of Learning, Teaching and Educational Research, 17(4):58–70.
 
-Dan Gusfield. 1997. Algorithms on strings, trees, and sequences: Computer science and computational biology. SIGACT News, 28(4):41-60.
+Dan Gusfield. 1997. Algorithms on strings, trees, and sequences: Computer science and computational biology. SIGACT News, 28(4):41–60.
 
 Yaakov HaCohen-Kerner, Daniel Miller, and Yair Yigal. 2020. The influence of preprocessing on text classification using a bag-of-words representation. PloS one, 15(5):e0232525.
 
@@ -352,36 +352,36 @@ M King. 1999. Evaluation design: The EAGLES framework. In Proceedings of the Kon
 
 Donald Knuth. 1998. Art of computer programming, the: Volume 3: Sorting and searching, 2nd edition. edition. Addison-Wesley Professional.
 
-Karen Kukich. 1992. Techniques for automatically correcting words in text. Acm Computing Surveys, 24(4):377-439.
+Karen Kukich. 1992. Techniques for automatically correcting words in text. Acm Computing Surveys, 24(4):377–439.
 
-Vladimir I. Levenshtein. 1965. Binary codes capable of correcting deletions, insertions, and reversals. Soviet physics. Doklady, 10:707-710.
+Vladimir I. Levenshtein. 1965. Binary codes capable of correcting deletions, insertions, and reversals. Soviet physics. Doklady, 10:707–710.
 
 Alla Lo, Cheikh Bamba Dione, Mathieu Mangeot, Mouhamadou Khoule, Sokhna Bao-Diop, Mame-Thierno Cissé, et al. 2016. Correction orthographique pour la langue wolof: état de l'art et perspectives. In JEP-TALN-RECITAL 2016: Traitement Automatique Des Langues Africaines TALAF 2016.
 
-Jean-Jacques M'eric. 2014. A spell-checker and thesaurus for Bambara (Bamanankan) (Un v'erificateur orthographique pour la langue bambara) [in French]. TALAf@TALN, pages 141-146.
+Jean-Jacques M'eric. 2014. A spell-checker and thesaurus for Bambara (Bamanankan) (Un v'erificateur orthographique pour la langue bambara) [in French]. TALAf@TALN, pages 141–146.
 
-John T. M. Merrill. 2021. The evolution of consonant mutation and noun class marking in Wolof. Diachronica, 38(1):64-110.
+John T. M. Merrill. 2021. The evolution of consonant mutation and noun class marking in Wolof. Diachronica, 38(1):64–110.
 
 Roger Mitton. 1996. English Spelling and the Computer. Studies in Language and Linguistics. Longman, London; New York.
 
-Tayebeh Mosavi Miangah. 2013. FarsiSpell: A spell-checking system for Persian using a large monolingual corpus. Literary and Linguistic Computing, 29(1):56-73.
+Tayebeh Mosavi Miangah. 2013. FarsiSpell: A spell-checking system for Persian using a large monolingual corpus. Literary and Linguistic Computing, 29(1):56–73.
 
-Patrizia Paggio and Bradley Music. 1998. Evaluation in the SCARRIE project. International Conference on Language Resources and Evaluation, Granada, Spain, pages 277-282.
+Patrizia Paggio and Bradley Music. 1998. Evaluation in the SCARRIE project. International Conference on Language Resources and Evaluation, Granada, Spain, pages 277–282.
 
-Patrizia Paggio and Nancy L. Underwood. 1998. Validating the TEMAA LE evaluation methodology: A case study on Danish spelling checkers. Natural Language Engineering, 4(3):211-228.
+Patrizia Paggio and Nancy L. Underwood. 1998. Validating the TEMAA LE evaluation methodology: A case study on Danish spelling checkers. Natural Language Engineering, 4(3):211–228.
 
-James L. Peterson. 1980. Computer programs for detecting and correcting spelling errors. Communications of The Acm, 23(12):676-687.
+James L. Peterson. 1980. Computer programs for detecting and correcting spelling errors. Communications of The Acm, 23(12):676–687.
 
 Zahra Rahimi and Mohammad Mehdi Homayounpour. 2022. The impact of preprocessing on word embedding quality: A comparative study. Language Resources and Evaluation.
 
-Md. Mijanur Rahman, Hasan Mahmud, Razia Sultana Rupa, and Mahnuma Rahman Rinty. 2021. A robust bangla spell checker for search engine. In 2021 6th International Conference on Communication and Electronics Systems (ICCES), pages 1329-1334.
+Md. Mijanur Rahman, Hasan Mahmud, Razia Sultana Rupa, and Mahnuma Rahman Rinty. 2021. A robust bangla spell checker for search engine. In 2021 6th International Conference on Communication and Electronics Systems (ICCES), pages 1329–1334.
 
-Lawaly Salifou and Harouna Naroua. 2014. Design and Implementation of a Spell Checker for Hausa Language ('Etude et conception d'un correcteur orthographique pour la langue haoussa) [in French]. TALAf@TALN, pages 147-158.
+Lawaly Salifou and Harouna Naroua. 2014. Design and Implementation of a Spell Checker for Hausa Language ('Etude et conception d'un correcteur orthographique pour la langue haoussa) [in French]. TALAf@TALN, pages 147–158.
 
-Marianne Starlander and Andrei Popescu-Belis. 2002. Corpus-based evaluation of a French spelling and grammar checker. Proceedings of the 3rd International Conference on Language Resources and Evaluation, LREC 2002, pages 268-274.
+Marianne Starlander and Andrei Popescu-Belis. 2002. Corpus-based evaluation of a French spelling and grammar checker. Proceedings of the 3rd International Conference on Language Resources and Evaluation, LREC 2002, pages 268–274.
 
-Pius Ten Hacken and Cornelia Tschichold. 2001. Word Manager and CALL: Structured access to the lexicon as a tool for enriching learners' vocabulary. ReCALL, 13(1):121-131.
+Pius Ten Hacken and Cornelia Tschichold. 2001. Word Manager and CALL: Structured access to the lexicon as a tool for enriching learners' vocabulary. ReCALL, 13(1):121–131.
 
 S. Vienney. 2004. Correction Automatique : Bilan et Perspectives. Presses universitaires de Franche-Comté.
 
-Ellen Voorhees and John Garofolo. 2000. The TREC Spoken Document Retrieval Track. Bulletin of the American Society for Information Science and Technology, 26(5):18-19.
+Ellen Voorhees and John Garofolo. 2000. The TREC Spoken Document Retrieval Track. Bulletin of the American Society for Information Science and Technology, 26(5):18–19.

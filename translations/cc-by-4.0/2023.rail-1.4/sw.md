@@ -20,7 +20,7 @@ LACITO, CNRS
 
 ## Muhtasari
 
-Makala haya yanaelezea SpeechReporting Corpus, mkusanyiko wa mtandaoni wa korasi zilizofafanuliwa kwa ajili ya aina mbalimbali za matukio ya mazungumzo. Korasi hizo zina hadithi za kimapokeo kutoka lugha 7 za Afrika Magharibi ambazo hazijasomwa sana. Mbali na thamani yake kwa isimu ya kinadharia, hasa kwa ajili ya utafiti wa usemi ulioripotiwa, hifadhidata hii ni rasilimali muhimu kwa ajili ya uhifadhi wa urithi wa kitamaduni usioonekana wa lugha za wachache na kwa ajili ya kuendeleza na kujaribu zana za kikompyuta zinazoweza kutumika kwa lugha mbalimbali.
+Makala haya yanaelezea SpeechReporting Corpus, mkusanyiko wa mtandaoni wa korasi zilizofafanuliwa kwa ajili ya aina mbalimbali za matukio ya mazungumzo. Korasi hizo zina hadithi za kimapokeo kutoka lugha 7 za Afrika Magharibi ambazo hazijasomwa sana. Mbali na thamani yake kwa isimu ya kinadharia, hasa kwa ajili ya utafiti wa usemi ulioripotiwa, hifadhidata hii ni rasilimali muhimu kwa ajili ya uhifadhi wa urithi wa kitamaduni usioshikika wa lugha za wachache na kwa ajili ya kuendeleza na kujaribu zana za kikompyuta zinazoweza kutumika kwa lugha mbalimbali.
 
 ## 1 Utangulizi
 
@@ -28,11 +28,11 @@ Miaka hamsini ya hivi karibuni yameona ongezeko la nia katika masuala ya kutowek
 
 SpeechReporting Corpus (Nikitina et al., 2022) inachunguza uhusiano kati ya mazoea mahususi ya mazungumzo ambayo yanawakilisha kiini cha upitishaji wa maarifa ya kimapokeo na mikakati ya kiisimu inayohusishwa nayo, ikizingatia tatizo moja mahususi: kuripoti kwa mazungumzo katika usimuliaji wa kimapokeo wa mdomo katika Afrika Magharibi, "bara la mdomo kwa ubora" na makao ya utamaduni wa mdomo tajiri na changamfu (Scheub, 1985; Finnegan, 2007, inter alia).
 
-Makala hii imepangwa kama ifuatavyo: katika Sehemu ya 2 tunajadili kwa nini database ya SpeechReporting ni muhimu hasa kwa Afrika ya Magharibi. Sehemu ya 3 imejitolea kwa utungaji wa hifadhidata. Mtiririko wetu wa kazi na zana zinaelezewa katika Sehemu ya 4, wakati Sehemu ya 5 inaonyesha baadhi ya kanuni za msingi za ufafanuzi wa mazungumzo yaliyoripotiwa. Katika Sehemu 6, twaonyesha jinsi sehemu ya mahusiano ya mtandaoni ya corpus inavyofanya kazi. Katika Sehemu ya 7, twatoa kielezi juu ya jinsi corpus iwezavyo kutumiwa kwa ajili ya kusambazwa miongoni mwa jumuiya za lugha ili kuhifadhi na kusaidia kuhifadhi urithi wa kitamaduni usioharibika. Sehemu ya 8 inahitimisha makala.
+Makala hii imepangwa kama ifuatavyo: katika Sehemu ya 2 tunajadili kwa nini database ya SpeechReporting ni muhimu hasa kwa Afrika ya Magharibi. Sehemu ya 3 imejitolea kwa utungaji wa hifadhidata. Mtiririko wetu wa kazi na zana zinaelezewa katika Sehemu ya 4, wakati Sehemu ya 5 inaonyesha baadhi ya kanuni za msingi za ufafanuzi wa mazungumzo yaliyoripotiwa. Katika Sehemu ya 6, tunaonyesha jinsi kiolesura cha mtandaoni cha korasi kinavyofanya kazi. Katika Sehemu ya 7, twaonyesha jinsi korasi iwezavyo kutumiwa kwa usambazaji miongoni mwa jumuiya za lugha ili kuhifadhi kwenye kumbukumbu na kusaidia kuhifadhi urithi wa kitamaduni usioshikika. Sehemu ya 8 inahitimisha makala.
 
 ## 2 Tamaduni za usimuliaji hadithi za Afrika Magharibi
 
-Katika jamii za jadi za vijijini za Afrika Magharibi, hisia kali ya upotezaji inahusiana na kupungua kwa jukumu linalochukuliwa na mazoea ya mawasiliano yenye umuhimu wa kitamaduni: hata katika jamii zinazobaki na utaratibu wa kijamii na uchumi wa jadi, mazoea ya kitamaduni ya Magharibi ya kisasa yanaingia katika maisha ya kila siku kwa aina mpya za burudani (runinga, redio) na elimu (masomo ya aina ya Magharibi yanayolazimishwa). Chini ya shinikizo kutoka kwa mazoea mapya haya, aina za jadi za usambazaji wa maarifa – ikiwa ni pamoja na mbinu za kusimulia hadithi na kufundisha – hupoteza umuhimu, na hatimaye zinaweza kuacha kutumika.
+Katika jamii za jadi za vijijini za Afrika Magharibi, hisia kali ya upotezaji inahusiana na kupungua kwa jukumu linalochukuliwa na mazoea ya mawasiliano yenye umuhimu wa kitamaduni: hata katika jamii zinazobaki na utaratibu wa kijamii na uchumi wa jadi, mazoea ya kitamaduni ya Magharibi ya kisasa yanaingia katika maisha ya kila siku kwa aina mpya za burudani (runinga, redio) na elimu (masomo ya aina ya Magharibi yanayolazimishwa). Chini ya shinikizo kutoka kwa mazoea haya mapya, aina za jadi za usambazaji wa maarifa – ikiwa ni pamoja na mbinu za kusimulia hadithi na kufundisha – huwa zisizo muhimu, na hatimaye zinaweza kuacha kutumika.
 
 Katika jamii nyingi za kienyeji kote Afrika, usimulizi wa hadithi ni zaidi ya burudani pendwa. Ukizingatiwa kama sehemu muhimu ya urithi wa kitamaduni, hutumika kama chombo kikuu cha upitishaji wa maarifa ya kitamaduni. Maadili ya kusimulia hadithi yamekusanya mbinu maalum za lugha zinazojibu mahitaji ya mazoezi maalum ya uzalishaji na utendaji wa maandishi. Kadiri tamaduni za usimulizi wa hadithi zinavyotoweka pamoja na vizazi vya wazee wa wazungumzaji, hubeba pamoja nazo safu ya zana za kiisimu ambazo mbinu hizo maalum zilitegemea (Nikitina, 2018).
 
@@ -40,7 +40,7 @@ Ingawa mila za mdomo za Afrika Magharibi zimepata umakini mkubwa kutoka kwa wana
 
 ## 3 Muundo wa hifadhidata
 
-Korasi ya SpeechReporting ina korasi ndogo nyingi za hadithi za kitamaduni za watu, zilizofafanuliwa kwa idadi ya matukio ya mazungumzo kwa kutumia programu na zana za ELAN-CorpA (Chanard, 2015; Nikitina et al., 2019). Inasasishwa mara kwa mara na data mpya zinazopatikana, ikiwa ni pamoja na data kutoka kwa lugha mpya. Mradi kwa sasa unahusisha lugha 11 tofauti, ambapo 7 zinazungumzwa Afrika Magharibi. Maandishi yote yamenakiliwa, yamefafanuliwa kwa maelezo mafupi, yametafsiriwa, na yamefafanuliwa. Jedwali la 1 linaorodhesha Lugha za Afrika Magharibi katika hifadhidata, uhusiano wao wa kijenetiki na nchi ambako zinazungumzwa.
+Korasi ya SpeechReporting ina korasi ndogo nyingi za hadithi za kitamaduni za watu, zilizofafanuliwa kwa idadi ya matukio ya mazungumzo kwa kutumia programu na zana za ELAN-CorpA (Chanard, 2015; Nikitina et al., 2019). Inasasishwa mara kwa mara na data mpya zinazopatikana, ikiwa ni pamoja na data kutoka kwa lugha mpya. Mradi kwa sasa unahusisha lugha 11 tofauti, ambapo 7 zinazungumzwa Afrika Magharibi. Maandishi yote yamenakiliwa, yamefafanuliwa kwa maelezo mafupi, yametafsiriwa, na yamefafanuliwa. Jedwali la 1 linaorodhesha lugha za Afrika Magharibi katika hifadhidata, uhusiano wao wa kijenetiki na nchi ambako zinazungumzwa.
 
 p02-01.png
 
@@ -108,7 +108,7 @@ Kwa sasa, kiolesura cha korasi kinapatikana kwa Kiingereza na Kirusi. Kiolesura 
 
 Watumiaji walengwa wa SpeechReporting Corpus ni wanaisimu na wanaanthropolojia ambao wanavutiwa na masimulizi ya kimapokeo.
 
-Mbali na matumizi ya kitaaluma, korasi hii ni chanzo muhimu cha nyenzo kwa jamii za lugha ili kudumisha lugha zao na mila zao za lugha; kwanza kabisa, kwa kuwa na ufikiaji wa mtandaoni wa vipindi vya masimulizi vilivyorekodiwa vya baadhi ya hadithi zao za kale. Aidha, tunatengeneza vifaa, kama vile vitabu vya hadithi, ambavyo jamii zinaweza kutumia kwa madhumuni ya elimu. Zaidi ya hayo, mradi wetu umepokea ufadhili wa ziada kutoka kwa programu ya Humanités Numériques et Science Ouverte ya Sorbonne Nouvelle huko Paris kwa kutengeneza video za YouTube zenye uhuishaji wa hadithi za watu zilizorekodiwa na kueneza kati ya jamii za lugha na wasikilizaji wengi zaidi.
+Mbali na matumizi ya kitaaluma, korasi hii ni chanzo muhimu cha nyenzo kwa jamii za lugha ili kudumisha lugha zao na mila zao za lugha; kwanza kabisa, kwa kuwa na ufikiaji wa mtandaoni wa vipindi vya masimulizi vilivyorekodiwa vya baadhi ya hadithi zao za kale. Zaidi ya hayo, tunatengeneza nyenzo, kama vile vitabu vya hadithi, ambavyo jamii zinaweza kutumia kwa madhumuni ya kielimu. Zaidi ya hayo, mradi wetu umepokea ufadhili wa ziada kutoka kwa programu ya Humanités Numériques et Science Ouverte ya Sorbonne Nouvelle huko Paris kwa kutengeneza video za YouTube zenye uhuishaji wa hadithi za watu zilizorekodiwa na kueneza kati ya jamii za lugha na wasikilizaji wengi zaidi.
 
 Zaidi ya hayo, upatikanaji wa data za kiisimu zilizofunguliwa na zilizo na maelezo ya lugha za Afrika za wachache ni muhimu kwa maendeleo ya teknolojia zinazotegemea ujifunzaji wa mashine, ambazo kwa sasa hazina uwakilishi wa kutosha wa lugha hizi.
 
@@ -142,21 +142,21 @@ Uwiano wa masomo mbalimbali ni changamoto nyingine: aina ya data inayofaa kwa us
 
 ## Marejeo
 
-Chukwuma Azuonye. 1999. Igbo stories and storytelling. Traditional Storytelling Today: An International Sourcebook, pages 33-40.
+Chukwuma Azuonye. 1999. Igbo stories and storytelling. Traditional Storytelling Today: An International Sourcebook, pages 33–40.
 
 Mellonee Victoria Burnim. 1976. Songs in Mende Folktales. Madison: University of Wisconsin.
 
-Christian Chanard. 2015. ELAN-CorpA: Lexicon-aided annotation in ELAN. In Corpus-based Studies of Lesser-described Languages, pages 311-332. John Benjamins.
+Christian Chanard. 2015. ELAN-CorpA: Lexicon-aided annotation in ELAN. In Corpus-based Studies of Lesser-described Languages, pages 311–332. John Benjamins.
 
 Christian Chanard. 2019. ELAN Tools: Python tools for ELAN. Online access: https://llacan.cnrs.fr/res_manuels_en.php, last accessed 13/02/2023.
 
-Donald J Cosentino. 1980. Lele Gbomba and the style of Mende baroque. African Arts, 13(3):54-55.
+Donald J Cosentino. 1980. Lele Gbomba and the style of Mende baroque. African Arts, 13(3):54–55.
 
-Marie-Catherine de Marneffe, Christopher D. Manning, Joakim Nivre, and Daniel Zeman. 2021. Universal Dependencies. Computational Linguistics, 47(2):255-308.
+Marie-Catherine de Marneffe, Christopher D. Manning, Joakim Nivre, and Daniel Zeman. 2021. Universal Dependencies. Computational Linguistics, 47(2):255–308.
 
 Ruth Finnegan. 1967. Limba stories and story-telling. Oxford: Clarendon Press.
 
-Ruth Finnegan. 1970. A note on oral tradition and historical evidence. History and Theory, 9(2):195-201.
+Ruth Finnegan. 1970. A note on oral tradition and historical evidence. History and Theory, 9(2):195–201.
 
 Ruth Finnegan. 1977. Oral poetry: Its nature, significance and social context.
 
@@ -164,15 +164,15 @@ Ruth Finnegan. 2007. The oral and beyond: doing things with words in Africa. Jam
 
 Ruth Finnegan. 2012. Oral literature in Africa. Open Book Publishers.
 
-Ken Hale. 1992. Endangered languages: On endangered languages and the safeguarding of diversity. language, 68(1):1-42.
+Ken Hale. 1992. Endangered languages: On endangered languages and the safeguarding of diversity. language, 68(1):1–42.
 
 John Hatton. 2013. Saymore: Language documentation productivity [Computer software].
 
-Gordon Innes. 1965. The function of the song in Mende folktales. Sierra Leone Language Review, 4:54-63.
+Gordon Innes. 1965. The function of the song in Mende folktales. Sierra Leone Language Review, 4:54–63.
 
 n.a. 2022. ELAN (Version 6.4) [Computer software].
 
-Tatiana Nikitina. 2018. When linguists and speakers do not agree: The endangered grammar of verbal art in West Africa. Journal of Linguistic Anthropology, pages 197-220.
+Tatiana Nikitina. 2018. When linguists and speakers do not agree: The endangered grammar of verbal art in West Africa. Journal of Linguistic Anthropology, pages 197–220.
 
 Tatiana Nikitina, Ekaterina Aplonova, Abbie Jordanoska, Izabela andHantgan-Sonko, Guillaume Guitang, Olga Kuznetsova, Elena Perekhvalskaya, and Lacina Silué. 2022. The speechreporting corpus: Discourse reporting in storytelling.
 
@@ -182,4 +182,4 @@ Harold Scheub. 1985. A review of African oral traditions and literature. African
 
 Han Sloetjes and Peter Wittenburg. 2008. Annotation by category-ELAN and ISO DCR. In 6th international Conference on Language Resources and Evaluation (LREC 2008).
 
-Stef Spronck and Tatiana Nikitina. 2019. Reported speech forms a dedicated syntactic domain. Linguistic Typology, 23:119-159.
+Stef Spronck and Tatiana Nikitina. 2019. Reported speech forms a dedicated syntactic domain. Linguistic Typology, 23:119–159.

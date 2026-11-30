@@ -21,11 +21,11 @@ Grammatical Framework, treebank sambamba, sarufi ya kikompyuta
 
 ## 1. Utangulizi
 
-IsiZulu na Siswati ni Lugha za Kibantu za Kusini ambazo ni za kundi la Nguni, na kwa hivyo ni lugha zenye mofolojia tajiri ambazo zina mfumo wa ngeli ambao kwa upande wake huzalisha upatanisho wa viambishi. Lugha za Nguni zina tahajia unganishi na pia zinaonyesha uambishaji mkubwa wa kimofofonolojia, na kusababisha tokeni ndefu ambazo uchanganuzi wa kimofolojia wake si rahisi.
+IsiZulu na Siswati ni lugha za Kibantu za Kusini ambazo ni za kundi la Nguni, na kwa hivyo ni lugha zenye mofolojia tajiri ambazo zina mfumo wa ngeli ambao kwa upande wake huzalisha upatanisho wa viambishi. Lugha za Nguni zina tahajia unganishi na pia zinaonyesha uambishaji mkubwa wa kimofofonolojia, na kusababisha tokeni ndefu ambazo uchanganuzi wa kimofolojia wake si rahisi.
 
 Lugha za Nguni zinaeleweka kwa pande zote (Ndhlovu, 2022), na sifa hii inaruhusu kunufaika katika muktadha wenye rasilimali chache. Ingawa isiZulu ni lugha rasmi ya Afrika Kusini, na Siswati ni lugha rasmi ya Afrika Kusini na Ufalme wa Eswatini, zote mbili hazina rasilimali za kutosha, Siswati kwa kiwango kikubwa zaidi kuliko isiZulu (Moors et al., 2018).
 
-Kazi ya awali ya Bosch et al. (2008) ilionyesha uwezekano wa kuanzisha vichanganuzi vya kimofolojia vya hali ya mwisho kwa kufuata mbinu ya kimfumo. Katika hali hii, isiZulu ilitumika kama kianzio ambacho rasilimali za lugha nyingine za Kinguni zingeweza kutengenezwa. Baadhi ya matokeo muhimu ya kazi hii yalikuwa kwamba uanzishaji kati ya lugha za Kinguni unapunguza kwa kiasi kikubwa muda wa utengenezaji, jambo ambalo linaweza kuwa muhimu katika muktadha wa lugha zisizo na rasilimali za kutosha. Mbinu ya uanzishaji pia husababisha umakini maalum kupewa tofauti kati ya lugha hizo: "Kwa kutumia mawasiliano na uhusiano wa kilugha, juhudi zaidi zinaweza kutumika kwa vipengele ambavyo lugha hizo hutofautiana, kuhakikisha bidhaa za mwisho za ubora wa juu, kilugha na kikompyuta." (Bosch et al., 2008, uk. 85)
+Kazi ya awali ya Bosch et al. (2008) ilionyesha uwezekano wa kuanzisha vichanganuzi vya kimofolojia vya hali ya mwisho kwa kufuata mbinu ya kimfumo. Katika hali hii, isiZulu ilitumika kama kianzio ambacho rasilimali za lugha nyingine za Kinguni zingeweza kutengenezwa. Baadhi ya matokeo muhimu ya kazi hii yalikuwa kwamba uanzishaji kati ya lugha za Kinguni unapunguza kwa kiasi kikubwa muda wa utengenezaji, jambo ambalo linaweza kuwa muhimu katika muktadha wa lugha zisizo na rasilimali za kutosha. Mbinu ya bootstrapping pia husababisha umakini maalum kutolewa kwa tofauti kati ya lugha hizo: "Kwa kutumia ulinganifu na uhusiano wa kilugha, juhudi zaidi zinaweza kutumika kwa vipengele ambavyo lugha hizo hutofautiana, kuhakikisha bidhaa za mwisho zenye ubora wa juu, kwa upande wa lugha na wa kikompyuta." (Bosch et al., 2008, uk. 85)
 
 Hatua inayofuata ya asili itakuwa kuchunguza matumizi ya mbinu ya uanzishaji zaidi ya mofolojia hadi sintaksi. Kianzio chetu cha kazi hii ni sarufi ya rasilimali ya isiZulu ya Grammatical Framework (GF), kwa lengo kuu la kuanzisha sarufi ya rasilimali ya Siswati. Katika mchakato huo, tunatengeneza treebank sambamba kwa mkono, ambayo kisha tunaiimarisha kwa kutumia sarufi za rasilimali sambamba ili kupata treebank kubwa zaidi ya nusu-sintetiki - ya kwanza kwa Siswati. Tunatathmini sarufi za rasilimali kwa kutathmini kwa mikono kikundi kidogo cha data iliyoongezwa ili kuhakikisha kwamba kazi za sarufi zinafanya kazi kama inavyotarajiwa zinapounganishwa kwa njia mpya.
 
@@ -33,7 +33,9 @@ Tuliegemeza mbinu yetu ya uanzishaji kwenye seti ya vitabu viwili vya kiada, kim
 
 ## 2. Usuli
 
-Uanzishaji wa sarufi za rasilimali, hasa sarufi za rasilimali za GF, umefanywa kwa lugha mbalimbali zinazohusiana, huku kazi muhimu zaidi ikiwa ni ile ya Runyankore na Rukiga na Nabende et al. (2020), pamoja na kazi ya Lugha za Kibantu za Kenya (Ekegusii, Kikamba na Swahili) na Kituku et al. (2021). Kutokana na hali ya lugha hizi kuwa na rasilimali chache, korasi za tathmini zinazofaa hazipo na zinahitaji utayarishaji maalum. Kwa hiyo, tathmini kamili ya sarufi za rasilimali za Runyankore na Rukiga haijaripotiwa. Tathmini ya Lugha za Kibantu za Kenya ililenga vipengele vya uhandisi wa programu vya uanzishaji, bila kutajwa mahususi usahihi wa mwisho wa sarufi. Vipande vya lugha vilivyotumika katika upimaji wa kurudia wakati wa uundaji vilitafsiriwa kutoka kwa mifano ya Kiingereza inayoonyesha kusudi la kila kazi katika sarufi. Kwa upande wa ufunikaji, basi sarufi za rasilimali za Lugha za Kibantu za Kenya hazijakomaa kama sarufi ya rasilimali ya isiZulu. Kwa mfano, katika hazina ya GF Github, functor ya Lugha za Kibantu za Kenya ina kazi moja tu ya kuunda vishazi vya vitenzi, yaani UseV, ambayo hutumika kwa vitenzi visivyochukua yambwa. Sarufi za rasilimali za isiZulu (na sasa Siswati), kinyume chake, zinajumuisha kazi 21 za kuunda vishazi vya vitenzi, zikifunika pia vitenzi vichukuavyo yambwa, muundo wa kirejeshi, miundo ya kikopulati, urekebishaji wa kielezi na vitenzi vyenye vijalizo vya kitenzi na sentensi.
+Uanzishaji wa sarufi za rasilimali, hasa sarufi za rasilimali za GF, umefanywa kwa lugha mbalimbali zinazohusiana, huku kazi muhimu zaidi ikiwa ni ile ya Runyankore na Rukiga na Nabende et al. (2020), pamoja na kazi ya Lugha za Kibantu za Kenya (Ekegusii, Kikamba na Swahili) na Kituku et al. (2021). Kutokana na hali ya lugha hizi kuwa na rasilimali chache, korasi za tathmini zinazofaa hazipo na zinahitaji utayarishaji maalum.
+
+Kwa hiyo, tathmini kamili ya sarufi za rasilimali za Runyankore na Rukiga haijaripotiwa. Tathmini ya lugha za Kibantu za Kenya ililenga vipengele vya uhandisi wa programu vya uanzishaji, bila kutajwa mahususi usahihi wa mwisho wa sarufi. Vipande vya lugha vilivyotumika katika upimaji wa kurudia wakati wa uundaji vilitafsiriwa kutoka kwa mifano ya Kiingereza inayoonyesha kusudi la kila kazi katika sarufi. Kwa upande wa ufunikaji, basi sarufi za rasilimali za Lugha za Kibantu za Kenya hazijakomaa kama sarufi ya rasilimali ya isiZulu. Kwa mfano, katika hazina ya GF Github, functor ya Lugha za Kibantu za Kenya ina kazi moja tu ya kuunda vishazi vya vitenzi, yaani UseV, ambayo hutumika kwa vitenzi visivyochukua yambwa. Sarufi za rasilimali za isiZulu (na sasa Siswati), kinyume chake, zinajumuisha kazi 21 za kuunda vishazi vya vitenzi, zikifunika pia vitenzi vichukuavyo yambwa, muundo wa kirejeshi, miundo ya kikopulati, urekebishaji wa kielezi na vitenzi vyenye vijalizo vya kitenzi na sentensi.
 
 Kwa hiyo, ingawa kazi za awali za GF zipo kwa Lugha nyingine za Kibantu, ni vigumu kutoa ulinganisho wa moja kwa moja wa kazi yetu na juhudi hizo nyingine.
 
@@ -85,7 +87,7 @@ Hapo awali, dhamira ya RGL ilikuwa kutumika kama maktaba ya programu ya kilugha 
 
 isiZulu RG inaiga mofolojia na sintaksi ya isiZulu kupitia utekelezaji wa baadhi ya kazi kutoka sintaksi dhahania ya kawaida ya RGL, pamoja na seti ya kazi dhahania za ziada mahususi za lugha (Marais and Pretorius, 2023b).
 
-Kufuatia mkabala wa kawaida kwa utekelezaji wa Lugha za Kibantu, isiZulu RG inaiga lugha katika kiwango cha neno ndogo. Kwa ufupi, hii inamaanisha kwamba tokeni za msingi za sarufi hazilingani na maneno ya kitahajia bali na sehemu za neno ndogo, ambazo huunganishwa pamoja wakati wa utekelezaji kwa kutumia usaidizi wa uhandisi wa tahajia uliojengwa ndani katika GF C-runtime (Angelov, 2015). Mfano wa hili umetolewa katika Kielelezo 1, ukionyesha jinsi sehemu za uso za sentensi ya isiZulu katika mfano (1) katika Sehemu ya 3 zinavyotolewa na kazi tofauti katika isiZulu RG. Tutasema zaidi kuhusu jinsi ubadilishaji wa mofofonolojia unavyoigwa katika Sehemu ya 6.3.
+Kufuatia mkabala wa kawaida kwa utekelezaji wa lugha za Kibantu, isiZulu RG inaiga lugha katika kiwango cha neno ndogo. Kwa ufupi, hii inamaanisha kwamba tokeni za msingi za sarufi hazilingani na maneno ya kitahajia bali na sehemu za neno ndogo, ambazo huunganishwa pamoja wakati wa utekelezaji kwa kutumia usaidizi wa uhandisi wa tahajia uliojengwa ndani katika GF C-runtime (Angelov, 2015). Mfano wa hili umetolewa katika Kielelezo 1, ukionyesha jinsi sehemu za uso za sentensi ya isiZulu katika mfano (1) katika Sehemu ya 3 zinavyotolewa na kazi tofauti katika isiZulu RG. Tutasema zaidi kuhusu jinsi ubadilishaji wa mofofonolojia unavyoigwa katika Sehemu ya 6.3.
 
 p04-01.png
 
@@ -221,33 +223,33 @@ Tunatumaini kwa njia hii kuendelea kujenga juu ya utafiti wa isimu linganishi il
 
 ## 10. Marejeo
 
-Krasimir Angelov. 2015. Orthography engineering in Grammatical Framework. In Proceedings of the Grammar Engineering Across Frameworks (GEAF) 2015 Workshop, pages 33-40.
+Krasimir Angelov. 2015. Orthography engineering in Grammatical Framework. In Proceedings of the Grammar Engineering Across Frameworks (GEAF) 2015 Workshop, pages 33–40.
 
 Sonja Bosch, Laurette Pretorius, and Axel Fleisch. 2008. Experimental Bootstrapping of Morphological Analysers for Nguni Languages. Nordic Journal of African Studies, 17(2):23.
 
-Benson Kituku, Wanjiku Nganga, and Lawrence Muchemi. 2021. Leveraging on cross linguistic similarities to reduce grammar development effort for the under-resourced languages: a case of Kenyan Bantu languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 83-88. IEEE.
+Benson Kituku, Wanjiku Nganga, and Lawrence Muchemi. 2021. Leveraging on cross linguistic similarities to reduce grammar development effort for the under-resourced languages: a case of Kenyan Bantu languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 83–88. IEEE.
 
-Prasanth Kolachina and Aarne Ranta. 2019. Bootstrapping ud treebanks for delexicalized parsing. In Proceedings of the 22nd Nordic Conference on Computational Linguistics, pages 15-24.
+Prasanth Kolachina and Aarne Ranta. 2019. Bootstrapping ud treebanks for delexicalized parsing. In Proceedings of the 22nd Nordic Conference on Computational Linguistics, pages 15–24.
 
-Laurette Marais and Laurette Pretorius. 2023a. Extending the usage of adjectives in the Zulu AfWN. In Proceedings of the 12th Global Wordnet Conference, pages 303-314, Donostia, Spain.
+Laurette Marais and Laurette Pretorius. 2023a. Extending the usage of adjectives in the Zulu AfWN. In Proceedings of the 12th Global Wordnet Conference, pages 303–314, Donostia, Spain.
 
-Laurette Marais and Laurette Pretorius. 2023b. Parsing IsiZulu Text Using Grammatical Framework. In Distributed Computing and Artificial Intelligence, Special Sessions I, 20th International Conference, pages 167-177, Cham. Springer Nature Switzerland.
+Laurette Marais and Laurette Pretorius. 2023b. Parsing IsiZulu Text Using Grammatical Framework. In Distributed Computing and Artificial Intelligence, Special Sessions I, 20th International Conference, pages 167–177, Cham. Springer Nature Switzerland.
 
 Sthembiso Mkhwanazi and Laurette Marais. 2024. Generation of segmented isiZulu text. Journal of the Digital Humanities Association of Southern Africa, 5(1).
 
-Carmen Moors, Ilana Wilken, Karen Calteaux, and Tebogo Gumede. 2018. Human language technology audit 2018: analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, SAICSIT '18, page 296-304.
+Carmen Moors, Ilana Wilken, Karen Calteaux, and Tebogo Gumede. 2018. Human language technology audit 2018: analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, SAICSIT '18, page 296–304.
 
-Owen G. Mordaunt, Paul A. Williams, and Z.T. Motsa Madikane. 2023. What sets Siswati apart from isiZulu? American International Journal of Humanities and Social Science, 8(1):47-55.
+Owen G. Mordaunt, Paul A. Williams, and Z.T. Motsa Madikane. 2023. What sets Siswati apart from isiZulu? American International Journal of Humanities and Social Science, 8(1):47–55.
 
 Peter Nabende, David Bamutura, and Peter Ljunglöf. 2020. Towards Computational Resource Grammars for Runyankore and Rukiga. In Proceedings of the 12th Conference on Language Resources and Evaluation (LREC).
 
-Finex Ndhlovu. 2022. Pan-African identities and literacies: The orthographic harmonisation debate revisited. South African Journal of African Languages, 42(2):207-215.
+Finex Ndhlovu. 2022. Pan-African identities and literacies: The orthographic harmonisation debate revisited. South African Journal of African Languages, 42(2):207–215.
 
 Aarne Ranta. 2009. The GF resource grammar library. Linguistic Issues in Language Technology, 2.
 
 Aarne Ranta. 2011. Grammatical framework: Programming with multilingual grammars, volume 173. CSLI Publications.
 
-Aarne Ranta, Krasimir Angelov, Normunds Gruzitis, and Prasanth Kolachina. 2020. Abstract Syntax as Interlingua: Scaling Up the Grammatical Framework from Controlled Languages to Robust Pipelines. Computational Linguistics, 46(2):425-486.
+Aarne Ranta, Krasimir Angelov, Normunds Gruzitis, and Prasanth Kolachina. 2020. Abstract Syntax as Interlingua: Scaling Up the Grammatical Framework from Controlled Languages to Robust Pipelines. Computational Linguistics, 46(2):425–486.
 
 P.C. Taljaard and S.E. Bosch. 1988. Handbook of IsiZulu. J.L. Van Schaik.
 

@@ -136,7 +136,7 @@ Les relations de pouvoir sont évidentes dans les lignes de concordance sélecti
 
 Les relations de pouvoir sont discursives, et le discours en lui-même constitue la société et la culture, sont évidentes dans cet extrait, où le bétail est représenté comme un signe de pouvoir et de richesse dans la société zouloue traditionnelle. Il est également évident dans les concordances de la ligne 16 que le bétail a une valeur transactionnelle semblable à la valeur monétaire contemporaine.
 
-Il ressort clairement des collocatifs du tableau 3 que les izinkomo (bovins) sont associés au pouvoir brutal et impérial de saisir le bétail (cf. ligne 3). Izinkomo est également associé à un genre spécifique, mis en évidence par les collocatifs amabutho (guerriers), abafana (garçons), inkosi (roi) et -ntshontsh- (vol). Il ressort clairement de la signification associée que l'izinkomo représente la masculinité et le pouvoir dans la culture et la société zouloues. En utilisant l'analyse CL, les collocatifs mettent ainsi en évidence la représentation des relations de pouvoir. Le bétail est une forme de richesse et une telle richesse est associée à la masculinité et au pouvoir.
+Il ressort clairement des collocatifs du tableau 3 que les izinkomo (bovins) sont associés au pouvoir brutal et impérial de saisir le bétail (cf. ligne 3). Izinkomo est également associé à un genre spécifique, mis en évidence par les collocatifs amabutho (guerriers), abafana (garçons), inkosi (roi) et –ntshontsh- (vol). Il ressort clairement de la signification associée que l'izinkomo représente la masculinité et le pouvoir dans la culture et la société zouloues. En utilisant l'analyse CL, les collocatifs mettent ainsi en évidence la représentation des relations de pouvoir. Le bétail est une forme de richesse et une telle richesse est associée à la masculinité et au pouvoir.
 
 p08-patch02.png
 
@@ -170,7 +170,7 @@ Adolphs, S. 2000. Introducing electronic text analysis. New York: Routledge.
 
 Anthony, L. 2011. AntConc (Version 3.2. 2) [Computer Software]. Tokyo, Japan: Waseda University.
 
-Baker, P. and McEnery, T. 2005. A corpus-based approach to discourses of refugees and asylum seekers in UN and newspaper texts, Journal of Language & Politics, 4:2,197-226.
+Baker, P. and McEnery, T. 2005. A corpus-based approach to discourses of refugees and asylum seekers in UN and newspaper texts, Journal of Language & Politics, 4:2,197–226.
 
 Barlow, M. 2000. Monoconc Pro 2.0: Athelstan.
 
@@ -184,7 +184,7 @@ Chitauro-Mawema, M. 2006. Gender Sensitivity in Shona Language Use: A lexicograp
 
 Dowling, T. 1988. IsiHlonipho Sabafazi: The Xhosa women's language of respect. A sociolinguistic exploration. MA Thesis, University of Cape Town, South Africa.
 
-Finlayson, R. 1982. Hlonipha - the women's language of avoidance among the Xhosa. South African Journal of African Languages, 1:1, 35-60.
+Finlayson, R. 1982. Hlonipha – the women's language of avoidance among the Xhosa. South African Journal of African Languages, 1:1, 35-60.
 
 Franz, A. 1996. Automatic Ambiguity Resolution in Natural Language Processing: An Empirical Approach. Tokyo: Springer.
 
@@ -232,4 +232,4 @@ Swales, J. 2000. Languages for Special Purposes. Annual Review of Applied Lingui
 
 Weisser, M. 2016. Practical Corpus Linguistics: An Introduction to Corpus-Based Language Analysis. United Kingdom: Wiley Blackwell.
 
-Wilkinson, S. 2011. Analysing focus group data. In D. Silverman (Ed.), Qualitative research (3rd ed., pp. 168-184). London, UK: Sage.
+Wilkinson, S. 2011. Analysing focus group data. In D. Silverman (Ed.), Qualitative research (3rd ed., pp. 168–184). London, UK: Sage.

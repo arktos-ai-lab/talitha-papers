@@ -13,7 +13,7 @@ University of South Africa1, Durban University of Technology2,3
 
 ## Muhtasari
 
-Katika enzi hii ya kidijitali, lugha zisizo na uwepo wa kidijitali zinakabiliwa na hatari ya karibu ya kutoweka. Aidha, ukosefu wa rasilimali za kidijitali unaleta kikwazo kikubwa kwa maendeleo ya programu za Uchakataji wa Lugha Asilia (NLP) kwa lugha hizo. Kwa hiyo, utengenezaji wa rasilimali za lugha za kidijitali unachangia katika uhifadhi wa lugha hizi na kuwezesha utengenezaji wa programu. Makala haya yanachangia katika juhudi zinazoendelea za kutengeneza rasilimali za lugha kwa Lugha za Afrika Kusini kwa kulenga hasa Kisetswana na yanawasilisha seti mpya ya data ya lugha mbili ya Kiingereza na Kisetswana inayolenga kikoa cha anga. Seti ya data ilijengwa kwa kutumia mbinu ya upanuzi. Kikundi kidogo cha synseti za Kiingereza za kikoa cha anga kutoka Princeton WordNet kilitafsiriwa kitaalamu katika Kisetswana. Uwasilishaji wa awali wa tafsiri ulionyesha kiwango cha Usahihi cha 99% kabla ya uthibitisho. Baada ya uthibitishaji, marekebisho endelevu na majadiliano kati ya watafsiri na wathibitishaji yalisababisha makubaliano ya pamoja, na hatimaye kufikia kiwango cha Usahihi cha 100%. Toleo la mwisho la rasilimali lilibadilishwa kuwa muundo wa XML kutokana na mfumo wake unaosomeka kwa mashine, ukitoa daraja la kimuundo kwa ajili ya mpangilio wa data za kiisimu.
+Katika enzi hii ya kidijitali, lugha zisizo na uwepo wa kidijitali zinakabiliwa na hatari ya karibu ya kutoweka. Aidha, ukosefu wa rasilimali za kidijitali unaleta kikwazo kikubwa kwa maendeleo ya programu za Uchakataji wa Lugha Asilia (NLP) kwa lugha hizo. Kwa hiyo, utengenezaji wa rasilimali za lugha za kidijitali unachangia katika uhifadhi wa lugha hizi na kuwezesha utengenezaji wa programu. Makala haya yanachangia katika juhudi zinazoendelea za kutengeneza rasilimali za lugha kwa lugha za Afrika Kusini kwa kulenga hasa Kisetswana na yanawasilisha seti mpya ya data ya lugha mbili ya Kiingereza na Kisetswana inayolenga kikoa cha anga. Seti ya data ilijengwa kwa kutumia mbinu ya upanuzi. Kikundi kidogo cha synseti za Kiingereza za kikoa cha anga kutoka Princeton WordNet kilitafsiriwa kitaalamu katika Kisetswana. Uwasilishaji wa awali wa tafsiri ulionyesha kiwango cha usahihi cha 99% kabla ya uthibitisho. Baada ya uthibitishaji, marekebisho endelevu na majadiliano kati ya watafsiri na wathibitishaji yalisababisha makubaliano ya pamoja, na hatimaye kufikia kiwango cha usahihi cha 100%. Toleo la mwisho la rasilimali lilibadilishwa kuwa muundo wa XML kutokana na mfumo wake unaosomeka kwa mashine, ukitoa daraja la kimuundo kwa ajili ya mpangilio wa data za kiisimu.
 
 ## Maneno Muhimu
 
@@ -45,7 +45,7 @@ Kwa kulenga kikoa cha anga, utafiti huu ulitumia mbinu ya upanuzi kwa Setswana. 
 
 Umuhimu wa upatikanaji wa rasilimali za lugha hauwezi kusisitizwa kupita kiasi, kwani zina jukumu muhimu katika uhifadhi wa lugha na hutumika kama kiwezeshaji kwa maendeleo na ustawishaji wa zana za NLP. Katika juhudi za kuunda, kuunganisha, na kusambaza rasilimali za lugha kwa lugha mbalimbali za SA, Kituo cha Afrika Kusini cha Rasilimali za Lugha za Dijitali (SADiLaR), kwa ushirikiano na vyuo vikuu mbalimbali kilianzishwa kwa madhumuni haya. Kwa kuungwa mkono na Idara ya Sayansi na Ubunifu (DSI), SADiLaR ina jukumu muhimu katika kuwezesha uwekaji kati wa rasilimali hizi za lugha, ikichangia upatikanaji na matumizi yake. Sehemu hii inaelezea rasilimali za maandishi zinazopatikana kwa Kisetswana kwenye SADiLaR, ikitoa muhtasari wa rasilimali zinazopatikana kwa sasa zinazoweza kufikiwa na watafiti.
 
-Kwa muhtasari, kwa sasa, ikijumuisha AFW (Bosch na Griesel, 2017), kuna jumla ya aina 24 tofauti za korasi za maandishi. Hii inajumuisha tafsiri za maneno na vishazi vya lugha nyingi, korasi yenye ufafanuzi wa vipande vya vishazi, korasi za lugha moja, safu ya majaribio, data treebank, korasi yenye ufafanuzi wa vitu vyenye majina, korasi za maandishi zenye ufafanuzi, na korasi sambamba za Kiingereza-Kisetswana (Lastrucci et al., 2023, McKellar na Puttkammer, 2020). Pia kuna data inayotegemea kikoa ambapo data ya Kiingereza kutoka vikoa maalum ilitafsiriwa katika lugha nyingi za SA, ikijumuisha Kisetswana. Hii inajumuisha data kutoka vikoa kama vile soka, hisabati, teknolojia, afya, sayansi asilia, sanaa na utamaduni, serikali, uchaguzi, na mijadala ya bunge. Seti ya data iliyowasilishwa katika makala hii hasa iko ndani ya kikoa cha anga, ikipanua zaidi wigo wa rasilimali za data zinazopatikana kwa lugha ya Kisetswana.
+Kwa muhtasari, kwa sasa, ikijumuisha AFW (Bosch na Griesel, 2017), kuna jumla ya aina 24 tofauti za korasi za maandishi. Hii inajumuisha tafsiri za maneno na vishazi vya lugha nyingi, korasi yenye ufafanuzi wa vipande vya vishazi, korasi za lugha moja, safu ya majaribio, data treebank, korasi yenye ufafanuzi wa huluki zenye majina, korasi za maandishi zenye ufafanuzi, na korasi sambamba za Kiingereza-Kisetswana (Lastrucci et al., 2023, McKellar na Puttkammer, 2020). Pia kuna data inayotegemea kikoa ambapo data ya Kiingereza kutoka vikoa maalum ilitafsiriwa katika lugha nyingi za SA, ikijumuisha Kisetswana. Hii inajumuisha data kutoka vikoa kama vile soka, hisabati, teknolojia, afya, sayansi asilia, sanaa na utamaduni, serikali, uchaguzi, na mijadala ya bunge. Seti ya data iliyowasilishwa katika makala hii hasa iko ndani ya kikoa cha anga, ikipanua zaidi wigo wa rasilimali za data zinazopatikana kwa lugha ya Kisetswana.
 
 ## 3. Mbinu
 
@@ -155,11 +155,11 @@ Ili kushughulikia vikwazo hivi, rasilimali iliyotengenezwa ilibadilishwa muundo 
 
 ## 4. Tathmini na Matokeo
 
-Mbinu yetu ya uthibitishaji ilitathmini kwa uwazi na rasmi kila lemma, mifano na tafsiri za fasili, na ubora wake. Tathmini ilifanywa na kikundi cha wazungumzaji asilia wa Setswana ambao wanajua vizuri Kiingereza. Waliamua uhalali wa tafsiri kwa kuziweka alama kama "kubali" ikiwa ni sahihi na "kataa" ikiwa si sahihi au inakosa vilinganishi vya tafsiri. Ili kukokotoa Usahihi wa tafsiri, kipimo kifuatacho kilitumika kupima Usahihi (A). Hii inakokotolewa kwa kugawanya idadi ya tafsiri sahihi yaani "kubali" kwa idadi ya jumla ya tafsiri kwa kutumia mlinganyo ufuatao:
+Mbinu yetu ya uthibitishaji ilitathmini kwa uwazi na rasmi kila lemma, mifano na tafsiri za fasili, na ubora wake. Tathmini ilifanywa na kikundi cha wazungumzaji asilia wa Setswana ambao wanajua vizuri Kiingereza. Waliamua uhalali wa tafsiri kwa kuziweka alama kama "kubali" ikiwa ni sahihi na "kataa" ikiwa si sahihi au inakosa vilinganishi vya tafsiri. Ili kukokotoa usahihi wa tafsiri, kipimo kifuatacho kilitumika kupima usahihi (A). Hii inakokotolewa kwa kugawanya idadi ya tafsiri sahihi yaani "kubali" kwa idadi ya jumla ya tafsiri kwa kutumia mlinganyo ufuatao:
 
 A= (correct translations)/(total number of translations) * 100 A= 5981/6016 A=0.99
 
-Kulikuwa na seti za visawe 5981 zilizotafsiriwa kwa usahihi kati ya jumla ya seti za visawe 6016 zilizotafsiriwa, hivyo basi kuweka thamani hizi kwenye mlinganyo hapo juu. Uwasilishaji wa awali ulifikia kiwango cha Usahihi cha 99% kabla ya kufanyiwa uthibitishaji. Baada ya uthibitishaji, masahihisho endelevu na majadiliano kati ya watafsiri na wathibitishaji yalisababisha makubaliano ya pamoja, hatimaye kufikia kiwango cha Usahihi cha 100%. Rasilimali iliyowasilishwa katika utafiti huu inajumuisha leksimu ifuatayo iliyotafsiriwa katika Jedwali 1.
+Kulikuwa na seti za visawe 5981 zilizotafsiriwa kwa usahihi kati ya jumla ya seti za visawe 6016 zilizotafsiriwa, hivyo basi kuweka thamani hizi kwenye mlinganyo hapo juu. Uwasilishaji wa awali ulifikia kiwango cha usahihi cha 99% kabla ya kufanyiwa uthibitishaji. Baada ya uthibitishaji, masahihisho endelevu na majadiliano kati ya watafsiri na wathibitishaji yalisababisha makubaliano ya pamoja, hatimaye kufikia kiwango cha usahihi cha 100%. Rasilimali iliyowasilishwa katika utafiti huu inajumuisha leksimu ifuatayo iliyotafsiriwa katika Jedwali 1.
 
 p04-01.png
 
@@ -173,7 +173,7 @@ Idadi ya lemma, maelezo ya maana, na mifano ni sawa kwa Setswana na Kiingereza k
 
 Makala haya yaliwasilisha seti mpya ya data ya lugha mbili ya Kiingereza-Setswana ambayo ilitafsiriwa kitaalamu kwa lengo maalum la kikoa cha anga. Seti ya data ilitengenezwa kwa kutumia mbinu ya upanuzi, ikihusisha tafsiri ya kikundi kidogo cha synsets kutoka PWN hadi Setswana. Mchakato wa tafsiri ulifanywa na watafsiri wa kitaalamu wa Setswana walioajiriwa mahususi kwa kazi hii. Kufuatia mchakato wa tafsiri, wazungumzaji asilia wa Setswana, ambao pia walikuwa na ujuzi wa Kiingereza, walithibitisha maudhui yaliyotafsiriwa.
 
-Kwa uthibitishaji, tathmini za mara kwa mara na majadiliano kati ya watafsiri na wathibitishaji yalithibitisha Usahihi wa tafsiri zote, na kufikia kiwango cha Usahihi cha 100%. Ufadhili wa sasa uligharamia tafsiri ya faili zilizobainishwa zilizowasilishwa katika makala hii ndani ya kikoa hiki, bado kuna faili zinazosubiri kutafsiriwa. Juhudi zetu za baadaye zinahusisha kupata ufadhili zaidi ili kuimarisha kwa kiasi kikubwa seti ya data. Zaidi ya hayo, kwa kuwa mchakato wa sasa wa utafsiri ulikuwa wa mikono, tunalenga kuweka nusu-otomatiki taratibu zote za utafsiri na uthibitishaji kwa kutumia programu ya tafsiri inayosaidiwa na kompyuta. Mara baada ya kukamilika, seti ya data itapatikana kwa uwazi kwa watafiti kwa matumizi katika utafiti wa lugha na NLP.
+Kwa uthibitishaji, tathmini za mara kwa mara na majadiliano kati ya watafsiri na wathibitishaji yalithibitisha usahihi wa tafsiri zote, na kufikia kiwango cha usahihi cha 100%. Ufadhili wa sasa uligharamia tafsiri ya faili zilizobainishwa zilizowasilishwa katika makala hii ndani ya kikoa hiki, bado kuna faili zinazosubiri kutafsiriwa. Juhudi zetu za baadaye zinahusisha kupata ufadhili zaidi ili kuimarisha kwa kiasi kikubwa seti ya data. Zaidi ya hayo, kwa kuwa mchakato wa sasa wa utafsiri ulikuwa wa mikono, tunalenga kuweka nusu-otomatiki taratibu zote za utafsiri na uthibitishaji kwa kutumia programu ya tafsiri inayosaidiwa na kompyuta. Mara baada ya kukamilika, seti ya data itapatikana kwa uwazi kwa watafiti kwa matumizi katika utafiti wa lugha na NLP.
 
 ## 6. Marejeo
 
@@ -189,7 +189,7 @@ Bourret, R. 1999. Xml And Databases.
 
 Kroeze, J. H., Bothma, T. J. D. & Matthee, M. C. 2010. Constructing An Xml Database Of Linguistics Data. Td: The Journal For Transdisciplinary Research In Southern Africa, 6,139-174.
 
-Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-GovMultilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
+Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-Gov-Multilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
 
 Marivate, V., Sefara, T., Chabalala, V., Makhaya, K., Mokgonyane, T., Mokoena, R. & Modupe, A. 2020. Low Resource Language Dataset Creation, Curation And Classification: Setswana And Sepedi. Arxiv Preprint Arxiv:2004.13842.
 
@@ -197,7 +197,7 @@ Mckellar, C. A. & Puttkammer, M. J. 2020. Dataset For Comparable Evaluation Of M
 
 Miller, G. A. 1995. Wordnet: A Lexical Database For English. Communications Of The Acm, 38, 39-41.
 
-Sebolela, F. 2009. The Compilation Of CorpusBased Setswana Dictionaries. University Of Pretoria.
+Sebolela, F. 2009. The Compilation Of Corpus-Based Setswana Dictionaries. University Of Pretoria.
 
 Suárez, O. S., Riudavets, F. J. C., Figueroa, Z. H. & Cabrera, A. C. G. 2007. Integration Of An Xml Electronic Dictionary With Linguistic Tools For Natural Language Processing. Information Processing & Management, 43,946-957.
 

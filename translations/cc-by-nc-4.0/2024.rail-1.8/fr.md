@@ -32,7 +32,7 @@ Dans cet article, nous nous concentrons sur le développement de mesures de lisi
 
 Comment les mesures traditionnelles de lisibilité peuvent-elles être efficacement modifiées et adaptées aux caractéristiques spécifiques du sesotho?
 
-Pour répondre à cette question, nous adaptons les mesures traditionnelles de lisibilité au sesotho en utilisant l'anglais comme langue ressource élevée pour le sesotho, langue à faible ressource. L'hypothèse sous-jacente est que les textes qui sont faciles à lire en sesotho seront également faciles à lire lorsqu'ils sont traduits en anglais et que les textes sesotho difficiles seront traduits en textes anglais difficiles. Tout d'abord, le contexte de cette investigation est présenté dans la section 2, puis la méthodologie est décrite dans la section 3, suivie de l'évaluation dans la section 4. Enfin, nous présentons notre discussion et nos conclusions dans la section 5.
+Pour répondre à cette question, nous adaptons les mesures de lisibilité traditionnelles au sesotho en utilisant l'anglais comme langue auxiliaire riche en ressources pour le sesotho pauvre en ressources. L'hypothèse sous-jacente est que les textes qui sont faciles à lire en sesotho seront également faciles à lire lorsqu'ils sont traduits en anglais et que les textes sesotho difficiles seront traduits en textes anglais difficiles. Tout d'abord, le contexte de cette investigation est présenté dans la section 2, puis la méthodologie est décrite dans la section 3, suivie de l'évaluation dans la section 4. Enfin, nous présentons notre discussion et nos conclusions dans la section 5.
 
 ## 2. Contexte
 
@@ -48,7 +48,7 @@ Dans cet article, nous explorons neuf mesures traditionnelles de lisibilité en 
 
 L'approche générale des mesures basées sur les syllabes consiste à considérer le nombre de syllabes dans chaque mot et à traiter les résultats de manière spécifique à la mesure. Le FKGL et le FRE traitent les informations sur les syllabes en évaluant le nombre de syllabes par mot, tandis que les mesures SMOG et GFI excluent les mots "simples" de deux syllabes ou moins, se concentrant ainsi uniquement sur les mots de trois syllabes ou plus.
 
-Étant donné que le nombre de syllabes dans les mots longs dépend de la langue, nous avons soupçonné que l'exigence anglaise de 3+ syllabes pourrait ne pas être indicative de mots longs mesurés par le nombre de syllabes par mot en sesotho. Par exemple, dans une étude similaire, Kusec et al. (2002) ont ajusté le nombre minimum de syllabes comptées de la langue d'aide anglaise à la langue à faible ressource, le croate. Ils ont comparé les 100 mots les plus fréquemment utilisés en anglais et en croate pour déterminer les différences entre les nombres de syllabes dans les deux langues afin de déterminer le nombre de syllabes typiques dans les mots longs en croate. En fin de compte, ils ont ajusté l'exigence pour les mots polysyllabiques à 4+ syllabes. Nous considérons à la fois les mots de 3+ et 4+ syllabes dans nos expériences.
+Étant donné que le nombre de syllabes dans les mots longs dépend de la langue, nous avons soupçonné que l'exigence anglaise de 3+ syllabes pourrait ne pas être indicative de mots longs mesurés par le nombre de syllabes par mot en sesotho. Par exemple, dans une étude similaire, Kusec et al. (2002) ont ajusté le nombre minimum de syllabes comptées de la langue d'aide anglaise à la langue peu dotée, le croate. Ils ont comparé les 100 mots les plus fréquemment utilisés en anglais et en croate pour déterminer les différences entre les nombres de syllabes dans les deux langues afin de déterminer le nombre de syllabes typiques dans les mots longs en croate. En fin de compte, ils ont ajusté l'exigence pour les mots polysyllabiques à 4+ syllabes. Nous considérons à la fois les mots de 3+ et 4+ syllabes dans nos expériences.
 
 En plus des informations sur les syllabes, la longueur des mots et la longueur des phrases sont également des caractéristiques communes utilisées dans les mesures, comme le montre le tableau 1. La longueur des mots orthographiques, c'est-à-dire la longueur des mots mesurée par le nombre de lettres par mot (Ziegler et al., 2001), a été un sujet d'intérêt dans les études langagières, les recherches indiquant des variations entre les langues et au fil du temps. Par exemple, Bochkarev et al. (2015) étudient l'évolution des longueurs de mots en anglais et en russe telles qu'observées à travers les bibliothèques électroniques, Google Books et Google Ngram Viewer. Leurs résultats indiquent une augmentation de la longueur moyenne des mots dans les deux langues, l'anglais passant de 4,4 lettres par mot en l'an 1700 à 4,6 en l'an 2000. De plus, ils notent que ces chiffres ont été rapportés différemment dans d'autres études où la longueur moyenne des mots en anglais était de 5,1 lettres par mot tandis que celle du russe était légèrement plus élevée à 5,28 lettres par mot (Bochkarev et al., 2015). Selon Hefer (2013), les mots en Sesotho sont en moyenne presque un caractère complet plus court qu'en anglais. Inversement, Loukatou (2019) indique une longueur moyenne de mot de 4,24 pour le sesotho et une moyenne plus basse de 3,02 lettres par mot pour l'anglais dans leur corpus de sur-segmentation.
 
@@ -118,7 +118,9 @@ Lors de la comparaison des poids des formules Sesotho avec ceux des formules ang
 
 Deuxièmement, nous proposons deux structures pour la formule GFI. Les deux versions introduisent une ordonnée à l'origine pour la formule, impliquant une déduction de 0,177916, ce qui est différent de la formulation originale. La première formule proposée, GF I(1)Sesotho, suit plus étroitement la structure de la formule originale anglaise, bien qu'une ordonnée à l'origine soit ajoutée. La deuxième formule, GF I(1)Sesotho, introduit un coefficient au pourcentage de mots complexes, s'écartant ainsi de la structure originale.
 
-Les formules anglaises LIX et RIX n'incluent pas de pondérations. Pour aligner les valeurs de lisibilité acquises par l'application de mesures de lisibilité en anglais sur les textes d'examen traduits, avec les caractéristiques du texte observées dans les textes Sesotho, il était nécessaire d'introduire des facteurs de pondération. Cet ajustement a assuré une correspondance plus précise entre les valeurs de lisibilité et les formules adaptées. Pour le LIX, l’impact des mots par phrase est pris en compte, tandis que le pourcentage de mots longs reste inchangé. Cependant, dans la formule du RIX, nous attribuons un poids à la fraction de mots longs par phrase. Notez que nous introduisons également des ordonnées à l'origine pour le LIX<sub>Sesotho</sub> et le RIX<sub>Sesotho</sub>.
+Les formules anglaises LIX et RIX n'incluent pas de pondérations. Pour aligner les valeurs de lisibilité acquises par l'application de mesures de lisibilité en anglais sur les textes d'examen traduits, avec les caractéristiques du texte observées dans les textes Sesotho, il était nécessaire d'introduire des facteurs de pondération. Cet ajustement a assuré une correspondance plus précise entre les valeurs de lisibilité et les formules adaptées.
+
+Pour le LIX, l’impact des mots par phrase est pris en compte, tandis que le pourcentage de mots longs reste inchangé. Cependant, dans la formule du RIX, nous attribuons un poids à la fraction de mots longs par phrase. Notez que nous introduisons également des ordonnées à l'origine pour le LIX<sub>Sesotho</sub> et le RIX<sub>Sesotho</sub>.
 
 p06-01.png
 
@@ -182,53 +184,53 @@ Enfin, les métriques ne sont pas développées isolément. L'utilisation pratiq
 
 ## 6. Références bibliographiques
 
-Karen Bargate. 2012. The readability of managerial accounting and financial management textbooks. Meditari Accountancy Research, 20(1):4-20.
+Karen Bargate. 2012. The readability of managerial accounting and financial management textbooks. Meditari Accountancy Research, 20(1):4–20.
 
 Carl-Hugo Björnsson. 1968. Läsbarhet. Bokförlaget Liber, Stockholm, Sweden.
 
-Carl-Hugo Björnsson. 1983. Readability of newspapers in 11 languages. Reading Research Quarterly, pages 480-497.
+Carl-Hugo Björnsson. 1983. Readability of newspapers in 11 languages. Reading Research Quarterly, pages 480–497.
 
 Daniel Blanchard. 2011. Unsupervised word segmentation: An investigation of sub-word features. Online on github. https://dan-blanchard.github.io/papers/proposal.pdf.
 
-Vladimir V Bochkarev, Anna V Shevlyakova, and Valery D Solovyev. 2015. The average word length dynamics as an indicator of cultural changes in society. Social Evolution and History, 14(2):153-175.
+Vladimir V Bochkarev, Anna V Shevlyakova, and Valery D Solovyev. 2015. The average word length dynamics as an indicator of cultural changes in society. Social Evolution and History, 14(2):153–175.
 
 David Carel. 2019. 4 ways to stay safe online-developing a text difficulty indicator for isiXhosa early grades. In Policy Commons. Research on Socio-Economic Policy. Available at: https://policycommons.net/artifacts/2105074/ 4-ways-to-stay-safe-online/ 2860372/.
 
 Meri Coleman and Ta Lin Liau. 1975. A computer readability formula designed for machine scoring. Journal of Applied Psychology, 60(2):283.
 
-Kevyn Collins-Thompson. 2014. Computational assessment of text readability: A survey of current and future research. ITL-International Journal of Applied Linguistics, 165(2):97-135.
+Kevyn Collins-Thompson. 2014. Computational assessment of text readability: A survey of current and future research. ITL-International Journal of Applied Linguistics, 165(2):97–135.
 
-Edward Dale and J S Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37-54.
+Edward Dale and J S Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37–54.
 
-Orphée De Clercq, Véronique Hoste, Bart Desmet, Philip Van Oosten, Martine De Cock, and Lieve Macken. 2014. Using the crowd for readability prediction. Natural Language Engineering, 20(3):293-325.
+Orphée De Clercq, Véronique Hoste, Bart Desmet, Philip Van Oosten, Martine De Cock, and Lieve Macken. 2014. Using the crowd for readability prediction. Natural Language Engineering, 20(3):293–325.
 
-Mahmoud El-Haj and Paul Rayson. 2016. Osman: A novel Arabic readability metric. Procedia Computer Science, 142:38-49.
+Mahmoud El-Haj and Paul Rayson. 2016. Osman: A novel Arabic readability metric. Procedia Computer Science, 142:38–49.
 
-Rudolph Flesch. 1948. A new readability yardstick. Journal of applied psychology, 32(3):221-233.
+Rudolph Flesch. 1948. A new readability yardstick. Journal of applied psychology, 32(3):221–233.
 
 Rudolph Flesch. 1974. The art of readable writing, 2nd edition. Harper, New York.
 
-Thomas François and Cedrick Fairon. 2012. An "AI readability" formula for French as a foreign language. In Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning, pages 466-477, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
+Thomas François and Cedrick Fairon. 2012. An "AI readability" formula for French as a foreign language. In Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning, pages 466–477, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
 
 Government of Lesotho. 1993. The Constitution of Lesotho. Government Printer, Maseru.
 
 Robert Gunning. 1952. The technique of clear writing. McGraw-Hill: New York.
 
-Robert Gunning. 1969. The fog index after twenty years. Journal of Business Communication, 6(2):3-13.
+Robert Gunning. 1969. The fog index after twenty years. Journal of Business Communication, 6(2):3–13.
 
-Esté Hefer. 2013. Reading first and second language subtitles: Sesotho viewers reading in Sesotho and English. Southern African Linguistics and Applied Language Studies, 31(3):359-373.
+Esté Hefer. 2013. Reading first and second language subtitles: Sesotho viewers reading in Sesotho and English. Southern African Linguistics and Applied Language Studies, 31(3):359–373.
 
-Sukhpuneet Kaur, Kulwant Kaur, and Parminder Kaur. 2018. The influence of text statistics and readability indices on measuring university websites. International Journal of Advanced Research in Computer Science, 9(1):403-414.
+Sukhpuneet Kaur, Kulwant Kaur, and Parminder Kaur. 2018. The influence of text statistics and readability indices on measuring university websites. International Journal of Advanced Research in Computer Science, 9(1):403–414.
 
 Peter Kincaid, Robert P Fishburne Jr, Richard L Rogers, and Brad S Chissom. 1975. Derivation of new readability formulas (automated readability index, fog count and Flesch Reading Ease formula) for navy enlisted personnel. Report, Defense Technical Information Center.
 
-Daleen Krige and Marianne Reid. 2017. A pilot investigation into the readability of Sesotho health information pamphlets. Communitas, 22:113-123.
+Daleen Krige and Marianne Reid. 2017. A pilot investigation into the readability of Sesotho health information pamphlets. Communitas, 22:113–123.
 
-Nancy C Kula and Lutz Marten. 2008. Central, east and southern african languages. In Peter Austin, editor, One Thousand Languages, pages 86-111. Ivy Press/University of California Press.
+Nancy C Kula and Lutz Marten. 2008. Central, east and southern african languages. In Peter Austin, editor, One Thousand Languages, pages 86–111. Ivy Press/University of California Press.
 
-Sanja Kusec, Miroslav Mastilica, Gordana Pavlekovic, and Luka Kovacic. 2002. Readability of patient information on diabetes on the Croatian Web sites. In Health Data in the Information Society, Netherlands, pages 128-132. IOS Press, Amsterdam.
+Sanja Kusec, Miroslav Mastilica, Gordana Pavlekovic, and Luka Kovacic. 2002. Readability of patient information on diabetes on the Croatian Web sites. In Health Data in the Information Society, Netherlands, pages 128–132. IOS Press, Amsterdam.
 
-Sandra Land. 2015. Reading and the orthography of isiZulu. South African Journal of African Languages, 35(2):163-175.
+Sandra Land. 2015. Reading and the orthography of isiZulu. South African Journal of African Languages, 35(2):163–175.
 
 Makiti Thelma Leopeng. 2019. Translations of informed consent documents for clinical trials in South Africa: Are they readable? Thesis, University of Cape Town.
 
@@ -236,13 +238,13 @@ Georgia Loukatou. 2019. From phonemes to morphemes: Relating linguistic complexi
 
 Tshokolo J Makutoane. 2022. 'The people divided by a common language': The orthography of Sesotho in Lesotho, South Africa, and the implications for Bible translation. HTS Teologiese Studies/Theological Studies, 78(1):9.
 
-Harry Mc Laughlin. 1969. SMOG grading-a new readability formula. Journal of reading, 12(8):639-646.
+Harry Mc Laughlin. 1969. SMOG grading-a new readability formula. Journal of reading, 12(8):639–646.
 
 Hans Messerschmidt, JJE Messerschmidt, and DP Thulo. 2003. A human-assisted computer generated LA-grammar for simple sentences in Southern Sotho. Southern African Linguistics and Applied Language Studies, 21(1-2):41-47.
 
-Lubna Ali Mohammed, Musheer Abdulwahid Aljaberi, Antony Sheela Anmary, and Mohammed Abdulkhaleq. 2023. Analysing English for science and technology reading texts using Flesch Reading Ease online formula: the preparation for academic reading. In International Conference on Emerging Technologies and Intelligent Systems, pages 546-561, New York. Springer.
+Lubna Ali Mohammed, Musheer Abdulwahid Aljaberi, Antony Sheela Anmary, and Mohammed Abdulkhaleq. 2023. Analysing English for science and technology reading texts using Flesch Reading Ease online formula: the preparation for academic reading. In International Conference on Emerging Technologies and Intelligent Systems, pages 546–561, New York. Springer.
 
-Lehlohonolo Mohasi and Daniel Mashao. 2005. Phonetization for text-to-speech synthesis in Sesotho. In The sixteenth annual symposium of the Pattern Recognition Association of South Africa, pages 121-122, Langebaan, South Africa. Citeseer.
+Lehlohonolo Mohasi and Daniel Mashao. 2005. Phonetization for text-to-speech synthesis in Sesotho. In The sixteenth annual symposium of the Pattern Recognition Association of South Africa, pages 121–122, Langebaan, South Africa. Citeseer.
 
 Rosalia Moroesi Nakin. 2009. An examination of language planning and policy in the Eastern Cape with specific reference to Sesotho: A socioliguistic study. Ph.D. thesis, Nelson Mandela Metropolitan University, South Africa.
 
@@ -250,9 +252,9 @@ Moselane Andrew Nhlapo. 2021. Historical perspectives on the development of Seso
 
 Parliament of Zimbabwe. 2021. The Constitution of Zimbabwe. Veritas, Harare.
 
-Michelle Rasheed. 2023. Kindling a desire to read: A review of three young adult novels. South Carolina Association for Middle Level Education Journal, 2(1):109-113.
+Michelle Rasheed. 2023. Kindling a desire to read: A review of three young adult novels. South Carolina Association for Middle Level Education Journal, 2(1):109–113.
 
-Marianne Reid, Mariette Nel, and Ega Janse Van Rensburg-Bonthuyzen. 2019. Development of a Sesotho health literacy test in a South African context. African journal of primary health care & family medicine, 11(1):1-13.
+Marianne Reid, Mariette Nel, and Ega Janse Van Rensburg-Bonthuyzen. 2019. Development of a Sesotho health literacy test in a South African context. African journal of primary health care & family medicine, 11(1):1–13.
 
 Republic of South Africa. 2023. Constitution eighteenth amendment bill. Department of Justice and Correctional Services, Pretoria.
 
@@ -262,28 +264,28 @@ Ntaoleng Belina Sekere. 2004. Sociolinguistic variation in spoken and written Se
 
 Mmasibidi Setaka. 2018. Corpus-based Lexicography for Sesotho. Ph.D. thesis, University of Pretoria, South Africa.
 
-Mmasibidi Setaka and Danie J Prinsloo. 2020. A critical evaluation of three sesotho dictionaries. Lexikos, 30:445-469.
+Mmasibidi Setaka and Danie J Prinsloo. 2020. A critical evaluation of three sesotho dictionaries. Lexikos, 30:445–469.
 
-Johannes Sibeko. 2022. Tshebediso ya melao kabong ya dinoko tsa Sesotho. Southern African Linguistics and Applied Language Studies, 40(4):494-506.
+Johannes Sibeko. 2022. Tshebediso ya melao kabong ya dinoko tsa Sesotho. Southern African Linguistics and Applied Language Studies, 40(4):494–506.
 
 Johannes Sibeko. 2023. Using classical readability formulas to measure text readability in Sesotho. In Tomaž Erjavec and Maria Eskevich, editors, Selected papers from the CLARIN Annual Conference 2022, volume 198, pages 120--132. Linköping Electronic Conference Proceedings, Prague, Czechia.
 
-Johannes Sibeko. 2024. Harnessing google translations to develop a readability corpus for sesotho: An exploratory study. Journal of the Digital Humanities Association of Southern Africa, 5:1-12.
+Johannes Sibeko. 2024. Harnessing google translations to develop a readability corpus for sesotho: An exploratory study. Journal of the Digital Humanities Association of Southern Africa, 5:1–12.
 
-Johannes Sibeko and Orphée De Clercq. 2023. A corpus-based list of frequently used words in Sesotho. In Proceedings of the Fourth workshop on Resources for African Indigenous Language (RAIL 2023), Dubrovnik, Croatia, pages 32-41, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
+Johannes Sibeko and Orphée De Clercq. 2023. A corpus-based list of frequently used words in Sesotho. In Proceedings of the Fourth workshop on Resources for African Indigenous Language (RAIL 2023), Dubrovnik, Croatia, pages 32–41, New Brunswick, New Jersey, USA. Association for Computational Linguistics.
 
-Johannes Sibeko and Menno Van Zaanen. 2021. An analysis of readability metrics on English exam texts. Journal of the Digital Humanities Association of Southern Africa, 3(1):1-11.
+Johannes Sibeko and Menno Van Zaanen. 2021. An analysis of readability metrics on English exam texts. Journal of the Digital Humanities Association of Southern Africa, 3(1):1–11.
 
-Johannes Sibeko and Menno Van Zaanen. 2023. A data set of final year high school examination texts of South African home and first additional language subjects. Journal of Open Humanities Data, 9(9):1-6.
+Johannes Sibeko and Menno Van Zaanen. 2023. A data set of final year high school examination texts of South African home and first additional language subjects. Journal of Open Humanities Data, 9(9):1–6.
 
 Edgar A Smith and R.J Senter. 1967. Automated readability index. Clearing house for Federal Scientific and Technical information, Cincinnati, Ohio.
 
-Elsje van Bergen, Margaret J Snowling, Eveline L de Zeeuw, Catharina EM van Beijsterveldt, Conor V Dolan, and Dorret I Boomsma. 2018. Why do children read more? the influence of reading ability on voluntary reading practices. Journal of Child Psychology and Psychiatry, 59(11):1205-1214.
+Elsje van Bergen, Margaret J Snowling, Eveline L de Zeeuw, Catharina EM van Beijsterveldt, Conor V Dolan, and Dorret I Boomsma. 2018. Why do children read more? the influence of reading ability on voluntary reading practices. Journal of Child Psychology and Psychiatry, 59(11):1205–1214.
 
-Phillip Van Oosten, Dries Tanghe, and Véronique Hoste. 2010. Towards an improved methodology for automated readability prediction. In Proceedings of the 7th Conference on International Language Resources and Evaluation (LREC 2010), Valletta, Malta, pages 775-782, Paris. European Language Resources Association (ELRA).
+Phillip Van Oosten, Dries Tanghe, and Véronique Hoste. 2010. Towards an improved methodology for automated readability prediction. In Proceedings of the 7th Conference on International Language Resources and Evaluation (LREC 2010), Valletta, Malta, pages 775–782, Paris. European Language Resources Association (ELRA).
 
-Mostafa Zamanian and Pooneh Heydari. 2012. Readability of texts: State of the art. Theory and Practice in Language Studies, 2(1):43-53.
+Mostafa Zamanian and Pooneh Heydari. 2012. Readability of texts: State of the art. Theory and Practice in Language Studies, 2(1):43–53.
 
-Shixiang Zhou, Heejin Jeong, and Paul A Green. 2017. How consistent are the best-known readability equations in estimating the readability of design standards? IEEE Transactions on Professional Communication, 6:97-111.
+Shixiang Zhou, Heejin Jeong, and Paul A Green. 2017. How consistent are the best-known readability equations in estimating the readability of design standards? IEEE Transactions on Professional Communication, 6:97–111.
 
-Johannes C Ziegler, Conrad Perry, Arthur M Jacobs, and Mario Braun. 2001. Identical words are read differently in different languages. Psychological science, 12(5):379-384.
+Johannes C Ziegler, Conrad Perry, Arthur M Jacobs, and Mario Braun. 2001. Identical words are read differently in different languages. Psychological science, 12(5):379–384.

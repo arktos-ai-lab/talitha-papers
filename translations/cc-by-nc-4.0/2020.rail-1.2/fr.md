@@ -1,4 +1,4 @@
-> Machine translation (fr) of "Usability and Accessibility of Bantu Language Dictionaries in the Digital Age: Mobile Access in an Open Environment" by Thomas Eckart, Sonja Bosch, Uwe Quasthoff, Erik Körner, Dirk Goldhahn, Simon Kaleschke, https://aclanthology.org/2020.rail-1.2/, licensed Creative Commons Attribution-NonCommercial 4.0 International (https://creativecommons.org/licenses/by-nc/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (glossary, madlad-7b, mistral-small3.2-24b, opus-mt, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
+> Machine translation (fr) of "Usability and Accessibility of Bantu Language Dictionaries in the Digital Age: Mobile Access in an Open Environment" by Thomas Eckart, Sonja Bosch, Uwe Quasthoff, Erik Körner, Dirk Goldhahn, Simon Kaleschke, https://aclanthology.org/2020.rail-1.2/, licensed Creative Commons Attribution-NonCommercial 4.0 International (https://creativecommons.org/licenses/by-nc/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, madlad-7b, mistral-small3.2-24b, opus-mt, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
 
 ## Utilisabilité et accessibilité des dictionnaires de langues bantoues à l'ère numérique : accès mobile dans un environnement ouvert
 
@@ -13,7 +13,7 @@ Department of African Languages, University of South Africa, Pretoria, South Afr
 
 ## Résumé
 
-Cette contribution décrit une application de dictionnaire mobile gratuite et ouverte basée sur des données de dictionnaire ouvertes. Un accent particulier est mis sur la convivialité et la présentation des données adaptée à l'utilisateur. Cela inclut, en plus de l'ordre alphabétique des lemmes, d'autres critères de sélection, de regroupement et d'accès du vocabulaire. Au-delà de la fonctionnalité de recherche pour les radicaux ou les racines - nécessaire en raison de la complexité morphologique des langues bantoues - le regroupement des lemmes par domaine de sujet de difficulté variable permet une personnalisation. Un profil de dictionnaire définit les options de présentation disponibles des données du dictionnaire dans l'application et peut être spécifié en fonction des besoins du groupe d'utilisateurs respectif. Des embeddings de mots et des approches similaires sont utilisés pour lier des mots sémantiquement similaires ou apparentés. La structure de données sous-jacente est ouverte pour les dictionnaires monolingues, bilingues ou multilingues et supporte également la connexion à des ressources externes complexes comme les Wordnets. L'application dans son état actuel se concentre sur les données de dictionnaire xhosa et zoulou, mais plus de ressources seront intégrées bientôt.
+Cette contribution décrit une application de dictionnaire mobile gratuite et ouverte basée sur des données de dictionnaire ouvertes. Un accent particulier est mis sur la convivialité et la présentation des données adaptée à l'utilisateur. Cela inclut, en plus de l'ordre alphabétique des lemmes, d'autres critères de sélection, de regroupement et d'accès du vocabulaire. Au-delà de la fonctionnalité de recherche pour les radicaux ou les racines – requise en raison de la complexité morphologique des langues bantoues – le regroupement des lemmes par domaine de sujet de difficulté variable permet une personnalisation. Un profil de dictionnaire définit les options de présentation disponibles des données du dictionnaire dans l'application et peut être spécifié en fonction des besoins du groupe d'utilisateurs respectif. Des embeddings de mots et des approches similaires sont utilisés pour lier des mots sémantiquement similaires ou apparentés. La structure de données sous-jacente est ouverte pour les dictionnaires monolingues, bilingues ou multilingues et supporte également la connexion à des ressources externes complexes comme les Wordnets. L'application dans son état actuel se concentre sur les données de dictionnaire xhosa et zoulou, mais plus de ressources seront intégrées bientôt.
 
 ## Mots-clés
 
@@ -147,7 +147,7 @@ L'application esquissée est encore en développement intensif et donc sujette �
 
 ## 6. Références bibliographiques
 
-Bojanowski, P., Grave, E., Joulin, A., and Mikolov, T. (2017). Enriching word vectors with subword information. Transactions of the Association for Computational Linguistics, vol. 5, pp. 135-146, Dec. 2017. Available: https://www.aclweb.org/anthology/Q17-1010, https://arxiv.org/abs/1607.04606
+Bojanowski, P., Grave, E., Joulin, A., and Mikolov, T. (2017). Enriching word vectors with subword information. Transactions of the Association for Computational Linguistics, vol. 5, pp. 135–146, Dec. 2017. Available: https://www.aclweb.org/anthology/Q17-1010, https://arxiv.org/abs/1607.04606
 
 Bosch, S., Eckart, T., Klimek, T., Goldhahn, D., and Quasthoff, U. (2018). Preparation and Usage of Xhosa Lexicographical Data for a Multilingual, Federated Environment. In: Proceedings of the 11th International Conference on Language Resources and Evaluation (LREC 2018), Miyazaki, Japan.
 
@@ -157,7 +157,7 @@ Büchler, M., Eckart, T., Franzini, G., and Franzini, E. (2017). Mining and Anal
 
 Deng, Q. and Trainin, G. (2015). Learning Vocabulary with Apps: From Theory to Practice. The Nebraska Educator: A Student-Led Journal. 29. https://digitalcommons.unl.edu/nebeducator/29
 
-Goldhahn, D., Eckart, T., Gloning, T., Dreßler, K., and Heyer, G. (2015). Operationalisation of Research Questions of the Humanities within the CLARIN Infrastructure - An Ernst Jünger Use Case. In: Proceedings of CLARIN Annual Conference 2015, Wrocław, Poland.
+Goldhahn, D., Eckart, T., Gloning, T., Dreßler, K., and Heyer, G. (2015). Operationalisation of Research Questions of the Humanities within the CLARIN Infrastructure – An Ernst Jünger Use Case. In: Proceedings of CLARIN Annual Conference 2015, Wrocław, Poland.
 
 Goldhahn, D., Eckart, T., and Bosch, S. (2019). Enriching Lexicographical Data for Lesser Resourced Languages: A Use Case. In: Proceedings of CLARIN Annual Conference 2019. Eds. K. Simov and M. Eskevich. Leipzig, Germany.
 
@@ -171,9 +171,9 @@ Joulin, A., Grave, E., Bojanowski, P., Douze, M., Jégou, H., and Mikolov, T. (2
 
 Klimek, B. (2017). Proposing an OntoLex-MMoOn Alignment: Towards an Interconnection of two Linguistic Domain Models. Proceedings of the LDK workshops: OntoLex, TIAD and Challenges for Wordnets.
 
-Ordan, N. and Wintner, S. (2007). Hebrew WordNet: a test case of aligning lexical databases across languages. International Journal of Translation, special issue on Lexical Resources for Machine Translation, 19(1):39-58. http://cs.haifa.ac.il/~shuly/publications/wordnet.pdf
+Ordan, N. and Wintner, S. (2007). Hebrew WordNet: a test case of aligning lexical databases across languages. International Journal of Translation, special issue on Lexical Resources for Machine Translation, 19(1):39–58. http://cs.haifa.ac.il/~shuly/publications/wordnet.pdf
 
-Piktus, A., Edizel, N.B., Bojanowski, P., Grave, E., Ferreira, R., and Silvestri, F. (2019). Misspelling Oblivious Word Embeddings. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1, pp. 3226-3234. https://www.aclweb.org/anthology/N19-1326/
+Piktus, A., Edizel, N.B., Bojanowski, P., Grave, E., Ferreira, R., and Silvestri, F. (2019). Misspelling Oblivious Word Embeddings. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1, pp. 3226–3234. https://www.aclweb.org/anthology/N19-1326/
 
 Mikolov, T., Chen, K., Corrado, G., and Dean, J. (2013). Efficient Estimation of Word Representations in Vector Space. Proceedings of Workshop at ICLR, 2013.
 

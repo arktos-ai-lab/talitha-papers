@@ -29,7 +29,7 @@ La section suivante fournit des informations générales sur les adjectifs en ma
 
 ## 2 Adjectifs en malgache
 
-Les définitions indépendantes de la langue des adjectifs, par exemple "un terme utilisé dans la classification grammaticale des mots pour désigner l'ensemble principal des éléments qui spécifient les attributs des noms" (Crystal, 2008: 11), conviennent au malgache, mais ne sont pas assez précises, par exemple, pour distinguer les adjectifs des verbes avec le préfixe m-. À cet égard, nous suivons Rajaona (1972 : 404) et Ralalaoherivony (1995) qui tracent la ligne en utilisant le critère suivant : les verbes ont des formes à la voix circumstantielle, tandis que les adjectifs n'en ont pas. Voir Rajaona (1972 : 521), Keenan & Polinski (1998 : 609), Dalrymple et al. (2005) sur la voix circumstantielle. Ainsi, mandèha « marcher », mandrày « prendre » sont des verbes parce que les formes circonstancielles andehánana, andráisana sont en usage ; et des éléments comme m-a-kòtroka, màtotra sont des adjectifs parce que les formes circonstancielles *akotróhana, *atórana ne sont pas attestées. Les accents graphiques en malgache sont facultatifs et indiquent l'accent tonique.
+Les définitions indépendantes de la langue des adjectifs, par exemple "un terme utilisé dans la classification grammaticale des mots pour désigner l'ensemble principal des éléments qui spécifient les attributs des noms" (Crystal, 2008: 11), conviennent au malgache, mais ne sont pas assez précises, par exemple, pour distinguer les adjectifs des verbes avec le préfixe m-. À cet égard, nous suivons Rajaona (1972 : 404) et Ralalaoherivony (1995) qui tracent la ligne en utilisant le critère suivant : les verbes ont des formes à la voix circumstantielle, tandis que les adjectifs n'en ont pas. Voir Rajaona (1972 : 521), Keenan & Polinski (1998 : 609), Dalrymple et al. (2005) sur la voix circumstantielle. Ainsi, mandèha « walk », mandrày « take » sont des verbes parce que les formes circonstancielles andehánana, andráisana sont en usage ; et des éléments comme makòtroka, màtotra sont des adjectifs parce que les formes circonstancielles *akotróhana, *atórana ne sont pas attestées. Les accents graphiques en malgache sont facultatifs et indiquent l'accent tonique.
 
 Cette section rend compte de l'inflexion des adjectifs et de la distinction entre les adjectifs dérivés et infléchis qui découlent des noms.
 
@@ -73,7 +73,7 @@ quant à a- dans m-a-tètika « fréquent », de tètika « scarification orneme
 
 quant à m- dans m-èndrika « convenable, approprié, digne », de èndrika « visage, ressemblance, image », m- est dérivationnel, mais dans m-ànitra « parfumé », de hànitra « parfum », m- est flexionnel.
 
-Par conséquent, lors de la construction de la ressource, nous sommes confrontés à des décisions difficiles dans la classification des adjectifs dénominaux comme dérivés ou infléchis, surtout lorsque le préfixe formant l'adjectif est m-. Dans de tels cas, nous analysons l'adjectif comme une forme fléchie d'un nom uniquement lorsque nous identifions une paire de constructions syntaxiques telles que Misy hànitra N<sub>0</sub> « N0 a une fragrance » = M-ànitra N<sub>0</sub> « N0 est parfumé », où mìsy « il y a » ou mànana « avoir » est un verbe support (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), et N<sub>0</sub> est un nom sujet accepté. Dans le cas de m-ày "en feu", m-àfy "dur", respectivement de hày "brûlant", hàfy "dureté", il n'y a pas de telles paires de constructions syntaxiques, puisque la construction nominale n'est pas utilisée:
+Par conséquent, lors de la construction de la ressource, nous sommes confrontés à des décisions difficiles dans la classification des adjectifs dénominaux comme dérivés ou infléchis, surtout lorsque le préfixe formant l'adjectif est m-. Dans de tels cas, nous analysons l'adjectif comme une forme fléchie d'un nom uniquement lorsque nous identifions une paire de constructions syntaxiques telles que Misy hànitra N<sub>0</sub> « N0 a une fragrance » = Mànitra N<sub>0</sub> « N0 est parfumé », où mìsy « il y a » ou mànana « avoir » est un verbe support (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), et N<sub>0</sub> est un nom sujet accepté. Dans le cas de m-ày "en feu", m-àfy "dur", respectivement de hày "brûlant", hàfy "dureté", il n'y a pas de telles paires de constructions syntaxiques, puisque la construction nominale n'est pas utilisée:
 
 p03-patch01.png
 
@@ -93,7 +93,7 @@ Les ressources doivent être lisibles, afin qu'elles puissent être mises à jou
 
 Enfin, les modes de flexion sont définis explicitement, de sorte que les formes fléchies d'un radical puissent être générées automatiquement. Un mode de flexion est l'ensemble des modifications morphologiques subies par un radical pour générer ses formes fléchies. Plusieurs entrées lexicales peuvent partager le même mode flexionnel, comme ring et sing en anglais. La méthode exige que les modes flexionnels soient définis indépendamment les uns des autres, afin d'éviter de construire une hiérarchie de règles générales et de règles exceptionnelles, car de telles hiérarchies sont généralement complexes à maintenir par la suite, à mesure que la base de données subit des mises à jour. Comme chaque mode flexionnel est indépendant, la mise à jour d’un mode ne nécessite pas la mise à jour des autres. En conséquence, nous attribuons un identifiant à chaque mode flexionnel et nous indiquons dans chaque entrée du dictionnaire l'identifiant du type de flexion applicable. Ainsi, savoir si une règle est applicable à une entrée lexicale ne nécessite pas de l'appliquer. Cela contraste avec la morphologie à deux niveaux (Koskenniemi, 1983), où la portée de la règle est codée dans les règles, de sorte que savoir si une entrée lexicale est affectée par un changement de règle nécessite d'appliquer les deux versions de la règle. De plus, des règles à deux niveaux sont ordonnées, de sorte que savoir si une entrée lexicale est affectée par un changement d'ordre de règle nécessite d'appliquer les deux versions de toutes les règles. Ces caractéristiques sont des obstacles pratiques aux mises à jour, corrections et extensions des bases de données à deux niveaux.
 
-Notre approche encode ainsi la génération de formes fléchies à partir de leurs radicaux, établissant un lien formel entre eux, par exemple entre sing et singing en anglais. Cependant, l'approche ne fait pas de même entre les dérivés et leurs bases, comme speak et speech, car les irrégularités sémantiques et syntaxiques réduisent les applications potentielles d'une telle génération. Ainsi, les mots dérivés tels que m-èndrika « convenable, correct, digne », m-i-kodiadìa « gros et gras (d'un enfant) » sont encodés comme des radicaux.
+Notre approche encode ainsi la génération de formes fléchies à partir de leurs radicaux, établissant un lien formel entre eux, par exemple entre sing et singing en anglais. Cependant, l'approche ne fait pas de même entre les dérivés et leurs bases, comme speak et speech, car les irrégularités sémantiques et syntaxiques réduisent les applications potentielles d'une telle génération. Ainsi, les mots dérivés tels que mèndrika « convenable, correct, digne », m-i-kodiadìa « gros et gras (d'un enfant) » sont encodés comme des radicaux.
 
 L'approche de Gross, conçue pour les langues flexionnelles, a été étendue aux langues agglutinantes (Berlocher et al., 2006 ; Ranaivoarison et al., 2013) en distinguant deux niveaux de changements morphologiques :
 
@@ -155,7 +155,7 @@ Nous décrirons maintenant les autres ressources pour les entrées lexicales des
 
 ## 5 Encodage des entrées lexicales des adjectifs
 
-Les adjectifs de base tels que àntitra « vieux », àvo « haut », et les adjectifs dérivés tels que makìkitra « déterminé », m-a-kòtroka « chaud » sont tous codés dans la base de données lexicale comme des entrées adjectives sans distinction.
+Les adjectifs de base tels que àntitra « vieux », àvo « haut », et les adjectifs dérivés tels que makìkitra « déterminé », makòtroka « chaud » sont tous encodés dans la base de données lexicale comme des entrées adjectivales sans distinction.
 
 Nous rendons compte des différentes composantes de cette ressource : les entrées lexicales et les graphes d'affixation, et nous mentionnons les principaux morphèmes flexionnels et dérivationnels des entrées adjectivales.
 
@@ -171,7 +171,7 @@ Figure 3 : Ressource des entrées adjectivales.
 
 Les graphes d'affixation spécifient quelles combinaisons de morphèmes grammaticaux et lexicaux constituent les formes fléchies des adjectifs. Dans l'état actuel de la base de données lexicale, les graphes d'affixation prennent en compte les préfixes de temps m-:n-:h-, mais pas encore les affixes de l'impératif.
 
-Prenons par exemple les lemmes m-arènina "sourd" et makàka "spacieux". Le m- au début est le préfixe du temps présent, donc les radicaux sont arènina, akàka, qui sont générés par le graphe d'allomorphie identifié dans leurs entrées. Le graphe d'affixation « ad1 » (Fig. 4) spécifie que ce radical prend les trois préfixes de temps.
+Prenons par exemple les lemmes marènina « sourd », makàka « spacieux ». Le m- au début est le préfixe du temps présent, donc les radicaux sont arènina, akàka, qui sont générés par le graphe d'allomorphie identifié dans leurs entrées. Le graphe d'affixation « ad1 » (Fig. 4) spécifie que ce radical prend les trois préfixes de temps.
 
 p06-02.png
 
@@ -227,7 +227,7 @@ p07-02.png
 
 Figure 5 : Ressource pour les formes fléchies adjectivales des noms.
 
-Cela contraste avec m-arènina « sourd », analysé comme m-arènina dans la Sous-section 5.2 : comme m-arènina est un lemme adjectival, il ne contient aucun préfixe flexionnel de formation d'adjectifs, et le premier a fait partie du radical. Ainsi, les graphes d'affixation pour les formes adjectivales des noms sont différents de ceux pour les entrées adjectivales.
+Cela contraste avec marènina « sourd », analysé comme m-arènina dans la Sous-section 5.2 : comme marènina est un lemme adjectival, il ne contient aucun préfixe flexionnel de formation d'adjectifs, et le premier a fait partie du radical. Ainsi, les graphes d'affixation pour les formes adjectivales des noms sont différents de ceux pour les entrées adjectivales.
 
 ## 6.2 Graphes d'affixation
 
@@ -257,7 +257,7 @@ Tableau 5 : Morphèmes flexionnels des adjectifs
 
 p08-01.png
 
-Le préfixe adjectivisant d'inflection m- se rencontre dans des mots comme màizina "sombre" à partir de àizina "obscurité", m-ànitra "parfumé" à partir de hànitra "parfum" : dans ces formes, il ne joue pas le rôle de préfixe de temps. Ils forment un futur syntaxique avec ho.
+Le préfixe flexionnel adjectivisant m- apparaît dans des mots comme màizina « sombre » issu de àizina « obscurité », mànitra « parfumé » issu de hànitra « parfum » : dans ces formes, il n'assume pas le rôle de préfixe de temps. Ils forment un futur syntaxique avec ho.
 
 ## 7 Tests
 
@@ -311,7 +311,7 @@ Catz, I & Catz, S 2017, Standard Malagasy Grammar & List of 410+ Common Verb Con
 
 Crystal, D 2008, A dictionary of linguistics and phonetics, UK, Blackwell.
 
-Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83-94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
+Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83–94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
 
 Elia, A 1978 "Pour un lexique-grammaire de la langue italienne : les complétives objet" , Lingvisticae Investigationes 2 ( 2), pp. 233-276.
 

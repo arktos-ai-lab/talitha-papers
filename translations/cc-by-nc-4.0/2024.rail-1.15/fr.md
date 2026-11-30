@@ -25,7 +25,7 @@ Détection du sexisme, détection du discours de haine, construction de corpus, 
 
 ## 1. Introduction
 
-Le discours de haine est généralement défini comme un langage pour exprimer la haine contre une personne ou un groupe spécifique en fonction de certaines caractéristiques clés telles que la religion, le genre, la race, l'orientation sexuelle et diverses formes de handicap (Shannaq et al., 2022). L’utilisation excessive des médias sociaux conduit à la montée des comportements antisociaux illustrés par la propagation du discours de haine en ligne, du langage offensant et de la cyberintimidation (Shannaq et al., 2022). Les autorités de nombreux pays reconnaissent le discours de haine comme un problème grave, car il peut conduire à la dépression, ce qui nuit à la santé et aux relations des gens. Elle peut aussi mener au suicide dans des scénarios plus graves (Boucherit et Abainia, 2022).
+Le discours de haine est généralement défini comme un langage pour exprimer la haine contre une personne ou un groupe spécifique en fonction de certaines caractéristiques clés telles que la religion, le genre, la race, l'orientation sexuelle et diverses formes de handicap (Shannaq et al., 2022). L'utilisation excessive des médias sociaux conduit à la montée des comportements antisociaux illustrés par la propagation du discours de haine en ligne, du langage offensant et de la cyberintimidation (Shannaq et al., 2022). Les autorités de nombreux pays reconnaissent le discours de haine comme un problème grave, car il peut conduire à la dépression, ce qui nuit à la santé et aux relations des gens. Elle peut aussi mener au suicide dans des scénarios plus graves (Boucherit et Abainia, 2022).
 
 Avec la prolifération en ligne des discours de haine, un nombre significatif d'études de recherche axées sur la manière de classer et de détecter ce type de discours a été présenté au cours des dernières années. La majorité de ces études détectent le discours de haine en général (Caiani et al., 2021; Pamungkas et al., 2018; Almatarneh et al., 2019; Kalaivani et Thenmozhi, 2021) et seules quelques études (de Paula et al., 2021) se sont concentrées sur la détection du discours de haine contre les femmes (uniquement en distinguant entre les commentaires haineux et non haineux). Cependant, presque toutes les études sont consacrées à l'anglais. Cela est principalement dû au manque de ressources (lexiques et corpus qui sont construits pour d'autres langues comme l'arabe). Pour combler cette lacune, le rôle de cet article est de proposer un corpus annoté manuellement à grain fin comprenant 10 000 commentaires YouTube et 13 classes : 0 (pas de haine), i (insulte), v (vulgaire), h (haine), s (sans relations avec les femmes), b (positif), p (un problème dans l'annotation), e (émoticônes uniquement), c (passage du Coran, livre des musulmans), iv (insultes et vulgaire en même temps), ih (insulte et haine en même temps), vh (vulgaire et haine en même temps), ivh (insulte, vulgaire et haine en même temps). Ce corpus sera librement accessible à la recherche après sa publication. La conclusion principale de ce travail était que les annotateurs ont tendance à être en désaccord plus fréquemment lorsqu'ils doivent traiter de différentes classes d'annotation.
 
@@ -109,7 +109,9 @@ Au total, 10 000 commentaires sélectionnés au hasard ont été annotés par tr
 
 L’objectif principal de cet article est de proposer une ressource pour la détection fine du discours de haine. Cependant, cette ressource peut également être utilisée pour la classification binaire (lorsque la recherche vise uniquement à détecter les discours de haine contre les femmes). Pour ce faire, nous devons d’abord séparer les étiquettes en deux catégories pour faire la distinction entre les commentaires haineux et non haineux. Nous décidons de reconnaître les étiquettes 0, s, b, p, e, c comme non haineuses et les autres (i, v, h, iv, ih, vh, ivh) comme haineuses. Nous résolvons également certaines erreurs d'annotation évidentes telles que celle liée à l'étiquette "autre" que nous reconnaissons comme non haineuse. Dans ce cas, nous observons que les trois annotateurs s'accordent sur 1165 commentaires haineux et sur 6219 commentaires non haineux (un total de 7384 commentaires). L'accord interne entre les annoteurs est illustré à la figure 2. Nous observons dans cette figure que Kappa s'améliore significativement, surtout entre le deuxième et le troisième annotateur où Kappa avec deux classes atteint 0,68 (considéré comme un bon degré d'accord (Salkind, 2010)). Par conséquent, dans tous les cas, nous observons que Rater2 fournit le plus haut degré d'accord.
 
-Le principal défi lors de l'annotation d'un corpus avec de nombreuses étiquettes est la cohérence des directives d'annotation. Les annotateurs ont différentes questions au début de la phase d'annotation. La meilleure façon de procéder serait de réaliser un pilote d'annotation en sélectionnant seulement quelques documents (environ 20), en les faisant annoter par les trois annotateurs et en ayant une discussion pour résoudre les désaccords avant de commencer l'annotation. Un autre problème est le manque de cohérence parmi les annotateurs. Certains annoteurs ont créé de nouvelles classes lorsque d'autres n'ont pas respecté le format d'annotation. Une façon de résoudre ce problème serait de détecter automatiquement cette incohérence et de la faire réexaminer manuellement par les annoteurs.
+Le principal défi lors de l'annotation d'un corpus avec de nombreuses étiquettes est la cohérence des directives d'annotation.
+
+Les annotateurs ont différentes questions au début de la phase d'annotation. La meilleure façon de procéder serait de réaliser un pilote d'annotation en sélectionnant seulement quelques documents (environ 20), en les faisant annoter par les trois annotateurs et en ayant une discussion pour résoudre les désaccords avant de commencer l'annotation. Un autre problème est le manque de cohérence parmi les annotateurs. Certains annoteurs ont créé de nouvelles classes lorsque d'autres n'ont pas respecté le format d'annotation. Une façon de résoudre ce problème serait de détecter automatiquement cette incohérence et de la faire réexaminer manuellement par les annoteurs.
 
 Ce corpus peut être utilisé de différentes manières. La première consisterait à entraîner un classificateur binaire pour détecter les commentaires haineux et non haineux. Nous pouvons observer que l'accord pour la classification binaire est assez bon. Cependant, l'objectif principal de ce corpus est d'entraîner un classifieur multi-classes afin de distinguer automatiquement les commentaires haineux, insultants et vulgaires utilisés contre les femmes dans les médias sociaux. Le principal défi derrière cela serait le déséquilibre des différentes classes. On peut envisager l'augmentation de certaines classes. On peut aussi envisager des algorithmes dédiés à la gestion des corpus déséquilibrés tels que la Synthetic Minority Oversampling Technique (SMOTE).
 
@@ -141,37 +143,37 @@ Albadi, Nuha and Kurdi, Maram and Mishra, Shivakant. 2018. Are they our brothers
 
 Dina Almanea and Massimo Poesio. Armis-the arabic misogyny and sexism corpus with annotator subjective disagreements.
 
-Sattam Almatarneh, Pablo Gamallo, Francisco J Ribadas Pena, and Alexey Alexeev. 2019. Supervised classifiers to identify hate speech on english and spanish tweets. In International Conference on Asian Digital Libraries, pages 23-30. Springer.
+Sattam Almatarneh, Pablo Gamallo, Francisco J Ribadas Pena, and Alexey Alexeev. 2019. Supervised classifiers to identify hate speech on english and spanish tweets. In International Conference on Asian Digital Libraries, pages 23–30. Springer.
 
 Safa Alsafari, Samira Sadaoui, and Malek Mouhoub. 2020. Hate and offensive speech detection on arabic social media. Online Social Networks and Media, 19:100096.
 
-Oussama Boucherit and Kheireddine Abainia. 2022. Offensive language detection in underresourced algerian dialectal arabic language. arXiv preprint arXiv:2203.10024.
+Oussama Boucherit and Kheireddine Abainia. 2022. Offensive language detection in under-resourced algerian dialectal arabic language. arXiv preprint arXiv:2203.10024.
 
-Manuela Caiani, Benedetta Carlotti, and Enrico Padoan. 2021. Online hate speech and the radical right in times of pandemic: The italian and english cases. Javnost-The Public, 28(2):202-218.
+Manuela Caiani, Benedetta Carlotti, and Enrico Padoan. 2021. Online hate speech and the radical right in times of pandemic: The italian and english cases. Javnost-The Public, 28(2):202–218.
 
-Shammur Absar Chowdhury, Hamdy Mubarak, Ahmed Abdelali, Soon-gyo Jung, Bernard J Jansen, and Joni Salminen. 2020. A multiplatform arabic news comment dataset for offensive language detection. In Proceedings of the 12th language resources and evaluation conference, pages 6203-6212.
+Shammur Absar Chowdhury, Hamdy Mubarak, Ahmed Abdelali, Soon-gyo Jung, Bernard J Jansen, and Joni Salminen. 2020. A multi-platform arabic news comment dataset for offensive language detection. In Proceedings of the 12th language resources and evaluation conference, pages 6203–6212.
 
 Angel Felipe Magnossão de Paula, Roberto Fray da Silva, and Ipek Baris Schlicht. 2021. Sexism prediction in spanish and english tweets using monolingual and multilingual bert and ensemble models. arXiv preprint arXiv:2111.04551.
 
-Zineb El Abboubi, Ahmadou Bouylmani, and Mohammed Derdar. 2020. Sexism in moroccan arabic: Gender differences in perceptions and use of language. Journal of Applied Language and Culture Studies, 3:215-230.
+Zineb El Abboubi, Ahmadou Bouylmani, and Mohammed Derdar. 2020. Sexism in moroccan arabic: Gender differences in perceptions and use of language. Journal of Applied Language and Culture Studies, 3:215–230.
 
 Karima Benatchba Prof President ESI. 2016. A Sentiment analysis approach for Arabic dialects texts analysis based on automatic translation: Application to the Algerian dialect. Ph.D. thesis, ESI Algeria.
 
-Imane Guellil, Ahsan Adeel, Faical Azouaou, Mohamed Boubred, Yousra Houichi, and Akram Abdelhaq Moumna. 2022. Ara-women-hate: An annotated corpus dedicated to hate speech detection against women in the arabic community. page 68-75.
+Imane Guellil, Ahsan Adeel, Faical Azouaou, Mohamed Boubred, Yousra Houichi, and Akram Abdelhaq Moumna. 2022. Ara-women-hate: An annotated corpus dedicated to hate speech detection against women in the arabic community. page 68–75.
 
-Imane Guellil, Faical Azouaou, Fodil Benali, Ala Eddine Hachani, and Marcelo Mendoza. 2020a. The role of transliteration in the process of arabizi translation/sentiment analysis. Recent Advances in NLP: The Case of Arabic Language, pages 101-128.
+Imane Guellil, Faical Azouaou, Fodil Benali, Ala Eddine Hachani, and Marcelo Mendoza. 2020a. The role of transliteration in the process of arabizi translation/sentiment analysis. Recent Advances in NLP: The Case of Arabic Language, pages 101–128.
 
 Imane Guellil, Faical Azouaou, Fodil Benali, alaeddine Hachani, and Houda Saadane. 2018. Approche hybride pour la translitération de l'arabizi algérien : une étude préliminaire. In Conference: 25e conférence sur le Traitement Automatique des Langues Naturelles (TALN), May 2018, Rennes, FranceAt: Rennes, France. https://www.researchgate.net/publication. . . .
 
-Imane Guellil, Faical Azouaou, and Francisco Chiclana. 2020b. Arautosenti: automatic annotation and new tendencies for sentiment classification of arabic messages. Social Network Analysis and Mining, 10:1-20.
+Imane Guellil, Faical Azouaou, and Francisco Chiclana. 2020b. Arautosenti: automatic annotation and new tendencies for sentiment classification of arabic messages. Social Network Analysis and Mining, 10:1–20.
 
 Imane Guellil and Azouaou Faical. 2017. Bilingual lexicon for algerian arabic dialect treatment in social media. In WiNLP: Women & Underrepresented Minorities in Natural Language Processing (co-located with ACL 2017).
 
 Imane Guellil, Houda Saâdane, Faical Azouaou, Billel Gueni, and Damien Nouvel. 2021. Arabic natural language processing: An overview.
 
-Journal of King Saud University-Computer and Information Sciences, 33(5):497-507.
+Journal of King Saud University-Computer and Information Sciences, 33(5):497–507.
 
-Bushr Haddad, Zoher Orabe, Anas Al-Abood, and Nada Ghneim. 2020. Arabic offensive language detection with attention-based deep neural networks. In Proceedings of the 4th workshop on open-source Arabic corpora and processing tools, with a shared task on offensive language detection, pages 76-81.
+Bushr Haddad, Zoher Orabe, Anas Al-Abood, and Nada Ghneim. 2020. Arabic offensive language detection with attention-based deep neural networks. In Proceedings of the 4th workshop on open-source Arabic corpora and processing tools, with a shared task on offensive language detection, pages 76–81.
 
 Fatemah Husain. 2020. Arabic offensive language detection using machine learning and ensemble machine learning approaches. arXiv preprint arXiv:2005.08946.
 
@@ -183,14 +185,14 @@ Hamdy Mubarak, Sabit Hassan, and Shammur Absar Chowdhury. 2022. Emojis as anchor
 
 Hamdy Mubarak, Ammar Rashed, Kareem Darwish, Younes Samih, and Ahmed Abdelali. 2020. Arabic offensive language on twitter: Analysis and experiments. arXiv preprint arXiv:2004.02192.
 
-Hala Mulki, Hatem Haddad, Chedi Bechikh Ali, and Halima Alshabani. 2019. L-hsab: A levantine twitter dataset for hate speech and abusive language. In Proceedings of the third workshop on abusive language online, pages 111-118.
+Hala Mulki, Hatem Haddad, Chedi Bechikh Ali, and Halima Alshabani. 2019. L-hsab: A levantine twitter dataset for hate speech and abusive language. In Proceedings of the third workshop on abusive language online, pages 111–118.
 
-Endang Wahyu Pamungkas, Alessandra Teresa Cignarella, Valerio Basile, Viviana Patti, et al. 2018. Automatic identification of misogyny in english and italian tweets at evalita 2018 with a multilingual hate lexicon. In Sixth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian (EVALITA 2018), volume 2263, pages 1-6. CEUR-WS.
+Endang Wahyu Pamungkas, Alessandra Teresa Cignarella, Valerio Basile, Viviana Patti, et al. 2018. Automatic identification of misogyny in english and italian tweets at evalita 2018 with a multilingual hate lexicon. In Sixth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian (EVALITA 2018), volume 2263, pages 1–6. CEUR-WS.
 
 Georgios K Pitsilis, Heri Ramampiaro, and Helge Langseth. 2018. Detecting offensive language in tweets using deep learning. arXiv preprint arXiv:1801.04433.
 
 Neil Salkind. 2010. Cohen's kappa. pages 188-189.
 
-Fatima Shannaq, Bassam Hammo, Hossam Faris, and Pedro A Castillo-Valdivieso. 2022. Offensive language detection in arabic social networks using evolutionary-based classifiers learned from fine-tuned embeddings. IEEE Access, 10:75018-75039.
+Fatima Shannaq, Bassam Hammo, Hossam Faris, and Pedro A Castillo-Valdivieso. 2022. Offensive language detection in arabic social networks using evolutionary-based classifiers learned from fine-tuned embeddings. IEEE Access, 10:75018–75039.
 
-Zeerak Waseem and Dirk Hovy. 2016. Hateful symbols or hateful people? predictive features for hate speech detection on twitter. In Proceedings of the NAACL student research workshop, pages 88-93.
+Zeerak Waseem and Dirk Hovy. 2016. Hateful symbols or hateful people? predictive features for hate speech detection on twitter. In Proceedings of the NAACL student research workshop, pages 88–93.

@@ -13,7 +13,7 @@ University of South Africa1, Durban University of Technology2,3
 
 ## Résumé
 
-À l’ère numérique actuelle, les langues dépourvues de présence numérique font face à un risque imminent d’extinction. En outre, l'absence de ressources numériques constitue un obstacle important au développement d'applications de traitement du langage naturel (NLP) pour ces langues. Par conséquent, le développement de ressources linguistiques numériques contribue à la préservation de ces langues et permet le développement d'applications. Cet article contribue aux efforts en cours de développement de ressources linguistiques pour les langues sud-africaines, avec un accent particulier sur le setswana, et présente un nouveau jeu de données bilingue anglais-setswana axé sur le domaine spatial. L'ensemble de données a été construit en utilisant la méthode d'expansion. Un sous-ensemble de synsets du domaine spatial en anglais de Princeton WordNet a été professionnellement traduit en Setswana. La soumission initiale des traductions a démontré un taux d'exactitude de 99 % avant la validation. Après validation, des révisions et discussions continues entre traducteurs et validateurs ont abouti à un accord unanime, atteignant finalement un taux de précision de 100 %. La version finale de la ressource a été convertie en un format XML en raison de son cadre lisible par machine, fournissant une hiérarchie structurée pour l'organisation des données linguistiques.
+À l’ère numérique actuelle, les langues dépourvues de présence numérique font face à un risque imminent d’extinction. En outre, l'absence de ressources numériques constitue un obstacle important au développement d'applications de traitement du langage naturel (NLP) pour ces langues. Par conséquent, le développement de ressources linguistiques numériques contribue à la préservation de ces langues et permet le développement d'applications. Cet article contribue aux efforts en cours de développement de ressources linguistiques pour les langues sud-africaines, avec un accent particulier sur le setswana, et présente un nouveau jeu de données bilingue anglais-setswana axé sur le domaine spatial. L'ensemble de données a été construit en utilisant la méthode d'expansion. Un sous-ensemble de synsets du domaine spatial en anglais de Princeton WordNet a été professionnellement traduit en Setswana. La soumission initiale des traductions a démontré un taux d'exactitude de 99 % avant la validation. Après validation, des révisions et discussions continues entre traducteurs et validateurs ont abouti à un accord unanime, atteignant finalement un taux d'exactitude de 100 %. La version finale de la ressource a été convertie en un format XML en raison de son cadre lisible par machine, fournissant une hiérarchie structurée pour l'organisation des données linguistiques.
 
 ## Mots-clés
 
@@ -89,7 +89,7 @@ Les données de WordNet sont normalement divisées en quatre catégories de part
 
 ## 3.3 Traduction
 
-Les traductions ont été réalisées sur un fichier Microsoft Excel. La feuille Excel contient un certain nombre de synsets dans la langue source à traduire dans la langue cible. Dans ce cas, l'anglais était la langue source, et le setswana était la langue cible. Le fichier est organisé dans un format par paires (colonne de la langue source - colonne de la langue cible). Les champs de traducteur se composent de ce qui suit:
+Les traductions ont été réalisées sur un fichier Microsoft Excel. La feuille Excel contient un certain nombre de synsets dans la langue source à traduire dans la langue cible. Dans ce cas, l'anglais était la langue source, et le setswana était la langue cible. Le fichier est organisé dans un format par paires (colonne langue source - colonne langue cible). Les champs de traducteur se composent de ce qui suit:
 
 ## 3.3.1 Colonnes de lemme Synset
 
@@ -155,11 +155,11 @@ Pour répondre à ces limitations, la ressource développée a été reformatée
 
 ## 4. Évaluation et résultats
 
-Notre méthode de validation a évalué explicitement et formellement les traductions individuelles de lemmes, d'exemples et de définitions, ainsi que leur qualité. L'évaluation a été réalisée par un groupe de locuteurs natifs de Setswana qui maîtrisent l'anglais. Ils ont déterminé la validité des traductions en les marquant comme "accept" si elles étaient précises et "reject" si elles étaient incorrectes ou manquaient d'équivalents de traduction. Pour calculer la précision des traductions, la métrique suivante a été utilisée pour mesurer la précision (A). Cela se calcule en divisant le nombre de traductions correctes, c'est-à-dire "accept", par le nombre total de traductions en utilisant l'équation suivante :
+Notre méthode de validation a évalué explicitement et formellement les traductions individuelles de lemmes, d'exemples et de définitions, ainsi que leur qualité. L'évaluation a été réalisée par un groupe de locuteurs natifs de Setswana qui maîtrisent l'anglais. Ils ont déterminé la validité des traductions en les marquant comme "accept" si elles étaient précises et "reject" si elles étaient incorrectes ou manquaient d'équivalents de traduction. Pour calculer l'exactitude des traductions, la métrique suivante a été utilisée pour mesurer l'exactitude (A). Cela se calcule en divisant le nombre de traductions correctes, c'est-à-dire "accept", par le nombre total de traductions en utilisant l'équation suivante :
 
 A= (correct translations)/(total number of translations) * 100 A= 5981/6016 A=0.99
 
-Il y avait 5981 synsets correctement traduits sur un total de 6016 synsets traduits, substituant ainsi ces valeurs dans l'équation ci-dessus. La soumission initiale a atteint un taux d'exactitude de 99 % avant d'être soumise à la validation. Après validation, des révisions et discussions continues entre traducteurs et validateurs ont abouti à un accord unanime, atteignant finalement un taux de précision de 100 %. La ressource présentée dans cette étude consiste en le lexique traduit suivant dans le Tableau 1.
+Il y avait 5981 synsets correctement traduits sur un total de 6016 synsets traduits, substituant ainsi ces valeurs dans l'équation ci-dessus. La soumission initiale a atteint un taux d'exactitude de 99 % avant d'être soumise à la validation. Après validation, des révisions et discussions continues entre traducteurs et validateurs ont abouti à un accord unanime, atteignant finalement un taux d'exactitude de 100 %. La ressource présentée dans cette étude consiste en le lexique traduit suivant dans le Tableau 1.
 
 p04-01.png
 
@@ -173,7 +173,7 @@ Le nombre de lemmes, de gloses et d'exemples est le même pour le setswana et l'
 
 Cet article a présenté un nouvel ensemble de données bilingues anglais-setswana qui a été traduit professionnellement avec un accent particulier sur le domaine spatial. L'ensemble de données a été développé en utilisant l'approche d'expansion, impliquant la traduction d'un sous-ensemble de synsets de PWN en Setswana. Le processus de traduction a été entrepris par des traducteurs professionnels de Setswana spécialement engagés pour cette tâche. Suite au processus de traduction, des locuteurs natifs du setswana, qui possédaient également une maîtrise de l'anglais, ont validé le contenu traduit.
 
-Pour la validation, les évaluations itératives et les discussions entre les traducteurs et les validateurs ont confirmé l'exactitude de toutes les traductions, atteignant un taux de précision de 100%. Le financement actuel a couvert la traduction des fichiers spécifiés présentés dans cet article dans ce domaine, il reste encore des fichiers en attente à traduire. Nos efforts futurs impliquent d'obtenir un financement supplémentaire pour améliorer considérablement l'ensemble de données. De plus, comme le processus de traduction actuel était manuel, nous visons à semi-automatiser les procédures de traduction et de validation en tirant parti des logiciels de traduction assistée par ordinateur. Une fois terminé, le jeu de données sera librement accessible aux chercheurs pour des applications dans la recherche linguistique et en TAL.
+Pour la validation, les évaluations itératives et les discussions entre les traducteurs et les validateurs ont confirmé l'exactitude de toutes les traductions, atteignant un taux d'exactitude de 100 %. Le financement actuel a couvert la traduction des fichiers spécifiés présentés dans cet article dans ce domaine, il reste encore des fichiers en attente à traduire. Nos efforts futurs impliquent d'obtenir un financement supplémentaire pour améliorer considérablement l'ensemble de données. De plus, comme le processus de traduction actuel était manuel, nous visons à semi-automatiser les procédures de traduction et de validation en tirant parti des logiciels de traduction assistée par ordinateur. Une fois terminé, le jeu de données sera librement accessible aux chercheurs pour des applications dans la recherche linguistique et en TAL.
 
 ## 6. Références bibliographiques
 
@@ -189,7 +189,7 @@ Bourret, R. 1999. Xml And Databases.
 
 Kroeze, J. H., Bothma, T. J. D. & Matthee, M. C. 2010. Constructing An Xml Database Of Linguistics Data. Td: The Journal For Transdisciplinary Research In Southern Africa, 6,139-174.
 
-Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-GovMultilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
+Lastrucci, R., Dzingirai, I., Rajab, J., Madodonga, A., Shingange, M., Njini, D. & Marivate, V. 2023. Preparing The Vuk'uzenzele And Za-Gov-Multilingual South African Multilingual Corpora. Arxiv Preprint Arxiv:2303.03750.
 
 Marivate, V., Sefara, T., Chabalala, V., Makhaya, K., Mokgonyane, T., Mokoena, R. & Modupe, A. 2020. Low Resource Language Dataset Creation, Curation And Classification: Setswana And Sepedi. Arxiv Preprint Arxiv:2004.13842.
 
@@ -197,7 +197,7 @@ Mckellar, C. A. & Puttkammer, M. J. 2020. Dataset For Comparable Evaluation Of M
 
 Miller, G. A. 1995. Wordnet: A Lexical Database For English. Communications Of The Acm, 38, 39-41.
 
-Sebolela, F. 2009. The Compilation Of CorpusBased Setswana Dictionaries. University Of Pretoria.
+Sebolela, F. 2009. The Compilation Of Corpus-Based Setswana Dictionaries. University Of Pretoria.
 
 Suárez, O. S., Riudavets, F. J. C., Figueroa, Z. H. & Cabrera, A. C. G. 2007. Integration Of An Xml Electronic Dictionary With Linguistic Tools For Natural Language Processing. Information Processing & Management, 43,946-957.
 

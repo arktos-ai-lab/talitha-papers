@@ -26,13 +26,13 @@ Makala hii inawasilisha tathmini ya mfumo wa ugawaji wa silabi wa Kisotho unaote
 
 Kulingana na sensa ya 2011, kulikuwa na angalau wasemaji 4 618 577 wa lugha ya kwanza ya Sepedi, wasemaji 3 849 562 wa lugha ya kwanza ya Sesotho na wasemaji 4 067 248 wa lugha ya kwanza ya Setswana nchini Afrika Kusini pekee (Lehohla, 2011). Sesotho pia ni lugha rasmi nchini Lesotho na Zimbabwe. Setswana pia ni mojawapo ya lugha rasmi za Botswana. Tafiti za South African Human Language Technologies zinaonyesha kwamba kuna uhaba wa utafiti katika mifumo ya ugawaji wa silabi kwa lugha za kiasili za Afrika Kusini (Grover et al., 2010, 2011; Barnard et al., 2014; Moors et al., 2018a,b). Kwa kiasi tunachojua, Sesotho kwa sasa ni lugha pekee ya asili ya Afrika Kusini yenye mfumo wa syllabification kulingana na kanuni unaopatikana kwa umma. Hata hivyo, kulingana na Sibeko na Setaka (2022), kuna mifumo miwili ya syllabification katika Sesotho. Mfumo wa uchoraji ruwaza unaotegemea TEX wa ujifunzaji wa mashine unategemea korasi za kiwango cha dhahabu zenye ufafanuzi wa silabi uliotolewa kama mifano. Mfumo wa silabi wa Sesotho TEX ulitumia orodha ya kiwango cha dhahabu ya maneno na silabi zao. Kwa kusikitisha, hatujui orodha kama hizo za Sepedi na Setswana. Kwa hiyo, hatuwezi kutathmini mfumo huu wa kujifunza kwa mashine katika makala hii.
 
-Makala hii inalenga kuonyesha uwezo wa mfumo wa kanuni za Sesotho katika kutambua silabi katika kikundi kikubwa cha lugha za Sotho-Tswana za Afrika Kusini. Tunatoa usuli mfupi sana wa othografia za Lugha za Afrika Kusini na aina za silabi zinazotarajiwa katika Sepedi na Setswana katika sehemu ya 2. Kisha tunaeleza mbinu yetu ya ukusanyaji wa data katika sehemu ya 3. Hatimaye, tunajadili matokeo yetu katika sehemu ya 4 na kumalizia kwa majadiliano katika sehemu ya 5.
+Makala hii inalenga kuonyesha uwezo wa mfumo wa kanuni za Sesotho katika kutambua silabi katika kikundi kikubwa cha lugha za Sotho-Tswana za Afrika Kusini. Tunatoa usuli mfupi sana wa othografia za lugha za Afrika Kusini na aina za silabi zinazotarajiwa katika Sepedi na Setswana katika sehemu ya 2. Kisha tunaeleza mbinu yetu ya ukusanyaji wa data katika sehemu ya 3. Hatimaye, tunajadili matokeo yetu katika sehemu ya 4 na kumalizia kwa majadiliano katika sehemu ya 5.
 
 ## 2 Usuli
 
 ## 2.1 Tahajia
 
-Lugha zilizoandikwa zina kanuni za kimfumo za tahajia ya maneno (Matlosa, 2017). Kanuni za uandishi katika Lugha za Afrika zilianzishwa na wamisionari wa kidini. Kwa sababu hiyo, othografia nyingi za Lugha za Afrika zimeundwa kwa kuiga othografia za Ulaya (Mahlangu, 2015). Mifumo miwili mikuu ya uandishi inatumika katika lugha za Afrika Kusini. Kwanza, kundi la lugha za Sotho-Tswana pamoja na Tshivenda na Xitsonga hutumia mifumo ya uandishi yenye kutenganisha, huku kundi la lugha za Nguni linaloundwa na isiZulu, isiXhosa, isiNdebele, na SiSwati, likitumia mfumo wa uandishi unaounganisha (Prinsloo, 2011). Mifumo ya uandishi imeonyeshwa hapa chini:
+Lugha zilizoandikwa zina kanuni za kimfumo za tahajia ya maneno (Matlosa, 2017). Kanuni za uandishi katika lugha za Afrika zilianzishwa na wamisionari wa kidini. Kwa sababu hiyo, othografia nyingi za lugha za Afrika zimeundwa kwa kuiga othografia za Ulaya (Mahlangu, 2015). Mifumo miwili mikuu ya uandishi inatumika katika lugha za Afrika Kusini. Kwanza, kundi la lugha za Sotho-Tswana pamoja na Tshivenda na Xitsonga hutumia mifumo ya uandishi yenye kutenganisha, huku kundi la lugha za Nguni linaloundwa na isiZulu, isiXhosa, isiNdebele, na SiSwati, likitumia mfumo wa uandishi unaounganisha (Prinsloo, 2011). Mifumo ya uandishi imeonyeshwa hapa chini:
 
 (a) Bana ba ya matha. - Sesotho
 
@@ -164,7 +164,7 @@ Kama tulivyotarajia, 'r' ya kisilabi ya Setswana haijashughulikiwa na kanuni za 
 
 Kama ilivyotajwa mapema katika makala hii, lugha za Sotho-Tswana zinaeleweka kwa kiwango kikubwa. Ingawa baadhi ya chaguo za msamiati zinaweza kuwa na utata, utata huo hauathiri mipaka ya silabi. Makala hii ililenga kuthibitisha mfumo wa kugawanya silabi wa Sesotho unaotegemea kanuni kwa maneno yote ya Sepedi na Setswana. Tulitumia mashine ya Autshumato kutafsiri kwa ajili ya Sepedi na Setswana. Maandishi hayo yalitafsiriwa kutoka kwa maandishi ya Kiingereza kama lugha ya msingi. Kwa sababu hiyo, zina taarifa zinazofanana kwa kiasi fulani.
 
-Miundo ya v-syllable ilionyesha uwiano sahihi wa nafasi ya syllable katika lugha zote mbili za Sepedi na Setswana. Miundo yote ya v-syllable iliyodaiwa na Sibeko (2022) iligunduliwa kwa lugha zote mbili za Sepedi na Setswana. Miundo yote ya silabi-v ya mwanzo wa neno, katikati ya neno, na mwisho wa neno ilitambuliwa kwa usahihi. Uthabiti huu katika Usahihi wa sehemu za silabi unaonyesha kwamba mfumo wa sasa wa ugawaji silabi wa Sesotho ni bora kwa kutambua silabi-v katika Sepedi na Setswana. Kwa bahati mbaya, maneno ya herufi moja hayawezi kugawanywa kuwa silabi. Hata hivyo, hakuna matokeo yasiyotarajiwa yaliyozingatiwa kwa maneno ya herufi moja yenye vokali pekee.
+Miundo ya v-syllable ilionyesha uwiano sahihi wa nafasi ya syllable katika lugha zote mbili za Sepedi na Setswana. Miundo yote ya v-syllable iliyodaiwa na Sibeko (2022) iligunduliwa kwa lugha zote mbili za Sepedi na Setswana. Miundo yote ya silabi-v ya mwanzo wa neno, katikati ya neno, na mwisho wa neno ilitambuliwa kwa usahihi. Uthabiti huu katika usahihi wa sehemu za silabi unaonyesha kwamba mfumo wa sasa wa ugawaji silabi wa Sesotho ni bora kwa kutambua silabi-v katika Sepedi na Setswana. Kwa bahati mbaya, maneno ya herufi moja hayawezi kugawanywa kuwa silabi. Hata hivyo, hakuna matokeo yasiyotarajiwa yaliyozingatiwa kwa maneno ya herufi moja yenye vokali pekee.
 
 Mfumo wa ugawaji silabi uliweka sehemu sahihi za silabi mara kwa mara katika maneno yenye konsonanti za silabi m na n kwenye maandishi ya Sepedi na Setswana. Kwa bahati mbaya, ŋ ilikuweza kutambuliwa tu katika nafasi ya mwisho wa neno katika Sepedi. Kwa hivyo, hatukuweza kuona tabia yake inapotokea katika nafasi za mwanzo wa neno na katikati ya neno. Hata hivyo, silabi ya ŋ katikati ya neno ilikutambuliwa kwa usahihi katika orodha ya Setswana. Aidha, orodha ya Sepedi haikuwa na mifano yoyote ya silabi ya l. Hata hivyo, ilionekana katika orodha ya Setswana. Kwa sababu hiyo, tunaweza kudhani kwa usalama kwamba mfumo wa sasa wa ugawaji silabi unaweza kuingiza mipaka sahihi ya silabi kwa konsonanti l hata katika Sepedi kwani silabi ya l ina tabia sawa katika lugha zote tatu za Kisotho-Tswana.
 
@@ -202,21 +202,21 @@ Makala hii inatumia rasilimali zinazopatikana hadharani. Waandishi wamechukua ha
 
 ## Marejeo
 
-Connie R Adsett, Yannick Marchand, Vlado Kes, et al. 2009. Syllabification rules versus data-driven methods in a language with low syllabic complexity: The case of italian. Computer Speech & Language, 23(4):444-463.
+Connie R Adsett, Yannick Marchand, Vlado Kes, et al. 2009. Syllabification rules versus data-driven methods in a language with low syllabic complexity: The case of italian. Computer Speech & Language, 23(4):444–463.
 
-Etienne Barnard, Marelie H Davel, Charl Van Heerden, Febe De Wet, and Jaco Badenhorst. 2014. The NCHLT corpus of the South African languages. In Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages, pages 194-200.
+Etienne Barnard, Marelie H Davel, Charl Van Heerden, Febe De Wet, and Jaco Badenhorst. 2014. The NCHLT corpus of the South African languages. In Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages, pages 194–200.
 
-Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130-138.
+Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130–138.
 
-Katherine Demuth. 2007. Sesotho speech acquisition. The international guide to speech acquisition, pages 526-538.
+Katherine Demuth. 2007. Sesotho speech acquisition. The international guide to speech acquisition, pages 526–538.
 
-Patrick Dickens. 1978. A preliminary report on Kgalagadi vowels. African Studies, 37(1):99-106.
+Patrick Dickens. 1978. A preliminary report on Kgalagadi vowels. African Studies, 37(1):99–106.
 
-Thabo Ditsele. 2014. Why not use Sepitori to enrich the vocabularies of Setswana and Sepedi? Southern African Linguistics and Applied Language Studies, 32(2):215-228.
+Thabo Ditsele. 2014. Why not use Sepitori to enrich the vocabularies of Setswana and Sepedi? Southern African Linguistics and Applied Language Studies, 32(2):215–228.
 
-Aditi Sharma Grover, Gerhard B van Huyssteen, and Marthinus W Pretorius. 2010. The South African Human Language Technologies audit. In Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10), pages 2847-2850.
+Aditi Sharma Grover, Gerhard B van Huyssteen, and Marthinus W Pretorius. 2010. The South African Human Language Technologies audit. In Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10), pages 2847–2850.
 
-Aditi Sharma Grover, Gerhard Beukes. van Huyssteen, and Marthinus W. Pretorius. 2011. The South African Human Language Technology audit. Language resources and evaluation, 45:271-288.
+Aditi Sharma Grover, Gerhard Beukes. van Huyssteen, and Marthinus W. Pretorius. 2011. The South African Human Language Technology audit. Language resources and evaluation, 45:271–288.
 
 Samson Mbizo Guma. 1982. An outline structure of Southern Sotho, 2nd edition. Shooter and Shuter Publishers, Pietermaritzburg, South Africa.
 
@@ -224,11 +224,11 @@ Pali Lehohla. 2011. Census in brief. Statistics South Africa. government printin
 
 Katjie Sponono Mahlangu. 2015. The growth and development of isiNdebele orthography and spelling (1921-2010). Ph.D. thesis, University of Pretoria.
 
-Leketi Makalela. 2009. Harmonizing South African Sotho language varieties: Lessons from reading proficiency assessment. International Multilingual Research Journal, 3(2):120-133.
+Leketi Makalela. 2009. Harmonizing South African Sotho language varieties: Lessons from reading proficiency assessment. International Multilingual Research Journal, 3(2):120–133.
 
 Zvinaiye Patricia Makaure. 2021. The contribution of phonological processing skills to early literacy development in Northern Sotho-English bilingual children: A longitudinal investigation. Ph.D. thesis, The University of South Africa, Pretoria.
 
-Litsépiso Matlosa. 2017. Sesotho orthography called into question: The case of some Sesotho personal names. Nomina Africana: Journal of African Onomastics, 31(1):51-58.
+Litsépiso Matlosa. 2017. Sesotho orthography called into question: The case of some Sesotho personal names. Nomina Africana: Journal of African Onomastics, 31(1):51–58.
 
 Cindy McKellar. 2022a. Autshumato Monolingual Sepedi Corpus. ONLINE. South African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/582 Accessed: 28 Jan 2023.
 
@@ -236,29 +236,29 @@ Cindy McKellar. 2022b. Autshumato Monolingual Setswana Corpus. ONLINE. South Afr
 
 Victor Mojela. 2016. Etymology & figurative: The role of etymology in the lemmatization of Sotho terminology. In The 10th International Conference of the Asian Association for Lexicography (AsiaLex2016) 1-3 June 2016 Manila, The Philippines, page 93.
 
-Carmen Moors, Illana Wilken, Karen Calteaux, and Tebogo Gumede. 2018a. Human Language Technology audit 2018: Analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, pages 296-304.
+Carmen Moors, Illana Wilken, Karen Calteaux, and Tebogo Gumede. 2018a. Human Language Technology audit 2018: Analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, pages 296–304.
 
 Carmen Moors, Illana Wilken, Tebogo Gumede, and Karen Calteaux. 2018b. Human Language Technology audit 2017/18. Technical report, CSIR Meraka Institute.
 
-Mildred Nkolola-Wakumelol, Liketso Rantsoz, and Keneilwe Matlhaku. 2012. Syllabification of consonants in Sesotho and Setswana. In H S NgingaKoumba-Binza and S Bosch, editors, Language Science and Language technology in Africa: Festschrift for Justus C. Roux, pages 10-13. Sun Express, Stellenbosch, South Africa.
+Mildred Nkolola-Wakumelol, Liketso Rantsoz, and Keneilwe Matlhaku. 2012. Syllabification of consonants in Sesotho and Setswana. In H S NgingaKoumba-Binza and S Bosch, editors, Language Science and Language technology in Africa: Festschrift for Justus C. Roux, pages 10–13. Sun Express, Stellenbosch, South Africa.
 
-Thapelo J Otlogetswe. 2017. Setswana syllable structure and distribution. Nordic Journal of African Studies, 26(4):28-28.
+Thapelo J Otlogetswe. 2017. Setswana syllable structure and distribution. Nordic Journal of African Studies, 26(4):28–28.
 
-Thapelo J Otlogetswe and Goabilwe N Ramaeba. 2022. Nickname creation through shortening Setswana personal names. South African Journal of African Languages, 42(2):200-206.
+Thapelo J Otlogetswe and Goabilwe N Ramaeba. 2022. Nickname creation through shortening Setswana personal names. South African Journal of African Languages, 42(2):200–206.
 
-Danie Prinsloo. 2011. Tribute to Professor Louis Jacobus Louwrens: This issue of the south african journal of african languages is dedicated to Professor Louis Jacobus Louwrens. South African Journal of African Languages, 31(1):1-5.
+Danie Prinsloo. 2011. Tribute to Professor Louis Jacobus Louwrens: This issue of the south african journal of african languages is dedicated to Professor Louis Jacobus Louwrens. South African Journal of African Languages, 31(1):1–5.
 
-Tebogo Rakgogo and Evangeline Zungu. 2021. The onomastic possibility of renaming the Sepedi and Sesotho sa Leboa (Northern Sotho) language names to restore peace, dignity and solidarity. Literator (Potchefstroom. Online), 42(1):1-14.
+Tebogo Rakgogo and Evangeline Zungu. 2021. The onomastic possibility of renaming the Sepedi and Sesotho sa Leboa (Northern Sotho) language names to restore peace, dignity and solidarity. Literator (Potchefstroom. Online), 42(1):1–14.
 
 Republic of South Africa. 1996. Constitution of the Republic of South Africa. Department of Justice, Pretoria.
 
-Boikanyego Sebina. 2014. First language attrition in the native environment. LANGUAGE, 6:53-60.
+Boikanyego Sebina. 2014. First language attrition in the native environment. LANGUAGE, 6:53–60.
 
-Johannes Sibeko. 2022. Tshebediso ya melao kabong ya dinoko tsa Sesotho. Southern African Linguistics and Applied Language Studies, 40(4):494-506.
+Johannes Sibeko. 2022. Tshebediso ya melao kabong ya dinoko tsa Sesotho. Southern African Linguistics and Applied Language Studies, 40(4):494–506.
 
 Johannes Sibeko and Mmasibidi Setaka. 2022. An overview of Sesotho blark content. Journal of the Digital Humanities Association of Southern Africa, 4(01).
 
-Johannes Sibeko and Menno van Zaanen. 2022a. Developing a text readability system for Sesotho based on classical readability metrics. In Responding to Asian diversity, pages 571-572.
+Johannes Sibeko and Menno van Zaanen. 2022a. Developing a text readability system for Sesotho based on classical readability metrics. In Responding to Asian diversity, pages 571–572.
 
 Johannes Sibeko and Menno van Zaanen. 2022b. Sesotho syllabification systems. Southern African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/555 [accessed: 3 jan 2023].
 
@@ -266,8 +266,8 @@ Luan Staphorst. 2022. Ongehoord: Voices unaccented; voices unharmonized. Afrikaa
 
 Suyanto Suyanto, Ade Romadhony, Febryanti Sthevanie, and Rezza Nafi Ismail. 2021. Augmented words to improve a deep learning-based indonesian syllabification. Heliyon, 7(10):e08115.
 
-Hein Willemse. 2018. The hidden histories of Afrikaans. Whiteness Afrikaans Afrikaners: Addressing PostApartheid Legacies, Privileges and Burdens, page 115.
+Hein Willemse. 2018. The hidden histories of Afrikaans. Whiteness Afrikaans Afrikaners: Addressing Post-Apartheid Legacies, Privileges and Burdens, page 115.
 
-Carien Wilsenach. 2019. Phonological awareness and reading in Northern Sotho-understanding the contribution of phonemes and syllables in grade 3 reading attainment. South African Journal of Childhood Education, 9(1):1-10.
+Carien Wilsenach. 2019. Phonological awareness and reading in Northern Sotho–understanding the contribution of phonemes and syllables in grade 3 reading attainment. South African Journal of Childhood Education, 9(1):1–10.
 
-Philimon Nhlanhla Zulu, Gerrit Botha, and Etienne Barnard. 2008. Orthographic measures of language distances between the official South African languages. Literator: Journal of literary criticism, comparative linguistics and literary studies, 29(1):185-204.
+Philimon Nhlanhla Zulu, Gerrit Botha, and Etienne Barnard. 2008. Orthographic measures of language distances between the official South African languages. Literator: Journal of literary criticism, comparative linguistics and literary studies, 29(1):185–204.

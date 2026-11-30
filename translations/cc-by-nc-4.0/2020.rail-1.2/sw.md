@@ -13,7 +13,7 @@ Department of African Languages, University of South Africa, Pretoria, South Afr
 
 ## Muhtasari
 
-Mchango huu unaelezea programu ya kamusi ya simu ya bure na ya wazi inayotokana na data ya kamusi ya wazi. Lengo mahususi ni juu ya uwezeshaji na uwasilishaji wa data unaomfaa mtumiaji. Hii inajumuisha, pamoja na mpangilio wa lemma kwa alfabeti, vigezo vingine vya uchaguzi wa istilahi, makundi, na upatikanaji. Zaidi ya utendakazi wa utafutaji wa mashina au mizizi - unaohitajika kutokana na uchangamano wa kimofolojia wa Lugha za Kibantu - upangaji wa lemma katika makundi kulingana na eneo la somo lenye ugumu tofauti unaruhusu ubinafsishaji. Wasifu wa kamusi unafafanua chaguo zinazopatikana za uwasilishaji wa data ya kamusi katika programu na unaweza kubainishwa kulingana na mahitaji ya kikundi husika cha watumiaji. Uwekaji wa maneno katika vekta na mbinu zinazofanana hutumika kuunganisha maneno yanayofanana kimaana au yanayohusiana. Muundo wa msingi wa data ni wazi kwa kamusi ya lugha moja, lugha mbili au lugha nyingi na pia inasaidia uhusiano na rasilimali ngumu za nje kama vile Wordnets. Programu hii katika hali yake ya sasa inalenga data ya kamusi za Kixhosa na Kizulu lakini rasilimali zaidi zitaunganishwa hivi karibuni.
+Mchango huu unaelezea programu ya kamusi ya simu ya bure na ya wazi inayotokana na data ya kamusi ya wazi. Lengo mahususi ni juu ya uwezeshaji na uwasilishaji wa data unaomfaa mtumiaji. Hii inajumuisha, pamoja na mpangilio wa lemma kwa alfabeti, vigezo vingine vya uchaguzi wa istilahi, makundi, na upatikanaji. Zaidi ya utendakazi wa utafutaji wa mashina au mizizi – unaohitajika kutokana na uchangamano wa kimofolojia wa lugha za Kibantu – upangaji wa lemma katika makundi kulingana na eneo la somo lenye ugumu tofauti unaruhusu ubinafsishaji. Wasifu wa kamusi unafafanua chaguo zinazopatikana za uwasilishaji wa data ya kamusi katika programu na unaweza kubainishwa kulingana na mahitaji ya kikundi husika cha watumiaji. Upachikaji wa maneno na mbinu zinazofanana hutumika kuunganisha maneno yanayofanana kimaana au yanayohusiana. Muundo wa msingi wa data ni wazi kwa kamusi ya lugha moja, lugha mbili au lugha nyingi na pia inasaidia uhusiano na rasilimali ngumu za nje kama vile Wordnets. Programu hii katika hali yake ya sasa inalenga data ya kamusi za Kixhosa na Kizulu lakini rasilimali zaidi zitaunganishwa hivi karibuni.
 
 ## Maneno Muhimu
 
@@ -29,7 +29,7 @@ Kanuni za data za FAIR (kupatikana, kufikiwa, ushirikiano, na utumiaji tena; taz
 
 Data wazi: Upatikanaji wa data kwa ajili ya utafiti, mkusanyiko, na kwa matumizi tena katika miktadha mingine ni sharti la wazi kwa jamii hai na maendeleo endelevu ya mazingira ya rasilimali za lugha. Katika mchango huu, seti ya data ya kamusi ya Xhosa ambayo awali ilitolewa na waandishi chini ya leseni ya wazi (Bosch et al., 2018), imetumika. Hata hivyo, hii inatumika tu kama mfano halisi; kikomo kwa seti hii maalum ya data au lugha ya Bantu haikukusudiwa. Uwazi wa data na uzingatiaji wa viwango vya jumla vya uwakilishi wao rasmi huruhusu ujumuishaji wa rasilimali nyingine pia, kama ilivyojaribiwa tayari kwa kutumia rasilimali kutoka mradi wa Comparative Bantu Online Dictionary (CBOLD).
 
-Programu huria: Mbali na mkazo katika data inayoheshimu kanuni za FAIR, utumikaji tena wa programu ni kipengele kingine muhimu. Programu huria au ya bure huruhusu utumikaji tena wa programu kwa madhumuni mapya au seti za data na uendelezaji na uboreshaji wao kwa ushirikiano. Kwa hiyo, programu iliyowasilishwa hapa inatolewa kwa uhuru chini ya leseni ya Programu huria na inaweza kutumika tena na pande nyingine zenye nia.
+Programu huria: Mbali na mkazo katika data inayoheshimu kanuni za FAIR, utumikaji tena wa programu ni kipengele kingine muhimu. Programu huria au ya bure huruhusu utumikaji tena wa programu kwa madhumuni mapya au seti za data na uendelezaji na uboreshaji wao kwa ushirikiano. Kwa hiyo, programu iliyowasilishwa hapa inatolewa kwa uhuru chini ya leseni ya programu huria na inaweza kutumika tena na pande nyingine zenye nia.
 
 Programu rafiki kwa mtumiaji: Upatikanaji huria wa data kupitia violesura huria vya mtumiaji ni sharti moja tu la kuvutia watumiaji na washiriki watarajiwa. Uzoefu wa mtumiaji unaotolewa na programu na ufaafu wake kwa kazi husika za mtumiaji ni sharti lingine muhimu la awali. Kwa bahati mbaya, programu nyingi za sasa - zikiwemo programu za kibiashara - zinajaribu tu kuhamisha mifumo iliyoimarika ya kupanga na kufikia data ya kamusi hadi enzi ya kidijitali. Sehemu zinazofuata zitazingatia mbinu mpya ambazo bado zinawezekana kwa eneo lenye changamoto la lugha zenye rasilimali chache.
 
@@ -59,7 +59,7 @@ Uteuzi mdogo wa kialfabeti kwa masafa: Katika orodha kubwa ya lemma, maneno meng
 
 Uteuzi mdogo wa kialfabeti na watungaji wa kamusi: Maneno yanaweza kuwekwa alama kwa ugumu (kama msamiati wa wanaoanza, kwa mfano), au eneo la somo (tiba, kwa mfano). Kila sehemu ndogo inaweza kuchaguliwa, na maneno mengine yote yanapuuzwa katika orodha ya lemma.
 
-Maneno yanayofanana kwa maana au yanayohusiana badala ya mpangilio wa alfabeti: Maneno yanayohusiana kwa maana yanaweza kutolewa na kamusi (kama vile Wordnet, kwa mfano) au kuzalishwa kiotomatiki kwa kuingizwa kwa maneno kama vile Word2Vec au mbinu zinazofanana. Tazama sehemu ifuatayo kwa maelezo zaidi.
+Maneno yanayofanana kimaana au yanayohusiana badala ya mpangilio wa alfabeti: Maneno yanayohusiana kimaana yanaweza kutolewa na kamusi (kama vile WordNet, kwa mfano) au kuzalishwa kiotomatiki kwa upachikaji wa maneno kama vile Word2Vec au mbinu zinazofanana. Tazama sehemu ifuatayo kwa maelezo zaidi.
 
 ## 4. Mbinu za Uteuzi wa Lemma kwa Lugha zenye Rasilimali Chache
 
@@ -85,7 +85,7 @@ Mbinu iliyochorwa bila shaka haitumiki tu kwa aina hii mahususi ya nyenzo, bali 
 
 ## 4.2 Upachikaji wa Maneno
 
-Matumizi ya viingizo vya manano kama Word2Vec (Mikolov et al., 2013) na Fasttext (Bojanowski et al., 2017) huruhusu aina mbalimbali za uboreshaji wakati wa kutumia kamusi za kidijitali. Kipengele chao kikuu cha kukokotoa ufanano wa semantiki na/au kisintaksia kati ya maneno mawili kinaweza kutumika kutoa chaguo tofauti za upangaji (kuunganisha kulingana na mada au ufanano), mapendekezo ya maneno yanayohusiana kisemantiki na kuwezesha utafutaji hata kwa maneno ya pembejeo yaliyoandikwa vibaya (Piktus et al., 2019). Viingizaji vya maneno vinaweza kulinganishwa na matukio ya pamoja ya maneno kwa sababu zote mbili ni njia zinazotumia muktadha wa maneno ili "kujifunza" maana ya neno na maneno yanayohusiana. Ni rahisi kidogo kuzikokotoa ikilinganishwa na utokeaji-pamoja wa jadi na zinaweza kuhifadhiwa kwa ufupi zaidi jambo ambalo ni muhimu kwa kuzingatia uwezo mdogo wa hifadhi kwenye vifaa vya mkononi.
+Matumizi ya upachikaji wa maneno kama Word2Vec (Mikolov et al., 2013) na fastText (Bojanowski et al., 2017) huruhusu aina mbalimbali za uboreshaji wakati wa kutumia kamusi za kidijitali. Kipengele chao kikuu cha kukokotoa ufanano wa semantiki na/au kisintaksia kati ya maneno mawili kinaweza kutumika kutoa chaguo tofauti za upangaji (kuunganisha kulingana na mada au ufanano), mapendekezo ya maneno yanayohusiana kisemantiki na kuwezesha utafutaji hata kwa maneno ya pembejeo yaliyoandikwa vibaya (Piktus et al., 2019). Upachikaji wa maneno unaweza kulinganishwa na matukio ya pamoja ya maneno kwa sababu zote mbili ni mbinu zinazotumia muktadha wa maneno ili "kujifunza" maana ya neno na maneno yanayohusiana. Ni rahisi kidogo kuzikokotoa ikilinganishwa na utokeaji-pamoja wa jadi na zinaweza kuhifadhiwa kwa ufupi zaidi jambo ambalo ni muhimu kwa kuzingatia uwezo mdogo wa hifadhi kwenye vifaa vya mkononi.
 
 p04-02.png
 
@@ -113,9 +113,9 @@ Maneno ya pembejeo yenye kasoro au yaliyoandikwa vibaya, au hata maneno yaliyo n
 
 p05-01.png
 
-Picha 3: Maingizo ya kamusi ya Xhosa yaliyotajwa kwa sehemu kwa marejeleo kwa maneno yanayohusiana kwa maana (kulingana na viingizo vya maneno)
+Kielelezo 3: Maingizo ya kamusi ya Kixhosa yaliyoboreshwa kwa sehemu kwa marejeleo ya istilahi zinazohusiana kimaana (kulingana na upachikaji wa maneno)
 
-Njia rahisi zinazotegemea n-gram zinaweza kutumika kutafuta maneno yanayoweza kuwa chaguo na kuyapendekeza. Njia kamili zaidi ni Fasttext (au viingizo vya maneno yenye uimara zaidi na Piktus et al., 2019), kwani inashughulikia ingizo lililovunjika vizuri kwa kutumia "sehemu za maneno" kutabiri viingizo kwa maneno ya ingizo yasiyoandikwa kwa usahihi au yasiyojulikana ili kisha kupata maneno yanayofanana ambayo yanajulikana. Viingizo vya maneno mmoja katika Fasttext vinajumuisha viingizo vya n-grams za maneno yenye urefu tofauti na ni thabiti dhidi ya mabadiliko madogo katika herufi na hufanya kazi vizuri zaidi na lugha zenye utajiri wa kimorfolojia. Viambishi awali na viambishi tamati vina maana ya jumla zaidi kutokana na kutokea kwake katika maneno mengi katika miktadha tofauti, hata hivyo mashina ni muhimu zaidi kwa maana kama inavyoonekana katika mfano hapo juu. Hilo halizuii maneno yanayohusiana kimaana yenye n-gramu tofauti kabisa lakini hayo yanaorodheshwa chini na usindikaji wa ziada unaweza kuhitajika ili kupata maneno hayo tu.
+Njia rahisi zinazotegemea n-gram zinaweza kutumika kutafuta maneno yanayoweza kuwa chaguo na kuyapendekeza. Njia kamili zaidi ni fastText (au upachikaji wa maneno wenye uimara zaidi na Piktus et al., 2019), kwani inashughulikia ingizo lililovunjika vizuri kwa kutumia "maneno-sehemu" kukadiria upachikaji kwa maneno ya ingizo yaliyoandikwa vibaya au yasiyojulikana ili kisha kupata maneno yanayofanana ambayo yanajulikana. Upachikaji wa neno moja katika fastText unajumuisha upachikaji wa n-gramu za maneno zenye urefu tofauti na ni thabiti dhidi ya mabadiliko madogo katika herufi na hufanya kazi vizuri zaidi na lugha zenye utajiri wa kimofolojia. Viambishi awali na viambishi tamati vina maana ya jumla zaidi kutokana na kutokea kwake katika maneno mengi katika miktadha tofauti, hata hivyo mashina ni muhimu zaidi kwa maana kama inavyoonekana katika mfano hapo juu. Hilo halizuii maneno yanayohusiana kimaana yenye n-gramu tofauti kabisa lakini hayo yanaorodheshwa chini na usindikaji wa ziada unaweza kuhitajika ili kupata maneno hayo tu.
 
 ## 5. Hitimisho
 
@@ -147,7 +147,7 @@ Programu iliyochorwa bado inaendelezwa kwa kiasi kikubwa na kwa hivyo inaweza ku
 
 ## 6. Marejeo
 
-Bojanowski, P., Grave, E., Joulin, A., and Mikolov, T. (2017). Enriching word vectors with subword information. Transactions of the Association for Computational Linguistics, vol. 5, pp. 135-146, Dec. 2017. Available: https://www.aclweb.org/anthology/Q17-1010, https://arxiv.org/abs/1607.04606
+Bojanowski, P., Grave, E., Joulin, A., and Mikolov, T. (2017). Enriching word vectors with subword information. Transactions of the Association for Computational Linguistics, vol. 5, pp. 135–146, Dec. 2017. Available: https://www.aclweb.org/anthology/Q17-1010, https://arxiv.org/abs/1607.04606
 
 Bosch, S., Eckart, T., Klimek, T., Goldhahn, D., and Quasthoff, U. (2018). Preparation and Usage of Xhosa Lexicographical Data for a Multilingual, Federated Environment. In: Proceedings of the 11th International Conference on Language Resources and Evaluation (LREC 2018), Miyazaki, Japan.
 
@@ -157,7 +157,7 @@ Büchler, M., Eckart, T., Franzini, G., and Franzini, E. (2017). Mining and Anal
 
 Deng, Q. and Trainin, G. (2015). Learning Vocabulary with Apps: From Theory to Practice. The Nebraska Educator: A Student-Led Journal. 29. https://digitalcommons.unl.edu/nebeducator/29
 
-Goldhahn, D., Eckart, T., Gloning, T., Dreßler, K., and Heyer, G. (2015). Operationalisation of Research Questions of the Humanities within the CLARIN Infrastructure - An Ernst Jünger Use Case. In: Proceedings of CLARIN Annual Conference 2015, Wrocław, Poland.
+Goldhahn, D., Eckart, T., Gloning, T., Dreßler, K., and Heyer, G. (2015). Operationalisation of Research Questions of the Humanities within the CLARIN Infrastructure – An Ernst Jünger Use Case. In: Proceedings of CLARIN Annual Conference 2015, Wrocław, Poland.
 
 Goldhahn, D., Eckart, T., and Bosch, S. (2019). Enriching Lexicographical Data for Lesser Resourced Languages: A Use Case. In: Proceedings of CLARIN Annual Conference 2019. Eds. K. Simov and M. Eskevich. Leipzig, Germany.
 
@@ -171,9 +171,9 @@ Joulin, A., Grave, E., Bojanowski, P., Douze, M., Jégou, H., and Mikolov, T. (2
 
 Klimek, B. (2017). Proposing an OntoLex-MMoOn Alignment: Towards an Interconnection of two Linguistic Domain Models. Proceedings of the LDK workshops: OntoLex, TIAD and Challenges for Wordnets.
 
-Ordan, N. and Wintner, S. (2007). Hebrew WordNet: a test case of aligning lexical databases across languages. International Journal of Translation, special issue on Lexical Resources for Machine Translation, 19(1):39-58. http://cs.haifa.ac.il/~shuly/publications/wordnet.pdf
+Ordan, N. and Wintner, S. (2007). Hebrew WordNet: a test case of aligning lexical databases across languages. International Journal of Translation, special issue on Lexical Resources for Machine Translation, 19(1):39–58. http://cs.haifa.ac.il/~shuly/publications/wordnet.pdf
 
-Piktus, A., Edizel, N.B., Bojanowski, P., Grave, E., Ferreira, R., and Silvestri, F. (2019). Misspelling Oblivious Word Embeddings. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1, pp. 3226-3234. https://www.aclweb.org/anthology/N19-1326/
+Piktus, A., Edizel, N.B., Bojanowski, P., Grave, E., Ferreira, R., and Silvestri, F. (2019). Misspelling Oblivious Word Embeddings. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1, pp. 3226–3234. https://www.aclweb.org/anthology/N19-1326/
 
 Mikolov, T., Chen, K., Corrado, G., and Dean, J. (2013). Efficient Estimation of Word Representations in Vector Space. Proceedings of Workshop at ICLR, 2013.
 

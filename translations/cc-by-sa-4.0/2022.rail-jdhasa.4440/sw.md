@@ -15,7 +15,7 @@ Language Resources
 
 ## Muhtasari
 
-Makala haya yanatoa muhtasari wa rasilimali za lugha za kidijitali zinazopatikana kwa Sesotho, lugha rasmi ya Afrika Kusini. Hazina ya Kituo cha Afrika Kusini cha Rasilimali za Lugha za Kidijitali (SADiLaR) inatumika kama rejeleo kwa kuwa ndiyo mwenyeji rasmi wa rasilimali mbalimbali za lugha kwa Lugha za Afrika Kusini. Jumla ya rasilimali 18 zilizoandikwa zinatambuliwa kutoka kwenye hazina hiyo, na rasilimali nyingine 16 za mazungumzo zinatambuliwa. Hatimaye, jumla ya programu tumizi na moduli 45 zilitambuliwa. Matokeo yanaonyesha kwamba programu tumizi na moduli nyingi zinazopatikana kwa Sesotho kwa kweli ni rasilimali za jumla zinazolenga Lugha zote kumi na moja rasmi za Afrika Kusini. Zaidi ya hayo, rasilimali zilizopo zinaonyesha mwelekeo wa kuendeleza rasilimali za lugha za kiwango cha kuingia, za msingi na ukosefu wa rasilimali za kati na za juu zenye utendaji kama vile uchanganuzi wa semantiki kwa rasilimali zilizoandikwa na utabiri wa prosodi kwa rasilimali za mazungumzo. Utafiti huu unakwamishwa na uhaba wa tathmini mahususi za rasilimali na utafiti unaohusiana na unazidishwa na kutokuwepo kwa baadhi ya rasilimali kwenye hazina hiyo.
+Makala haya yanatoa muhtasari wa rasilimali za lugha za kidijitali zinazopatikana kwa Sesotho, lugha rasmi ya Afrika Kusini. Hazina ya Kituo cha Afrika Kusini cha Rasilimali za Lugha za Kidijitali (SADiLaR) inatumika kama rejeleo kwa kuwa ndiyo mwenyeji rasmi wa rasilimali mbalimbali za lugha kwa lugha za Afrika Kusini. Jumla ya rasilimali 18 zilizoandikwa zinatambuliwa kutoka kwenye hazina hiyo, na rasilimali nyingine 16 za mazungumzo zinatambuliwa. Hatimaye, jumla ya programu tumizi na moduli 45 zilitambuliwa. Matokeo yanaonyesha kwamba programu tumizi na moduli nyingi zinazopatikana kwa Sesotho kwa kweli ni rasilimali za jumla zinazolenga Lugha zote kumi na moja rasmi za Afrika Kusini. Zaidi ya hayo, rasilimali zilizopo zinaonyesha mwelekeo wa kuendeleza rasilimali za lugha za kiwango cha kuingia, za msingi na ukosefu wa rasilimali za kati na za juu zenye utendaji kama vile uchanganuzi wa semantiki kwa rasilimali zilizoandikwa na utabiri wa prosodi kwa rasilimali za mazungumzo. Utafiti huu unakwamishwa na uhaba wa tathmini mahususi za rasilimali na utafiti unaohusiana na unazidishwa na kutokuwepo kwa baadhi ya rasilimali kwenye hazina hiyo.
 
 ## Maneno Muhimu
 
@@ -59,7 +59,7 @@ Kama ilivyoonyeshwa hapo juu, tunapunguza mjadala wetu kwa maudhui ya BLARK kama
 
 ## 4.1.1 Leksimu ya lugha moja
 
-Korasi chache za maandishi za lugha moja zilitambuliwa. Kwanza, Kituo cha Kitaifa cha Teknolojia ya Lugha ya Kibinadamu (NCHLT) kilitoa seti nne za data zilizolenga kopasi za kawaida, kopasi zilizofafanuliwa (Eiselen & Puttkamer 2014), vipande vya vishazi (Eiselen 2016b), na huluki iliyotajwa (Eiselen 2016a). Pili, kamusi maalum ya eneo la serikali iliyobinafsishwa iligunduliwa (Bosch & Griesel 2017). Zaidi ya hayo, korasi ya uainishaji wa aina ya maandishi kwa Afrikaans, Sepedi, Setswana, isiXhosa, isiZulu, na Sesotho pia ilitambuliwa. Mkusanyiko huu unajumuisha mashairi, matangazo, vipeperushi vya habari, maelekezo, habari, maandishi rasmi kama vile sera, na maandishi ya hotuba (Snyman et al. 2011). Hatimaye, orodha ya maneno iliyo na vidokezo vya silabi ilitambuliwa. Ina neno moja na matoleo yake yanayolingana yaliyogawanywa kwa silabi kwenye kila mstari (Sibeko & Van Zaanen 2022b). Orodha ya maneno ina seti ya viingizo 1355 vilivyotolewa kutoka kamusi iliyopo ya lugha mbili ya Kisotho-Kiingereza (Chitja 2010).
+Korasi chache za maandishi za lugha moja zilitambuliwa. Kwanza, Kituo cha Kitaifa cha Teknolojia ya Lugha ya Kibinadamu (NCHLT) kilitoa seti nne za data zilizolenga korasi za kawaida, korasi zilizofafanuliwa (Eiselen & Puttkamer 2014), vipande vya vishazi (Eiselen 2016b), na huluki iliyotajwa (Eiselen 2016a). Pili, kamusi maalum ya eneo la serikali iliyobinafsishwa iligunduliwa (Bosch & Griesel 2017). Zaidi ya hayo, korasi ya uainishaji wa aina ya maandishi kwa Afrikaans, Sepedi, Setswana, isiXhosa, isiZulu, na Sesotho pia ilitambuliwa. Korasi hii inaundwa na mashairi, matangazo, vipeperushi vya habari, maelekezo, habari, maandishi rasmi kama vile sera, na maandishi ya hotuba (Snyman et al. 2011). Hatimaye, orodha ya maneno iliyo na vidokezo vya silabi ilitambuliwa. Ina neno moja na matoleo yake yanayolingana yaliyogawanywa kwa silabi kwenye kila mstari (Sibeko & Van Zaanen 2022b). Orodha ya maneno ina seti ya viingizo 1355 vilivyotolewa kutoka kamusi iliyopo ya lugha mbili ya Kisotho-Kiingereza (Chitja 2010).
 
 Jedwali 1: Matokeo ya Hoja ya Utafutaji
 
@@ -77,7 +77,7 @@ Orodha za maneno ziliagizwa na Huduma za Lugha za Kitaifa chini ya Idara ya Mich
 
 Seti mbili za data za kamusi zilizoandikwa ziligunduliwa. Kwanza, orodha ya maneno ya kamusi ya lugha mbili ya Bukantswe ya Kisotho-Kiingereza ina jumla ya sehemu 10085 za lugha mbili katika Kisotho na Kiingereza. Kila mstari unaonyesha neno la Kisotho likifuatiwa na tafsiri ya Kiingereza na aina ya neno husika inapopatikana. Pili, kamusi maalum ya Kisotho kwa kikoa cha serikali ni orodha ya maneno ambayo ina aina mbili za maneno, yaani, yale yaliyo ya kipekee kwa kikoa cha serikali na yale ambayo hayafuati kanuni rasmi za tahajia za Kisotho.
 
-Pia tulitambua mkusanyiko wa lugha nyingi wa Mburisano Covid-19 ambao una msamiati wa uchunguzi na upangaji wa wagonjwa wa mkusanyiko wa lugha nyingi unaohusiana na Covid-19 katika lugha zote rasmi. Mkusanyiko huo ulitengenezwa kwa kukabiliana na janga la Covid-19 kama jaribio la kuhakikisha upatikanaji wa taarifa kwa watu wenye rejesta tofauti za lugha. Kiingereza kinatumika kama maandishi chanzi kwa lugha nyingine zote rasmi. Kwa bahati mbaya, mkusanyiko huo haujawekewa alama wazi kwa lugha maalum. Ingawa rasilimali hii inaitwa korasi, ina orodha ya maneno yaliyotafsiriwa.
+Pia tulitambua korasi ya lugha nyingi ya Mburisano Covid-19 ambayo ina msamiati wa uchunguzi na upangaji wa wagonjwa wa korasi za lugha nyingi zinazohusiana na Covid-19 katika lugha zote rasmi. Korasi hiyo ilitengenezwa kwa kukabiliana na janga la Covid-19 kama jaribio la kuhakikisha upatikanaji wa taarifa kwa watu wenye lugha tofauti wanazozitumia. Kiingereza kinatumika kama maandishi chanzi kwa lugha nyingine zote rasmi. Kwa bahati mbaya, korasi hiyo haijawekewa alama wazi kwa lugha maalum. Ingawa rasilimali hii inaitwa korasi, ina orodha ya maneno yaliyotafsiriwa.
 
 ## 4.1.3 Korasi Zilizotafsiriwa kwa Mashine
 
@@ -85,19 +85,21 @@ Tulitambua korasi tatu za Tafsiri ya Mashine (MT). Korasi mbili kati ya hizo zil
 
 ## 4.2 Rasilimali za mazungumzo
 
-Awali tulitambua jumla ya rasilimali 18 zinazohusiana na usemi. Hata hivyo, baada ya uchunguzi wa kina, tuligundua kwamba rasilimali mbili kati ya hizo zilikuwa matokeo ya uwongo. Mfano mmoja kama huo ni mkusanyiko wa Lwazi II wa Majina Sahihi kati ya lugha ambao unakusudiwa Kisotho cha Kaskazini na siyo Sesotho (Kgampe & Davel 2010, 2011). Mwishowe, tunajadili jumla ya rasilimali za lugha 16 za mazungumzo.
+Awali tulitambua jumla ya rasilimali 18 zinazohusiana na usemi. Hata hivyo, baada ya uchunguzi wa kina, tuligundua kwamba rasilimali mbili kati ya hizo zilikuwa matokeo ya uwongo. Mfano mmoja kama huo ni korasi ya Lwazi II ya Majina Sahihi kati ya lugha ambayo inakusudiwa Kisotho cha Kaskazini na siyo Sesotho (Kgampe & Davel 2010, 2011). Mwishowe, tunajadili jumla ya rasilimali za lugha 16 za mazungumzo.
 
 ## 4.2.1 Kutoka Neno hadi Sauti na Utambuzi wa Kiotomatiki wa Sauti
 
-Rasilimali saba zilitambuliwa katika kategoria hii. Seti tatu za korasi zilitengenezwa na mradi wa Lwazi. Mbili kati ya korasi hizo zimekusudiwa kwa ajili ya maandishi-kwa-usemi (TTS) huku moja ikiwa na lengo la utambuzi wa usemi otomatiki (ASR). Mikusanyiko ya Lwazi na Lwazi II ya Sesotho TTS ina maandishi yaliyofafanuliwa kwa maelezo ya kifonemiki na kiorthografia. Sentensi za mafunzo zina takriban sauti sawa za usemi (Badenhorst et al. 2011). Korasi ya ASR ya Lwazi ya Kisotho ina sauti na unukuzi unaotumika kwa mifumo ya utambuzi wa usemi ya Lwazi. Manukuu yamefafanuliwa kwa maelezo ya othografia kwa kila neno.
+Rasilimali saba zilitambuliwa katika kategoria hii. Seti tatu za korasi zilitengenezwa na mradi wa Lwazi. Mbili kati ya korasi hizo zimekusudiwa kwa ajili ya maandishi-kwa-usemi (TTS) huku moja ikiwa na lengo la utambuzi wa usemi otomatiki (ASR). Mikusanyiko ya Lwazi na Lwazi II ya Sesotho TTS ina maandishi yaliyofafanuliwa kwa maelezo ya kifonemiki na kiorthografia.
+
+Sentensi za mafunzo zina takriban sauti sawa za usemi (Badenhorst et al. 2011). Korasi ya ASR ya Lwazi ya Kisotho ina sauti na unukuzi unaotumika kwa mifumo ya utambuzi wa usemi ya Lwazi. Manukuu yamefafanuliwa kwa maelezo ya othografia kwa kila neno.
 
 Mradi wa NCHLT pia ulizalisha korasi tatu za TTS. Korasi ya usemi ina data ya usemi wa mkanda mpana iliyonakiliwa kwa tahajia ikijumuisha suite ya maandishi ya wasemaji wanane (De Vries et al. 2014). Pia tulitambua korasi saidizi ya usemi (Barnard et al. 2014, De Vries et al. 2014, Badenhorst et al. 2019). Hatimaye, Kamusi ya Matamshi ya inlang ya Sesotho ina kanuni inayohusishwa ya kuzalisha matamshi kwa maneno ambayo hayajaonekana (Barnard et al. 2014, Davel et al. 2013).
 
-Hatimaye, tulitambua mkusanyiko wa lugha ya Sesotho yenye wasemaji wengi wa TTS ambao una sauti na maelezo yaliyoandikwa yaliyoundwa kwa ajili ya kuchunguza utekelezaji wa mfumo wa TTS wenye ubora wa juu ambao unatumia mchakato wa gharama nafuu. Seti za data zilikaguliwa ubora. Hata hivyo, faili ya read.me inaonyesha kuwa bado kunaweza kuwa na makosa. Kwa bahati mbaya, matokeo ya usahihi hayakuripotiwa.
+Mwishowe, tulitambua korasi ya Sesotho ya wasemaji-wengi ya TTS ambayo ina sauti na manukuu yaliyofafanuliwa yaliyoundwa kwa ajili ya kuchunguza utekelezaji wa mfumo wa TTS wa ubora wa juu unaotumia mchakato wa gharama nafuu. Seti za data zilikaguliwa ubora. Hata hivyo, faili ya read.me inaonyesha kuwa bado kunaweza kuwa na makosa. Kwa bahati mbaya, matokeo ya usahihi hayakuripotiwa.
 
 ## 4.2.2 Korasi zinazotegemea sauti
 
-Katika kategoria hii, tunajadili korasi zinazotegemea toni na matamshi. Korasi nne zinazotegemea toni zilitambuliwa. Kwanza, seti ya data ya sauti ya vokali ya Kisotho ina mkusanyiko wa maneno yanayowakilisha vokali tano za orthografia ya Kisotho, yaani, -a e i o u. Data ya sauti ilirekodiwa na washiriki saba wa kike na watatu wa kiume. Pili, metadata inaonyesha kuwa modeli ya kiimbo kwa lugha za Kibantu zenye toni ina modeli ya Kizulu, Kisepedi, Kisetswana, na Kisotho. Mfano huo unakusudiwa kwa kanuni za kiisimu za kinadharia za kiimbo katika nathari. Kwa bahati mbaya, mfano huo haujapakiwa kwenye hazina. Kwa hivyo, hatuwezi kuripoti kuhusu yaliyomo ndani yake. Tatu, seti ya data ya toni ya Kisotho pia ina rekodi za sauti za wanaume na wanawake. Washiriki walitolewa kutoka eneo maalum la Afrika Kusini linaloitwa Qwaqwa. Nne, korasi za data za usemi wa maneno ya kazi ya Kisotho, zina sauti na manukuu yaliyofafanuliwa yanayolenga kuchunguza dhima ya toni katika ke na o kama maneno ya kazi.
+Katika kategoria hii, tunajadili korasi zinazotegemea toni na matamshi. Korasi nne zinazotegemea toni zilitambuliwa. Kwanza, seti ya data ya sauti za vokali za Kisotho ina mkusanyiko wa maneno yanayowakilisha vokali tano za orthografia za Kisotho, yaani, —a e i o u. Data ya sauti ilirekodiwa na washiriki saba wa kike na watatu wa kiume. Pili, metadata inaonyesha kuwa modeli ya kiimbo kwa lugha za Kibantu zenye toni ina modeli ya Kizulu, Kisepedi, Kisetswana, na Kisotho. Mfano huo unakusudiwa kwa kanuni za kiisimu za kinadharia za kiimbo katika nathari. Kwa bahati mbaya, mfano huo haujapakiwa kwenye hazina. Kwa hivyo, hatuwezi kuripoti kuhusu yaliyomo ndani yake. Tatu, seti ya data ya toni ya Kisotho pia ina rekodi za sauti za wanaume na wanawake. Washiriki walitolewa kutoka eneo maalum la Afrika Kusini linaloitwa Qwaqwa. Nne, korasi za data za usemi wa maneno ya kazi ya Kisotho, zina sauti na manukuu yaliyofafanuliwa yanayolenga kuchunguza dhima ya toni katika ke na o kama maneno ya kazi.
 
 Korasi moja iliyotegemea matamshi iligunduliwa. Korasi ya Majina Sahihi ya Lugha Nyingi ya Afrika Kusini (Multipron) ilitengenezwa kukabiliana na tofauti inayotokana na lafudhi katika matamshi ya majina ya watu (Giwa et al. 2011). Korasi hii hutumia wasemaji tofauti kutoka isiZulu, Kiafrikana, Kiingereza na Kisotho. Washiriki wanne walisoma maneno ya Kisotho. Maneno ya Kisotho yanajumuisha 15% ya data yote iliyokusanywa katika korasi hii. Kila saraka ina unukuzi wa othografia katika faili ya maandishi, unukuzi wa kifonimu ulio na mifuatano ya fonimu na faili ya sauti inayojumuisha uwakilishi wa akustika wa kila neno.
 
@@ -111,21 +113,21 @@ Sehemu hii inajadili jumla ya moduli na programu tumizi 48 zinazopatikana kwa Se
 
 ## 4.3.1 Programu zisizohusiana na lugha maalum
 
-Programu sita zisizohusiana na lugha maalum zilibainika. Kwanza, Kichimbuzi cha Maandishi cha PDF cha Autshumato kinatumika kuchimbua maandishi kwa ajili ya tafsiri kwa kutumia mashine ya tafsiri otomatiki ya Autshumato. Inafanya kazi kama programu-jalizi kwa programu ya tafsiri inayosaidiwa na kompyuta ya OmegaT. Mfumo wa tafsiri umepewa jina la Autshumato, ambaye huenda alikuwa mtafsiri na mkalimani wa kwanza rasmi wa Afrika Kusini (Groenewald & Fourie 2009, Skosana & Mlambo 2021). Autshumato ni mojawapo ya mipango ya serikali ya Afrika Kusini ya kuboresha wingilugha kupitia ongezeko la wingi na ubora wa huduma za tafsiri (Groenewald & Fourie 2009). Kwa bahati mbaya, ubora na Usahihi wa huduma ya wavuti ya tafsiri ya mashine ni bora tu kwa data ya serikali kwa sababu ilifunzwa kwa aina hii ya data (Skosana & Mlambo 2021). Hata hivyo, ikiwa mtafsiri anatafsiri nyaraka zinazofanana, anaweza kuhifadhi kumbukumbu za tafsiri (TMs) na kuzitegemea.
+Programu sita zisizohusiana na lugha maalum zilibainika. Kwanza, Kichimbuzi cha Maandishi cha PDF cha Autshumato kinatumika kuchimbua maandishi kwa ajili ya tafsiri kwa kutumia mashine ya tafsiri otomatiki ya Autshumato. Inafanya kazi kama programu-jalizi kwa programu ya tafsiri inayosaidiwa na kompyuta ya OmegaT. Mfumo wa tafsiri umepewa jina la Autshumato, ambaye huenda alikuwa mtafsiri na mkalimani wa kwanza rasmi wa Afrika Kusini (Groenewald & Fourie 2009, Skosana & Mlambo 2021). Autshumato ni mojawapo ya mipango ya serikali ya Afrika Kusini ya kuboresha wingilugha kupitia ongezeko la wingi na ubora wa huduma za tafsiri (Groenewald & Fourie 2009). Kwa bahati mbaya, ubora na usahihi wa huduma ya wavuti ya tafsiri ya mashine ni bora tu kwa data ya serikali kwa sababu ilifunzwa kwa aina hii ya data (Skosana & Mlambo 2021). Hata hivyo, ikiwa mtafsiri anatafsiri nyaraka zinazofanana, anaweza kuhifadhi kumbukumbu za tafsiri (TMs) na kuzitegemea.
 
 Pili, tulitambua kiunganishi cha kubadilishana kumbukumbu za tafsiri (TMX) cha Autshumato ambacho hufanya kazi kama zana inayowezesha kuunganisha TM nyingi kupitia mitandao kwa kutumia subversion (Schlemmer & Fourie 2013). Kwa bahati mbaya, kushiriki kumbukumbu za tafsiri bado si utaratibu wa kawaida. Kwa lengo hili, hatuwezi kukadiria mchango unaowezekana ambao miradi binafsi ya tafsiri inaweza kutoa kuelekea kujenga kumbukumbu kubwa na ya kuaminika zaidi ya tafsiri kwa tafsiri za Kisotho. Kiunganishi cha TMX kinasaidia tu tafsiri kutoka Kiingereza kwenda Kisotho na si kutoka Kisotho kwenda Kiingereza (Reina et al. 2013).
 
 Tatu, DictionaryMaker (Davel & Barnard 2003), imetathminiwa kwa Kijerumani, lakini tunatumaini kwamba inaweza pia kutumika kwenye maandishi ya Kisotho. DictionaryMaker inamruhusu mtumiaji kutengeneza kamusi ya matamshi. Inapotumika, juhudi za kibinadamu zinazohitajika kwa kutengeneza kamusi kama hiyo hupungua. Moors, Wilken, Gumede & Calteaux (2018) wanaonyesha kwamba kuna kamusi tatu za matamshi za Kisotho, moja iliyotambuliwa mwaka 2009 na mbili zilizotambuliwa katika ukaguzi wa 2014, yaani, kamusi za matamshi za NCHLT-inlang, Lwazi na Lwazi II.
 
-Nne, tulibainisha programu zinazohusiana na korasi kama vile (i) CorpusCatcher, iliyoundwa kutambaa wavuti kwa data kwa kutumia nyaraka za mbegu kwa ajili ya kuunda hoja za urejeshaji wa nyaraka, (ii) Spelt, inayotumika katika uundaji wa orodha za maneno zilizoainishwa ambazo hutumika katika kikagua tahajia, na (iii) TurboAnnotate1.0, inayotumika kwa uundaji wa kiwango cha dhahabu na orodha zilizofafanuliwa kwa mkono. Kulingana na Van Huyssteen & Puttkammer (2007), programu hii inapunguza juhudi za binadamu na inaboresha Usahihi wa ufafanuzi. Programu ya TurboAnnotate1.0 inatumia mfumo wa ujifunzaji wa mashine wa Tilburg Memory-Based Learner (angalia Daelemans et al. (2004)). Inawaruhusu wazungumzaji wa lugha ya kwanza wenye uzoefu mdogo na wasio na uzoefu wowote wa isimu ya kikompyuta kufafanua maandiko. Ujifunzaji wa mashine kisha hujifunza kutoka kwa maelezo yaliyotolewa na mtumiaji.
+Nne, tulibainisha programu zinazohusiana na korasi kama vile (i) CorpusCatcher, iliyoundwa kutambaa wavuti kwa data kwa kutumia nyaraka za mbegu kwa ajili ya kuunda hoja za urejeshaji wa nyaraka, (ii) Spelt, inayotumika katika uundaji wa orodha za maneno zilizoainishwa ambazo hutumika katika kikagua tahajia, na (iii) TurboAnnotate1.0, inayotumika kwa uundaji wa kiwango cha dhahabu na orodha zilizofafanuliwa kwa mkono. Kulingana na Van Huyssteen & Puttkammer (2007), programu hii inapunguza juhudi za binadamu na inaboresha usahihi wa ufafanuzi. Programu ya TurboAnnotate1.0 inatumia mfumo wa ujifunzaji wa mashine wa Tilburg Memory-Based Learner (angalia Daelemans et al. (2004)). Inawaruhusu wazungumzaji wa lugha ya kwanza wenye uzoefu mdogo na wasio na uzoefu wowote wa isimu ya kikompyuta kufafanua maandiko. Ujifunzaji wa mashine kisha hujifunza kutoka kwa maelezo yaliyotolewa na mtumiaji.
 
 ## 4.3.2 Lugha rasmi za Afrika Kusini
 
 Katika sehemu hii, tunajadili programu zilizotengenezwa kwa lugha zote kumi na moja rasmi za Afrika Kusini. Tulibaini angalau programu 30 katika kategoria hii.
 
-Bidhaa tano za NCHLT zilibainishwa, yaani, Optical Character Recognition (OCR), kitambulishi cha lugha, huduma ya wavuti ya maandishi, kiwekaji lebo na kiwekaji lebo cha aina za maneno. OCR kwa Lugha za Afrika Kusini (Hocking & Puttkammer 2016) humwezesha mtumiaji kubadilisha nyaraka zilizochanganuliwa kuwa maandishi yanayoweza kuhaririwa. Inaweza kuzalisha karibu herufi au picha yoyote. Kitambulishi cha Lugha kinatumia kiolesura cha picha cha mtumiaji na kiolesura cha mstari wa amri kwa ajili ya kutambua kiotomatiki lugha rasmi za Afrika Kusini. Huduma za wavuti za maandishi hutoa ufikiaji wa vitokeni, vitenganishi vya sentensi, viwekaji lebo vya POS, vigawanyaji vya vishazi, watambuzi wa huluki zilizotajwa na OCR katika Lugha za Afrika Kusini. Kiwekaji lebo kinaweza kutumika ama kupitia mstari wa amri au kiolesura cha mtumiaji. Inafafanua maandishi yanayoendelea kwa kutumia ama POS, huluki iliyotajwa, vipande vya vishazi vya nomino, au nomino. Hatimaye, viwekaji lebo vya aina za maneno vilitengenezwa kwa kutumia angalau tokeni milioni moja zilizochapishwa na serikali kwa kila lugha (Eiselen & Puttkamer 2014).
+Bidhaa tano za NCHLT zilibainishwa, yaani, Optical Character Recognition (OCR), kitambulishi cha lugha, huduma ya wavuti ya maandishi, kiwekaji lebo na kiwekaji lebo cha aina za maneno. OCR kwa Lugha za Afrika Kusini (Hocking & Puttkammer 2016) humwezesha mtumiaji kubadilisha nyaraka zilizochanganuliwa kuwa maandishi yanayoweza kuhaririwa. Inaweza kuzalisha karibu herufi au picha yoyote. Kitambulishi cha Lugha kinatumia kiolesura cha picha cha mtumiaji na kiolesura cha mstari wa amri kwa ajili ya kutambua kiotomatiki lugha rasmi za Afrika Kusini. Huduma za wavuti za maandishi hutoa ufikiaji wa vitokeni, vitenganishi vya sentensi, viwekaji lebo vya POS, vigawanyaji vya vishazi, watambuzi wa huluki zilizotajwa na OCR katika lugha za Afrika Kusini. Kiwekaji lebo kinaweza kutumika ama kupitia mstari wa amri au kiolesura cha mtumiaji. Inafafanua maandishi yanayoendelea kwa kutumia ama POS, huluki iliyotajwa, vipande vya vishazi vya nomino, au nomino. Hatimaye, viwekaji lebo vya aina za maneno vilitengenezwa kwa kutumia angalau tokeni milioni moja zilizochapishwa na serikali kwa kila lugha (Eiselen & Puttkamer 2014).
 
-Bidhaa nne za CText zilitambuliwa. Kwanza, Alignment Interface na Alignment Interface Pro ni maombi ya utumishi yanayotumika kwa ajili ya kulinganisha maandishi ya chanzo. Toleo la Pro linaruhusu kuhariri sehemu. Bidhaa hizi hufanya kazi na programu tumizi za CText 1 zinazoruhusu uulizaji na uchakataji wa korasi kiotomatiki kwa utokenishaji na ugawaji wa sentensi, uchimbaji wa marudio na orodha ya maneno, utafutaji na uchimbaji wa mpangilio wa maneno. Zaidi ya hayo, Programu za CText 2 huongeza ulekezi wa aina ya neno (POS), utambuzi wa vitu vilivyopewa jina, na ugawaji wa msemo.
+Bidhaa nne za CText zilitambuliwa. Kwanza, Alignment Interface na Alignment Interface Pro ni maombi ya utumishi yanayotumika kwa ajili ya kulinganisha maandishi ya chanzo. Toleo la Pro linaruhusu kuhariri sehemu. Bidhaa hizi hufanya kazi na programu tumizi za CText 1 zinazoruhusu uulizaji na uchakataji wa korasi kiotomatiki kwa utokenishaji na ugawaji wa sentensi, uchimbaji wa marudio na orodha ya maneno, utafutaji na uchimbaji wa mpangilio wa maneno. Zaidi ya hayo, Programu za CText 2 huongeza uwekaji tagi za POS, utambuzi wa huluki zenye majina, na ugawaji wa vishazi.
 
 Tulibainisha pia programu sita huru, yaani, (i) AStudio, programu inayojumuisha kiolesura cha michoro kwa ajili ya kutengeneza chati za mtiririko kwa programu za usemi, (ii) programu ya Tathmini Kiotomatiki ya Umahiri wa Simulizi, iliyotengenezwa kama sehemu ya mradi wa Uendelezaji wa Rasilimali kwa Ajili ya Ujifunzaji wa Lugha kwa Kusaidiwa na Kompyuta kwa Akili, (iii) kiainishi cha Kitambulishi cha Lugha (LID) uainishaji wa kiwango cha tokeni kwa lugha zote rasmi, (iv) Kitambulishi Mseto kinachotumia kitambulishi chenye msingi wa kumbukumbu (MBT), mashine za vekta saidizi (SVM), kitambulishi cha aina za maneno cha Mobotix (MXPOST) na Trigrams'n'Tags (TnT) kwa kuamua vitambulisho, (v) mkusanyiko wa Fonti za Afrika Kusini unaojumuisha fonti zinazowakilisha alfabeti na herufi zote zinazotumika katika lugha rasmi za Afrika Kusini, na (vi) Kirekebisha Umbizo 1.0. kwa ajili ya kurekebisha faili za pembejeo kuwa utf8 txt, kubadilisha alama za kunukuu mahiri, na kuondoa mistari mitupu.
 
@@ -153,11 +155,11 @@ Tulibaini mchezo mmoja, Open Spell (v1.0), mchezo wa tahajia ambao una mazoezi y
 
 LRL nyingi hazijawakilishwa vya kutosha katika kazi za NLP kwa sababu ya ukosefu wa korasi za kutosha zinazohitajika kukamilisha kazi za NLP (Mahloane & Trausan-Matu 2015). Upatikanaji mdogo wa korasi kama ilivyoonyeshwa katika makala hii unaonyesha haja kubwa ya kuratibu korasi zaidi kwa lugha ya Sesotho. Makala hii ilizingatia rasilimali za lugha za kimsingi za kidijitali zinazopatikana kwa Kisotho kutoka mtazamo wa maudhui ya BLARKs.
 
-Rasilimali zilizoorodheshwa ziliorodheshwa bila uchambuzi wa kina wa kila rasilimali kama vile kuzingatia jinsi kila rasilimali inavyofanya kazi au viwango vya Usahihi na masuala ya kivitendo kama vile urahisi wa matumizi. Tulishauriana na fasihi inayohusiana na rasilimali zilizowasilishwa kwenye hazina. Kwa kusudi hili, baadhi ya rasilimali hizi zimehukumiwa kuhusu masuala kama vile Usahihi na urahisi wa matumizi. Hata hivyo, hili halikuwa lengo la makala hii. Hii ni kawaida ya tafiti za maudhui ya BLARK. Ingawa hili ni la msingi, linafanya kazi kama kianzio cha uchunguzi wa vipimo na ufafanuzi wa BLARK. Yaani, kuamua kile kinachopaswa kuchukuliwa kama msingi katika lugha ya Sesotho na kiasi kinachopaswa kuendelezwa. Hata hivyo, ni wazi kutokana na makala hii kwamba rasilimali zilizoandikwa zinalenga tu kazi za msingi sana. Kwa mfano, hakuna rasilimali za utendakazi wa kiwango cha juu zaidi kama vile uchanganuzi wa semantiki na vitoa istilahi. Hata hivyo, ni OCR iliyoandikwa kwa mkono na ontolojia pekee ndizo zinazokosekana kutoka kwa rasilimali zilizoandikwa kama zilivyotambuliwa katika BLARKs (Maegaard et al. 2005, 2006, Krauwer 2003). Kumekuwa na majaribio machache hata zaidi katika teknolojia za usemi, hasa zile zinazolenga Sesotho au kikundi cha lugha cha Sesotho. Hata hivyo, inavutia ni kiasi gani cha kazi kimefikiwa.
+Rasilimali zilizoorodheshwa ziliorodheshwa bila uchambuzi wa kina wa kila rasilimali kama vile kuzingatia jinsi kila rasilimali inavyofanya kazi au viwango vya usahihi na masuala ya kivitendo kama vile urahisi wa matumizi. Tulishauriana na fasihi inayohusiana na rasilimali zilizowasilishwa kwenye hazina. Kwa kusudi hili, baadhi ya rasilimali hizi zimehukumiwa kuhusu masuala kama vile usahihi na urahisi wa matumizi. Hata hivyo, hili halikuwa lengo la makala hii. Hii ni kawaida ya tafiti za maudhui ya BLARK. Ingawa hili ni la msingi, linafanya kazi kama kianzio cha uchunguzi wa vipimo na ufafanuzi wa BLARK. Yaani, kuamua kile kinachopaswa kuchukuliwa kama msingi katika lugha ya Sesotho na kiasi kinachopaswa kuendelezwa. Hata hivyo, ni wazi kutokana na makala hii kwamba rasilimali zilizoandikwa zinalenga tu kazi za msingi sana. Kwa mfano, hakuna rasilimali za utendakazi wa kiwango cha juu zaidi kama vile uchanganuzi wa semantiki na vitoa istilahi. Hata hivyo, ni OCR iliyoandikwa kwa mkono na ontolojia pekee ndizo zinazokosekana kutoka kwa rasilimali zilizoandikwa kama zilivyotambuliwa katika BLARKs (Maegaard et al. 2005, 2006, Krauwer 2003). Kumekuwa na majaribio machache hata zaidi katika teknolojia za usemi, hasa zile zinazolenga Sesotho au kikundi cha lugha cha Sesotho. Hata hivyo, inavutia ni kiasi gani cha kazi kimefikiwa.
 
 Uchunguzi uliofinywa katika rasilimali za sasa na tathmini ya kila teknolojia inapaswa kuzingatiwa kwa tafiti za baadaye. SADiLaR kwa sasa inafanya ukaguzi wao wa kawaida wa rasilimali za lugha, rasilimali zaidi zinaweza kuongezwa kwenye hazina yao baada ya uchunguzi wao. Pengine tunaweza kupata ufahamu zaidi kuhusu rasilimali za lugha za kidijitali zinazopatikana kwa Sesotho.
 
-Makala haya yalikuwa na mipaka katika vipengele vitatu. Kwanza, rasilimali zilizochunguzwa katika mapitio haya hazijatathminiwa kwa ajili ya utumiaji wake, Usahihi, na Ushabaha. Pili, baadhi ya rasilimali ziliorodheshwa tu na kuwekwa kwenye faharasa kwenye hazina, hata hivyo, rasilimali halisi hazikuweza kufikiwa. Tatu, utafiti unapitia tu rasilimali ambazo zimeorodheshwa na SADiLaR. Tunapendekeza kwamba maendeleo ya baadaye ya rasilimali za lugha za kidijitali kwa Sesotho yazingatie orodha hii katika maamuzi yao kuhusu rasilimali zipi za kuendeleza ili mkazo uelekezwe kwenye rasilimali mpya na zisizopatikana kwa sasa. Hata hivyo, tunakiri kwamba faharasa ya sasa inaonyesha tofauti katika mkusanyiko wa sasa.
+Makala haya yalikuwa na mipaka katika vipengele vitatu. Kwanza, rasilimali zilizochunguzwa katika mapitio haya hazijatathminiwa kwa ajili ya utumiaji wake, usahihi, na ushabaha. Pili, baadhi ya rasilimali ziliorodheshwa tu na kuwekwa kwenye faharasa kwenye hazina, hata hivyo, rasilimali halisi hazikuweza kufikiwa. Tatu, utafiti unapitia tu rasilimali ambazo zimeorodheshwa na SADiLaR. Tunapendekeza kwamba maendeleo ya baadaye ya rasilimali za lugha za kidijitali kwa Sesotho yazingatie orodha hii katika maamuzi yao kuhusu rasilimali zipi za kuendeleza ili mkazo uelekezwe kwenye rasilimali mpya na zisizopatikana kwa sasa. Hata hivyo, tunakiri kwamba faharasa ya sasa inaonyesha tofauti katika mkusanyiko wa sasa.
 
 ## Shukrani
 
@@ -167,43 +169,43 @@ Tunamshukuru Profesa Menno van Zaanen kwa mwongozo wake katika uandishi wa makal
 
 Arppe, A., Beck, K., Branco, A., Camilleri, V., Caselli, T., Cristea, D., Hinrichs, E., Liin, K., Nissinen, M., Parra, C., Rosner, M., Schuurman, I., Skadina, I., Quochi, V., Van Uytvanck, D. & Vogel, I. (2010), Description of the BLARK, the situation of individual languages, Report, Clarin.
 
-Arppe, A., Lachler, J., Trosterud, T., Antonsen, L. & Moshagen, S. N. (2016), Basic language resource kits for endangered languages: A case study of plains cree, in 'Proceedings of the 2nd Workshop on Collaboration and Computing for Under-Resourced Languages Workshop (CCURL 2016)', pp. 1-8.
+Arppe, A., Lachler, J., Trosterud, T., Antonsen, L. & Moshagen, S. N. (2016), Basic language resource kits for endangered languages: A case study of plains cree, in 'Proceedings of the 2nd Workshop on Collaboration and Computing for Under-Resourced Languages Workshop (CCURL 2016)', pp. 1–8.
 
-Badenhorst, J., Martinus, L. & De Wet, F. (2019), Blstm harvesting of auxiliary nchlt speech data, in 'Proceedings of South African Universities Power Engineering Conference/Robotics and Mechatronics/Pattern Recognition Association of South Africa (SAUPEC/ROBMECH/PRASA 2019)', pp. 123-128.
+Badenhorst, J., Martinus, L. & De Wet, F. (2019), Blstm harvesting of auxiliary nchlt speech data, in 'Proceedings of South African Universities Power Engineering Conference/Robotics and Mechatronics/Pattern Recognition Association of South Africa (SAUPEC/ROBMECH/PRASA 2019)', pp. 123–128.
 
-Badenhorst, J., Van Heerden, C., Davel, M. & Barnard, E. (2011), 'Collecting and evaluating speech recognition corpora for 11 South African languages', Language resources and evaluation pp. 289-309.
+Badenhorst, J., Van Heerden, C., Davel, M. & Barnard, E. (2011), 'Collecting and evaluating speech recognition corpora for 11 South African languages', Language resources and evaluation pp. 289–309.
 
-Barnard, E., Davel, M. H., Van Heerden, C., F. De Wet, F. & Badenhorst, J. (2014), The nchlt corpus of the South African languages, in 'Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages', pp. 194-200.
+Barnard, E., Davel, M. H., Van Heerden, C., F. De Wet, F. & Badenhorst, J. (2014), The nchlt corpus of the South African languages, in 'Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages', pp. 194–200.
 
 Bosch, S. & Griesel, M. (2017), 'Strategies for building wordnets for under-resourced languages: the case of African languages', Literator.
 
-Cambria, E. & White, B. (2014), 'Jumping NLP curves: A review of natural language processing research', IEEE Computational intelligence magazine 9, 48-57.
+Cambria, E. & White, B. (2014), 'Jumping NLP curves: A review of natural language processing research', IEEE Computational intelligence magazine 9, 48–57.
 
-Castellucci, G., Filice, S., Croce, D. & Basili, R. (2021), Learning to solve NLP tasks in an incremental number of languages, in 'Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Short Papers)', pp. 837-847.
+Castellucci, G., Filice, S., Croce, D. & Basili, R. (2021), Learning to solve NLP tasks in an incremental number of languages, in 'Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Short Papers)', pp. 837–847.
 
-Chiguvare, P. & Cleghorn, C. W. (2021), Improving transformer model translation for low resource South African languages using bert, in 'IEEE Symposium Series on Computational Intelligence (SSCI)', IEEE, pp. 1-8.
+Chiguvare, P. & Cleghorn, C. W. (2021), Improving transformer model translation for low resource South African languages using bert, in 'IEEE Symposium Series on Computational Intelligence (SSCI)', IEEE, pp. 1–8.
 
 Chitja, M. (2010), Phatlamantsoe ya Sesotho ya Machaba, Mazenod Publishers.
 
-Chowdhury, G. (2003), 'Natural language processing', Annual Review of Information Science and Technology 37, 51-89.
+Chowdhury, G. (2003), 'Natural language processing', Annual Review of Information Science and Technology 37, 51–89.
 
-Cieri, C., Maxwell, M., Strassel, S. & Tracey, J. (2016), Selection criteria for low resource language programs, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 4543-4549.
+Cieri, C., Maxwell, M., Strassel, S. & Tracey, J. (2016), Selection criteria for low resource language programs, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 4543–4549.
 
 Daelemans, W., Zavrel, J., Van Der Sloot, K. & Van den Bosch, A. (2004), Timbl: Tilburg memory-based learner, Tehnical report, Tilburg University.
 
-Davel, M. & Barnard, E. (2003), Bootstrapping in language resource generation, in 'Fourteenth Annual Symposium of the Pattern Recognition Association of South Africa', pp. 97-100.
+Davel, M. & Barnard, E. (2003), Bootstrapping in language resource generation, in 'Fourteenth Annual Symposium of the Pattern Recognition Association of South Africa', pp. 97–100.
 
 Davel, M., Basson, W., Charl, V. H. & Barnard, E. (2013), 'Nchlt dictionaries: Project report'. URL: https://sites.google.com/site/nchltspeechcorpus/home
 
-Davel, M. & Martirosian, O. (2009), Pronunciation dictionary development in resource-scarce environments, in 'Proceedings of the Interspeech', pp. 2851-2854.
+Davel, M. & Martirosian, O. (2009), Pronunciation dictionary development in resource-scarce environments, in 'Proceedings of the Interspeech', pp. 2851–2854.
 
-De Vries, N. J., Davel, M. H., Badenhorst, J., Basson, W. D., De Wet, F., Barnard, E. & De Waal, A. (2014), 'A smartphone-based ASR data collection tool for under-resourced languages', Speech Communication pp. 119-131.
+De Vries, N. J., Davel, M. H., Badenhorst, J., Basson, W. D., De Wet, F., Barnard, E. & De Waal, A. (2014), 'A smartphone-based ASR data collection tool for under-resourced languages', Speech Communication pp. 119–131.
 
 Drake, M. (2003), Encyclopedia of Library and Information Science, Second Edition, Taylor & Francis.
 
 Du Plessis, J. A., Gildenhuys, J. G. & Moiloa, J. J. (1974), Moiloa. Bukantswe ya malemepedi Sesotho-Seafrikanse / Tweetalige woordeboek Afrikaans-Suid-Sotho, first edition edn, Via Afrika Beperk.
 
-Eiselen, E. R. & Puttkamer, M. J. (2014), Developing text resources for ten South African languages, in 'Proceedings of the 9th International Conference on Language Resources and Evaluation', pp. 3698-3703.
+Eiselen, E. R. & Puttkamer, M. J. (2014), Developing text resources for ten South African languages, in 'Proceedings of the 9th International Conference on Language Resources and Evaluation', pp. 3698–3703.
 
 Eiselen, R. (2016a), Government domain named entity recognition for South African languages, in 'Proceedings of the 10th Language Resource and Evaluation Conference'.
 
@@ -213,88 +215,88 @@ Elenius, K., Forsborm, E. & Megyesi, B. (2008), Language resources and tools for
 
 Giwa, O., Davel, M. H. & Barnard, E. (2011), A Southern African corpus for multilingual name pronunciation, in 'Pattern Recognition Association of South Africa and Mechatronics International Conference'.
 
-Groenewald, H. J. & Fourie, W. (2009), Introducing the autshumato integrated translation environment, in 'Proceedings of the 13th Annual conference of the European Association for Machine Translation', pp. 190-196.
+Groenewald, H. J. & Fourie, W. (2009), Introducing the autshumato integrated translation environment, in 'Proceedings of the 13th Annual conference of the European Association for Machine Translation', pp. 190–196.
 
-Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2010), The South African human language technologies audit, in 'Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)', pp. 2847-2850.
+Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2010), The South African human language technologies audit, in 'Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)', pp. 2847–2850.
 
-Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2011), 'The South African human language technology audit', Language resources and evaluation 45,271-288.
+Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2011), 'The South African human language technology audit', Language resources and evaluation 45,271–288.
 
-Hanslo, R. (2021), Evaluation of neural network transformer models for named-entity recognition on low-resourced languages, in '16th Conference on Computer Science and Intelligence Systems (FedCSIS)', IEEE, pp. 115-119.
+Hanslo, R. (2021), Evaluation of neural network transformer models for named-entity recognition on low-resourced languages, in '16th Conference on Computer Science and Intelligence Systems (FedCSIS)', IEEE, pp. 115–119.
 
-Hirschberg, J. & Manning, C. D. (2015), 'Advances in natural language processing', Science 349,261-266.
+Hirschberg, J. & Manning, C. D. (2015), 'Advances in natural language processing', Science 349,261–266.
 
-Hocking, J. & Puttkammer, M. (2016), Optical character recognition for South African languages, in 'Pattern Recognition Association of South Africa and Robotics and Mechatronics International Conference (PRASA-RobMech)', pp. 1-5.
+Hocking, J. & Puttkammer, M. (2016), Optical character recognition for South African languages, in 'Pattern Recognition Association of South Africa and Robotics and Mechatronics International Conference (PRASA-RobMech)', pp. 1–5.
 
-Kadenge, M. & Mugari, V. (2015), 'The current politics of African languages in zimbabwe', Per Linguam: a Journal of Language Learning 31, 21-34.
+Kadenge, M. & Mugari, V. (2015), 'The current politics of African languages in zimbabwe', Per Linguam: a Journal of Language Learning 31, 21–34.
 
-Kang, Y., Cai, Z., Tan, C. W., Huang, Q. & Liu, H. (2020), 'Natural language processing (NLP) in management research: A literature review', Journal of Management Analytics 7,139-172.
+Kang, Y., Cai, Z., Tan, C. W., Huang, Q. & Liu, H. (2020), 'Natural language processing (NLP) in management research: A literature review', Journal of Management Analytics 7,139–172.
 
-Kgampe, M. & Davel, M. H. (2010), Consistency of cross-lingual pronunciation of south-African personal names, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 123-127.
+Kgampe, M. & Davel, M. H. (2010), Consistency of cross-lingual pronunciation of south-African personal names, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 123–127.
 
-Kgampe, M. & Davel, M. H. (2011), The predictability of name pronunciation errors in four South African languages, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 85-90.
+Kgampe, M. & Davel, M. H. (2011), The predictability of name pronunciation errors in four South African languages, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 85–90.
 
-Koai, M. & Fredericks, B. G. (2019), 'Sesotho is still a marginalised language', Southern African Linguistics and Applied Language Studies 37,303-314.
+Koai, M. & Fredericks, B. G. (2019), 'Sesotho is still a marginalised language', Southern African Linguistics and Applied Language Studies 37,303–314.
 
-Koehn, P. & Knight, K. (2002), Learning a translation lexicon from monolingual corpora, in 'ACL Special Interest Group on the Lexicon (SIGLEX)', pp. 9-16.
+Koehn, P. & Knight, K. (2002), Learning a translation lexicon from monolingual corpora, in 'ACL Special Interest Group on the Lexicon (SIGLEX)', pp. 9–16.
 
-Krauwer, S. (2003), The basic language resource kit (BLARK) as the first milestone for the language resources roadmap, in 'Proceedings of SPECOM', Vol. 2003, pp. 15-22.
+Krauwer, S. (2003), The basic language resource kit (BLARK) as the first milestone for the language resources roadmap, in 'Proceedings of SPECOM', Vol. 2003, pp. 15–22.
 
 Liddy, E. D. (2001), Natural Language Processing, 2nd ed edn, Marcel Decker, Inc.
 
 Maegaard, B., Choukri, K., Mokbel, C. & Yaseen, M. (2005), Language technology for Arabic, Center for Sprogteknologi, University of Copenhagen.
 
-Maegaard, B., Krauwer, S., Choukri, K. & Jørgensen, L. D. (2006), The BLARK concept and BLARK for arabic, in 'LREC', pp. 773-778.
+Maegaard, B., Krauwer, S., Choukri, K. & Jørgensen, L. D. (2006), The BLARK concept and BLARK for arabic, in 'LREC', pp. 773–778.
 
 Magueresse, A., Carles, V. & Heetderks, E. (2020), 'Low-resource languages: A review of past work and future challenges', arXiv:2006.07264.
 
-Mahloane, M. J. & Trausan-Matu, S. (2015), Metaphor annotation in Sesotho text corpus: towards the representation of resource-scarce languages in NLP, in '20th International Conference on Control Systems and Computer Science', IEEE, pp. 405-410.
+Mahloane, M. J. & Trausan-Matu, S. (2015), Metaphor annotation in Sesotho text corpus: towards the representation of resource-scarce languages in NLP, in '20th International Conference on Control Systems and Computer Science', IEEE, pp. 405–410.
 
-Moeketsi, V. S. M. (2014), 'The demise of Sesotho language in the democratic South Africa and its impact on the socio-cultural development of the speakers', Journal of Sociology and Social Anthropology 5,217-224.
+Moeketsi, V. S. M. (2014), 'The demise of Sesotho language in the democratic South Africa and its impact on the socio-cultural development of the speakers', Journal of Sociology and Social Anthropology 5,217–224.
 
-Mojela, V. (2016), Etymology & figurative: The role of etymology in the lemmatization of Sotho terminology, in 'The 10th International Conference of the Asian Association for Lexicography (AsiaLex2016)', IEEE, pp. 93-100.
+Mojela, V. (2016), Etymology & figurative: The role of etymology in the lemmatization of Sotho terminology, in 'The 10th International Conference of the Asian Association for Lexicography (AsiaLex2016)', IEEE, pp. 93–100.
 
-Moors, C., Wilken, I., Calteaux, K. & Gumede, T. (2018), Human Language Technology Audit 2018: Analysing the development trends in resource availability in all South African languages, in 'Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists', pp. 296-304.
+Moors, C., Wilken, I., Calteaux, K. & Gumede, T. (2018), Human Language Technology Audit 2018: Analysing the development trends in resource availability in all South African languages, in 'Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists', pp. 296–304.
 
 Moors, C., Wilken, I., Gumede, T. & Calteaux, K. (2018), 'Human Language Technology Audit 2017/18'. URL: https://sadilar.org/index.php/en/2-general/284-health-resources
 
-Nadkarni, P. M., Ohno-Machado, L. & Chapman, W. W. (2011), 'Natural language processing: an introduction', Journal of the American Medical Informatics Association 18,554-551.
+Nadkarni, P. M., Ohno-Machado, L. & Chapman, W. W. (2011), 'Natural language processing: an introduction', Journal of the American Medical Informatics Association 18,554–551.
 
-Ndlovu, E. (2011), 'Mother tongue education in the official minority languages in zimbabwe', South African Journal of African Languages 31,229-242.
+Ndlovu, E. (2011), 'Mother tongue education in the official minority languages in zimbabwe', South African Journal of African Languages 31,229–242.
 
 Ndlovu, E. (2013), Mother tongue education in official minority languages of Zimbabwe: A language management critique, Thesis, University of the Free State.
 
-Nkolola-Wakumelol, M., Rantsoz, L. & Matlhaku, K. (2012), Syllabification of consonants in Sesotho and Setswana, in H. S. Nginga-KoumbaBinza & S. Bosch, eds, 'Language Science and Language technology in Africa: Festschrift for Justus C. Roux', Sun Express, Stellenbosch, South Africa, pp. 10-13.
+Nkolola-Wakumelol, M., Rantsoz, L. & Matlhaku, K. (2012), Syllabification of consonants in Sesotho and Setswana, in H. S. Nginga-KoumbaBinza & S. Bosch, eds, 'Language Science and Language technology in Africa: Festschrift for Justus C. Roux', Sun Express, Stellenbosch, South Africa, pp. 10–13.
 
 Pretorius, L., Soria, C. & Baroni, P., eds (2014), CCURL 2014: Collaboration and Computing for Under-Resourced Languages in the Linked Open Data Era, LREC.
 
-Reina, A., Robles, G. & González-Barahona, J. M. (2013), A preliminary analysis of localization in free software: how translations are performed, in 'IFIP International Conference on Open Source Systems', pp. 153-167.
+Reina, A., Robles, G. & González-Barahona, J. M. (2013), A preliminary analysis of localization in free software: how translations are performed, in 'IFIP International Conference on Open Source Systems', pp. 153–167.
 
-Riep, D. M. (2013), 'Seeing Sesotho: art, history, and the visual language of South Sotho identity', Southern African Humanities 25,217-244.
+Riep, D. M. (2013), 'Seeing Sesotho: art, history, and the visual language of South Sotho identity', Southern African Humanities 25,217–244.
 
-Roux, J. C., Louw, P. H. & Niesler, T. R. (2004), The African speech technology project: An assessment, in 'Proceedings of LREC', pp. 93-96.
+Roux, J. C., Louw, P. H. & Niesler, T. R. (2004), The African speech technology project: An assessment, in 'Proceedings of LREC', pp. 93–96.
 
 Schlemmer, M. & Fourie, W. (2013), 'Autshumato tmx integrator'. URL: https://repo.sadilar.org/handle/20.500.12185/416
 
-Sefara, T. J., Mokgonyane, T. B. & Marivate, V. (2021), Practical approach on implementation of wordnets for South African languages, in 'Proceedings of the 11th Global Wordnet Conference', Global WordNet Association, pp. 20-25.
+Sefara, T. J., Mokgonyane, T. B. & Marivate, V. (2021), Practical approach on implementation of wordnets for South African languages, in 'Proceedings of the 11th Global Wordnet Conference', Global WordNet Association, pp. 20–25.
 
 Sibeko, J. & Van Zaanen, M. (2022a), Developing a text readability system for Sesotho based on classical readability metrics, in 'Proceedings of Digital Humanities Conference: Responding to Asian diversity', Vol. 2022.
 
 Sibeko, J. & Van Zaanen, M. (2022b), 'Raw and syllabified word list for Sesotho'. URL: https://repo.sadilar.org/handle/20.500.12185/556
 
-Skosana, N. J. & Mlambo, R. (2021), 'A brief study of the autshumato machine translation web service for South African languages', Literator pp. 1-7.
+Skosana, N. J. & Mlambo, R. (2021), 'A brief study of the autshumato machine translation web service for South African languages', Literator pp. 1–7.
 
-Snyman, D., Van Huyssteen, G. B. & Daelemans, W. (2011), Automatic genre classification for resource scarce languages, in 'Proceedings of the 23rd Annual Symposium of the Pattern Recognition Association of South Africa', pp. 132-137.
+Snyman, D., Van Huyssteen, G. B. & Daelemans, W. (2011), Automatic genre classification for resource scarce languages, in 'Proceedings of the 23rd Annual Symposium of the Pattern Recognition Association of South Africa', pp. 132–137.
 
-Strassel, S. & Tracey, J. (2016), Lorelei language packs: Data, tools, and resources for technology development in low resource languages, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 3273-3280.
+Strassel, S. & Tracey, J. (2016), Lorelei language packs: Data, tools, and resources for technology development in low resource languages, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 3273–3280.
 
-Thirion, J. W., Van Heerden, C., Giwa, O. & Davel, M. H. (2020), 'The South African directory enquiries (sade) name corpus', Language Resources and Evaluation pp. 155-184.
+Thirion, J. W., Van Heerden, C., Giwa, O. & Davel, M. H. (2020), 'The South African directory enquiries (sade) name corpus', Language Resources and Evaluation pp. 155–184.
 
-Van Heerden, C., Kleynhans, N., Barnard, E. & Davel, M. (2010), Pooling ASR data for closely related languages, in L. Besacier & E. Castelli, eds, 'Proceedings of the Workshop on Spoken Languages Technologies for Under-Resourced Languages (SLTU 2010)', School of Computer Sciences, Universiti Sains Malaysia, pp. 17-23.
+Van Heerden, C., Kleynhans, N., Barnard, E. & Davel, M. (2010), Pooling ASR data for closely related languages, in L. Besacier & E. Castelli, eds, 'Proceedings of the Workshop on Spoken Languages Technologies for Under-Resourced Languages (SLTU 2010)', School of Computer Sciences, Universiti Sains Malaysia, pp. 17–23.
 
-Van Heerden, E., Davel, M. & Barnard, E. (2014), Performance analysis of a multilingual directory enquiries application, in 'Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA)', pp. 258-263.
+Van Heerden, E., Davel, M. & Barnard, E. (2014), Performance analysis of a multilingual directory enquiries application, in 'Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA)', pp. 258–263.
 
-Van Huyssteen, G. B. & Puttkammer, M. (2007), 'Accelerating the annotation of lexical data for less-resourced languages', Interspeech pp. 1505-1508.
+Van Huyssteen, G. B. & Puttkammer, M. (2007), 'Accelerating the annotation of lexical data for less-resourced languages', Interspeech pp. 1505–1508.
 
-Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1-7.
+Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1–7.
 
-Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19-19.
+Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19–19.

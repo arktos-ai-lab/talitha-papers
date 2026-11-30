@@ -1,6 +1,6 @@
 > Machine translation (sw) of "A novel method for redefining language ecology and endangerment in Nigeria : – towards a geospatial solution" by Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo, https://upjournals.up.ac.za/index.php/dhasa/article/view/3817, licensed Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, madlad-7b, opus-mt, qwen3.6-27b, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
 
-## Njia mpya ya kufafanua upya ekolojia ya lugha na hatari yake nchini Nigeria - kuelekea suluhisho la kijiografia
+## Njia mpya ya kufafanua upya ikolojia ya lugha na uhatarishaji wake nchini Nigeria – kuelekea suluhisho la kijiografia
 
 Imelda Udoh, Moses Ekpenyong, Eno-Abasi Urua, Harrison Adeniyi, Greg Obiamalu, Ayo Yusuff, Ogbonna Anyanwu, Ebitare Obikudo
 
@@ -22,15 +22,15 @@ Kuhatarishwa kwa lugha kunaweza kuelezewa kama mchakato ambapo uhai wa lugha (ya
 
 Hali ya kuhatarishwa kwa lugha inaweza kuainishwa katika viwango vitano kama ifuatavyo (Udoh na Urua, 2015 baada ya Connell 1994):
 
-Inayokufa - haitumiki tena, wala kuhamishwa, au imetishiwa.
+Zinazokaribia kutoweka – hazitumiki tena, wala kusambazwa, au zimetishiwa.
 
-Kukimbilia nyuma – kufa katika eneo moja lakini kufanikiwa katika eneo lingine: mipaka ya nchi.
+Kurudi nyuma – kufa katika eneo moja lakini kusitawi katika eneo lingine: mipaka baina ya nchi.
 
-Chini ya maendeleo - bila orthographies, maandishi ya fasihi, meta-lugha.
+Chini ya maendeleo – bila orthografia, fasihi andishi, lugha-meta.
 
-Inayoendelea - yenye orthografia zilizoendelezwa kiasi, na ambayo mapokeo ya fasihi na lugha-meta ziko katika mchakato wa kuendelezwa.
+Inayoendelea - yenye othografia zilizoendelezwa kwa kiasi, na ambayo mapokeo ya fasihi na lugha-meta ziko katika mchakato wa kuendelezwa.
 
-Infiltrated au pidgin (Blench, Spriggs na Connell 1999) - mara nyingi hutumika katika mazungumzo yasiyo rasmi.
+Imeingiliwa au pijini (Blench, Spriggs na Connell 1999) – mara nyingi hutumika katika mazungumzo yasiyo rasmi.
 
 Uaminifu wa lugha huongezeka zaidi wakati hadhi yake inapoenea kwa kiasi kikubwa katika maeneo mapya, inapoendelea kuwa lugha ya tabaka lililoelimika, na inapochukua maadili mapya ya kijamii (Urua na Ekpenyong, 2018).
 
@@ -38,7 +38,7 @@ Viashiria mbalimbali vinaruhusu uamuzi wa hali ya hatari ya lugha. Sababu kuu ni
 
 Maslahi katika kutafuta suluhisho la kijiografia kwa maendeleo ya miundombinu ya lugha yamepungua sana. Ingawa tafiti nyingi hujikita katika matumizi ya GIS kwa masomo ya fasihi (Kretzschmar, 2013), ni tafiti tatu pekee kwa ufahamu wetu zilizomo ndani ya muktadha wa utafiti wetu na zinajadiliwa kama ifuatavyo.
 
-Mnamo 2009, Mradi wa Jiografia ya Kiisimu ya Thailand unaotegemea GIS ulianzishwa chini ya udhamini wa Chuo Kikuu cha Chulalongkorn kwa lengo lake kuu la kukuza matumizi ya Mfumo wa Taarifa za Kijiografia (GIS) katika isimu. Mradi huu uliwezesha wanazuoni kutoka nyanja mbalimbali za elimu kufanya kazi pamoja, katika kesi hii, wanajiografia na wanafalsafa wa lugha. Mfululizo wa kazi za utafiti umefanywa tangu wakati huo. Kwanza katika mfululizo huo ilikuwa kazi ya utafiti wa mradi wa Ramani za Jiografia ya Maneno ya Thailandi, ikizalisha hifadhidata ya kijiografia ya istilahi 170 za lahaja za Kithailandi kulingana na ukusanyaji wa data katika 2002-2003 (Teerarojanarat na Tingsabadh, 2008). Pili ilikuwa kazi ya upanuzi ya mradi wa kwanza - uundaji wa ramani ya mipaka ya Kithai ya Kati na isiyo ya Kati kwa kuweka ramani 170 za tabaka (Teerarojanarat na Tingsabadh, 2011).
+Mnamo 2009, Mradi wa Jiografia ya Kiisimu ya Thailand unaotegemea GIS ulianzishwa chini ya udhamini wa Chuo Kikuu cha Chulalongkorn kwa lengo lake kuu la kukuza matumizi ya Mfumo wa Taarifa za Kijiografia (GIS) katika isimu. Mradi huu uliwezesha wanazuoni kutoka nyanja mbalimbali za elimu kufanya kazi pamoja, katika kesi hii, wanajiografia na wanafalsafa wa lugha. Mfululizo wa kazi za utafiti umefanywa tangu wakati huo. Kwanza katika mfululizo huo ilikuwa kazi ya utafiti wa mradi wa Ramani za Jiografia ya Maneno ya Thailandi, ikizalisha hifadhidata ya kijiografia ya istilahi 170 za lahaja za Kithailandi kulingana na ukusanyaji wa data katika 2002-2003 (Teerarojanarat na Tingsabadh, 2008). Ya pili ilikuwa kazi ya upanuzi ya mradi wa kwanza – uundaji wa ramani ya mipaka ya Lahaja za Kithai za Kati na zisizo za Kati kwa kuwekelea tabaka 170 za ramani (Teerarojanarat na Tingsabadh, 2011).
 
 Kazi ya hivi karibuni ilikuwa Ramani za Jiografia ya Neno la Lahaja ya Kaskazini-Mashariki ya Kithai. Katika kazi hii, misamiati ya lahaja ya Kithai katika mkoa wa kaskazini-mashariki mwa Thailand kulingana na ukusanyaji wa data mwaka 1979 ilibadilishwa na kugeuzwa chini ya mazingira ya GIS ili kupatikana katika ramani ya kidijitali.
 
@@ -50,7 +50,7 @@ Wakati kazi zinazohusiana zilizotangulia zinajikita katika vipengele vya utayari
 
 Lugha za Nigeria hazijadhibitiwa vya kutosha. Ingawa chache kati ya hizo zinakua, nyingine bado zimo hatarini mwa kuhatarishwa na kifo. Lugha za kiasili huhifadhi kumbukumbu za thamani tajiri za kitamaduni za watu na mifumo ya maarifa yenye thamani, ambayo ni muhimu kwa maendeleo. Kufa kwa lugha husababisha upotevu wa urithi tajiri wa utamaduni wa watu. Nyingi za lugha hizo si hai kwa sababu zinatumika katika nyanja finyu, na nyingi zimepoteza hata fursa ya kupitishwa baina ya vizazi, tishio kubwa kwa lugha, wazungumzaji wake na ubinadamu. Aidha, tunakosa taarifa sahihi kuhusu idadi ya lugha, sembuse taarifa mpya kuzihusu. Hakuna ramani kamili kati ya lugha na kiasi cha habari kinachoongezeka kwenye lugha kuu kwenye mtandao wa intaneti, kwa kuwa inaonekana kuna uhusiano usiosawazika kati ya lugha mbalimbali, kwa kuwa kiwango cha hatari kinazidi kupanuka bila kujulikana. Pia, hakuna vigezo/mifano iliyoelezwa inayokuwepo ili kutoa picha ya haraka na sahihi (katika wakati halisi) ya jinsi lugha hizi zinavyofanya na wakati hatari inapotokea.
 
-Njia za zamani za kuhifadhi nyaraka (k.m., matumizi ya vyombo vya habari visivyobadilika – maandishi, picha zisizo na uhuishaji, ramani) hazikuweza kutoa usindikaji na uonyeshaji wa rasilimali kwa wakati halisi kupitia huduma zinazotegemea mahali (au nafasi), kwani zimepunguzwa na fursa za maendeleo na uingizwaji wa lugha. Zaidi ya hayo, kutorudisha matokeo ya utafiti kwa jamii ya lugha kumesababisha kupotea kwa hamu ya kuyahifadhi na kuyasambaza katika siku zijazo. Kwa hiyo, hitaji la dharura la kubainisha maarifa na rasilimali zilizopo za lugha, ili kuathiri kwa kiasi kikubwa uwezekano wa ufufuaji wa matumizi au kuachwa kwa miundo na aina za lugha, linafuatwa katika mradi huu.
+Mbinu za jadi za uhifadhi kumbukumbu (k.m., matumizi ya vyombo vya habari tuli – maandiko, picha zisizo na uhuishaji, ramani) hazikuweza kutoa uchakataji na taswira ya wakati halisi ya rasilimali kupitia huduma zinazotegemea mahali (au za anga), kwani zinakwamishwa na fursa za ukuzaji na uingizwaji wa lugha. Zaidi ya hayo, kutorudisha matokeo ya utafiti kwa jamii ya lugha kumesababisha kupotea kwa hamu ya kuyahifadhi na kuyasambaza katika siku zijazo. Kwa hiyo, hitaji la dharura la kubainisha maarifa na rasilimali zilizopo za lugha, ili kuathiri kwa kiasi kikubwa uwezekano wa ufufuaji wa matumizi au kuachwa kwa miundo na aina za lugha, linafuatwa katika mradi huu.
 
 ## 1.2 Malengo ya Mradi
 
@@ -84,7 +84,7 @@ Mradi huu utafanywa katika Kanda 3 za Kusini mwa Nigeria zinazoundwa na Majimbo 
 
 Idadi ya watu wanaofanyiwa utafiti: Idadi ya watu wanaofanyiwa utafiti inajumuisha idadi ya watu katika jamii ambao watatembelewa na wasaidizi wa shamba katika kila LGA, kama ilivyotolewa na sensa ya mwaka 2006.
 
-Sampuli na Mchakato wa Kusampuli: sampuli ya hatua nyingi itatumika. Mbinu ya sampuli ya kimfumo itatumika kuchagua nyumba, ambapo kila nyumba ya kumi upande wa kulia wa barabara itachaguliwa. Sampuli nasibu ya kitabaka kisha itatumika kuchagua kutoka kwa anuwai ya wapokeaji ndani ya nyumba - wazee, vijana, wanaume, wanawake, watoto kutoka kaya katika jamii.
+Sampuli na Mchakato wa Kusampuli: sampuli ya hatua nyingi itatumika. Mbinu ya sampuli ya kimfumo itatumika kuchagua nyumba, ambapo kila nyumba ya kumi upande wa kulia wa barabara itachaguliwa. Sampuli nasibu ya kitabaka kisha itatumika kuchagua kutoka kwa anuwai ya wapokeaji ndani ya nyumba – wazee, vijana, wanaume, wanawake, watoto kutoka kaya katika jamii.
 
 Data za Msingi: Data za msingi ni lugha zinazozungumzwa na jamii katika maeneo 355 ya serikali za mitaa (LGAs).
 
@@ -114,7 +114,7 @@ Ushahidi kutoka kwa kazi ya uwandani na uchunguzi wa moja kwa moja.
 
 Ushahidi kutoka vyanzo vingine vya kuaminika.
 
-Usahihi mdogo sana - 'tahmini bora'.
+Ushahidi mdogo sana – 'tahmini bora'.
 
 Hakuna data inapatikana.
 
@@ -164,7 +164,7 @@ Athari ya mara moja ya mradi huu itakuwa kuamua upya mbinu ya kuhifadhi na kuene
 
 (3) kuhamasisha mchango wa jamii wa rasilimali za lugha.
 
-Ili kufikia ushiriki/mchango mzuri wa jamii, programu inayopendekezwa itakuwa Programu huria, ikiwa na haki za ufikiaji za kuhariri data. Zaidi ya hayo, rasilimali zinaweza kuwekwa katika maeneo yaliyochorwa ramani na kupatikana kutoka pale pale kwa wakati halisi.
+Ili kufikia ushiriki/mchango mzuri wa jamii, programu inayopendekezwa itakuwa programu huria, ikiwa na haki za ufikiaji za kuhariri data. Zaidi ya hayo, rasilimali zinaweza kuwekwa katika maeneo yaliyochorwa ramani na kupatikana kutoka pale pale kwa wakati halisi.
 
 Kwa hazina tajiri inayowezeshwa na michango ya jamii, uchambuzi wa anga-wakati wa lugha unawezekana.
 
@@ -202,6 +202,6 @@ Podobnikar, T., Skofic, J. and Horvat, M., 2009. Mapping and analysing the local
 
 Teerarojanarat, S. and Tingsabadh, K., 2011. Using GIS for linguistic study: a case of dialect change in the northeastern region of Thailand. Procedia-Social and Behavioral Sciences, 21, pp.362-371.
 
-Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21 st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
+Udoh, I., Urua, E-A., 2015. Sustaining Nigerian Languages Through Use, Technology and Education Education in the 21st Century: A Festschrift in Honour of Professor Mrs. Comfort Ekpo, Urua, E., Udofot, I. M. & Uduk, H., University of Uyo, Uyo, pp. 62-73.
 
 Urua, E-A., Ekpenyong, M, 2018, Strengthening Language Documentation in Africa through Effective Cooperative Research. In: Leonard, J. L. and Rialland, A. (eds). Linguistique Africaine - Perspectives Croisees. Journees scientifiques de la societe de linguistique de paris, 113-142.

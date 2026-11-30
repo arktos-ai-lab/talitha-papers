@@ -26,7 +26,7 @@ Kwa kuzingatia utofauti wa lugha duniani, uwezo wa kutofautisha kati ya lugha zi
 
 Kupitia lugha, watu binafsi sio tu kwamba wanawasiliana bali pia wanadhihirisha asili zao, na hivyo kuifanya kuwa mwelekeo wa msingi wa utambulisho wa kitamaduni. Katika njia hii, na nyingine nyingi, lugha na utambulisho vimefungamana kwa kina (Bucholtz and Hall, 2004). Kipengele hiki cha matumizi ya lugha kinaenea zaidi ya usemi wa mdomo hadi kujumuisha pia mwingiliano wa maandishi na hasa katika miktadha ya mazungumzo ya kawaida ambayo inaruhusu matumizi ya lugha ya hiari na huru zaidi - kwa mfano, majukwaa ya mitandao ya kijamii. Zana ambayo ina uwezo wa kutambua kwa usahihi lugha zinazotumika katika maandishi yenye lugha nyingi inaweza kuleta manufaa mengi na kuchukua nafasi muhimu katika jamii yenye utofauti wa lugha. Hili lingekuwa kweli hasa kuhusiana na utafiti unaolenga matumizi halisi ya lugha na wale wanaozungumza kwa ufasaha zaidi ya lugha moja na namna ambavyo matumizi yao ya lugha yanadhihirisha utambulisho wao wa kitamaduni.
 
-Utambulisho, katika umbo lake rahisi zaidi, ni udhihirisho wa ubinafsi na unaakisi upekee wa kila binadamu (Buckingham, 2008). Hata hivyo, utambulisho pia huathiriwa kwa kiasi kikubwa na makundi ya kijamii ambayo mtu binafsi anayashiriki (Baxter, 2016). Hii ni kweli hasa kuhusiana na usuli wa kitamaduni na wa lugha ambao mtu huzaliwa ndani yake kwani huu ndio muktadha ambapo mtu hujifunza kwanza kuhusu - na kujifunza jinsi ya kueleza - vipengele vya ulimwengu (Praeg, 2014). Utambulisho wa lugha na wa kitamaduni kwa ujumla huchanganywa na matumizi ya lugha mara nyingi huakisi vipengele hivi - pamoja na 'vidokezo' vingine kuhusu utambulisho wa mzungumzaji (Bucholtz na Hall, 2005). Kwa sababu hii, uhusiano kati ya matumizi ya lugha na utambulisho wa kitamaduni/lugha umejaa uwezekano.
+Utambulisho, katika umbo lake rahisi zaidi, ni udhihirisho wa ubinafsi na unaakisi upekee wa kila binadamu (Buckingham, 2008). Hata hivyo, utambulisho pia huathiriwa kwa kiasi kikubwa na makundi ya kijamii ambayo mtu binafsi anayashiriki (Baxter, 2016). Hii ni kweli hasa kuhusiana na usuli wa kitamaduni na wa lugha ambao mtu huzaliwa ndani yake kwani huu ndio muktadha ambapo mtu hujifunza kwanza kuhusu - na kujifunza jinsi ya kueleza - vipengele vya ulimwengu (Praeg, 2014). Utambulisho wa lugha na wa kitamaduni kwa ujumla huchanganywa, na matumizi ya lugha mara nyingi huakisi vipengele hivi – pamoja na 'vidokezo' vingine kuhusu utambulisho wa mzungumzaji (Bucholtz na Hall, 2005). Kwa sababu hii, uhusiano kati ya matumizi ya lugha na utambulisho wa kitamaduni/lugha umejaa uwezekano.
 
 Utafiti kuhusu uhusiano kati ya matumizi ya lugha na utambulisho wa kitamaduni au wa lugha katika muktadha wa lugha nyingi huchukulia uwezo wa kutofautisha kati ya lugha zinazotumiwa na watumiaji wa lugha katika jamii hiyo. Hii ndiyo hali halisi kwa mradi wa utafiti ambao makala hii ni sehemu yake. Utafiti mpana zaidi unalenga kuchunguza mikakati ya lugha inayotumiwa na watumiaji wa lugha ya isiXhosa kueleza utambulisho wao wa lugha kwenye YouTube kupitia matumizi ya maoni.
 
@@ -38,7 +38,7 @@ Makala hii inalenga kutathmini uaminifu wa Kitambulisho cha Lugha cha Afrika Kus
 
 ## 2.1. Lugha ya isiXhosa
 
-Ingawa kuna kati ya lugha 24 na 30 zinazozungumzwa Afrika Kusini (Finlayson and Madiba, 2002), katiba ya Jamhuri ya Afrika Kusini inatambua 12 kati ya hizo kama lugha rasmi (Republic of South Africa, 1996, 2023). Lugha hizi rasmi kwa kawaida zimepangwa katika vikundi sita vya lugha, vikijumuisha: (i) Lugha ya Ishara ya Afrika Kusini, (ii) Kisotho-Tswana, kinachojumuisha Kisotho, Kitswana, na Kipedi, (iii) Kisotho-Makua-Venda, kinachojumuisha Tshivenḓa, (iv) Kijerumaniki cha Magharibi, kinachojumuisha Kiafrikana na Kiingereza, (v) KinguniTsonga, kinachojumuisha Xitsonga, na (vi) Kinguni, kinachojumuisha isiZulu, Siswati, siNdebele na isiXhosa.
+Ingawa kuna kati ya lugha 24 na 30 zinazozungumzwa Afrika Kusini (Finlayson and Madiba, 2002), katiba ya Jamhuri ya Afrika Kusini inatambua 12 kati ya hizo kama lugha rasmi (Republic of South Africa, 1996, 2023). Lugha hizi rasmi kwa kawaida zimepangwa katika vikundi sita vya lugha, vikijumuisha: (i) Lugha ya Ishara ya Afrika Kusini, (ii) Kisotho-Tswana, kinachojumuisha Kisotho, Kitswana, na Kipedi, (iii) Kisotho-Makua-Venda, kinachojumuisha Tshivenḓa, (iv) Kijerumaniki cha Magharibi, kinachojumuisha Kiafrikana na Kiingereza, (v) Kinguni-Tsonga, kinachojumuisha Xitsonga, na (vi) Kinguni, kinachojumuisha isiZulu, Siswati, siNdebele na isiXhosa.
 
 Kundi la lugha la Nguni linashikilia nafasi muhimu kama kundi kubwa zaidi la lugha nchini Afrika Kusini. IsiXhosa, lugha ya pili kwa umaarufu ya Nguni ndani ya Afrika Kusini, (Wheeler, 2018), inazungumzwa zaidi katika Mikoa ya Rasi ya Mashariki na Rasi ya Magharibi. Inafaa kuzingatia, pia inatambuliwa rasmi nchini Zimbabwe (Republic of Zimbabwe, 2021). Kulingana na Wheeler (2018), isiXhosa ina mambo mengi yanayofanana na isiZulu kuhusu mizizi yao ya kilugha. Kwa hakika, kama inavyojadiliwa baadaye katika Sehemu ya 4.3, isiXhosa inaonyesha uhusiano wa karibu wa kilugha na uelewano wa pande zote na lugha nyingine katika kundi la Nguni pia (Dyers, 2000). Zaidi ya hayo, isiXhosa inajitokeza kwa matumizi yake ya milio ya kubofya, sifa inayopatikana katika takriban asilimia 0.5 tu ya lugha za dunia (Brenzinger and Shah, 2023), ikijumuisha Lugha chache za Kibantu. Milio hii ya kubofya inawakilishwa kwa matumizi ya konsonanti tatu: /c, q, and x/ (Nogwina et al., 2013; Gxowa-Dlayedwa, 2015, 2018; Wheeler, 2018).
 
@@ -170,7 +170,7 @@ Tulipochambua maoni, tuliona safu mbalimbali ya lugha zilizotumiwa na watoa maon
 
 Hata hivyo, tunakiri asili ya ulimwengu yenye lugha nyingi, ambapo watu wanaweza kujifunza lugha zaidi ya zile zinazozungumzwa nyumbani. Kulingana na Kinginger (2004), watu wanapozungumza na kujifunza lugha mpya, wakati huo huo wanachukua utambulisho mpya au kujihusisha na ujenzi upya wa ule waliokuwa nao. Dhana hii inaonyeshwa na mfano wa Johanson Botha (2009) wa mwanaume Mwingereza anayejifunza isiXhosa. Anapozungumza isiXhosa, anakuwa na sauti kubwa, jambo linalosababisha aibu kwa mkewe. Sauti hii kubwa, ambayo haihusishwi kwa kawaida na utamaduni wa Kimagharibi, inahusishwa kwa njia ya kimazoea na utamaduni wa isiXhosa, ikionyesha ujenzi wa amaXhosa kama watu wenye kujiamini au wenye sauti kubwa. Kwa hiyo, tunaelewa kwamba ili kubaini kwa uthabiti ikiwa mtu anajitambulisha kama isiXhosa au lugha nyingine yoyote, uchunguzi zaidi (kwa mfano kufanya mahojiano) ungekuwa wa lazima.
 
-Kwa kuzingatia muktadha huu, uchunguzi wa msingi wa utafiti wetu mpana utalenga kufanya mahojiano ili kuthibitisha utambulisho wa lugha. Hili, hata hivyo, halikuwa la lazima kwa makala hii kwani lengo lilikuwa tu kutathmini Usahihi wa SA-LID inapotumika kwenye korasi ya maoni ya YouTube.
+Kwa kuzingatia muktadha huu, uchunguzi wa msingi wa utafiti wetu mpana utalenga kufanya mahojiano ili kuthibitisha utambulisho wa lugha. Hili, hata hivyo, halikuwa la lazima kwa makala hii kwani lengo lilikuwa tu kutathmini usahihi wa SA-LID inapotumika kwenye korasi ya maoni ya YouTube.
 
 ## 5. Hitimisho
 
@@ -188,95 +188,95 @@ Matokeo yetu yanachangia mjadala unaoendelea kuhusu matumizi ya lugha na utambul
 
 Ife Adebara, AbdelRahim Elmadany, Muhammad Abdul-Mageed, and Alcides Alcoba Inciarte. 2022. Afrolid: A neural language identification tool for african languages. arXiv preprint arXiv:2210.11744.
 
-David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D'souza, Julia Kreutzer, Constantine Lignos, Chester Palen-Michel, Happy Buzaaba, Shruti Rijhwani, Sebastian Ruder, et al. 2021. Masakhaner: Named entity recognition for african languages. Transactions of the Association for Computational Linguistics, 9:1116-1131.
+David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D'souza, Julia Kreutzer, Constantine Lignos, Chester Palen-Michel, Happy Buzaaba, Shruti Rijhwani, Sebastian Ruder, et al. 2021. Masakhaner: Named entity recognition for african languages. Transactions of the Association for Computational Linguistics, 9:1116–1131.
 
 DOSULÁFRICA. 2020. Constitution of the republic of south africa, 1996. As adopted, 704:705.
 
 Milind Agarwal, Md Mahfuz Ibn Alam, and Antonios Anastasopoulos. 2023. Limit: Language identification, misidentification, and translation using hierarchical models in 350+ languages. arXiv preprint arXiv:2305.14263.
 
-Jean Aitchison. 2005. Language change. In The Routledge Companion to Semiotics and Linguistics, pages 111-120. Routledge.
+Jean Aitchison. 2005. Language change. In The Routledge Companion to Semiotics and Linguistics, pages 111–120. Routledge.
 
-Reima Al-Jarf et al. 2022. Text-to-speech software for promoting efl freshman students' decoding skills and pronunciation accuracy. Journal of Computer Science and Technology Studies, 4(2):19-30.
+Reima Al-Jarf et al. 2022. Text-to-speech software for promoting efl freshman students' decoding skills and pronunciation accuracy. Journal of Computer Science and Technology Studies, 4(2):19–30.
 
-Eliathamby Ambikairajah, Haizhou Li, Liang Wang, Bo Yin, and Vidhyasaharan Sethu. 2011. Language identification: A tutorial. IEEE Circuits and Systems Magazine, 11(2):82-108.
+Eliathamby Ambikairajah, Haizhou Li, Liang Wang, Bo Yin, and Vidhyasaharan Sethu. 2011. Language identification: A tutorial. IEEE Circuits and Systems Magazine, 11(2):82–108.
 
-Arun Babhulgaonkar and Shefali Sonavane. 2020. Language identification for multilingual machine translation. In 2020 International Conference on Communication and Signal Processing (ICCSP), pages 401-405. IEEE.
+Arun Babhulgaonkar and Shefali Sonavane. 2020. Language identification for multilingual machine translation. In 2020 International Conference on Communication and Signal Processing (ICCSP), pages 401–405. IEEE.
 
-Judith Baxter. 2016. Positioning language and identity: Poststructuralist perspectives. The Routledge handbook of language and identity, pages 34-49.
+Judith Baxter. 2016. Positioning language and identity: Poststructuralist perspectives. The Routledge handbook of language and identity, pages 34–49.
 
 Kenneth R Beesley. 1988. Language identifier: A computer program for automatic natural-language identification of on-line text. In Proceedings of the 29th annual conference of the American Translators Association, volume 47, page 54.
 
-Shane Bergsma, Paul McNamee, Mossaab Bagdouri, Clayton Fink, and Theresa Wilson. 2012. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pages 65-74.
+Shane Bergsma, Paul McNamee, Mossaab Bagdouri, Clayton Fink, and Theresa Wilson. 2012. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pages 65–74.
 
-Matthias Brenzinger and Sheena Shah. 2023. A typology of the use of clicks. Stellenbosch Papers in Linguistics Plus, 67(1):59-77.
+Matthias Brenzinger and Sheena Shah. 2023. A typology of the use of clicks. Stellenbosch Papers in Linguistics Plus, 67(1):59–77.
 
-Mary Bucholtz and Kira Hall. 2004. Language and identity. A companion to linguistic anthropology, 1:369-394.
+Mary Bucholtz and Kira Hall. 2004. Language and identity. A companion to linguistic anthropology, 1:369–394.
 
-Mary Bucholtz and Kira Hall. 2005. Identity and interaction: A sociocultural linguistic approach. Discourse studies, 7(4-5):585-614.
+Mary Bucholtz and Kira Hall. 2005. Identity and interaction: A sociocultural linguistic approach. Discourse studies, 7(4-5):585–614.
 
 David Buckingham. 2008. Introducing identity. MacArthur Foundation Digital Media and Learning Initiative.
 
-Rafael A Calvo, David N Milne, M Sazzad Hussain, and Helen Christensen. 2017. Natural language processing in mental health applications using non-clinical texts. Natural Language Engineering, 23(5):649-685.
+Rafael A Calvo, David N Milne, M Sazzad Hussain, and Helen Christensen. 2017. Natural language processing in mental health applications using non-clinical texts. Natural Language Engineering, 23(5):649–685.
 
 Deepti Deshwal, Pardeep Sangwan, and Divya Kumar. 2020. A language identification system using hybrid features and back-propagation neural network. Applied Acoustics, 164:107289.
 
 Bernardt Duvenhage. 2019. Short text language identification for under resourced languages. arXiv preprint arXiv:1911.07555.
 
-Bernardt Duvenhage, Mfundo Ntini, and Phala Ramonyai. 2017. Improved text language identification for the south african languages. In 2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech), pages 214-218.
+Bernardt Duvenhage, Mfundo Ntini, and Phala Ramonyai. 2017. Improved text language identification for the south african languages. In 2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech), pages 214–218.
 
 Charlyn Dyers. 2000. Language, identity and nationhood: Language use and attitudes among Xhosa students at the University of the Western Cape, South Africa. Ph.D. thesis, University of the Western Cape.
 
 John Edwards. 2009. Language and identity: An introduction. Cambridge University Press, New York.
 
-Moyra Sweetnam Evans. 2015. Language use and language attitudes in multilingual and multicultural south africa. Heritage and exchanges: Multilingual and intercultural approaches in training context, pages 43-62.
+Moyra Sweetnam Evans. 2015. Language use and language attitudes in multilingual and multicultural south africa. Heritage and exchanges: Multilingual and intercultural approaches in training context, pages 43–62.
 
-Rosalie Finlayson and Mbulungeni Madiba. 2002. The intellectualisation of the indigenous languages of South Africa: Challenges and prospects. Current issues in language planning, 3(1):40-61.
+Rosalie Finlayson and Mbulungeni Madiba. 2002. The intellectualisation of the indigenous languages of South Africa: Challenges and prospects. Current issues in language planning, 3(1):40–61.
 
 Joshua A Fishman, Monica Barni, and Guus Extra. 2008. Mapping linguistic diversity in multicultural contexts. Mouton de Gruyter.
 
-Ntombizodwa Gxowa-Dlayedwa. 2018. Investigating click clusters in isixhosa syllables. South African Journal of African Languages, 38(3):317-325.
+Ntombizodwa Gxowa-Dlayedwa. 2018. Investigating click clusters in isixhosa syllables. South African Journal of African Languages, 38(3):317–325.
 
-Ntombizodwa Cynthia Gxowa-Dlayedwa. 2015. Ukufundisa izicuku zeziqhakancu emagameni. Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 31(3):32-48.
+Ntombizodwa Cynthia Gxowa-Dlayedwa. 2015. Ukufundisa izicuku zeziqhakancu emagameni. Per Linguam: a Journal of Language Learning= Per Linguam: Tydskrif vir Taalaanleer, 31(3):32–48.
 
-Abdalmaujod A Hardan. 2013. Language learning strategies: A general overview. Procedia-Social and Behavioral Sciences, 106:1712-1726.
+Abdalmaujod A Hardan. 2013. Language learning strategies: A general overview. Procedia-Social and Behavioral Sciences, 106:1712–1726.
 
-Jürgen Jaspers. 2015. Modelling linguistic diversity at school: the excluding impact of inclusive multilingualism. Language Policy, 14:109-129.
+Jürgen Jaspers. 2015. Modelling linguistic diversity at school: the excluding impact of inclusive multilingualism. Language Policy, 14:109–129.
 
-Tommi Jauhiainen, Marco Lui, Marcos Zampieri, Timothy Baldwin, and Krister Lindén. 2019. Automatic language identification in texts: A survey. Journal of Artificial Intelligence Research, 65:675-782.
+Tommi Jauhiainen, Marco Lui, Marcos Zampieri, Timothy Baldwin, and Krister Lindén. 2019. Automatic language identification in texts: A survey. Journal of Artificial Intelligence Research, 65:675–782.
 
-Tommi Jauhiainen, Marcos Zampieri, Timothy Baldwin, and Krister LindÚn. 2024. Introduction to language identification. In Automatic Language Identification in Texts, pages 1-17. Springer.
+Tommi Jauhiainen, Marcos Zampieri, Timothy Baldwin, and Krister LindÚn. 2024. Introduction to language identification. In Automatic Language Identification in Texts, pages 1–17. Springer.
 
 Otto Jespersen. 1922. Language: Its Nature, Development, and Origin. Allen and Unwin.
 
-Liz Johanson Botha. 2009. 'them and us': Constructions of identity in the life history of a trilingual white south african. African Identities, 7(4):463-476.
+Liz Johanson Botha. 2009. 'them and us': Constructions of identity in the life history of a trilingual white south african. African Identities, 7(4):463–476.
 
-Celeste Kinginger. 2004. Alice doesn't live here anymore: Foreign language learning and identity reconstruction. Negotiation of identities in multilingual contexts, 21(2):219-242.
+Celeste Kinginger. 2004. Alice doesn't live here anymore: Foreign language learning and identity reconstruction. Negotiation of identities in multilingual contexts, 21(2):219–242.
 
 Michael J Kyeyune. 2015. Isixhosa search engine development report. Technical report, University of Cape Town.
 
-Joseph Lo Bianco. 2010. The importance of language policies and multilingualism for cultural diversity. International Social Science Journal, 61(199):37-67.
+Joseph Lo Bianco. 2010. The importance of language policies and multilingualism for cultural diversity. International Social Science Journal, 61(199):37–67.
 
-Marco Lui and Timothy Baldwin. 2012. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pages 25-30.
+Marco Lui and Timothy Baldwin. 2012. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pages 25–30.
 
-Marco Lui and Timothy Baldwin. 2014. Accurate language identification of Twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pages 17-25.
+Marco Lui and Timothy Baldwin. 2014. Accurate language identification of Twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pages 17–25.
 
 Thembinkosi Mtonjeni. 2013. An investigation of discriminatory language used in communicating with South Africans born in Tanzania and Zambia. Ph.D. thesis, Stellenbosch: Stellenbosch University.
 
-Kavi Narayana Murthy and G Bharadwaja Kumar. 2006. Language identification from small text samples. Journal of Quantitative Linguistics, 13(01):57-80.
+Kavi Narayana Murthy and G Bharadwaja Kumar. 2006. Language identification from small text samples. Journal of Quantitative Linguistics, 13(01):57–80.
 
-Jirı Navrátil. 2006. Automatic language identification. Multilingual speech processing, pages 233-272.
+Jirı Navrátil. 2006. Automatic language identification. Multilingual speech processing, pages 233–272.
 
-Mohammad M Alyan Nezhadi, Majid Forghani, and Hamid Hassanpour. 2017. Text language identification using signal processing techniques. In 2017 3rd Iranian Conference on Intelligent Systems and Signal Processing (ICSPIS), pages 147-151. IEEE.
+Mohammad M Alyan Nezhadi, Majid Forghani, and Hamid Hassanpour. 2017. Text language identification using signal processing techniques. In 2017 3rd Iranian Conference on Intelligent Systems and Signal Processing (ICSPIS), pages 147–151. IEEE.
 
 Mnoneleli Nogwina, Zelalem Shibeshi, and Zoliswa Mali. 2013. Towards developing a stemmer for the isixhosa. In WIP. SATNAC Conference.
 
-Bonny Norton. 2010. Language and identity. Sociolinguistics and language education, 23(3):349-369.
+Bonny Norton. 2010. Language and identity. Sociolinguistics and language education, 23(3):349–369.
 
 Jacobus Christiaan Oosthuysen. 2016. The grammar of isiXhosa. African Sun Media.
 
 Leonhard Praeg. 2014. A report on Ubuntu. University of KwaZulu-Natal Press Pietermaritzburg.
 
-Martin Puttkammer, Roald Eiselen, Justin Hocking, and Frederik Koen. 2018. Nlp web services for resource-scarce languages. In Proceedings of ACL 2018, System Demonstrations, pages 43-49.
+Martin Puttkammer, Roald Eiselen, Justin Hocking, and Frederik Koen. 2018. Nlp web services for resource-scarce languages. In Proceedings of ACL 2018, System Demonstrations, pages 43–49.
 
 Republic of South Africa. 1996. Constitution of the Republic of South Africa. Department of Justice, Pretoria.
 
@@ -284,15 +284,15 @@ Republic of South Africa. 2023. Constitution Eighteenth Amendment Bill. Departme
 
 Republic of Zimbabwe. 2021. The Constitution of Zimbabwe. Veritas, Harare.
 
-Lourdes C Rovira. 2008. The relationship between language and identity. the use of the home language as a human right of the immigrant. REMHU-Revista Interdisciplinar da Mobilidade Humana, 16(31):63-81.
+Lourdes C Rovira. 2008. The relationship between language and identity. the use of the home language as a human right of the immigrant. REMHU-Revista Interdisciplinar da Mobilidade Humana, 16(31):63–81.
 
 Ami Katherine Saji, Laura Morales, and Meredith Winn. 2022. Feasibility report on setting up a collection on questionnaires realting to Ethnic and Migrant Minorities in the European Question Bank (Version 1.0). Ph.D. thesis, Sciences Po, CEE.
 
 NE Sithole. 2015. The functional viability of Indigenous African Languages in South Africa: challenges and prospects of their survival. Ph.D. thesis, University of Zululand.
 
-Thamar Solorio, Elizabeth Blair, Suraj Maharjan, Steven Bethard, Mona Diab, Mahmoud Ghoneim, Abdelati Hawwari, Fahad AlGhamdi, Julia Hirschberg, Alison Chang, et al. 2014. Overview for the first shared task on language identification in code-switched data. In Proceedings of the First Workshop on Computational Approaches to Code Switching, pages 62-72.
+Thamar Solorio, Elizabeth Blair, Suraj Maharjan, Steven Bethard, Mona Diab, Mahmoud Ghoneim, Abdelati Hawwari, Fahad AlGhamdi, Julia Hirschberg, Alison Chang, et al. 2014. Overview for the first shared task on language identification in code-switched data. In Proceedings of the First Workshop on Computational Approaches to Code Switching, pages 62–72.
 
-Bandeh Ali Talpur and Declan O'Sullivan. 2020. Multi-class imbalance in text classification: A feature engineering approach to detect cyberbullying in Twitter. Informatics, 7(4):52-74.
+Bandeh Ali Talpur and Declan O'Sullivan. 2020. Multi-class imbalance in text classification: A feature engineering approach to detect cyberbullying in Twitter. Informatics, 7(4):52–74.
 
 Robert Lawrence Trask. 2003. Language: the basics. Routledge.
 

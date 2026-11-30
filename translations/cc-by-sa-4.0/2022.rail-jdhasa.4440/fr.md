@@ -89,7 +89,9 @@ Nous avons initialement identifié un total de 18 ressources liées à la parole
 
 ## 4.2.1 Synthèse vocale de texte et reconnaissance automatique de la parole
 
-Sept ressources ont été identifiées dans cette catégorie. Trois ensembles de corpus ont été produits par le projet Lwazi. Deux des corpus sont destinés à la synthèse vocale de texte (TTS) tandis qu'un vise la reconnaissance automatique de la parole (ASR). Les corpus Lwazi et Lwazi II Sesotho TTS contiennent des transcriptions annotées d'informations phonémiques et orthographiques. Les phrases d’entraînement contiennent des sons de parole approximativement égaux (Badenhorst et coll., 2011). Le corpus ASR sesotho Lwazi contient des audios et des transcriptions utilisés pour les systèmes de reconnaissance automatique de la parole Lwazi. Les transcriptions sont annotées avec des informations orthographiques pour chaque mot.
+Sept ressources ont été identifiées dans cette catégorie. Trois ensembles de corpus ont été produits par le projet Lwazi. Deux des corpus sont destinés à la synthèse vocale de texte (TTS) tandis qu'un vise la reconnaissance automatique de la parole (ASR). Les corpus Lwazi et Lwazi II Sesotho TTS contiennent des transcriptions annotées d'informations phonémiques et orthographiques.
+
+Les phrases d’entraînement contiennent des sons de parole approximativement égaux (Badenhorst et coll., 2011). Le corpus ASR sesotho Lwazi contient des audios et des transcriptions utilisés pour les systèmes de reconnaissance automatique de la parole Lwazi. Les transcriptions sont annotées avec des informations orthographiques pour chaque mot.
 
 Le projet NCHLT a également produit trois corpus TTS. Le corpus oral contient des données de parole à large bande transcrites orthographiquement, y compris une suite de textes de huit locuteurs (De Vries et al. 2014). Nous avons également identifié le corpus oral auxiliaire (Barnard et al. 2014, De Vries et al. 2014, Badenhorst et al. 2019). Enfin, le dictionnaire de prononciation inlang pour le sesotho contient une règle associée pour générer des prononciations pour des mots non vus (Barnard et al. 2014, Davel et al. 2013).
 
@@ -97,7 +99,7 @@ Enfin, nous avons identifié le corpus Sesotho multi-locuteur TTS qui contient d
 
 ## 4.2.2 Corpus basés sur le son
 
-Dans cette catégorie, nous discutons des corpus basés sur le ton et sur la prononciation. Quatre corpus basés sur le ton ont été identifiés. Tout d'abord, le jeu de données de prononciation des voyelles en sesotho contient une collection de mots qui représentent cinq voyelles orthographiques du sesotho, à savoir -a e i o u. Les données de parole ont été enregistrées avec sept participantes femmes et trois participants hommes. Deuxièmement, la métadonnée indique que le modèle d'intonation pour les langues bantoues à tons contient un modèle pour l'isiZulu, le sepedi, le setswana et le sesotho. Le modèle est destiné aux règles d'intonation linguistiques théoriques en prose. Malheureusement, le modèle n'a pas été téléchargé sur le dépôt. Par conséquent, nous ne sommes pas en mesure de rendre compte de son contenu. Troisièmement, l’ensemble de données sur les tons du sesotho contient également des enregistrements audio masculins et féminins. Les participants provenaient d’une région spécifique d’Afrique du Sud appelée Qwaqwa. Quatrièmement, les corpus de données de parole de mots grammaticaux sesotho contiennent des audios et des transcriptions annotées visant à étudier le rôle du ton dans ke et o en tant que mots grammaticaux.
+Dans cette catégorie, nous discutons des corpus basés sur le ton et sur la prononciation. Quatre corpus basés sur le ton ont été identifiés. Premièrement, le jeu de données de parole des voyelles du sesotho contient une collection de mots qui représentent cinq voyelles orthographiques du sesotho, à savoir —a e i o u. Les données de parole ont été enregistrées avec sept participantes femmes et trois participants hommes. Deuxièmement, la métadonnée indique que le modèle d'intonation pour les langues bantoues à tons contient un modèle pour l'isiZulu, le sepedi, le setswana et le sesotho. Le modèle est destiné aux règles d'intonation linguistiques théoriques en prose. Malheureusement, le modèle n'a pas été téléchargé sur le dépôt. Par conséquent, nous ne sommes pas en mesure de rendre compte de son contenu. Troisièmement, l’ensemble de données sur les tons du sesotho contient également des enregistrements audio masculins et féminins. Les participants provenaient d’une région spécifique d’Afrique du Sud appelée Qwaqwa. Quatrièmement, les corpus de données de parole de mots grammaticaux sesotho contiennent des audios et des transcriptions annotées visant à étudier le rôle du ton dans ke et o en tant que mots grammaticaux.
 
 Un corpus basé sur la prononciation a été identifié. Le corpus des noms propres multilingues d'Afrique du Sud (Multipron) a été développé en réponse à la variation basée sur l'accent dans la prononciation des noms personnels (Giwa et al. 2011). Ce corpus utilise différents locuteurs de l'isiZulu, de l'afrikaans, de l'anglais et du sesotho. Quatre participants lisent des mots de Sesotho. Les mots en sesotho représentent 15% du total des données recueillies dans ce corpus. Chaque répertoire se compose de la transcription orthographique dans un fichier texte, transcription phonémique contenant des chaînes de phonème et un fichier audio composé d'une représentation acoustique de chaque mot.
 
@@ -131,7 +133,7 @@ Nous avons également identifié six applications indépendantes, à savoir, (i)
 
 Quatre ressources de traduction ont également été identifiées. L'une d'elles, le système de traduction automatique Rhonda, peut gérer la traduction de la parole à la parole, ou les traductions de la parole au texte. Deuxièmement, le kit d'application Translate 1.4.0 est une collection d'applications et d'analyseurs syntaxiques qui gère divers formats localisables et traduisibles. Il compose des modules pour la segmentation, l'authentification et l'énumération de texte. Trois, les applications web des systèmes de gestion de traduction Autshumato permettent de capturer, d'éditer, d'exporter et d'importer des terminologies. Quatrièmement, l'anonymiseur de texte Autshumato classifie et remplace les informations sensibles. Par exemple, si l'on souhaite anonymiser des informations sensibles telles que les noms des participants à l'étude, cette application les remplace par des pseudo-noms.
 
-Cinq applications liées à la synthèse vocale (TTS) ont également été identifiées dans cette catégorie. L'une d'elles, la plateforme téléphonique Lwazi combine Asterisk avec l'interface Python MobillVR en une interface de contrôle unifiée. De cette façon, le processus de développement d'applications expérimentales est accéléré. Deuxièmement, l'application de mappage téléphonique Qfrency TTS est utilisée avec Lwazi et les dictionnaires de prononciation NCHLT des langues officielles. Troisièmement, le système multilingue TTS Speect fournit un service complet de décodage et d'encodage de textes, c'est-à-dire d'analyse de texte et de synthèse vocale avec diverses API. En outre, il peut être utilisé pour la recherche et le développement de voix de système TTS. Quatrièmement, l'aligneur phonétique contient des scripts pour l'alignement phonétique automatique des corpus vocaux à l'aide des modèles markov cachés. Enfin, les scripts de sélection de texte pour ASR/TTS utilisent des règles phonétiques pour phonétiser les textes, puis les diphones sont utilisés pour la TTS et les triphones sont utilisés pour l'ASR sur une base par langue.
+Cinq applications liées à la synthèse vocale (TTS) ont également été identifiées dans cette catégorie. L'une d'elles, la plateforme téléphonique Lwazi combine Asterisk avec l'interface Python MobillVR en une interface de contrôle unifiée. De cette façon, le processus de développement d'applications expérimentales est accéléré. Deuxièmement, l'application de mappage des phones Qfrency TTS est utilisée avec les dictionnaires de prononciation Lwazi et NCHLT des langues officielles. Troisièmement, le système multilingue TTS Speect fournit un service complet de décodage et d'encodage de textes, c'est-à-dire d'analyse de texte et de synthèse vocale avec diverses API. En outre, il peut être utilisé pour la recherche et le développement de voix de système TTS. Quatrièmement, l'aligneur phonétique contient des scripts pour l'alignement phonétique automatique des corpus vocaux à l'aide des modèles markov cachés. Enfin, les scripts de sélection de texte pour ASR/TTS utilisent des règles phonétiques pour phonétiser les textes, puis les diphones sont utilisés pour la TTS et les triphones sont utilisés pour l'ASR sur une base par langue.
 
 ## 4.3.3 Ressources spécifiques à la langue
 
@@ -167,43 +169,43 @@ Nous remercions le professeur Menno van Zaanen pour son orientation dans la réd
 
 Arppe, A., Beck, K., Branco, A., Camilleri, V., Caselli, T., Cristea, D., Hinrichs, E., Liin, K., Nissinen, M., Parra, C., Rosner, M., Schuurman, I., Skadina, I., Quochi, V., Van Uytvanck, D. & Vogel, I. (2010), Description of the BLARK, the situation of individual languages, Report, Clarin.
 
-Arppe, A., Lachler, J., Trosterud, T., Antonsen, L. & Moshagen, S. N. (2016), Basic language resource kits for endangered languages: A case study of plains cree, in 'Proceedings of the 2nd Workshop on Collaboration and Computing for Under-Resourced Languages Workshop (CCURL 2016)', pp. 1-8.
+Arppe, A., Lachler, J., Trosterud, T., Antonsen, L. & Moshagen, S. N. (2016), Basic language resource kits for endangered languages: A case study of plains cree, in 'Proceedings of the 2nd Workshop on Collaboration and Computing for Under-Resourced Languages Workshop (CCURL 2016)', pp. 1–8.
 
-Badenhorst, J., Martinus, L. & De Wet, F. (2019), Blstm harvesting of auxiliary nchlt speech data, in 'Proceedings of South African Universities Power Engineering Conference/Robotics and Mechatronics/Pattern Recognition Association of South Africa (SAUPEC/ROBMECH/PRASA 2019)', pp. 123-128.
+Badenhorst, J., Martinus, L. & De Wet, F. (2019), Blstm harvesting of auxiliary nchlt speech data, in 'Proceedings of South African Universities Power Engineering Conference/Robotics and Mechatronics/Pattern Recognition Association of South Africa (SAUPEC/ROBMECH/PRASA 2019)', pp. 123–128.
 
-Badenhorst, J., Van Heerden, C., Davel, M. & Barnard, E. (2011), 'Collecting and evaluating speech recognition corpora for 11 South African languages', Language resources and evaluation pp. 289-309.
+Badenhorst, J., Van Heerden, C., Davel, M. & Barnard, E. (2011), 'Collecting and evaluating speech recognition corpora for 11 South African languages', Language resources and evaluation pp. 289–309.
 
-Barnard, E., Davel, M. H., Van Heerden, C., F. De Wet, F. & Badenhorst, J. (2014), The nchlt corpus of the South African languages, in 'Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages', pp. 194-200.
+Barnard, E., Davel, M. H., Van Heerden, C., F. De Wet, F. & Badenhorst, J. (2014), The nchlt corpus of the South African languages, in 'Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages', pp. 194–200.
 
 Bosch, S. & Griesel, M. (2017), 'Strategies for building wordnets for under-resourced languages: the case of African languages', Literator.
 
-Cambria, E. & White, B. (2014), 'Jumping NLP curves: A review of natural language processing research', IEEE Computational intelligence magazine 9, 48-57.
+Cambria, E. & White, B. (2014), 'Jumping NLP curves: A review of natural language processing research', IEEE Computational intelligence magazine 9, 48–57.
 
-Castellucci, G., Filice, S., Croce, D. & Basili, R. (2021), Learning to solve NLP tasks in an incremental number of languages, in 'Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Short Papers)', pp. 837-847.
+Castellucci, G., Filice, S., Croce, D. & Basili, R. (2021), Learning to solve NLP tasks in an incremental number of languages, in 'Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Short Papers)', pp. 837–847.
 
-Chiguvare, P. & Cleghorn, C. W. (2021), Improving transformer model translation for low resource South African languages using bert, in 'IEEE Symposium Series on Computational Intelligence (SSCI)', IEEE, pp. 1-8.
+Chiguvare, P. & Cleghorn, C. W. (2021), Improving transformer model translation for low resource South African languages using bert, in 'IEEE Symposium Series on Computational Intelligence (SSCI)', IEEE, pp. 1–8.
 
 Chitja, M. (2010), Phatlamantsoe ya Sesotho ya Machaba, Mazenod Publishers.
 
-Chowdhury, G. (2003), 'Natural language processing', Annual Review of Information Science and Technology 37, 51-89.
+Chowdhury, G. (2003), 'Natural language processing', Annual Review of Information Science and Technology 37, 51–89.
 
-Cieri, C., Maxwell, M., Strassel, S. & Tracey, J. (2016), Selection criteria for low resource language programs, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 4543-4549.
+Cieri, C., Maxwell, M., Strassel, S. & Tracey, J. (2016), Selection criteria for low resource language programs, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 4543–4549.
 
 Daelemans, W., Zavrel, J., Van Der Sloot, K. & Van den Bosch, A. (2004), Timbl: Tilburg memory-based learner, Tehnical report, Tilburg University.
 
-Davel, M. & Barnard, E. (2003), Bootstrapping in language resource generation, in 'Fourteenth Annual Symposium of the Pattern Recognition Association of South Africa', pp. 97-100.
+Davel, M. & Barnard, E. (2003), Bootstrapping in language resource generation, in 'Fourteenth Annual Symposium of the Pattern Recognition Association of South Africa', pp. 97–100.
 
 Davel, M., Basson, W., Charl, V. H. & Barnard, E. (2013), 'Nchlt dictionaries: Project report'. URL: https://sites.google.com/site/nchltspeechcorpus/home
 
-Davel, M. & Martirosian, O. (2009), Pronunciation dictionary development in resource-scarce environments, in 'Proceedings of the Interspeech', pp. 2851-2854.
+Davel, M. & Martirosian, O. (2009), Pronunciation dictionary development in resource-scarce environments, in 'Proceedings of the Interspeech', pp. 2851–2854.
 
-De Vries, N. J., Davel, M. H., Badenhorst, J., Basson, W. D., De Wet, F., Barnard, E. & De Waal, A. (2014), 'A smartphone-based ASR data collection tool for under-resourced languages', Speech Communication pp. 119-131.
+De Vries, N. J., Davel, M. H., Badenhorst, J., Basson, W. D., De Wet, F., Barnard, E. & De Waal, A. (2014), 'A smartphone-based ASR data collection tool for under-resourced languages', Speech Communication pp. 119–131.
 
 Drake, M. (2003), Encyclopedia of Library and Information Science, Second Edition, Taylor & Francis.
 
 Du Plessis, J. A., Gildenhuys, J. G. & Moiloa, J. J. (1974), Moiloa. Bukantswe ya malemepedi Sesotho-Seafrikanse / Tweetalige woordeboek Afrikaans-Suid-Sotho, first edition edn, Via Afrika Beperk.
 
-Eiselen, E. R. & Puttkamer, M. J. (2014), Developing text resources for ten South African languages, in 'Proceedings of the 9th International Conference on Language Resources and Evaluation', pp. 3698-3703.
+Eiselen, E. R. & Puttkamer, M. J. (2014), Developing text resources for ten South African languages, in 'Proceedings of the 9th International Conference on Language Resources and Evaluation', pp. 3698–3703.
 
 Eiselen, R. (2016a), Government domain named entity recognition for South African languages, in 'Proceedings of the 10th Language Resource and Evaluation Conference'.
 
@@ -213,88 +215,88 @@ Elenius, K., Forsborm, E. & Megyesi, B. (2008), Language resources and tools for
 
 Giwa, O., Davel, M. H. & Barnard, E. (2011), A Southern African corpus for multilingual name pronunciation, in 'Pattern Recognition Association of South Africa and Mechatronics International Conference'.
 
-Groenewald, H. J. & Fourie, W. (2009), Introducing the autshumato integrated translation environment, in 'Proceedings of the 13th Annual conference of the European Association for Machine Translation', pp. 190-196.
+Groenewald, H. J. & Fourie, W. (2009), Introducing the autshumato integrated translation environment, in 'Proceedings of the 13th Annual conference of the European Association for Machine Translation', pp. 190–196.
 
-Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2010), The South African human language technologies audit, in 'Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)', pp. 2847-2850.
+Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2010), The South African human language technologies audit, in 'Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)', pp. 2847–2850.
 
-Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2011), 'The South African human language technology audit', Language resources and evaluation 45,271-288.
+Grover, A. S., Van Huyssteen, G. B. & Pretorius, M. W. (2011), 'The South African human language technology audit', Language resources and evaluation 45,271–288.
 
-Hanslo, R. (2021), Evaluation of neural network transformer models for named-entity recognition on low-resourced languages, in '16th Conference on Computer Science and Intelligence Systems (FedCSIS)', IEEE, pp. 115-119.
+Hanslo, R. (2021), Evaluation of neural network transformer models for named-entity recognition on low-resourced languages, in '16th Conference on Computer Science and Intelligence Systems (FedCSIS)', IEEE, pp. 115–119.
 
-Hirschberg, J. & Manning, C. D. (2015), 'Advances in natural language processing', Science 349,261-266.
+Hirschberg, J. & Manning, C. D. (2015), 'Advances in natural language processing', Science 349,261–266.
 
-Hocking, J. & Puttkammer, M. (2016), Optical character recognition for South African languages, in 'Pattern Recognition Association of South Africa and Robotics and Mechatronics International Conference (PRASA-RobMech)', pp. 1-5.
+Hocking, J. & Puttkammer, M. (2016), Optical character recognition for South African languages, in 'Pattern Recognition Association of South Africa and Robotics and Mechatronics International Conference (PRASA-RobMech)', pp. 1–5.
 
-Kadenge, M. & Mugari, V. (2015), 'The current politics of African languages in zimbabwe', Per Linguam: a Journal of Language Learning 31, 21-34.
+Kadenge, M. & Mugari, V. (2015), 'The current politics of African languages in zimbabwe', Per Linguam: a Journal of Language Learning 31, 21–34.
 
-Kang, Y., Cai, Z., Tan, C. W., Huang, Q. & Liu, H. (2020), 'Natural language processing (NLP) in management research: A literature review', Journal of Management Analytics 7,139-172.
+Kang, Y., Cai, Z., Tan, C. W., Huang, Q. & Liu, H. (2020), 'Natural language processing (NLP) in management research: A literature review', Journal of Management Analytics 7,139–172.
 
-Kgampe, M. & Davel, M. H. (2010), Consistency of cross-lingual pronunciation of south-African personal names, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 123-127.
+Kgampe, M. & Davel, M. H. (2010), Consistency of cross-lingual pronunciation of south-African personal names, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 123–127.
 
-Kgampe, M. & Davel, M. H. (2011), The predictability of name pronunciation errors in four South African languages, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 85-90.
+Kgampe, M. & Davel, M. H. (2011), The predictability of name pronunciation errors in four South African languages, in 'Proceedings of the Pattern Recognition Association of South Africa annual symposium (PRASA)', pp. 85–90.
 
-Koai, M. & Fredericks, B. G. (2019), 'Sesotho is still a marginalised language', Southern African Linguistics and Applied Language Studies 37,303-314.
+Koai, M. & Fredericks, B. G. (2019), 'Sesotho is still a marginalised language', Southern African Linguistics and Applied Language Studies 37,303–314.
 
-Koehn, P. & Knight, K. (2002), Learning a translation lexicon from monolingual corpora, in 'ACL Special Interest Group on the Lexicon (SIGLEX)', pp. 9-16.
+Koehn, P. & Knight, K. (2002), Learning a translation lexicon from monolingual corpora, in 'ACL Special Interest Group on the Lexicon (SIGLEX)', pp. 9–16.
 
-Krauwer, S. (2003), The basic language resource kit (BLARK) as the first milestone for the language resources roadmap, in 'Proceedings of SPECOM', Vol. 2003, pp. 15-22.
+Krauwer, S. (2003), The basic language resource kit (BLARK) as the first milestone for the language resources roadmap, in 'Proceedings of SPECOM', Vol. 2003, pp. 15–22.
 
 Liddy, E. D. (2001), Natural Language Processing, 2nd ed edn, Marcel Decker, Inc.
 
 Maegaard, B., Choukri, K., Mokbel, C. & Yaseen, M. (2005), Language technology for Arabic, Center for Sprogteknologi, University of Copenhagen.
 
-Maegaard, B., Krauwer, S., Choukri, K. & Jørgensen, L. D. (2006), The BLARK concept and BLARK for arabic, in 'LREC', pp. 773-778.
+Maegaard, B., Krauwer, S., Choukri, K. & Jørgensen, L. D. (2006), The BLARK concept and BLARK for arabic, in 'LREC', pp. 773–778.
 
 Magueresse, A., Carles, V. & Heetderks, E. (2020), 'Low-resource languages: A review of past work and future challenges', arXiv:2006.07264.
 
-Mahloane, M. J. & Trausan-Matu, S. (2015), Metaphor annotation in Sesotho text corpus: towards the representation of resource-scarce languages in NLP, in '20th International Conference on Control Systems and Computer Science', IEEE, pp. 405-410.
+Mahloane, M. J. & Trausan-Matu, S. (2015), Metaphor annotation in Sesotho text corpus: towards the representation of resource-scarce languages in NLP, in '20th International Conference on Control Systems and Computer Science', IEEE, pp. 405–410.
 
-Moeketsi, V. S. M. (2014), 'The demise of Sesotho language in the democratic South Africa and its impact on the socio-cultural development of the speakers', Journal of Sociology and Social Anthropology 5,217-224.
+Moeketsi, V. S. M. (2014), 'The demise of Sesotho language in the democratic South Africa and its impact on the socio-cultural development of the speakers', Journal of Sociology and Social Anthropology 5,217–224.
 
-Mojela, V. (2016), Etymology & figurative: The role of etymology in the lemmatization of Sotho terminology, in 'The 10th International Conference of the Asian Association for Lexicography (AsiaLex2016)', IEEE, pp. 93-100.
+Mojela, V. (2016), Etymology & figurative: The role of etymology in the lemmatization of Sotho terminology, in 'The 10th International Conference of the Asian Association for Lexicography (AsiaLex2016)', IEEE, pp. 93–100.
 
-Moors, C., Wilken, I., Calteaux, K. & Gumede, T. (2018), Human Language Technology Audit 2018: Analysing the development trends in resource availability in all South African languages, in 'Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists', pp. 296-304.
+Moors, C., Wilken, I., Calteaux, K. & Gumede, T. (2018), Human Language Technology Audit 2018: Analysing the development trends in resource availability in all South African languages, in 'Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists', pp. 296–304.
 
 Moors, C., Wilken, I., Gumede, T. & Calteaux, K. (2018), 'Human Language Technology Audit 2017/18'. URL: https://sadilar.org/index.php/en/2-general/284-health-resources
 
-Nadkarni, P. M., Ohno-Machado, L. & Chapman, W. W. (2011), 'Natural language processing: an introduction', Journal of the American Medical Informatics Association 18,554-551.
+Nadkarni, P. M., Ohno-Machado, L. & Chapman, W. W. (2011), 'Natural language processing: an introduction', Journal of the American Medical Informatics Association 18,554–551.
 
-Ndlovu, E. (2011), 'Mother tongue education in the official minority languages in zimbabwe', South African Journal of African Languages 31,229-242.
+Ndlovu, E. (2011), 'Mother tongue education in the official minority languages in zimbabwe', South African Journal of African Languages 31,229–242.
 
 Ndlovu, E. (2013), Mother tongue education in official minority languages of Zimbabwe: A language management critique, Thesis, University of the Free State.
 
-Nkolola-Wakumelol, M., Rantsoz, L. & Matlhaku, K. (2012), Syllabification of consonants in Sesotho and Setswana, in H. S. Nginga-KoumbaBinza & S. Bosch, eds, 'Language Science and Language technology in Africa: Festschrift for Justus C. Roux', Sun Express, Stellenbosch, South Africa, pp. 10-13.
+Nkolola-Wakumelol, M., Rantsoz, L. & Matlhaku, K. (2012), Syllabification of consonants in Sesotho and Setswana, in H. S. Nginga-KoumbaBinza & S. Bosch, eds, 'Language Science and Language technology in Africa: Festschrift for Justus C. Roux', Sun Express, Stellenbosch, South Africa, pp. 10–13.
 
 Pretorius, L., Soria, C. & Baroni, P., eds (2014), CCURL 2014: Collaboration and Computing for Under-Resourced Languages in the Linked Open Data Era, LREC.
 
-Reina, A., Robles, G. & González-Barahona, J. M. (2013), A preliminary analysis of localization in free software: how translations are performed, in 'IFIP International Conference on Open Source Systems', pp. 153-167.
+Reina, A., Robles, G. & González-Barahona, J. M. (2013), A preliminary analysis of localization in free software: how translations are performed, in 'IFIP International Conference on Open Source Systems', pp. 153–167.
 
-Riep, D. M. (2013), 'Seeing Sesotho: art, history, and the visual language of South Sotho identity', Southern African Humanities 25,217-244.
+Riep, D. M. (2013), 'Seeing Sesotho: art, history, and the visual language of South Sotho identity', Southern African Humanities 25,217–244.
 
-Roux, J. C., Louw, P. H. & Niesler, T. R. (2004), The African speech technology project: An assessment, in 'Proceedings of LREC', pp. 93-96.
+Roux, J. C., Louw, P. H. & Niesler, T. R. (2004), The African speech technology project: An assessment, in 'Proceedings of LREC', pp. 93–96.
 
 Schlemmer, M. & Fourie, W. (2013), 'Autshumato tmx integrator'. URL: https://repo.sadilar.org/handle/20.500.12185/416
 
-Sefara, T. J., Mokgonyane, T. B. & Marivate, V. (2021), Practical approach on implementation of wordnets for South African languages, in 'Proceedings of the 11th Global Wordnet Conference', Global WordNet Association, pp. 20-25.
+Sefara, T. J., Mokgonyane, T. B. & Marivate, V. (2021), Practical approach on implementation of wordnets for South African languages, in 'Proceedings of the 11th Global Wordnet Conference', Global WordNet Association, pp. 20–25.
 
 Sibeko, J. & Van Zaanen, M. (2022a), Developing a text readability system for Sesotho based on classical readability metrics, in 'Proceedings of Digital Humanities Conference: Responding to Asian diversity', Vol. 2022.
 
 Sibeko, J. & Van Zaanen, M. (2022b), 'Raw and syllabified word list for Sesotho'. URL: https://repo.sadilar.org/handle/20.500.12185/556
 
-Skosana, N. J. & Mlambo, R. (2021), 'A brief study of the autshumato machine translation web service for South African languages', Literator pp. 1-7.
+Skosana, N. J. & Mlambo, R. (2021), 'A brief study of the autshumato machine translation web service for South African languages', Literator pp. 1–7.
 
-Snyman, D., Van Huyssteen, G. B. & Daelemans, W. (2011), Automatic genre classification for resource scarce languages, in 'Proceedings of the 23rd Annual Symposium of the Pattern Recognition Association of South Africa', pp. 132-137.
+Snyman, D., Van Huyssteen, G. B. & Daelemans, W. (2011), Automatic genre classification for resource scarce languages, in 'Proceedings of the 23rd Annual Symposium of the Pattern Recognition Association of South Africa', pp. 132–137.
 
-Strassel, S. & Tracey, J. (2016), Lorelei language packs: Data, tools, and resources for technology development in low resource languages, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 3273-3280.
+Strassel, S. & Tracey, J. (2016), Lorelei language packs: Data, tools, and resources for technology development in low resource languages, in 'Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)', pp. 3273–3280.
 
-Thirion, J. W., Van Heerden, C., Giwa, O. & Davel, M. H. (2020), 'The South African directory enquiries (sade) name corpus', Language Resources and Evaluation pp. 155-184.
+Thirion, J. W., Van Heerden, C., Giwa, O. & Davel, M. H. (2020), 'The South African directory enquiries (sade) name corpus', Language Resources and Evaluation pp. 155–184.
 
-Van Heerden, C., Kleynhans, N., Barnard, E. & Davel, M. (2010), Pooling ASR data for closely related languages, in L. Besacier & E. Castelli, eds, 'Proceedings of the Workshop on Spoken Languages Technologies for Under-Resourced Languages (SLTU 2010)', School of Computer Sciences, Universiti Sains Malaysia, pp. 17-23.
+Van Heerden, C., Kleynhans, N., Barnard, E. & Davel, M. (2010), Pooling ASR data for closely related languages, in L. Besacier & E. Castelli, eds, 'Proceedings of the Workshop on Spoken Languages Technologies for Under-Resourced Languages (SLTU 2010)', School of Computer Sciences, Universiti Sains Malaysia, pp. 17–23.
 
-Van Heerden, E., Davel, M. & Barnard, E. (2014), Performance analysis of a multilingual directory enquiries application, in 'Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA)', pp. 258-263.
+Van Heerden, E., Davel, M. & Barnard, E. (2014), Performance analysis of a multilingual directory enquiries application, in 'Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA)', pp. 258–263.
 
-Van Huyssteen, G. B. & Puttkammer, M. (2007), 'Accelerating the annotation of lexical data for less-resourced languages', Interspeech pp. 1505-1508.
+Van Huyssteen, G. B. & Puttkammer, M. (2007), 'Accelerating the annotation of lexical data for less-resourced languages', Interspeech pp. 1505–1508.
 
-Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1-7.
+Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1–7.
 
-Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19-19.
+Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19–19.

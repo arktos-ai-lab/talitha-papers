@@ -111,4 +111,4 @@ Nicholson, D. 2010. Copyright and related matters. In Liebetrau (red.) 2010.
 
 Prinsloo, D.J., Taljard, E. and Goosen, M. Optical Character Recognition and text cleaning in the indigenous South African languages. To appear: SpilPlus
 
-Senekal, B. A. and Kotzé, E. 2018. Die ontwikkeling van 'n koste-effektiewe en byderwetse multimedia digitale argief by EPOG in Orania. LitNET Akademies 15(3), 239 - 275.
+Senekal, B. A. and Kotzé, E. 2018. Die ontwikkeling van 'n koste-effektiewe en byderwetse multimedia digitale argief by EPOG in Orania. LitNET Akademies 15(3), 239 – 275.

@@ -1,4 +1,4 @@
-> Machine translation (fr) of "EthioMT: Parallel Corpus for Low-resource Ethiopian Languages" by Atnafu Lambebo Tonja, Olga Kolesnikova, Alexander Gelbukh, Jugal Kalita, https://aclanthology.org/2024.rail-1.12/, licensed Creative Commons Attribution-NonCommercial 4.0 International (https://creativecommons.org/licenses/by-nc/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, madlad-7b, mistral-small3.2-24b, opus-mt, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
+> Machine translation (fr) of "EthioMT: Parallel Corpus for Low-resource Ethiopian Languages" by Atnafu Lambebo Tonja, Olga Kolesnikova, Alexander Gelbukh, Jugal Kalita, https://aclanthology.org/2024.rail-1.12/, licensed Creative Commons Attribution-NonCommercial 4.0 International (https://creativecommons.org/licenses/by-nc/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, fix-qwen3.5-397b, glossary, madlad-7b, mistral-small3.2-24b, opus-mt, rescue-deepseek-v4-pro); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
 
 ## EthioMT: Corpus parallèle pour les langues éthiopiennes à faibles ressources
 
@@ -13,7 +13,7 @@ p01-02.png
 
 ## Résumé
 
-Les recherches récentes dans le traitement du langage naturel (NLP) ont atteint des performances impressionnantes dans des tâches telles que la traduction automatique (MT), la classification des nouvelles et la réponse aux questions dans les langues à ressources élevées. Cependant, les performances de la TA laissent beaucoup à désirer pour les langues peu dotées. Cela est dû à la plus petite taille des corpus parallèles disponibles dans ces langues, si de tels corpus sont disponibles. Le TAL dans les langues éthiopiennes souffre des mêmes problèmes en raison de l'indisponibilité de jeux de données publiquement accessibles pour les tâches de TAL, y compris la TA. Pour aider la communauté de recherche et favoriser la recherche sur les langues éthiopiennes, nous présentons EthioMT - un nouveau corpus parallèle pour 15 langues. Nous créons également un nouveau benchmark en collectant un jeu de données pour les langues mieux étudiées en Éthiopie. Nous évaluons le corpus nouvellement collecté et le jeu de données de banc d'essai pour 23 langues éthiopiennes en utilisant des approches de transformeur et d'ajustement fin.
+Les recherches récentes dans le traitement du langage naturel (NLP) ont atteint des performances impressionnantes dans des tâches telles que la traduction automatique (MT), la classification des nouvelles et la réponse aux questions dans les langues à ressources élevées. Cependant, les performances de la TA laissent beaucoup à désirer pour les langues peu dotées. Cela est dû à la plus petite taille des corpus parallèles disponibles dans ces langues, si de tels corpus sont disponibles. Le TAL dans les langues éthiopiennes souffre des mêmes problèmes en raison de l'indisponibilité de jeux de données publiquement accessibles pour les tâches de TAL, y compris la TA. Pour aider la communauté de recherche et favoriser la recherche sur les langues éthiopiennes, nous présentons EthioMT – un nouveau corpus parallèle pour 15 langues. Nous créons également un nouveau benchmark en collectant un jeu de données pour les langues mieux étudiées en Éthiopie. Nous évaluons le corpus nouvellement collecté et le jeu de données de banc d'essai pour 23 langues éthiopiennes en utilisant des approches de transformeur et d'ajustement fin.
 
 ## Mots-clés
 
@@ -27,7 +27,7 @@ La plupart des modèles et méthodes développés pour les langues bien dotées 
 
 L'Éthiopie est un pays qui se distingue par sa remarquable diversité culturelle et linguistique, avec plus de 85 langues parlées (Woldemariam, 2007). Seules quelques langues d'Éthiopie ont reçu de l'attention dans le domaine de la recherche en TAL et du développement d'applications. La plupart des langues ont été laissées pour compte en raison de la limitation des ressources (Costa-jussà et al., 2022; Tonja et al., 2023b). Il est difficile de trouver des jeux de données accessibles au public pour les langues éthiopiennes afin de mener des recherches en TAL, car de nombreux chercheurs ne rendent pas leurs jeux de données accessibles au public (Tonja et al., 2023b). L'absence d'ensembles de données et de résultats de référence pour les tâches de TALN, y compris la TA, rend la recherche très difficile pour les nouveaux venus et les parties intéressées. Ceci est évidemment plus difficile pour les langues avec des données limitées sous différentes formes numériques.
 
-Cet article présente EthioMT : un corpus parallèle pour les langues éthiopiennes à faible ressource couplées à l'anglais, ainsi qu'un ensemble de données de référence et des résultats expérimentaux pour 23 langues éthiopiennes. Nos contributions sont les suivantes : (1) Nous créons un nouveau corpus parallèle pour 15 langues éthiopiennes couplées à l'anglais. (2) Nous présentons le premier jeu de données de banc d'essai et les premiers résultats pour les langues éthiopiennes relativement mieux dotées en ressources (amharique, afaan oromo, tigrigna et somali). (3) Nous évaluons la performance MT avec le nouveau corpus et présentons les résultats de référence. (4) Nous mettons à disposition en open-source le corpus parallèle pour favoriser la collaboration et faciliter la recherche et le développement dans les langues éthiopiennes à faible ressource.
+Cet article présente EthioMT : un corpus parallèle pour les langues éthiopiennes à faibles ressources appariées avec l'anglais, ainsi qu'un jeu de données de banc d'essai et des résultats expérimentaux pour 23 langues éthiopiennes. Nos contributions sont les suivantes : (1) Nous créons un nouveau corpus parallèle pour 15 langues éthiopiennes couplées à l'anglais. (2) Nous présentons le premier jeu de données de banc d'essai et les premiers résultats pour les langues éthiopiennes relativement mieux dotées en ressources (amharique, afaan oromo, tigrigna et somali). (3) Nous évaluons la performance MT avec le nouveau corpus et présentons les résultats de référence. (4) Nous rendons open source le corpus parallèle pour favoriser la collaboration et faciliter la recherche et le développement dans les langues éthiopiennes peu dotées.
 
 ## 2. Travaux connexes
 
@@ -159,11 +159,11 @@ Nous avons évalué les approches ci-dessus dans la traduction bidirectionnelle 
 
 ## 6.1. Utilisation de l'anglais comme langue source
 
-Le tableau 4 montre les résultats de traduction de l'anglais vers les langues éthiopiennes. En comparant les résultats des deux approches, nous observons une performance médiocre lors de l'utilisation d'un transformeur plutôt que de l'ajustement fin du modèle m2m100. Comme nous pouvons le constater dans le résultat, la performance du modèle transformer varie également dans les plages de 0,01 - 17,8 spBLEU d'une langue à l'autre avec différentes tailles de corpus. Cela montre qu'un modèle de traduction bilingue entraîné à partir de zéro est peu performant pour l'apprentissage de langues à faibles ressources par rapport à d'autres approches telles que le réglage fin des modèles de traduction multilingue. Le réglage fin du modèle multilingue montre de meilleurs résultats que le modèle construit à partir de zéro pour la traduction de l'anglais vers l'éthiopien. Dans l’approche fine-tuning, nous pouvons également observer une nette différence de score entre les langues avec de plus grands corpus (amh, orm, tir, som) et les autres (par exemple awn, aar, bst, etc.) Cela montre que l'ajustement fin du modèle multilingue fonctionnera bien pour les langues avec les plus grandes (par exemple, orm, amh) tailles de corpus que pour les langues avec de petites (par exemple, awn, bst, etc.) tailles de corpus. Nous pouvons également constater à partir des résultats que les deux approches fonctionnent bien pour les langues avec des textes de domaines mixtes par rapport à un seul domaine (religion).
+Le tableau 4 montre les résultats de traduction de l'anglais vers les langues éthiopiennes. En comparant les résultats des deux approches, nous observons une performance médiocre lors de l'utilisation d'un transformeur plutôt que de l'ajustement fin du modèle m2m100. Comme nous pouvons le constater d'après le résultat, la performance du modèle transformeur varie également dans les plages de 0,01 – 17,8 spBLEU d'une langue à l'autre avec différentes tailles de corpus. Cela montre qu'un modèle de traduction bilingue entraîné à partir de zéro est peu performant pour l'apprentissage de langues à faibles ressources par rapport à d'autres approches telles que le réglage fin des modèles de traduction multilingue. Le réglage fin du modèle multilingue montre de meilleurs résultats que le modèle construit à partir de zéro pour la traduction de l'anglais vers l'éthiopien. Dans l’approche fine-tuning, nous pouvons également observer une nette différence de score entre les langues avec de plus grands corpus (amh, orm, tir, som) et les autres (par exemple awn, aar, bst, etc.) Cela montre que l'ajustement fin du modèle multilingue fonctionnera bien pour les langues avec les plus grandes (par exemple, orm, amh) tailles de corpus que pour les langues avec de petites (par exemple, awn, bst, etc.) tailles de corpus. Nous pouvons également constater à partir des résultats que les deux approches fonctionnent bien pour les langues avec des textes de domaines mixtes par rapport à un seul domaine (religion).
 
 p06-01.png
 
-Figure 1 : Résultats de la traduction de référence pour les transformateurs et les approches affinées dans les deux sens (de et vers les langues anglaise/éthiopienne)
+Figure 1 : Résultats de traduction du banc d'essai pour les approches par transformeur et affinées dans les deux sens (depuis et vers les langues anglaise/éthiopiennes)
 
 p06-02.png
 
@@ -195,9 +195,9 @@ Nous présentons également un nouvel ensemble de données de référence pour q
 
 Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021a. Extended parallel corpus for amharic-english machine translation. arXiv preprint arXiv:2104.03543.
 
-Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021b. Neural machine translation for amharic-english translation. In ICAART (1), pages 526-532.
+Andargachew Mekonnen Gezmu, Andreas Nürnberger, and Tesfaye Bayu Bati. 2021b. Neural machine translation for amharic-english translation. In ICAART (1), pages 526–532.
 
-Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. The Journal of Machine Learning Research, 22(1):4839-4886.
+Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, et al. 2021. Beyond english-centric multilingual machine translation. The Journal of Machine Learning Research, 22(1):4839–4886.
 
 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. Advances in neural information processing systems, 30.
 
@@ -205,9 +205,9 @@ Asmelash Teka Hadgu, Adam Beaudoin, and Abel Aregawi. 2020. Evaluating amharic m
 
 Atnafu Lambebo Tonja, Christian MaldonadoSifuentes, David Alejandro Mendoza Castillo, Olga Kolesnikova, Noé Castro-Sánchez, Grigori Sidorov, and Alexander Gelbukh. 2023a. Parallel corpus for indigenous language translation: Spanishmazatec and spanish-mixtec. arXiv preprint arXiv:2305.17404.
 
-Atnafu Lambebo Tonja, Michael Melese Woldeyohannis, and Mesay Gemeda Yigezu. 2021. A parallel corpora for bi-directional neural machine translation for low resourced ethiopian languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 71-76. IEEE.
+Atnafu Lambebo Tonja, Michael Melese Woldeyohannis, and Mesay Gemeda Yigezu. 2021. A parallel corpora for bi-directional neural machine translation for low resourced ethiopian languages. In 2021 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 71–76. IEEE.
 
-Atnafu Lambebo Tonja, Olga Kolesnikova, Muhammad Arif, Alexander Gelbukh, and Grigori Sidorov. 2022. Improving neural machine translation for low resource languages using mixed training: The case of ethiopian languages. In Mexican International Conference on Artificial Intelligence, pages 30-40. Springer.
+Atnafu Lambebo Tonja, Olga Kolesnikova, Muhammad Arif, Alexander Gelbukh, and Grigori Sidorov. 2022. Improving neural machine translation for low resource languages using mixed training: The case of ethiopian languages. In Mexican International Conference on Artificial Intelligence, pages 30–40. Springer.
 
 Atnafu Lambebo Tonja, Tadesse Destaw Belay, Israel Abebe Azime, Abinew Ali Ayele, Moges Ahmed Mehamed, Olga Kolesnikova, and Seid Muhie Yimam. 2023b. Natural language processing in ethiopian languages: Current state, challenges, and opportunities. arXiv preprint arXiv:2303.14406.
 
@@ -215,37 +215,37 @@ Azeb Amha. 2017. The omotic language family. Cambridge University Press.
 
 Benjamin Philip King. 2015. Practical Natural Language Processing for Low-Resource Languages. Ph.D. thesis.
 
-Bernard Comrie. 2002. Languages of the world: who speaks what. In An encyclopedia of language, pages 529-543. Routledge.
+Bernard Comrie. 2002. Languages of the world: who speaks what. In An encyclopedia of language, pages 529–543. Routledge.
 
-Dorothy Kenny. 2018. Machine translation. In The Routledge handbook of translation and philosophy, pages 428-445. Routledge.
+Dorothy Kenny. 2018. Machine translation. In The Routledge handbook of translation and philosophy, pages 428–445. Routledge.
 
-Ebisa A Gemechu and GR Kanagachidambaresan. 2021. Machine learning approach to english-afaan oromo text-text translation: Using attention based neural machine translation. In 2021 4th International Conference on Computing and Communications Technologies (ICCCT), pages 80-85. IEEE.
+Ebisa A Gemechu and GR Kanagachidambaresan. 2021. Machine learning approach to english-afaan oromo text-text translation: Using attention based neural machine translation. In 2021 4th International Conference on Computing and Communications Technologies (ICCCT), pages 80–85. IEEE.
 
 Edmund L Epstein and Robert Kole. 1998. The language of African literature. Africa World Press.
 
-Gerrit J Dimmendaal, Colleen Ahland, Angelika Jakobi, and Constance Kutsch Lojenga. 2019. Linguistic features and typologies in languages commonly referred to as 'nilo-saharan'. Cambridge Handbook of African Languages, pages 326-381.
+Gerrit J Dimmendaal, Colleen Ahland, Angelika Jakobi, and Constance Kutsch Lojenga. 2019. Linguistic features and typologies in languages commonly referred to as 'nilo-saharan'. Cambridge Handbook of African Languages, pages 326–381.
 
 Haifeng Wang, Hua Wu, Zhongjun He, Liang Huang, and Kenneth Ward Church. 2021. Progress in machine translation. Engineering.
 
-Hirut Woldemariam. 2007. The challenges of mothertongue education in ethiopia: The case of north omo area. Language Matters, 38(2):210-235.
+Hirut Woldemariam. 2007. The challenges of mother-tongue education in ethiopia: The case of north omo area. Language Matters, 38(2):210–235.
 
-Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814-3841, Dublin, Ireland. Association for Computational Linguistics.
+Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814–3841, Dublin, Ireland. Association for Computational Linguistics.
 
 Lidia Kidane, Sachin Kumar, and Yulia Tsvetkov. 2021. An exploration of data augmentation techniques for improving english to tigrinya translation. arXiv preprint arXiv:2103.16789.
 
-M Azath and Tsegay Kiros. 2020. Statistical machine translator for english to tigrigna translation. Int. J. Sci. Technol. Res, 9(1):2095-2099.
+M Azath and Tsegay Kiros. 2020. Statistical machine translator for english to tigrigna translation. Int. J. Sci. Technol. Res, 9(1):2095–2099.
 
 Marta R Costa-jussà, James Cross, Onur Çelebi, Maha Elbayad, Kenneth Heafield, Kevin Heffernan, Elahe Kalbassi, Janice Lam, Daniel Licht, Jean Maillard, et al. 2022. No language left behind: Scaling human-centered machine translation. arXiv preprint arXiv:2207.04672.
 
-Matt Post. 2018. A call for clarity in reporting BLEU scores. In Proceedings of the Third Conference on Machine Translation: Research Papers, pages 186-191, Belgium, Brussels. Association for Computational Linguistics.
+Matt Post. 2018. A call for clarity in reporting BLEU scores. In Proceedings of the Third Conference on Machine Translation: Research Papers, pages 186–191, Belgium, Brussels. Association for Computational Linguistics.
 
 Million Meshesha and Yitayew Solomon. 2018. English-afaan oromo statistical machine translation. International Journal of Computational Linguistic (IJCL), 9(1).
 
 Mulu Gebreegziabher Teshome and Laurent Besacier. 2012. Preliminary experiments on english-amharic statistical machine translation. In Spoken Language Technologies for Under-Resourced Languages.
 
-Naman Goyal, Cynthia Gao, Vishrav Chaudhary, Peng-Jen Chen, Guillaume Wenzek, Da Ju, Sanjana Krishnan, Marc'Aurelio Ranzato, Francisco Guzmán, and Angela Fan. 2022. The flores-101 evaluation benchmark for low-resource and multilingual machine translation. Transactions of the Association for Computational Linguistics, 10:522-538.
+Naman Goyal, Cynthia Gao, Vishrav Chaudhary, Peng-Jen Chen, Guillaume Wenzek, Da Ju, Sanjana Krishnan, Marc'Aurelio Ranzato, Francisco Guzmán, and Angela Fan. 2022. The flores-101 evaluation benchmark for low-resource and multilingual machine translation. Transactions of the Association for Computational Linguistics, 10:522–538.
 
-Pavanpankaj Vegi, J Sivabhavani, Biswajit Paul, Abhinav Mishra, Prashant Banjare, KR Prasanna, and Chitra Viswanathan. 2022. Webcrawl african: A multilingual parallel corpora for african languages. In Proceedings of the Seventh Conference on Machine Translation (WMT), pages 1076-1089.
+Pavanpankaj Vegi, J Sivabhavani, Biswajit Paul, Abhinav Mishra, Prashant Banjare, KR Prasanna, and Chitra Viswanathan. 2022. Webcrawl african: A multilingual parallel corpora for african languages. In Proceedings of the Seventh Conference on Machine Translation (WMT), pages 1076–1089.
 
 Pratik Joshi, Christain Barnes, Sebastin Santy, Simran Khanuja, Sanket Shah, Anirudh Srinivasan, Satwik Bhattamishra, Sunayana Sitaram, Monojit Choudhury, and Kalika Bali. 2019. Unsung challenges of building and deploying language technologies for low resource language communities. arXiv preprint arXiv:1912.03457.
 
@@ -255,26 +255,26 @@ Sisay Adugna and Andreas Eisele. 2010. English-oromo machine translation: An exp
 
 Sisay Chala, Bekele Debisa, Amante Diriba, Silas Getachew, Chala Getu, and Solomon Shiferaw. 2021. Crowdsourcing parallel corpus for english-oromo neural machine translation using community engagement platform. arXiv preprint arXiv:2102.07539.
 
-Solomon Teferra Abate, Michael Melese, Martha Yifiru Tachbelie, Million Meshesha, Solomon Atinafu, Wondwossen Mulugeta, Yaregal Assabie, Hafte Abera, Biniyam Ephrem, Tewodros Gebreselassie, et al. 2019. English-ethiopian languages statistical machine translation. In Proceedings of the 2019 Workshop on Widening NLP, pages 27-30.
+Solomon Teferra Abate, Michael Melese, Martha Yifiru Tachbelie, Million Meshesha, Solomon Atinafu, Wondwossen Mulugeta, Yaregal Assabie, Hafte Abera, Biniyam Ephrem, Tewodros Gebreselassie, et al. 2019. English-ethiopian languages statistical machine translation. In Proceedings of the 2019 Workshop on Widening NLP, pages 27–30.
 
 Surafel M Lakew, Matteo Negri, and Marco Turchi. 2020. Low resource neural machine translation: A benchmark for five african languages. arXiv preprint arXiv:2003.14402.
 
-Surangika Ranathunga, En-Shiun Annie Lee, Marjana Prifti Skenduli, Ravi Shekhar, Mehreen Alam, and Rishemjit Kaur. 2023. Neural machine translation for low-resource languages: A survey. ACM Computing Surveys, 55(11):1-37.
+Surangika Ranathunga, En-Shiun Annie Lee, Marjana Prifti Skenduli, Ravi Shekhar, Mehreen Alam, and Rishemjit Kaur. 2023. Neural machine translation for low-resource languages: A survey. ACM Computing Surveys, 55(11):1–37.
 
-Tadesse Destaw Belay, Atnafu Lambebo Tonja, Olga Kolesnikova, Seid Muhie Yimam, Abinew Ali Ayele, Silesh Bogale Haile, Grigori Sidorov, and Alexander Gelbukh. 2022. The effect of normalization for bi-directional amharic-english neural machine translation. In 2022 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 84-89. IEEE.
+Tadesse Destaw Belay, Atnafu Lambebo Tonja, Olga Kolesnikova, Seid Muhie Yimam, Abinew Ali Ayele, Silesh Bogale Haile, Grigori Sidorov, and Alexander Gelbukh. 2022. The effect of normalization for bi-directional amharic-english neural machine translation. In 2022 International Conference on Information and Communication Technology for Development for Africa (ICT4DA), pages 84–89. IEEE.
 
-Jaap Van der Meer. 2019. Translation technology–past, present and future. The Bloomsbury companion to language industry studies, pages 285-310.
+Jaap Van der Meer. 2019. Translation technology–past, present and future. The Bloomsbury companion to language industry studies, pages 285–310.
 
-Yeabsira Asefa Ashengo, Rosa Tsegaye Aga, and Surafel Lemma Abebe. 2021. Context based machine translation with recurrent neural network for english-amharic translation. Machine Translation, 35(1):19-36.
+Yeabsira Asefa Ashengo, Rosa Tsegaye Aga, and Surafel Lemma Abebe. 2021. Context based machine translation with recurrent neural network for english-amharic translation. Machine Translation, 35(1):19–36.
 
-Yemane Tedla and Kazuhide Yamamoto. 2016. The effect of shallow segmentation on english-tigrinya statistical machine translation. In 2016 International Conference on Asian Language Processing (IALP), pages 79-82. IEEE.
+Yemane Tedla and Kazuhide Yamamoto. 2016. The effect of shallow segmentation on english-tigrinya statistical machine translation. In 2016 International Conference on Asian Language Processing (IALP), pages 79–82. IEEE.
 
-Yemane Tedla and Kazuhide Yamamoto. 2017. Morphological segmentation for english-to-tigrinya statistical machinetranslation. Int. J. Asian Lang. Process, 27(2):95-110.
+Yemane Tedla and Kazuhide Yamamoto. 2017. Morphological segmentation for english-to-tigrinya statistical machinetranslation. Int. J. Asian Lang. Process, 27(2):95–110.
 
-Yitayew Solomon, Million Meshesha, and Wendewesen Endale. 2017. Optimal alignment for bidirectional afaan oromo-english statistical machine translation. vol, 3:73-77.
+Yitayew Solomon, Million Meshesha, and Wendewesen Endale. 2017. Optimal alignment for bidirectional afaan oromo-english statistical machine translation. vol, 3:73–77.
 
-Yohanens Biadgligne and Kamel Smaïli. 2021. Parallel corpora preparation for english-amharic machine translation. In Advances in Computational Intelligence: 16th International Work-Conference on Artificial Neural Networks, IWANN 2021, Virtual Event, June 16-18, 2021, Proceedings, Part I 16, pages 443-455. Springer.
+Yohanens Biadgligne and Kamel Smaïli. 2021. Parallel corpora preparation for english-amharic machine translation. In Advances in Computational Intelligence: 16th International Work-Conference on Artificial Neural Networks, IWANN 2021, Virtual Event, June 16–18, 2021, Proceedings, Part I 16, pages 443–455. Springer.
 
-Yohannes Biadgligne and Kamel Smaïli. 2022. Offline corpus augmentation for english-amharic machine translation. In 2022 5th International Conference on Information and Computer Technologies (ICICT), pages 128-135. IEEE.
+Yohannes Biadgligne and Kamel Smaïli. 2022. Offline corpus augmentation for english-amharic machine translation. In 2022 5th International Conference on Information and Computer Technologies (ICICT), pages 128–135. IEEE.
 
 Zemicheal Berihu, Gebremariam Mesfin Assres, Mulugeta Atsbaha, and Tor-Morten Grønli. 2020. Enhancing bi-directional english-tigrigna machine translation using hybrid approach. In Norsk IKT-konferanse for forskning og utdanning, 1.

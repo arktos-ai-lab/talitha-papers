@@ -35,7 +35,7 @@ La mondialisation et l'augmentation des communications numériques ont créé un
 
 Les langues à ressources élevées comprennent l’anglais, le français, le finnois, l’italien, l’allemand, le mandarin, le japonais, etc. (Bonab et al. 2019, Xu & Fung 2013) et les langues à faibles ressources comprennent des langues telles que isiZulu, isiXhosa, Siswati, etc. (Bosch et al. 2008). Une étude, par Eiselen & Puttkammer (2014), axée sur les langues à faibles ressources, à savoir, isiZulu et Siswati; a déclaré que les corpus annotés sont l'une des choses que les langues à faibles ressources manquent. Ainsi, les jeux de données isiZulu et Siswati doivent être annotés, dans le cadre du processus visant à rendre ces langues accessibles pour le TAL et à enrichir ces deux langues. Hsueh et al. (2009) définissent l’annotation de données comme le processus d’étiquetage des ensembles de données, une étape importante dans la construction de modèles d’apprentissage automatique. Stenetorp et al. (2012) ont déclaré que l'annotation manuelle des données est la tâche la plus importante, la plus chronophage, la plus coûteuse et la plus fastidieuse pour les chercheurs en TAL. Par conséquent, des outils d'automatisation sont développés pour effectuer ces annotations.
 
-Le manque de données organisées et annotées entrave le processus de lutte contre la pénurie de ressources pour les langues peu dotées dans le domaine du TAL (Niyongabo et al. 2020). En outre, les méthodes de TAL établies ne peuvent souvent pas être transférées vers ou sur ces langues sans ces corpus (Niyongabo et al. 2020). Niyongabo et al. (2020) ont collecté les jeux de données de deux langues africaines étroitement apparentées - le kirundi et le kinyarwanda - auprès de deux sources différentes. Au total, 21268 articles et 4612 articles ont été annotés pour le Kinyarwanda et le Kirundi, respectivement. Les deux jeux de données ont subi un processus de nettoyage qui impliquait la suppression des caractères linguistiques spéciaux et des mots vides. Les sources étaient des journaux et des sites web. Ces ensembles de données ont été annotés, en fonction du titre et du contenu des articles contenus, dans les catégories suivantes: Politique; Sport; Economie; Santé, Divertissement; Histoire; Technologie; Tourisme; Culture; Mode; Religion, Environnement; Éducation; et Relations (Rakholia & Saini 2016). Par conséquent, une tâche très similaire a été réalisée dans ce travail dans le cadre de la création de ressources linguistiques.
+Le manque de données organisées et annotées entrave le processus de lutte contre la pénurie de ressources pour les langues peu dotées dans le domaine du TAL (Niyongabo et al. 2020). En outre, les méthodes de TAL établies ne peuvent souvent pas être transférées vers ou sur ces langues sans ces corpus (Niyongabo et al. 2020). Niyongabo et al. (2020) ont collecté les jeux de données de deux langues africaines étroitement apparentées - le kirundi et le kinyarwanda - auprès de deux sources différentes. Au total, 21268 articles et 4612 articles ont été annotés pour le Kinyarwanda et le Kirundi, respectivement. Les deux jeux de données ont subi un processus de nettoyage impliquant la suppression des caractères linguistiques spéciaux et des mots vides. Les sources étaient des journaux et des sites web. Ces ensembles de données ont été annotés, en fonction du titre et du contenu des articles contenus, dans les catégories suivantes: Politique; Sport; Economie; Santé, Divertissement; Histoire; Technologie; Tourisme; Culture; Mode; Religion, Environnement; Éducation; et Relations (Rakholia & Saini 2016). Par conséquent, une tâche très similaire a été réalisée dans ce travail dans le cadre de la création de ressources linguistiques.
 
 ## 2.1 Techniques de génération de données pour les langues à faibles ressources
 
@@ -225,29 +225,29 @@ De plus, il est également intéressant d'étudier la faible performance de TFID
 
 ## Références
 
-Abonizio, H. Q. & Junior, S. B. (2020), Pre-trained data augmentation for text classification, in 'Brazilian Conference on Intelligent Systems', Springer, pp. 551-565.
+Abonizio, H. Q. & Junior, S. B. (2020), Pre-trained data augmentation for text classification, in 'Brazilian Conference on Intelligent Systems', Springer, pp. 551–565.
 
 Alexander, M. (2021), 'The 11 languages of south africa'. URL: https://southafrica-info.com/arts-culture/11-languages-south-africa/
 
-Baumann, P. & Pierrehumbert, J. (2014), Using resource-rich languages to improve morphological analysis of under-resourced languages, in 'Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)', pp. 3355-3359.
+Baumann, P. & Pierrehumbert, J. (2014), Using resource-rich languages to improve morphological analysis of under-resourced languages, in 'Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)', pp. 3355–3359.
 
-Bonab, H., Allan, J. & Sitaraman, R. (2019), Simulating clir translation resource scarcity using high-resource languages, in 'Proceedings of the 2019 ACM SIGIR International Conference on Theory of Information Retrieval', pp. 129-136.
+Bonab, H., Allan, J. & Sitaraman, R. (2019), Simulating clir translation resource scarcity using high-resource languages, in 'Proceedings of the 2019 ACM SIGIR International Conference on Theory of Information Retrieval', pp. 129–136.
 
-Bosch, S., Pretorius, L. & Fleisch, A. (2008), 'Experimental bootstrapping of morphological analysers for nguni languages', Nordic Journal of African Studies 17(2), 23-23.
+Bosch, S., Pretorius, L. & Fleisch, A. (2008), 'Experimental bootstrapping of morphological analysers for nguni languages', Nordic Journal of African Studies 17(2), 23–23.
 
 Dialani, P. (2020), 'What is nlp and why is it important?'. URL: https://www.analyticsinsight.net/what-is-nlp-and-why-is-it-important/#:∼:text=Natural language%2
 
-Duong, H.-T. & Nguyen-Thi, T.-A. (2021), 'A review: preprocessing techniques and data augmentation for sentiment analysis', Computational Social Networks 8(1), 1-16.
+Duong, H.-T. & Nguyen-Thi, T.-A. (2021), 'A review: preprocessing techniques and data augmentation for sentiment analysis', Computational Social Networks 8(1), 1–16.
 
-Duvenhage, B., Ntini, M. & Ramonyai, P. (2017), Improved text language identification for the south african languages, in '2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech)', IEEE, pp. 214-218.
+Duvenhage, B., Ntini, M. & Ramonyai, P. (2017), Improved text language identification for the south african languages, in '2017 Pattern Recognition Association of South Africa and Robotics and Mechatronics (PRASA-RobMech)', IEEE, pp. 214–218.
 
-Eiselen, R. & Puttkammer, M. J. (2014), Developing text resources for ten south african languages., in 'LREC', pp. 3698-3703.
+Eiselen, R. & Puttkammer, M. J. (2014), Developing text resources for ten south african languages., in 'LREC', pp. 3698–3703.
 
 Fang, M. & Cohn, T. (2017), 'Model transfer for tagging low-resource languages using a bilingual dictionary', arXiv preprint arXiv:1705.00424.
 
-Fernández, A., Garcia, S., Herrera, F. & Chawla, N. V. (2018), 'Smote for learning from imbalanced data: progress and challenges, marking the 15-year anniversary', Journal of artificial intelligence research 61,863-905.
+Fernández, A., Garcia, S., Herrera, F. & Chawla, N. V. (2018), 'Smote for learning from imbalanced data: progress and challenges, marking the 15-year anniversary', Journal of artificial intelligence research 61,863–905.
 
-Hsueh, P.-Y., Melville, P. & Sindhwani, V. (2009), Data quality from crowdsourcing: a study of annotation selection criteria, in 'Proceedings of the NAACL HLT 2009 workshop on active learning for natural language processing', pp. 27-35.
+Hsueh, P.-Y., Melville, P. & Sindhwani, V. (2009), Data quality from crowdsourcing: a study of annotation selection criteria, in 'Proceedings of the NAACL HLT 2009 workshop on active learning for natural language processing', pp. 27–35.
 
 Kobayashi, S. (2018), 'Contextual augmentation: Data augmentation by words with paradigmatic relations', arXiv preprint arXiv:1805.06201.
 
@@ -265,20 +265,20 @@ Niyongabo, R. A., Qu, H., Kreutzer, J. & Huang, L. (2020), 'Kinnews and kirnews:
 
 Nyoni, E. & Bassett, B. A. (2021), 'Low-resource neural machine translation for southern african languages', arXiv preprint arXiv:2104.00366.
 
-Oh, C., Han, S. & Jeong, J. (2020), 'Time-series data augmentation based on interpolation', Procedia Computer Science 175, 64-71.
+Oh, C., Han, S. & Jeong, J. (2020), 'Time-series data augmentation based on interpolation', Procedia Computer Science 175, 64–71.
 
-Rakholia, R. M. & Saini, J. R. (2016), Lexical classes based stop words categorization for gujarati language, in '2016 2nd international conference on advances in computing, communication, & automation (ICACCA)(Fall)', IEEE, pp. 1-5.
+Rakholia, R. M. & Saini, J. R. (2016), Lexical classes based stop words categorization for gujarati language, in '2016 2nd international conference on advances in computing, communication, & automation (ICACCA)(Fall)', IEEE, pp. 1–5.
 
 Shamsfard, M. (n.d.), 'Challenges and opportunities in processing low resource languages: A study on persian'.
 
-Stenetorp, P., Pyysalo, S., Topić, G., Ohta, T., Ananiadou, S. & Tsujii, J. (2012), Brat: a web-based tool for nlp-assisted text annotation, in 'Proceedings of the Demonstrations at the 13th Conference of the European Chapter of the Association for Computational Linguistics', pp. 102-107.
+Stenetorp, P., Pyysalo, S., Topić, G., Ohta, T., Ananiadou, S. & Tsujii, J. (2012), Brat: a web-based tool for nlp-assisted text annotation, in 'Proceedings of the Demonstrations at the 13th Conference of the European Chapter of the Association for Computational Linguistics', pp. 102–107.
 
 Tang, X., Cheng, S., Do, L., Min, Z., Ji, F., Yu, H., Zhang, J. & Chen, H. (2018), 'Improving multilingual semantic textual similarity with shared sentence encoder for low-resource languages', arXiv preprint arXiv:1810.08740.
 
-Whyatt, B. & Pavlović, N. (2019), 'Languages of low diffusion and low resources: translation research and training challenges: Special issue proposal itt-15 (1), march 2021'.
+Whyatt, B. & Pavlović, N. (2019), 'Languages of low diffusion and low resources: translation research and training challenges: Special issue proposal itt–15 (1), march 2021'.
 
-Xu, P. & Fung, P. (2013), 'Cross-lingual language modeling for low-resource speech recognition', IEEE transactions on audio, speech, and language processing 21(6), 1134-1144.
+Xu, P. & Fung, P. (2013), 'Cross-lingual language modeling for low-resource speech recognition', IEEE transactions on audio, speech, and language processing 21(6), 1134–1144.
 
-Zhang, X., Zhao, J. & LeCun, Y. (2015), 'Character-level convolutional networks for text classification', Advances in neural information processing systems 28,649-657.
+Zhang, X., Zhao, J. & LeCun, Y. (2015), 'Character-level convolutional networks for text classification', Advances in neural information processing systems 28,649–657.
 
 Zoph, B., Yuret, D., May, J. & Knight, K. (2016), 'Transfer learning for low-resource neural machine translation', arXiv preprint arXiv:1604.02201.

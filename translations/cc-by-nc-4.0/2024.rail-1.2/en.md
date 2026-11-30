@@ -54,7 +54,7 @@ The data produced are natural, spontaneous utterances, with vocabulary in contex
 
 Several and local companies and start-ups in the IT sector are increasingly embarking on the production of AI solutions that take national languages into account. These are essentially automatic text or speech translation solutions, allowing them to expand their customer base and offer their services in French or English to users who prefer Wolof, Pulaar, Sereer, or other languages. Serious initiatives also have been noted in the development of multilingual chatbots and voicebots. However, due to the scarcity of natural language data in local languages, most of them rely on synthetic data from machine translation systems. Moreover, AI models still only marginally address agriculture. Yet, digital solutions for agricultural extension work cover a range of needs, including information delivery services, small business management tools, training and skills enhancement, and financial services (Zelezny-Green et al., 2018).
 
-The Kallaama dataset contributes to the growth of the agricultural sector in Senegal. It can strengthens food security by providing vital information directly in the farmers' native language, through the development of voice-based services such as personalised agricultural and financial advice to small-holder farmers. Besides, the produced transcriptions increase the available datasets in Senegalese languages, and will boost AI-based developments for agriculture, like setting up knowledge bases, conversational assistants, recommendation systems and decision support systems.
+The Kallaama dataset contributes to the growth of the agricultural sector in Senegal. It can strengthens food security by providing vital information directly in the farmers' native language, through the development of voice-based services such as personalised agricultural and financial advice to smallholder farmers. Besides, the produced transcriptions increase the available datasets in Senegalese languages, and will boost AI-based developments for agriculture, like setting up knowledge bases, conversational assistants, recommendation systems and decision support systems.
 
 ## 3. Focus on the targeted languages
 
@@ -228,13 +228,13 @@ The authors would also like to acknowledge and thank the linguists and data scie
 
 ## 11. Bibliographical References
 
-Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814-3841, Dublin, Ireland. Association for Computational Linguistics.
+Ife Adebara and Muhammad Abdul-Mageed. 2022. Towards afrocentric NLP for African languages: Where we are and where we can go. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 3814–3841, Dublin, Ireland. Association for Computational Linguistics.
 
-Jenny C Aker. 2011. Dial "A" for agriculture: a review of information and communication technologies for agricultural extension in developing countries. Agricultural economics, 42(6):631-647.
+Jenny C Aker. 2011. Dial "A" for agriculture: a review of information and communication technologies for agricultural extension in developing countries. Agricultural economics, 42(6):631–647.
 
 ANSD. 2021. Enquête harmonisée sur les conditions de vie des ménages (EHCVM). Technical report, Agence Nationale de la Statistique et de la Démographie (ANSD).
 
-Mamadou Cissé. 2005. Langues, état et société au Sénégal. SudLangues. Revue électronique internationale de Sciences du langage, 5(1):99-133.
+Mamadou Cissé. 2005. Langues, état et société au Sénégal. SudLangues. Revue électronique internationale de Sciences du langage, 5(1):99–133.
 
 Denis Creissels. 2019. Morphology in Niger-Congo languages. In Oxford Research Encyclopedia of Linguistics.
 
@@ -242,11 +242,11 @@ DAPSA. 2023. Rapport de l'Enquête Agricole Annuelle (EAA) 2022-2023. Technical 
 
 Amadou Dione. 2016. Contacts et valorisation du sérère et du wolof, langues nationales du Sénégal: Pratiques langagières et usages en ligne. Ph.D. thesis, Université Grenoble Alpes (ComUE).
 
-Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282-6293.
+Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 6282–6293.
 
 Jacques Leclerc. 2023. Sénégal. L'aménagement linguistique dans le monde.
 
-Indrani Medhi, Somani Patnaik, Emma Brunskill, SN Nagasena Gautama, William Thies, and Kentaro Toyama. 2011. Designing mobile interfaces for novice and low-literacy users. ACM Transactions on Computer-Human Interaction (TOCHI), 18(1):1-28.
+Indrani Medhi, Somani Patnaik, Emma Brunskill, SN Nagasena Gautama, William Thies, and Kentaro Toyama. 2011. Designing mobile interfaces for novice and low-literacy users. ACM Transactions on Computer-Human Interaction (TOCHI), 18(1):1–28.
 
 OIF. 2022. La langue française dans le monde. Technical report, Organisation International de la Francophonie.
 
@@ -254,11 +254,11 @@ Marie Renaudier. 2012. Dérivation et valence en sereer. Variété de Mar Lodj (
 
 Stéphane Robert. 2022. Wolof: a grammatical sketch. In Friederike Lüpke, editor, The Oxford guide to the Atlantic languages of West Africa. Oxford University Press, Oxford.
 
-Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2022. Square one bias in NLP: Towards a multidimensional exploration of the research manifold. In Findings of the Association for Computational Linguistics: ACL 2022, pages 2340-2354, Dublin, Ireland. Association for Computational Linguistics.
+Sebastian Ruder, Ivan Vulić, and Anders Søgaard. 2022. Square one bias in NLP: Towards a multidimensional exploration of the research manifold. In Findings of the Association for Computational Linguistics: ACL 2022, pages 2340–2354, Dublin, Ireland. Association for Computational Linguistics.
 
 UNESCO Institute for Statistics. 2023. Education: Number of illiterates. Last consulted on 13 Feb 2024 07:49 UTC (GMT).
 
-Daan van Esch, Tamar Lucassen, Sebastian Ruder, Isaac Caswell, and Clara Rivera. 2022. Writing system and speaker metadata for 2,800+ language varieties. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 5035-5046.
+Daan van Esch, Tamar Lucassen, Sebastian Ruder, Isaac Caswell, and Clara Rivera. 2022. Writing system and speaker metadata for 2,800+ language varieties. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 5035–5046.
 
 World Bank. 2021. World development report 2021: Data for better lives.
 

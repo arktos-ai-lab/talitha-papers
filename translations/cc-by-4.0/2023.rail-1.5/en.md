@@ -170,57 +170,57 @@ This article forms part of a doctoral project completed at North-West University
 
 ## References
 
-Jonathan Anderson. 1983. Lix and Rix: Variations on a little-known readability index. Journal of Reading, 26(6):490-496.
+Jonathan Anderson. 1983. Lix and Rix: Variations on a little-known readability index. Journal of Reading, 26(6):490–496.
 
 Jaco Badenhorst and Febe De Wet. 2022. NCHLT auxiliary speech data for ASR technology development in South Africa. Data in Brief, 41:107860.
 
-Etienne Barnard, Marelie H Davel, Charl Van Heerden, Febe De Wet, and Jaco Badenhorst. 2014. The NCHLT corpus of the South African languages. In Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages, pages 194-200.
+Etienne Barnard, Marelie H Davel, Charl Van Heerden, Febe De Wet, and Jaco Badenhorst. 2014. The NCHLT corpus of the South African languages. In Proceedings of the 4th International Workshop Spoken Language Technologies for Under-resourced Languages, pages 194–200.
 
-Jeanne Gardner Barry and Timothy E Stevenson. 1975. Using a computer to calculate the Dale-Chall formula. Journal of Reading, 19:218-222.
+Jeanne Gardner Barry and Timothy E Stevenson. 1975. Using a computer to calculate the Dale-Chall formula. Journal of Reading, 19:218–222.
 
-Dolores Batinić, Sandra Birzer, and Heike Zinsmeister. 2016. Creating an extensible, levelled study corpus of Russian. In Proceedings of the 13th Conference on Natural Language Processing (KONVENS 2016), pages 37-43. Universität Bochum.
+Dolores Batinić, Sandra Birzer, and Heike Zinsmeister. 2016. Creating an extensible, levelled study corpus of Russian. In Proceedings of the 13th Conference on Natural Language Processing (KONVENS 2016), pages 37–43. Universität Bochum.
 
-Kiára Bendová. 2021. Using a parallel corpus to adapt the Flesch Reading Ease formula to Czech. Journal of linguistics, 72(2):477-487.
+Kiára Bendová. 2021. Using a parallel corpus to adapt the Flesch Reading Ease formula to Czech. Journal of linguistics, 72(2):477–487.
 
-Kiára Bendová and Silvie Cinková. 2021. Adaptation of classic readability metrics to Czech. In Proceedings of the International Conference on Text, Speech, and Dialogue: 24th International Conference, pages 159-171. Springer.
+Kiára Bendová and Silvie Cinková. 2021. Adaptation of classic readability metrics to Czech. In Proceedings of the International Conference on Text, Speech, and Dialogue: 24th International Conference, pages 159–171. Springer.
 
-RHM Brouwer. 1963. Onderzoek naar de leesmoeilijkheden van nederlands proza (Research into reading difficulty in Dutch prose). Pedagogische studiën, 40:454-464.
+RHM Brouwer. 1963. Onderzoek naar de leesmoeilijkheden van nederlands proza (Research into reading difficulty in Dutch prose). Pedagogische studiën, 40:454–464.
 
 Jeanne Sternlicht Chall and Edgar Dale. 1995. Readability revisited: The new Dale-Chall readability formula. Brookline Books.
 
-Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130-138.
+Sekgaila Chokoe. 2020. Spell it the way you like: The inconsistencies that prevail in the spelling of Northern Sotho loanwords. South African Journal of African Languages, 40(1):130–138.
 
-Kate Cockcroft. 2016. A comparison between verbal working memory and vocabulary in bilingual and monolingual South African school beginners: Implications for bilingual language assessment. International Journal of Bilingual Education and Bilingualism, 19(1):74-88.
+Kate Cockcroft. 2016. A comparison between verbal working memory and vocabulary in bilingual and monolingual South African school beginners: Implications for bilingual language assessment. International Journal of Bilingual Education and Bilingualism, 19(1):74–88.
 
 Meri Coleman and Ta Lin Liau. 1975. A computer readability formula designed for machine scoring. Journal of Applied Psychology, 60(2):283.
 
-Edgar Dale and Jeanne Sternlicht Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37-54.
+Edgar Dale and Jeanne Sternlicht Chall. 1948. A formula for predicting readability: Instructions. Educational research bulletin, pages 37–54.
 
-Thabo Ditsele. 2014. Why not use Sepitori to enrich the vocabularies of Setswana and Sepedi? Southern African Linguistics and Applied Language Studies, 32(2):215-228.
+Thabo Ditsele. 2014. Why not use Sepitori to enrich the vocabularies of Setswana and Sepedi? Southern African Linguistics and Applied Language Studies, 32(2):215–228.
 
-Hessel Douma. 1960. Readability of Dutch farm papers: a discussion and application of readability-formulas. Wageningen: Afdeling Sociologie en Sociografie van de Landbouwhogeschool, 17:433-470.
+Hessel Douma. 1960. Readability of Dutch farm papers: a discussion and application of readability-formulas. Wageningen: Afdeling Sociologie en Sociografie van de Landbouwhogeschool, 17:433–470.
 
 Bernardt Duvenhage. 2019. Short text language identification for under resourced languages. arXiv preprint arXiv:1911.07555.
 
-Roald Eiselen and Martin J Puttkamer. 2014. Developing text resources for ten South African languages. In Proceedings of the 9th International Conference on Language Resources and Evaluation, pages 3698-3703.
+Roald Eiselen and Martin J Puttkamer. 2014. Developing text resources for ten South African languages. In Proceedings of the 9th International Conference on Language Resources and Evaluation, pages 3698–3703.
 
 Rudolph Flesch. 1974. The art of readable writing, 2nd edition. Harper, New York.
 
-Valerio Franchina and Roberto Vacca. 1986. Adaptation of flesh readability index on a bilingual text written by the same author both in Italian and English languages. Linguaggi, 3:47-49.
+Valerio Franchina and Roberto Vacca. 1986. Adaptation of flesh readability index on a bilingual text written by the same author both in Italian and English languages. Linguaggi, 3:47–49.
 
 Laverne Carl Funk. 1968. The reading level of selected magazines as determined by the Dale-Chall readability formula. Ph.D. thesis, University of Minnesota: Minnesota.
 
 Martha Gauthier and Nathan Johnson. 2019. Identification and recommendations of readability tests for the evaluation of clinical outcome assessments. Value in Health, 22:s828.
 
-Anna Glazkova, Yury Egorov, and Maksim Glazkov. 2021. A comparative study of feature types for age-based text classification. In Analysis of Images, Social Networks and Texts: 9th International Conference, AIST 2020, Skolkovo, Moscow, Russia, October 15-16, 2020, Revised Selected Papers 9, pages 120-134. Springer.
+Anna Glazkova, Yury Egorov, and Maksim Glazkov. 2021. A comparative study of feature types for age-based text classification. In Analysis of Images, Social Networks and Texts: 9th International Conference, AIST 2020, Skolkovo, Moscow, Russia, October 15–16, 2020, Revised Selected Papers 9, pages 120–134. Springer.
 
-Revathi Gopal, Mahendran Maniam, Noor Alhusna Madzlan, Siti Shuhaida binti Shukor, and Kanmani Neelamegam. 2021. Readability formulas: An analysis into reading index of prose forms. Studies in English Language and Education, 8(3):972-985.
+Revathi Gopal, Mahendran Maniam, Noor Alhusna Madzlan, Siti Shuhaida binti Shukor, and Kanmani Neelamegam. 2021. Readability formulas: An analysis into reading index of prose forms. Studies in English Language and Education, 8(3):972–985.
 
-Aditi Sharma Grover, Gerhard B van Huyssteen, and Marthinus W Pretorius. 2010. The South African Human Language Technologies audit. In Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10), pages 2847-2850.
+Aditi Sharma Grover, Gerhard B van Huyssteen, and Marthinus W Pretorius. 2010. The South African Human Language Technologies audit. In Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10), pages 2847–2850.
 
-Aditi Sharma Grover, Gerhard Beukes. van Huyssteen, and Marthinus W. Pretorius. 2011. The South African Human Language Technology audit. Language resources and evaluation, 45:271-288.
+Aditi Sharma Grover, Gerhard Beukes. van Huyssteen, and Marthinus W. Pretorius. 2011. The South African Human Language Technology audit. Language resources and evaluation, 45:271–288.
 
-Robert Gunning. 1969. The fog index after twenty years. Journal of Business Communication, 6(2):3-13.
+Robert Gunning. 1969. The fog index after twenty years. Journal of Business Communication, 6(2):3–13.
 
 Georges Henry. 1975. Comment Mesurer La Lisibilite (How to Measure Readability). Labor, Brussels, Belgium.
 
@@ -228,62 +228,62 @@ Alexandra H Humphreys and Jere Thomas Humphreys. 2013. Reading difficulty levels
 
 Thomas Jakobsen and Thomas Skardal. 2007. Readability index. Report, Agder University.
 
-Liliane Kandel and Abraham Moles. 1958. Application de l'indice de Flesch à la langue française (Application of Flesch index to the French language). Cahiers Etudes De Radio-Télévision, 19(1958):253-274.
+Liliane Kandel and Abraham Moles. 1958. Application de l'indice de Flesch à la langue française (Application of Flesch index to the French language). Cahiers Etudes De Radio-Télévision, 19(1958):253–274.
 
 Peter J Kincaid, Robert P Fishburne Jr, Richard L Rogers, and Brad S Chissom. 1975. Derivation of new readability formulas (Automated Readability index, Fog count and Flesch Reading Ease formula) for navy enlisted personnel. Report, Defense Technical Information Center.
 
-Inge Kosch. 2013. An analysis of the oxford bilingual school dictionary: Northern Sotho and English (de schryver 2007). Lexikos, 23:611-627.
+Inge Kosch. 2013. An analysis of the oxford bilingual school dictionary: Northern Sotho and English (de schryver 2007). Lexikos, 23:611–627.
 
-Daleen Krige and Marianne Reid. 2017. A pilot investigation into the readability of Sesotho health information pamphlets. Communitas, 22:113-123.
+Daleen Krige and Marianne Reid. 2017. A pilot investigation into the readability of Sesotho health information pamphlets. Communitas, 22:113–123.
 
 Tshokolo J Makutoane. 2022. 'The people divided by a common language': The orthography of Sesotho in Lesotho, South Africa, and the implications for bible translation. HTS Teologiese Studies/Theological Studies, 78(1):9.
 
-Harry G Mc Laughlin. 1969. Smog grading-a new readability formula. Journal of reading, 12(8):639-646.
+Harry G Mc Laughlin. 1969. Smog grading-a new readability formula. Journal of reading, 12(8):639–646.
 
 Cindy McKellar. 2022. Autshumato Monolingual Sesotho Corpus. South African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/583 Accessed: 28 Jan 2023.
 
 Cindy Mckellar. 2023. Autshumato English-Sesotho Parallel Corpora. Southern African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/577 [Accessed: 6 Feb. 2023].
 
-Carmen Moors, Illana Wilken, Karen Calteaux, and Tebogo Gumede. 2018a. Human Language Technology audit 2018: Analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, pages 296-304.
+Carmen Moors, Illana Wilken, Karen Calteaux, and Tebogo Gumede. 2018a. Human Language Technology audit 2018: Analysing the development trends in resource availability in all South African languages. In Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists, pages 296–304.
 
 Carmen Moors, Illana Wilken, Tebogo Gumede, and Karen Calteaux. 2018b. Human Language Technology audit 2017/18. Technical report, CSIR Meraka Institute.
 
 Irina Vladimirovna Oborneva. 2006. Avtomatizirovannaya otsenka slozhnosti uchebnykh tekstov na osnove statisticheskikh parametrov (Automated estimation of complexity of educational texts on the basis of statistical parameters). Thesis, RAS Institut soderzhaniya i metodov obucheniya [RAS Institute of Content and Teaching Methods].
 
-Joao Palotti, Lorraine Goeuriot, Guido Zuccon, and Allan Hanbury. 2016. Ranking health web pages with relevance and understandability. In Proceedings of the 39th International ACM SIGIR conference on Research and Development in Information Retrieval, pages 965-968.
+Joao Palotti, Lorraine Goeuriot, Guido Zuccon, and Allan Hanbury. 2016. Ranking health web pages with relevance and understandability. In Proceedings of the 39th International ACM SIGIR conference on Research and Development in Information Retrieval, pages 965–968.
 
 Romana Kabir Piu, Kazi Rayed Hossain, Noor Hossain Sabab, and Rakib Bin Mannan Ar Rafi. 2020. Hatred Message Identification using DistilBERT. Ph.D. thesis, United International University.
 
-Elizabeth Pretorius, Nompumelelo Mohohlwane, and Nicholas Spaull. 2020. Investigating the comprehension iceberg: Developing empirical benchmarks for early-grade reading in agglutinating African languages. South African Journal of Childhood Education, 10(1):1-14.
+Elizabeth Pretorius, Nompumelelo Mohohlwane, and Nicholas Spaull. 2020. Investigating the comprehension iceberg: Developing empirical benchmarks for early-grade reading in agglutinating African languages. South African Journal of Childhood Education, 10(1):1–14.
 
-Elizabeth J Pretorius and Lieke Stoffelsma. 2017. How is their word knowledge growing? Exploring grade 3 vocabulary in South African township schools. South African Journal of Childhood Education, 7(1):1-13.
+Elizabeth J Pretorius and Lieke Stoffelsma. 2017. How is their word knowledge growing? Exploring grade 3 vocabulary in South African township schools. South African Journal of Childhood Education, 7(1):1–13.
 
-Marianne Reid, Mariatte Neil, and Edgar Janse Van Rensburg-Bonthuyzen. 2019. Development of a Sesotho health literacy test in a South African context. African Journal of Primary Health Care and Family Medicine, 11(1):1-13.
+Marianne Reid, Mariatte Neil, and Edgar Janse Van Rensburg-Bonthuyzen. 2019. Development of a Sesotho health literacy test in a South African context. African Journal of Primary Health Care and Family Medicine, 11(1):1–13.
 
-Jabulani Sibanda and Jean Baxen. 2016. Determining ESL learners' vocabulary needs from a textbook corpus: Challenges and prospects. Southern African Linguistics and Applied Language Studies, 34(1):57-70.
+Jabulani Sibanda and Jean Baxen. 2016. Determining ESL learners' vocabulary needs from a textbook corpus: Challenges and prospects. Southern African Linguistics and Applied Language Studies, 34(1):57–70.
 
-Johannes Sibeko and Mmasibidi Setaka. 2022. An overview of Sesotho BLARK content. Journal of Digital Humanities Association of South Africa, 4(2):1-11.
+Johannes Sibeko and Mmasibidi Setaka. 2022. An overview of Sesotho BLARK content. Journal of Digital Humanities Association of South Africa, 4(2):1–11.
 
 Johannes Sibeko and Menno Van Zaanen. 2022a. Final year high school examination texts of South African home and first additional language subjects. Southern African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/568 [accessed: 29 dec. 2022].
 
 Johannes Sibeko and Menno Van Zaanen. 2022b. Sesotho syllabification systems. Southern African Centre for Digital Language Resources. Available at: https://repo.sadilar.org/handle/20.500.12185/555 [accessed: 3 jan 2023].
 
-Manjira Sinha, Sakshi Sharma, Tirthankar Dasgupta, and Anupam Basu. 2012. New readability measures for Bangla and Hindi texts. In Proceedings of COLING 2012, pages 1141-1151. Association for Computational Linguistics.
+Manjira Sinha, Sakshi Sharma, Tirthankar Dasgupta, and Anupam Basu. 2012. New readability measures for Bangla and Hindi texts. In Proceedings of COLING 2012, pages 1141–1151. Association for Computational Linguistics.
 
 Edgar A Smith and R.J Senter. 1967. Automated readability index. University of Cincinnati, Ohio.
 
 Leonard P Stocker. 1971. Increasing the precision of the Dale-Chall readability formula. Reading Improvement, 8(3):87.
 
-Lieke Stoffelsma. 2019a. English vocabulary exposure in South African township schools: Pitfalls and opportunities. Reading & Writing-Journal of the Reading Association of South Africa, 10(1):1-10.
+Lieke Stoffelsma. 2019a. English vocabulary exposure in South African township schools: Pitfalls and opportunities. Reading & Writing-Journal of the Reading Association of South Africa, 10(1):1–10.
 
-Lieke Stoffelsma. 2019b. From 'sheep' to 'amphibian': English vocabulary teaching strategies in South African township schools. South African Journal of Childhood Education, 9(1):1-10.
+Lieke Stoffelsma. 2019b. From 'sheep' to 'amphibian': English vocabulary teaching strategies in South African township schools. South African Journal of Childhood Education, 9(1):1–10.
 
-Elsabe Taljard. 2008. Terminology practice in a non-standardized environment: A case study. In Proceedings of the XIII EURALEX International Congress (Barcelona, 15-19 July 2008), pages 1073-1080.
+Elsabe Taljard. 2008. Terminology practice in a non-standardized environment: A case study. In Proceedings of the XIII EURALEX International Congress (Barcelona, 15-19 July 2008), pages 1073–1080.
 
-Marthie Van der Walt, Kobus Maree, and Suria Ellis. 2008. A mathematics vocabulary questionnaire for use in the intermediate phase. South African Journal of Education, 28(4):489-504.
+Marthie Van der Walt, Kobus Maree, and Suria Ellis. 2008. A mathematics vocabulary questionnaire for use in the intermediate phase. South African Journal of Education, 28(4):489–504.
 
-Phillip Van Oosten, Dries Tanghe, and Véronique Hoste. 2010. Towards an improved methodology for automated readability prediction. In Proceedings of the 7th Conference on International Language Resources and Evaluation (LREC 2010), pages 775-782. European Language Resources Association (ELRA).
+Phillip Van Oosten, Dries Tanghe, and Véronique Hoste. 2010. Towards an improved methodology for automated readability prediction. In Proceedings of the 7th Conference on International Language Resources and Evaluation (LREC 2010), pages 775–782. European Language Resources Association (ELRA).
 
-Carien Wilsenach and Maxine Schaefer. 2022. Development and initial validation of productive vocabulary tests for isiZulu, Siswati and English in South Africa. Language Testing, pages 567--592.
+Carien Wilsenach and Maxine Schaefer. 2022. Development and initial validation of productive vocabulary tests for isiZulu, Siswati and English in South Africa. Language Testing, pages 567—-592.
 
-Xin Yan, Dawei Song, and Xue Li. 2006. Concept-based document readability in domain specific information retrieval. In Proceedings of the 15th ACM international conference on Information and knowledge management, pages 540-549.
+Xin Yan, Dawei Song, and Xue Li. 2006. Concept-based document readability in domain specific information retrieval. In Proceedings of the 15th ACM international conference on Information and knowledge management, pages 540–549.

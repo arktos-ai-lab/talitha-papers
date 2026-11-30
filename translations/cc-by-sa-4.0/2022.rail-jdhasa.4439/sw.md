@@ -1,4 +1,4 @@
-> Machine translation (sw) of "A Lexical database of Malagasy adjectives" by Joro Ranaivoarison, https://upjournals.up.ac.za/index.php/dhasa/article/view/4439, licensed Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, madlad-7b, qwen3.6-27b, rescue-deepseek-v4-pro, rescue-qwen3.5-397b); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
+> Machine translation (sw) of "A Lexical database of Malagasy adjectives" by Joro Ranaivoarison, https://upjournals.up.ac.za/index.php/dhasa/article/view/4439, licensed Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-deepseek-v4-pro, glossary, qwen3.6-27b, rescue-deepseek-v4-pro, rescue-qwen3.5-397b); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
 
 ## Hifadhidata ya leksikoni ya vivumishi vya Kimalagasi
 
@@ -21,7 +21,7 @@ hifadhidata ya kileksika, Kimalagasi, kivumishi, unyambulishaji, uundaji wa mane
 
 Utafiti huu unafanyika katika muktadha wa ujenzi wa rasilimali ya jumla ya lugha ya Kimalagasi, na unazingatia vivumishi. Rasilimali hii inaendelea kujengwa na lazima irekebishwe na kurutubishwa.
 
-Hifadhidata imeundwa ili itumiwe na programu za kuchakata lugha. Lengo hili linahitaji kiwango cha juu cha ushabaha na urasimishaji. Tuliazima kanuni za kimbinu kutoka kwa miradi iliyofanikiwa na tukatumia Unitex/GramLab (Paumier, 2003), jukwaa la Programu huria, linalopatikana bure la kuchakata lugha ambalo pia linatoa utendaji wa kujenga rasilimali za lugha.
+Hifadhidata imeundwa ili itumiwe na programu za kuchakata lugha. Lengo hili linahitaji kiwango cha juu cha ushabaha na urasimishaji. Tuliazima kanuni za kimbinu kutoka kwa miradi iliyofanikiwa na tukatumia Unitex/GramLab (Paumier, 2003), jukwaa la programu huria, linalopatikana bure la kuchakata lugha ambalo pia linatoa utendaji wa kujenga rasilimali za lugha.
 
 Ikilinganishwa na sarufi ya jadi na kazi za awali za wanaisimu kuhusu vivumishi, tunatofautisha vivumishi katika maana ya kawaida na maumbo ya vivumishi ya aina nyingine za maneno (katika kesi hii, nomino).
 
@@ -29,7 +29,7 @@ Sehemu inayofuata inatoa taarifa za jumla kuhusu vivumishi katika Kimalagasi. Se
 
 ## 2 Vivumishi katika Kimalagasi
 
-Fasili zisizotegemea lugha za vivumishi, k.m. "neno linalotumika katika uainishaji wa kisarufi wa maneno kurejelea seti kuu ya vipashio vinavyobainisha sifa za nomino" (Crystal, 2008: 11), zinafaa kwa Kimalagasi, lakini si sahihi vya kutosha, kwa mfano, kutofautisha vivumishi na vitenzi vyenye kiambishi awali m-. Kwa jambo hilo, tunafuata Rajaona (1972: 404) na Ralalaoherivony (1995) ambao huweka mpaka kwa kutumia kigezo kifuatacho: vitenzi vina maumbo katika sauti ya kimazingira, ilhali vivumishi havina. Rejea Rajaona (1972: 521), Keenan & Polinski (1998: 609), Dalrymple et al. (2005) kuhusu sauti ya kimazingira. Kwa hiyo, mandèha "tembea", mandrày "chukua" ni vitenzi kwa sababu maumbo ya kimazingira andehánana, andráisana yanatumika; na vipengele kama m-a-kòtroka, màtotra ni vivumishi kwa sababu maumbo ya kimazingira *akotróhana, *atórana hayajathibitishwa. (Lafudhi za kimaandishi katika Kimalagasi ni za hiari na zinaonyesha mkazo.)
+Fasili zisizotegemea lugha za vivumishi, k.m. "neno linalotumika katika uainishaji wa kisarufi wa maneno kurejelea seti kuu ya vipashio vinavyobainisha sifa za nomino" (Crystal, 2008: 11), zinafaa kwa Kimalagasi, lakini si sahihi vya kutosha, kwa mfano, kutofautisha vivumishi na vitenzi vyenye kiambishi awali m-. Kwa jambo hilo, tunafuata Rajaona (1972: 404) na Ralalaoherivony (1995) ambao huweka mpaka kwa kutumia kigezo kifuatacho: vitenzi vina maumbo katika sauti ya kimazingira, ilhali vivumishi havina. Rejea Rajaona (1972: 521), Keenan & Polinski (1998: 609), Dalrymple et al. (2005) kuhusu sauti ya kimazingira. Kwa hiyo, mandèha "tembea", mandrày "chukua" ni vitenzi kwa sababu maumbo ya kimazingira andehánana, andráisana yanatumika; na vipengele kama makòtroka, màtotra ni vivumishi kwa sababu maumbo ya kimazingira *akotróhana, *atórana hayajathibitishwa. (Lafudhi za kimaandishi katika Kimalagasi ni za hiari na zinaonyesha mkazo.)
 
 Sehemu hii inaripoti juu ya unyambulishaji wa vivumishi na juu ya tofauti kati ya vivumishi vinavyotokana na nomino na vivumishi vilivyonyambulishwa kutoka kwa nomino.
 
@@ -73,7 +73,7 @@ kuhusu a- katika m-a-tètika "mara kwa mara" , kutoka tètika "uchoraji wa mapam
 
 kuhusu m- katika m-èndrika "inayofaa, sahihi, yenye kustahili", kutoka èndrika "uso, mfano, sura", m- ni ya uundaji wa maneno, lakini katika m-ànitra "yenye harufu nzuri", kutoka hànitra "harufu nzuri", m- ni ya unyambulishaji.
 
-Kwa hiyo, wakati wa ujenzi wa rasilimali, tunakabiliwa na maamuzi magumu katika kuainisha vivumishi vya kimajina kama vilivyonyambuliwa au vilivyonyambulishwa, hasa wakati kiambishi awali kinachounda kivumishi ni m-. Katika hali kama hizo, tunachanganua kivumishi kama umbo lililonyambulishwa la nomino tu wakati tunapotambua jozi ya miundo ya kisintaksia kama vile Misy hànitra N<sub>0</sub> "N0 ina harufu" = M-ànitra N<sub>0</sub> "N0 ina harufu nzuri" , ambapo mìsy "kuna" au mànana "kuwa na" ni kitenzi saidizi (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), na N<sub>0</sub> ni nomino ya kiima inayokubalika. Katika kisa cha m-ày "inawaka moto", m-àfy "ngumu", mtawalia kutoka hày "kuungua", hàfy "ugumu", hakuna jozi kama hizo za miundo ya kisintaksia, kwa kuwa muundo wa nomino hautumiki:
+Kwa hiyo, wakati wa ujenzi wa rasilimali, tunakabiliwa na maamuzi magumu katika kuainisha vivumishi vya kimajina kama vilivyonyambuliwa au vilivyonyambulishwa, hasa wakati kiambishi awali kinachounda kivumishi ni m-. Katika hali kama hizo, tunachanganua kivumishi kama umbo lililonyambulishwa la nomino tu wakati tunapotambua jozi ya miundo ya kisintaksia kama vile Misy hànitra N<sub>0</sub> "N0 ina harufu" = Mànitra N<sub>0</sub> "N0 ina harufu nzuri" , ambapo mìsy "kuna" au mànana "kuwa na" ni kitenzi saidizi (Ranaivoson, 1996; Lakoarisoa et al., 2011; Jaozandry, 2014; Hamitramalala, 2017), na N<sub>0</sub> ni nomino ya kiima inayokubalika. Katika kisa cha m-ày "inawaka moto", m-àfy "ngumu", mtawalia kutoka hày "kuungua", hàfy "ugumu", hakuna jozi kama hizo za miundo ya kisintaksia, kwa kuwa muundo wa nomino hautumiki:
 
 p03-patch01.png
 
@@ -93,7 +93,7 @@ Rasilimali lazima ziweze kusomeka, ili ziweze kusasishwa.
 
 Hatimaye, njia za unyambulishaji zinafafanuliwa kwa uwazi, ili maumbo yaliyonyambulishwa ya shina yaweze kuzalishwa kiotomatiki. Njia ya unyambulishaji ni seti ya mabadiliko ya kimofolojia yanayopitiwa na shina ili kuzalisha maumbo yake yaliyonyambulishwa. Viingizi kadhaa vya kileksika vinaweza kushiriki njia ileile ya unyambulishaji, kama vile ring na sing katika Kiingereza. Mbinu hiyo inahitaji kwamba njia za unyambulishaji zifafanuliwe kwa kujitegemea, ili kuepuka kujenga daraja la kanuni za jumla na kanuni za kipekee, kwa kuwa daraja kama hizo kwa kawaida ni ngumu kudumisha baadaye, wakati hifadhidata inapopitia masasisho. Kwa kuwa kila modi ya unyambulishaji ni huru, kusasisha moja hakuhitaji kusasisha nyingine. Kwa hiyo, tunakabidhi kitambulishi kwa kila modi ya unyambulishaji na tunaweka alama katika kila ingizo la kamusi kitambulishi cha aina ya unyambulishaji unaotumika. Hivyo, kujua ikiwa kanuni fulani inafaa katika ingizo la kileksika hakumaanishi kuitumia. Hii inatofautiana na mofolojia ya ngazi mbili (Koskenniemi, 1983), ambapo wigo wa kanuni umesimbwa katika kanuni, hivyo kujua kama ingizo la kileksika linaathiriwa na badiliko katika kanuni kunahitaji kutumia matoleo yote mawili ya kanuni hiyo. Zaidi ya hayo, kanuni za ngazi mbili zimepangwa kwa mpangilio, hivyo kujua kama ingizo la kileksika linaathiriwa na badiliko katika mpangilio wa kanuni kunahitaji kutumia matoleo yote mawili ya kanuni zote. Sifa hizi ni vizuizi vya kiutendaji kwa usasishaji, marekebisho na upanuzi wa hifadhidata za ngazi mbili.
 
-Hivyo, mbinu yetu inasimba uzalishaji wa maumbo yaliyonyambulika kutoka kwenye mashina yake, ikitoa kiungo rasmi kati yake, kwa mfano, kati ya sing na singing katika Kiingereza. Hata hivyo, mkabala huo haufanyi vivyo hivyo kati ya viambajengo na misingi yake, kama speak na speech, kwa kuwa hitilafu za semantiki na kisintaksia hupunguza matumizi yanayowezekana ya uzalishaji huo. Hivyo, maneno yaliyotokana kama vile m-èndrika "faana, stahiki, anayestahili", m-i-kodiadìa "mkubwa na mnene (wa mtoto)" husimbwa kama mashina.
+Hivyo, mbinu yetu inasimba uzalishaji wa maumbo yaliyonyambulika kutoka kwenye mashina yake, ikitoa kiungo rasmi kati yake, kwa mfano, kati ya sing na singing katika Kiingereza. Hata hivyo, mkabala huo haufanyi vivyo hivyo kati ya viambajengo na misingi yake, kama speak na speech, kwa kuwa hitilafu za semantiki na kisintaksia hupunguza matumizi yanayowezekana ya uzalishaji huo. Hivyo, maneno yaliyotokana kama vile me`ndrika "inafaa, stahiki, anayestahili", m-i-kodiadi`a "mkubwa na mnene (wa mtoto)" husimbwa kama mashina.
 
 Mbinu ya Gross, iliyobuniwa kwa ajili ya lugha za unyambulishaji, imepanuliwa kwa lugha za uambishaji (Berlocher et al., 2006; Ranaivoarison et al., 2013) kwa kutofautisha viwango viwili vya mabadiliko ya kimofolojia:
 
@@ -155,7 +155,7 @@ Sasa tutaeleza rasilimali nyingine za maingizo ya kileksika ya vivumishi, na kis
 
 ## 5 Usimbaji wa viingizi vya kileksika vya vivumishi
 
-Vivumishi vya msingi kama vile àntitra "mzee", àvo "juu", na vivumishi vilivyotokana kama vile makìkitra "ameamua", m-a-kòtroka "joto" vyote vimeandikwa katika orodha ya maneno kama vivumishi bila kutofautisha.
+Vivumishi vya msingi kama vile àntitra "mzee", àvo "juu", na vivumishi vilivyotokana kama vile makìkitra "ameamua", makòtroka "joto" vyote vimesimbwa katika hifadhidata ya kileksika kama maingizo ya vivumishi bila kutofautisha.
 
 Tunaripoti juu ya vipengele tofauti vya nyenzo hii: viingizo vya kileksika na grafu za uambishaji, na tunataja mofimu kuu za unyambulishaji na uambishaji za viingizo vya vivumishi.
 
@@ -171,7 +171,7 @@ Kielelezo 3: Nyenzo ya viingizo vya vivumishi.
 
 Grafu za uambishaji hubainisha ni michanganyiko ipi ya mofimu za kisarufi na za kileksika inayounda maumbo yaliyonyambulishwa ya vivumishi. Katika hali ya sasa ya hifadhidata ya kileksika, grafu za uambishaji huzingatia viambishi awali vya wakati m-:n-:h-, lakini bado si viambishi vya amri.
 
-Chukua kwa mfano lemma m-arènina "kiziwi", makàka "pana". m- mwanzoni ni kiambishi awali cha wakati uliopo, kwa hiyo mashina ni arènina, akàka, ambayo yanazalishwa na grafu ya alomofia iliyotambuliwa katika viingizo vyao. Grafu ya uambishaji "ad1" (Kielelezo 4) hubainisha kwamba shina hili huchukua viambishi awali vitatu vya wakati.
+Chukua kwa mfano lemma marènina "kiziwi", makàka "pana". m- mwanzoni ni kiambishi awali cha wakati uliopo, kwa hiyo mashina ni arènina, akàka, ambayo yanazalishwa na grafu ya alomofia iliyotambuliwa katika viingizo vyao. Grafu ya uambishaji "ad1" (Kielelezo 4) hubainisha kwamba shina hili huchukua viambishi awali vitatu vya wakati.
 
 p06-02.png
 
@@ -227,7 +227,7 @@ p07-02.png
 
 Kielelezo 5: Rasilimali ya maumbo ya vivumishi yaliyonyambulishwa ya nomino.
 
-Hii inatofautiana na m-arènina "kiziwi", kilichochanganuliwa kama m-arènina katika Kifungu kidogo cha 5.2: kwa kuwa m-arènina ni lemma ya kivumishi, hakina kiambishi awali chochote cha unyambulishaji wa vivumishi, na a ya kwanza ni sehemu ya shina. Kwa hivyo, grafu za uambishaji kwa maumbo ya vivumishi ya nomino ni tofauti na zile za viingizo vya vivumishi.
+Hii inatofautiana na marènina "kiziwi", kilichochanganuliwa kama m-arènina katika Kifungu kidogo cha 5.2: kwa kuwa marènina ni lemma ya kivumishi, hakina kiambishi awali chochote cha unyambulishaji wa vivumishi, na a ya kwanza ni sehemu ya shina. Kwa hivyo, grafu za uambishaji kwa maumbo ya vivumishi ya nomino ni tofauti na zile za viingizo vya vivumishi.
 
 ## 6.2 Grafu za uambishaji
 
@@ -257,7 +257,7 @@ Jedwali 5: Mofimu za unyambulishaji za vivumishi
 
 p08-01.png
 
-Kiambishi awali cha unyambulishaji wa kivumishi m- kinatokea katika maneno kama màizina "yenye giza" kutoka àizina "giza" , m-ànitra "yenye harufu nzuri" kutoka hànitra "harufu nzuri" : katika maumbo haya, hakichukui dhima ya kiambishi awali cha wakati. Vinaunda wakati ujao wa kisintaksia kwa ho.
+Kiambishi awali cha unyambulishaji wa kivumishi m- kinatokea katika maneno kama màizina "yenye giza" kutoka àizina "giza" , mànitra "yenye harufu nzuri" kutoka hànitra "harufu nzuri" : katika maumbo haya, hakichukui dhima ya kiambishi awali cha wakati. Vinaunda wakati ujao wa kisintaksia kwa ho.
 
 ## 7 Majaribio
 
@@ -293,7 +293,7 @@ Kielelezo 9: Uzalishaji wa vivumishi
 
 ## 8 Hitimisho
 
-Tulielezea hifadhidata ya kileksika ya vivumishi vya Kimalagasi inayojengwa. Maudhui ya rasilimali yanategemea uchambuzi wa lugha, huku tukizingatia tahadhari za kimbinu zinazohusika. Tunatofautisha kati ya vivumishi katika maana ya kawaida na maumbo ya vivumishi ya nomino. Hifadhidata inaweza kutumika na programu za usindikaji wa lugha. Rasilimali inaruhusu uchambuzi wa kimorfolojia na uundaji wa sifa. Haikomei kwenye maumbo ya vivumishi yanayotokea katika mkusanyiko wa matini, bali inazingatia umahiri wetu kama mzungumzaji asilia na mapokeo ya kisarufi.
+Tulielezea hifadhidata ya kileksika ya vivumishi vya Kimalagasi inayojengwa. Maudhui ya rasilimali yanategemea uchambuzi wa lugha, huku tukizingatia tahadhari za kimbinu zinazohusika. Tunatofautisha kati ya vivumishi katika maana ya kawaida na maumbo ya vivumishi ya nomino. Hifadhidata inaweza kutumika na programu za usindikaji wa lugha. Rasilimali inaruhusu uchambuzi wa kimorfolojia na uundaji wa sifa. Haikomei kwenye maumbo ya vivumishi yanayotokea katika korasi ya matini, bali inazingatia umahiri wetu kama mzungumzaji asilia na mapokeo ya kisarufi.
 
 Utafiti huu una matumizi kadhaa yanayowezekana. Matokeo yake yanaweza kutumiwa katika vitabu vya kiada vya sarufi kuelezea unyambulishaji wa vivumishi vya Kimalagasi. Wanaisimu wanaweza kuzitumia kuanzisha maswali kwa ajili ya mipangilio ya kisarufi iliyo na vivumishi, kwa mfano, virai nomino. Hatimaye, hifadhidata za kileksika huondoa vizuizi kwa ujenzi wa programu za kompyuta za kuchakata lugha.
 
@@ -311,7 +311,7 @@ Catz, I & Catz, S 2017, Standard Malagasy Grammar & List of 410+ Common Verb Con
 
 Crystal, D 2008, A dictionary of linguistics and phonetics, UK, Blackwell.
 
-Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83-94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
+Dalrymple, M, Liakata, M & Mackie, L 2005, "A Two-level Morphology of Malagasy " , Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation, pages 83–94, Taipei, Taiwan, R.O.C, Institute of Linguistics, Academia Sinica.
 
 Elia, A 1978 "Pour un lexique-grammaire de la langue italienne : les complétives objet" , Lingvisticae Investigationes 2 ( 2), pp. 233-276.
 

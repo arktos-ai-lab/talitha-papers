@@ -20,7 +20,7 @@ LACITO, CNRS
 
 ## Résumé
 
-Cet article décrit le SpeechReporting Corpus, une collection en ligne de corpus annotés pour une gamme de phénomènes de discours. Les corpus contiennent des contes populaires de 7 langues ouest-africaines moins étudiées. Outre sa valeur pour la linguistique théorique, en particulier pour l'étude du discours rapporté, la base de données est une ressource importante pour la préservation du patrimoine culturel immatériel des langues minoritaires et le développement et la mise à l'essai d'outils informatiques applicables à plusieurs langues.
+Cet article décrit le SpeechReporting Corpus, une collection en ligne de corpus annotés pour une gamme de phénomènes de discours. Les corpus contiennent des contes populaires de 7 langues ouest-africaines moins étudiées. Outre sa valeur pour la linguistique théorique, en particulier pour l'étude de la parole rapportée, la base de données est une ressource importante pour la préservation du patrimoine culturel immatériel des langues minoritaires et le développement et la mise à l'essai d'outils informatiques applicables à plusieurs langues.
 
 ## 1 Introduction
 
@@ -32,7 +32,7 @@ L'article est structuré comme suit: dans la section 2, nous discutons des raiso
 
 ## 2 Les traditions de narration ouest-africaines
 
-Dans les sociétés rurales traditionnelles d'Afrique de l'Ouest, le sentiment aigu de perte est lié au rôle décroissant joué par les pratiques de discours culturellement significatives: même dans les communautés qui conservent l'organisation sociale et l'économie traditionnelles, les pratiques culturelles occidentales modernes s'infiltrent dans la vie quotidienne avec de nouvelles formes de divertissement (télévision, émissions de radio) et d'éducation (école obligatoire de style occidental). Sous la pression de ces nouvelles pratiques, les formes traditionnelles de transmission des connaissances - y compris les techniques de narration et d'instruction - deviennent insignifiantes, et peuvent éventuellement tomber en désuétude.
+Dans les sociétés rurales traditionnelles d'Afrique de l'Ouest, le sentiment aigu de perte est lié au rôle décroissant joué par les pratiques de discours culturellement significatives: même dans les communautés qui conservent l'organisation sociale et l'économie traditionnelles, les pratiques culturelles occidentales modernes s'infiltrent dans la vie quotidienne avec de nouvelles formes de divertissement (télévision, émissions de radio) et d'éducation (école obligatoire de style occidental). Sous la pression de ces nouvelles pratiques, les formes traditionnelles de transmission des connaissances — y compris les techniques de narration et d'instruction — perdent de leur importance et peuvent éventuellement tomber en désuétude.
 
 Dans de nombreuses communautés locales à travers l'Afrique, la narration d'histoires est bien plus qu'un passe-temps favori. Considéré comme un élément essentiel du patrimoine culturel, il sert de moyen central pour la transmission du savoir culturel. Les traditions de narration ont accumulé des techniques linguistiques particulières qui répondent aux besoins de pratiques spécifiques de production et de performance textuelles. Au fur et à mesure que les traditions de narration disparaissent avec les générations plus âgées de locuteurs, elles emportent avec elles une gamme d’outils linguistiques sur lesquels reposaient ces techniques spécialisées (Nikitina, 2018).
 
@@ -100,7 +100,7 @@ Figure 2: Exemple de recherche dans Tsakorpus, une phrase en Bandial (Jóola Eeg
 
 p04-02.png
 
-Le corpus en ligne contient toutes les langues présentes dans la base de données Discourse reporting. Lors de la recherche dans les corpus, l'utilisateur peut choisir entre sélectionner une langue spécifique et rechercher dans tous les sous-corpus linguistiques en même temps. Dans ce dernier cas, la requête de recherche doit inclure une annotation uniforme dans les sous-corpus. Cela inclut l'annotation du discours rapporté (voir Section 5) et les étiquettes de partie du discours au format UD (de Marneffe et al., 2021).
+Le corpus en ligne contient toutes les langues présentes dans la base de données Discourse reporting. Lors de la recherche dans les corpus, l'utilisateur peut choisir entre sélectionner une langue spécifique et rechercher dans tous les sous-corpus linguistiques simultanément. Dans ce dernier cas, la requête de recherche doit inclure une annotation qui soit uniforme dans les sous-corpus. Cela inclut l'annotation du discours rapporté (voir Section 5) et les étiquettes de partie du discours au format UD (de Marneffe et al., 2021).
 
 Actuellement, l'interface du corpus est disponible en anglais et en russe. L'interface française est en cours de construction.
 
@@ -108,7 +108,7 @@ Actuellement, l'interface du corpus est disponible en anglais et en russe. L'int
 
 Les utilisateurs cibles du SpeechReporting Corpus sont les linguistes et les anthropologues qui s'intéressent aux récits traditionnels.
 
-Outre les usages académiques, ce corpus est une source précieuse de matériaux pour les communautés linguistiques afin de maintenir leurs langues et leurs traditions linguistiques vivantes ; d'abord, en ayant simplement un accès en ligne aux sessions d'enregistrement de narration de certains de leurs contes populaires. De plus, nous produisons des matériaux, tels que des livres d'histoires, que les communautés peuvent utiliser à des fins éducatives. De plus, notre projet a reçu un financement supplémentaire du programme Humanités Numériques et Science Ouverte de la Sorbonne Nouvelle à Paris pour produire des vidéos YouTube animées des contes folkloriques enregistrés et les diffuser parmi les communautés linguistiques et un public plus large.
+Outre les usages académiques, ce corpus est une source précieuse de matériaux pour les communautés linguistiques afin de maintenir leurs langues et leurs traditions linguistiques vivantes ; d'abord, en ayant simplement un accès en ligne aux sessions d'enregistrement de narration de certains de leurs contes populaires. De plus, nous créons des supports, tels que des livres d'histoires, que les communautés peuvent utiliser à des fins éducatives. De plus, notre projet a reçu un financement supplémentaire du programme Humanités Numériques et Science Ouverte de la Sorbonne Nouvelle à Paris pour produire des vidéos YouTube animées des contes folkloriques enregistrés et les diffuser parmi les communautés linguistiques et un public plus large.
 
 En outre, la disponibilité de données linguistiques annotées en libre accès des langues africaines minoritaires est importante pour le développement de technologies basées sur l'apprentissage automatique, qui sous-représentent actuellement ces langues.
 
@@ -142,21 +142,21 @@ L’interdisciplinarité est un autre défi : le type de données qui convient �
 
 ## Références
 
-Chukwuma Azuonye. 1999. Igbo stories and storytelling. Traditional Storytelling Today: An International Sourcebook, pages 33-40.
+Chukwuma Azuonye. 1999. Igbo stories and storytelling. Traditional Storytelling Today: An International Sourcebook, pages 33–40.
 
 Mellonee Victoria Burnim. 1976. Songs in Mende Folktales. Madison: University of Wisconsin.
 
-Christian Chanard. 2015. ELAN-CorpA: Lexicon-aided annotation in ELAN. In Corpus-based Studies of Lesser-described Languages, pages 311-332. John Benjamins.
+Christian Chanard. 2015. ELAN-CorpA: Lexicon-aided annotation in ELAN. In Corpus-based Studies of Lesser-described Languages, pages 311–332. John Benjamins.
 
 Christian Chanard. 2019. ELAN Tools: Python tools for ELAN. Online access: https://llacan.cnrs.fr/res_manuels_en.php, last accessed 13/02/2023.
 
-Donald J Cosentino. 1980. Lele Gbomba and the style of Mende baroque. African Arts, 13(3):54-55.
+Donald J Cosentino. 1980. Lele Gbomba and the style of Mende baroque. African Arts, 13(3):54–55.
 
-Marie-Catherine de Marneffe, Christopher D. Manning, Joakim Nivre, and Daniel Zeman. 2021. Universal Dependencies. Computational Linguistics, 47(2):255-308.
+Marie-Catherine de Marneffe, Christopher D. Manning, Joakim Nivre, and Daniel Zeman. 2021. Universal Dependencies. Computational Linguistics, 47(2):255–308.
 
 Ruth Finnegan. 1967. Limba stories and story-telling. Oxford: Clarendon Press.
 
-Ruth Finnegan. 1970. A note on oral tradition and historical evidence. History and Theory, 9(2):195-201.
+Ruth Finnegan. 1970. A note on oral tradition and historical evidence. History and Theory, 9(2):195–201.
 
 Ruth Finnegan. 1977. Oral poetry: Its nature, significance and social context.
 
@@ -164,15 +164,15 @@ Ruth Finnegan. 2007. The oral and beyond: doing things with words in Africa. Jam
 
 Ruth Finnegan. 2012. Oral literature in Africa. Open Book Publishers.
 
-Ken Hale. 1992. Endangered languages: On endangered languages and the safeguarding of diversity. language, 68(1):1-42.
+Ken Hale. 1992. Endangered languages: On endangered languages and the safeguarding of diversity. language, 68(1):1–42.
 
 John Hatton. 2013. Saymore: Language documentation productivity [Computer software].
 
-Gordon Innes. 1965. The function of the song in Mende folktales. Sierra Leone Language Review, 4:54-63.
+Gordon Innes. 1965. The function of the song in Mende folktales. Sierra Leone Language Review, 4:54–63.
 
 n.a. 2022. ELAN (Version 6.4) [Computer software].
 
-Tatiana Nikitina. 2018. When linguists and speakers do not agree: The endangered grammar of verbal art in West Africa. Journal of Linguistic Anthropology, pages 197-220.
+Tatiana Nikitina. 2018. When linguists and speakers do not agree: The endangered grammar of verbal art in West Africa. Journal of Linguistic Anthropology, pages 197–220.
 
 Tatiana Nikitina, Ekaterina Aplonova, Abbie Jordanoska, Izabela andHantgan-Sonko, Guillaume Guitang, Olga Kuznetsova, Elena Perekhvalskaya, and Lacina Silué. 2022. The speechreporting corpus: Discourse reporting in storytelling.
 
@@ -182,4 +182,4 @@ Harold Scheub. 1985. A review of African oral traditions and literature. African
 
 Han Sloetjes and Peter Wittenburg. 2008. Annotation by category-ELAN and ISO DCR. In 6th international Conference on Language Resources and Evaluation (LREC 2008).
 
-Stef Spronck and Tatiana Nikitina. 2019. Reported speech forms a dedicated syntactic domain. Linguistic Typology, 23:119-159.
+Stef Spronck and Tatiana Nikitina. 2019. Reported speech forms a dedicated syntactic domain. Linguistic Typology, 23:119–159.

@@ -136,7 +136,7 @@ Power relations are evident in the selected concordance lines above (see Table 3
 
 Power relations are discursive, and discourse in itself constitutes society and culture, are evident in this excerpt, where cattle are represented as a sign of power and wealth in traditional Zulu society. It is also evident in the concordances in line 16 that cattle have a transactional value akin to contemporary monetary value.
 
-It is clear from the collocates in Table 3 that izinkomo (cattle) are associated with the brute, imperial power of seizing cattle (cf. line 3). Izinkomo are also associated with a specific gender, highlighted as collocates amabutho (warriors), abafana (boys), inkosi (king), and -ntshontsh- (theft). It is clear from the associated meaning that izinkomo represents maleness and power in Zulu culture and society. Using the CL analysis, the collocates thus highlight the portrayal of power relations. Cattle are a form of wealth and such wealth is associated with maleness and power.
+It is clear from the collocates in Table 3 that izinkomo (cattle) are associated with the brute, imperial power of seizing cattle (cf. line 3). Izinkomo are also associated with a specific gender, highlighted as collocates amabutho (warriors), abafana (boys), inkosi (king), and –ntshontsh- (theft). It is clear from the associated meaning that izinkomo represents maleness and power in Zulu culture and society. Using the CL analysis, the collocates thus highlight the portrayal of power relations. Cattle are a form of wealth and such wealth is associated with maleness and power.
 
 p08-patch02.png
 
@@ -170,7 +170,7 @@ Adolphs, S. 2000. Introducing electronic text analysis. New York: Routledge.
 
 Anthony, L. 2011. AntConc (Version 3.2. 2) [Computer Software]. Tokyo, Japan: Waseda University.
 
-Baker, P. and McEnery, T. 2005. A corpus-based approach to discourses of refugees and asylum seekers in UN and newspaper texts, Journal of Language & Politics, 4:2,197-226.
+Baker, P. and McEnery, T. 2005. A corpus-based approach to discourses of refugees and asylum seekers in UN and newspaper texts, Journal of Language & Politics, 4:2,197–226.
 
 Barlow, M. 2000. Monoconc Pro 2.0: Athelstan.
 
@@ -184,7 +184,7 @@ Chitauro-Mawema, M. 2006. Gender Sensitivity in Shona Language Use: A lexicograp
 
 Dowling, T. 1988. IsiHlonipho Sabafazi: The Xhosa women's language of respect. A sociolinguistic exploration. MA Thesis, University of Cape Town, South Africa.
 
-Finlayson, R. 1982. Hlonipha - the women's language of avoidance among the Xhosa. South African Journal of African Languages, 1:1, 35-60.
+Finlayson, R. 1982. Hlonipha – the women's language of avoidance among the Xhosa. South African Journal of African Languages, 1:1, 35-60.
 
 Franz, A. 1996. Automatic Ambiguity Resolution in Natural Language Processing: An Empirical Approach. Tokyo: Springer.
 
@@ -232,4 +232,4 @@ Swales, J. 2000. Languages for Special Purposes. Annual Review of Applied Lingui
 
 Weisser, M. 2016. Practical Corpus Linguistics: An Introduction to Corpus-Based Language Analysis. United Kingdom: Wiley Blackwell.
 
-Wilkinson, S. 2011. Analysing focus group data. In D. Silverman (Ed.), Qualitative research (3rd ed., pp. 168-184). London, UK: Sage.
+Wilkinson, S. 2011. Analysing focus group data. In D. Silverman (Ed.), Qualitative research (3rd ed., pp. 168–184). London, UK: Sage.

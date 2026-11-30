@@ -53,7 +53,7 @@ L'un des domaines de recherche les plus populaires en TAL est l'étude des synth
 
 ENGLEX a été développé pour générer et reconnaître des mots anglais en utilisant TLM dans PC-KIMMO. Il comporte trois composants essentiels, dont un ensemble de règles phonologiques (ou orthographiques), des lexiques (radicaux et affixes) et des composants grammaticaux du mot. Le générateur accepte des formes lexicales telles que spy + s en entrée et retourne le mot de surface spies. Le code source en ligne est disponible ici.
 
-Jabalín a été développé pour à la fois analyser et générer des formes verbales arabes en utilisant Python. Ils ont créé un lexique de 15 453 entrées. Cela a été conçu en utilisant une approche basée sur des règles appelée morphologie de motif racinaire. Le générateur morphologique accepte les lemmes de verbes pour produire des formes de mots infléchies et a atteint une précision de 99,52% pour les mots corrects (González Martínez et al., 2013).
+Jabalín a été développé pour à la fois analyser et générer des formes verbales arabes en utilisant Python. Ils ont créé un lexique de 15 453 entrées. Cela a été conçu en utilisant une approche basée sur des règles appelée morphologie de motif racinaire. Le générateur morphologique accepte les lemmes de verbes pour produire des formes de mots fléchies et a atteint une exactitude de 99,52 % pour les mots corrects (González Martínez et al., 2013).
 
 À l’aide d’une approche paradigmatique, l’analyseur morphologique et le synthétiseur de verbes malayalam ont également été développés par (Saranya, 2008). Cela aide à créer un système de traduction automatique anglais-Malayalam.
 
@@ -185,7 +185,7 @@ L'évaluation systématique du système est complexe puisqu'aucun mot Ge'ez recu
 
 Enfin, nous avons évalué en prenant des verbes réguliers et irréguliers parmi les verbes échantillons sélectionnés. Pour évaluer le système, nous avons utilisé deux options :
 
-1.Évaluation manuelle En utilisant l'approche de comptage des erreurs, les experts linguistiques ont évalué manuellement les mots générés pour évaluer leur exactitude et leur qualité. La précision du système est ensuite calculée comme le nombre de mots générés correctement divisé par le nombre total de mots générés par le système multiplié par 100 %.
+1.Évaluation manuelle En utilisant l'approche de comptage des erreurs, les experts linguistiques ont évalué manuellement les mots générés pour évaluer leur exactitude et leur qualité. L'exactitude du système est ensuite calculée comme le nombre de mots générés correctement divisé par le nombre total de mots générés par le système multiplié par 100 %.
 
 2. Évaluation automatique Nous évaluons la performance du système en utilisant des critères et des métriques prédéfinis sans intervention humaine, une méthode similaire à celle décrite par (González Martínez et al., 2013). Par la suite, la précision obtenue à partir de chaque expérience est calculée à l'aide de la formule suivante:
 
@@ -193,11 +193,11 @@ p07-01.png
 
 ## 6. Résultats expérimentaux
 
-L'évaluation de la précision du système développé impliquait l'introduction de jeux de données échantillons. 7 577 mots ont été générés à partir de verbes réguliers, et 19 290 mots ont été générés à partir de verbes irréguliers. Parmi ceux-ci, 668 erreurs ont été identifiées (8 à partir de verbes réguliers et 661 à partir de verbes irréguliers). Les taux de précision étaient de 99,6 % pour les verbes réguliers et de 96,6 % pour les verbes irréguliers. Il en résulte une précision moyenne globale de 97,4 %. Ce résultat dépasse le niveau de référence (Abeshu, 2013). Le pourcentage de mots avec des erreurs était de 2,6%. Ce résultat prometteur soutient des recherches supplémentaires sur la langue. Les résultats expérimentaux sont trouvés et référencés dans la section Annexe.
+L'évaluation de la précision du système développé impliquait l'introduction de jeux de données échantillons. 7 577 mots ont été générés à partir de verbes réguliers, et 19 290 mots ont été générés à partir de verbes irréguliers. Parmi ceux-ci, 668 erreurs ont été identifiées (8 à partir de verbes réguliers et 661 à partir de verbes irréguliers). Les taux d'exactitude étaient de 99,6 % pour les verbes réguliers et de 96,6 % pour les verbes irréguliers. Ce qui donne une exactitude moyenne globale de 97,4 %. Ce résultat dépasse le niveau de référence (Abeshu, 2013). Le pourcentage de mots avec des erreurs était de 2,6%. Ce résultat prometteur soutient des recherches supplémentaires sur la langue. Les résultats expérimentaux sont trouvés et référencés dans la section Annexe.
 
 ## 7. Discussion
 
-Le système produit constamment des mots exacts, bien qu'avec des erreurs occasionnelles. Comme le détaille l'Appendice I, les verbes irréguliers ont une performance inférieure à celle des verbes réguliers, principalement en raison de leur flexibilité inhérente dans les processus de formation des mots. La prédominance des verbes irréguliers dans l'ensemble de données d'évaluation contribue à la diminution observée de la précision. Si une proportion plus significative de verbes réguliers était incluse dans l'évaluation, on s'attendrait à ce que la précision dépasse 97,4 %, étant donné le taux de précision plus élevé de 99,6 % observé pour les mots générés à partir de verbes réguliers.
+Le système produit constamment des mots exacts, bien qu'avec des erreurs occasionnelles. Comme le détaille l'Appendice I, les verbes irréguliers ont une performance inférieure à celle des verbes réguliers, principalement en raison de leur flexibilité inhérente dans les processus de formation des mots. La prédominance des verbes irréguliers dans l'ensemble de données d'évaluation contribue à la diminution observée de la précision. Si une proportion plus significative de verbes réguliers était incluse dans l'évaluation, on s'attendrait à ce que l'exactitude dépasse 97,4 %, étant donné le taux d'exactitude plus élevé de 99,6 % observé pour les mots générés à partir de verbes réguliers.
 
 ## 7.1 Facteurs conduisant à des performances élevées.
 
@@ -237,7 +237,7 @@ Tableau 4 : Erreurs causées par des règles manquantes
 
 ## 8. Conclusion et travaux futurs
 
-L'étude a opté pour l'approche TLM basée sur des règles pour développer un synthétiseur morphologique automatique en raison de sa simplicité, de son adéquation et de son efficacité, surtout pour les langues avec une disponibilité limitée de corpus. Un ensemble de règles a été méticuleusement conçu sur la base des connaissances expertes de la structure morphologique de la langue, formant la base du développement de l'algorithme à partir de zéro pour gérer les processus de formation des mots. Malgré la rigueur des règles de synthèse morphologique, certaines inexactitudes ont persisté dans la génération de mots, provenant principalement de la formation de radicaux invalides, notamment pour les verbes irréguliers contenant des alphabets gutturaux et semi-voyelles. Néanmoins, le prototype du synthétiseur a montré des performances prometteuses, avec une précision globale de 97,4 %, indiquant des perspectives encourageantes pour de plus amples recherches en linguistique guèze. Les commentaires des linguistes impliqués dans l'évaluation du système ont souligné l'importance de développer une version complète du système pour améliorer l'utilisation et la préservation de Ge'ez au sein de la société. Des recommandations ont été faites pour que les futurs chercheurs abordent et corrigent les erreurs limitant les performances de l'étude et avancent vers un système pleinement fonctionnel. Les défis rencontrés au cours de l'étude comprenaient: Un manque d'experts linguistiques Ge'ez. Absence de références et de dictionnaires standardisés. Pénurie de lexiques en langue Ge'ez compilés. En outre, la complexité et la nature agglutinante de la morphologie de Ge'ez ont posé des obstacles supplémentaires, contribuant à son vocabulaire étendu.
+L'étude a opté pour l'approche TLM basée sur des règles pour développer un synthétiseur morphologique automatique en raison de sa simplicité, de son adéquation et de son efficacité, surtout pour les langues avec une disponibilité limitée de corpus. Un ensemble de règles a été méticuleusement conçu sur la base des connaissances expertes de la structure morphologique de la langue, formant la base du développement de l'algorithme à partir de zéro pour gérer les processus de formation des mots. Malgré la rigueur des règles de synthèse morphologique, certaines inexactitudes ont persisté dans la génération de mots, provenant principalement de la formation de radicaux invalides, notamment pour les verbes irréguliers contenant des alphabets gutturaux et semi-voyelles. Néanmoins, le prototype du synthétiseur a montré des performances prometteuses, avec une exactitude globale de 97,4 %, indiquant des perspectives encourageantes pour de plus amples recherches en linguistique guèze. Les commentaires des linguistes impliqués dans l'évaluation du système ont souligné l'importance de développer une version complète du système pour améliorer l'utilisation et la préservation de Ge'ez au sein de la société. Des recommandations ont été faites pour que les futurs chercheurs abordent et corrigent les erreurs limitant les performances de l'étude et avancent vers un système pleinement fonctionnel. Les défis rencontrés au cours de l'étude comprenaient: Un manque d'experts linguistiques Ge'ez. Absence de références et de dictionnaires standardisés. Pénurie de lexiques en langue Ge'ez compilés. En outre, la complexité et la nature agglutinante de la morphologie de Ge'ez ont posé des obstacles supplémentaires, contribuant à son vocabulaire étendu.
 
 p08-02.png
 
@@ -251,13 +251,13 @@ Yitayal Abate. 2014. Morphological analysis of ge'ez verbs using memory based le
 
 A. Abebe. 2010. Automatic morphological synthesizer for afaan oromoo. A thesis Submitted to School of Graduate Studies of addis ababa University in Partial fulfillment for degree masters of Science in Computer Science.
 
-Abebe Abeshu. 2013. Analysis of rule based approach for afan oromo automatic morphological synthesizer. Science, Technology and Arts Research Journal, 2(4):94-97.
+Abebe Abeshu. 2013. Analysis of rule based approach for afan oromo automatic morphological synthesizer. Science, Technology and Arts Research Journal, 2(4):94–97.
 
 Abebe Belay Adege and Yibeltal Chanie Mannie. 2017. Designing a Stemmer for Ge'ez Text Using Rule based Approach. LAP LAMBERT Academic Publishing.
 
 James Allen. 1995. Natural language understanding. Benjamin-Cummings Publishing Co., Inc.
 
-Kenneth R Beesley and Lauri Karttunen. Finite-state morphology: Xerox tools and techniques. CSLI, Stanford, pages 359-375.
+Kenneth R Beesley and Lauri Karttunen. Finite-state morphology: Xerox tools and techniques. CSLI, Stanford, pages 359–375.
 
 Wendy Laura Belcher. 2012. Abyssinia's Samuel Johnson: Ethiopian Thought in the Making of an English Author. OUP USA.
 
@@ -269,29 +269,29 @@ August Dillmann and Carl Bezold. 2003. Ethiopic grammar. Wipf and Stock Publishe
 
 Sasi Raja Sekhar Dokkara, Suresh Varma Penumathsa, and Somayajulu G Sripada. 2017. Verb morphological generator for telugu. Indian Journal of Science and Technology, 10:13.
 
-Roald Eiselen and Tanja Gaustad. 2023. Deep learning and low-resource languages: How much data is enough? a case study of three linguistically distinct south african languages. In Proceedings of the Fourth workshop on Resources for African Indigenous Languages (RAIL 2023), pages 42-53.
+Roald Eiselen and Tanja Gaustad. 2023. Deep learning and low-resource languages: How much data is enough? a case study of three linguistically distinct south african languages. In Proceedings of the Fourth workshop on Resources for African Indigenous Languages (RAIL 2023), pages 42–53.
 
-Fitsum Gaim, Wonsuk Yang, and Jong C Park. 2022. Geezswitch: Language identification in typologically related low-resourced east african languages. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 6578-6584.
+Fitsum Gaim, Wonsuk Yang, and Jong C Park. 2022. Geezswitch: Language identification in typologically related low-resourced east african languages. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 6578–6584.
 
 Madhavi Ganapathiraju and Lori Levin. 2006. Telmore: Morphological generator for telugu nouns and verbs. In Proceedings of the Second International Conference on Digital Libraries.
 
-Michael Gasser. 2011. Hornmorpho: a system for morphological processing of amharic, oromo, and tigrinya. In Conference on Human Language Technology for Development, Alexandria, Egypt, pages 94-99.
+Michael Gasser. 2011. Hornmorpho: a system for morphological processing of amharic, oromo, and tigrinya. In Conference on Human Language Technology for Development, Alexandria, Egypt, pages 94–99.
 
 Michael Gasser. 2012. Hornmorpho 2.5 user's guide. Indiana University, Indiana.
 
-Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G Arques, and Antonio Moreno Sandoval. 2013. Jabalín: a comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology: Third International Workshop, SFCM 2013, Berlin, Germany, September 6, 2013 Proceedings 3, pages 35-52. Springer.
+Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G Arques, and Antonio Moreno Sandoval. 2013. Jabalín: a comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology: Third International Workshop, SFCM 2013, Berlin, Germany, September 6, 2013 Proceedings 3, pages 35–52. Springer.
 
-Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G. Arques, and Antonio Moreno Sandoval. 2013. Jabalín: A comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology, pages 35-52, Berlin, Heidelberg. Springer Berlin Heidelberg.
+Alicia González Martínez, Susana López Hervás, Doaa Samy, Carlos G. Arques, and Antonio Moreno Sandoval. 2013. Jabalín: A comprehensive computational model of modern standard arabic verbal morphology based on traditional arabic prosody. In Systems and Frameworks for Computational Morphology, pages 35–52, Berlin, Heidelberg. Springer Berlin Heidelberg.
 
-Vishal Goyal and Gurpreet Singh Lehal. 2008. Hindi morphological analyzer and generator. In 2008 First International Conference on Emerging Trends in Engineering and Technology, pages 1156-1159. IEEE.
+Vishal Goyal and Gurpreet Singh Lehal. 2008. Hindi morphological analyzer and generator. In 2008 First International Conference on Emerging Trends in Engineering and Technology, pages 1156–1159. IEEE.
 
 B. Hailay. 2013. Design and development of tigrigna search engine. A thesis Submitted to School of Graduate Studies of addis ababa University in Partial fulfillment for the Degree of Master of Science in Computer Science.
 
-Levon Haroutunian. 2022. Ethical considerations for low-resourced machine translation. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 44-54.
+Levon Haroutunian. 2022. Ethical considerations for low-resourced machine translation. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 44–54.
 
-Dimitar Kazakov and Suresh Manandhar. 2001. Unsupervised learning of word segmentation rules with genetic algorithms and inductive logic programming. Machine Learning, 43:121-162.
+Dimitar Kazakov and Suresh Manandhar. 2001. Unsupervised learning of word segmentation rules with genetic algorithms and inductive logic programming. Machine Learning, 43:121–162.
 
-Mikhail Korobov. 2015. Morphological analyzer and generator for russian and ukrainian languages. In Analysis of Images, Social Networks and Texts: 4th International Conference, AIST 2015, Yekaterinburg, Russia, April 9-11, 2015, Revised Selected Papers 4, pages 320-332. Springer.
+Mikhail Korobov. 2015. Morphological analyzer and generator for russian and ukrainian languages. In Analysis of Images, Social Networks and Texts: 4th International Conference, AIST 2015, Yekaterinburg, Russia, April 9–11, 2015, Revised Selected Papers 4, pages 320–332. Springer.
 
 Kimmo Koskenniemi. 1983. Two-level morphology: A general computational model for word-form recognition and production. University of Helsinki. Department of General Linguistics.
 
@@ -307,15 +307,15 @@ SK Saranya. 2008. Morphological analyzer for malayalam verbs. Unpublished M. Tec
 
 Gabriella F Scelta and Pilar Quezzaire-Belle. 2001. The comparative origin and usage of the ge'ez writing system of ethiopia. Unpublished manuscript, Boston University, Boston. Retrieved July, 25:2009.
 
-Khaled Shaalan, Azza Abdel Monem, and Ahmed Rafea. 2007. Arabic morphological generation from interlingua: A rule-based approach. In Intelligent Information Processing III: IFIP TC12 International Conference on Intelligent Information Processing (IIP 2006), September 20-23, Adelaide, Australia 3, pages 441-451. Springer.
+Khaled Shaalan, Azza Abdel Monem, and Ahmed Rafea. 2007. Arabic morphological generation from interlingua: A rule-based approach. In Intelligent Information Processing III: IFIP TC12 International Conference on Intelligent Information Processing (IIP 2006), September 20–23, Adelaide, Australia 3, pages 441–451. Springer.
 
-Khaled Shaalan et al. 2010. Rule-based approach in arabic natural language processing. The International Journal on Information and Communication Technologies (IJICT), 3(3):11-19.
+Khaled Shaalan et al. 2010. Rule-based approach in arabic natural language processing. The International Journal on Information and Communication Technologies (IJICT), 3(3):11–19.
 
 Muluken Andualem Siferew. 2013. Comparative classification of Ge'ez verbs in the three traditional schools of the Ethiopian Orthodox Church, volume 17 of Semitica et Semitohamitica Berolinensia. Shaker Verlag, Aachen.
 
 R Sunil, Nimtha Manohar, V Jayan, and KG Sulochana. 2012. Morphological analysis and synthesis of verbs in malayalam. ICTAM-2012.
 
-Shuly Wintner. 2014. Morphological processing of semitic languages. In Natural language processing of Semitic languages, pages 43-66. Springer.
+Shuly Wintner. 2014. Morphological processing of semitic languages. In Natural language processing of Semitic languages, pages 43–66. Springer.
 
 A. Zeradawit. 2017. ልሳናተ ሴም, 1st edition. ትንሳኤ ማተምያ ድርጅት, Addis Ababa, Ethiopia.
 

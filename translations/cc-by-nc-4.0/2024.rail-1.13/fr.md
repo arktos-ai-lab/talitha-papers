@@ -32,7 +32,7 @@ Cette recherche s'appuie sur une étude antérieure menée par le Centre for Inf
 
 Cette recherche a utilisé la définition du discours de haine du gouvernement éthiopien, telle qu'énoncée dans la Proclamation sur la prévention et la répression du discours de haine et de la désinformation (no 1185/2020) (République démocratique fédérale d'Éthiopie, 2020), qui le définit comme « un discours qui encourage délibérément la haine, la discrimination ou les attaques contre une personne ou un groupe d'identité discernable, fondé sur l'appartenance ethnique, la religion, la race, le genre ou le handicap ».
 
-Dans notre étude, nous avons exploré le discours de haine sur les plateformes de médias sociaux couramment utilisées en Éthiopie. Nous avons méticuleusement adhéré à la définition du discours de haine donnée par le Gouvernement éthiopien, comme indiqué ci-dessus. L'Éthiopie est extrêmement diversifiée en termes de langues utilisées, avec plus de 80 langues parlées (Leyew, 2020). Pour des raisons de faisabilité et de contraintes de ressources, nous avons décidé de nous concentrer sur l'analyse du contenu dans seulement quatre langues prédominantes : l'amharique, l'afaan oromo, l'anglais et le tigrigna. La sélection de ces langues a été guidée par leur importance sur les plateformes de médias sociaux dans le pays (Zelalem, 2010).
+Dans notre étude, nous avons exploré le discours de haine sur les plateformes de médias sociaux couramment utilisées en Éthiopie. Nous avons méticuleusement adhéré à la définition du discours de haine donnée par le Gouvernement éthiopien, comme indiqué ci-dessus. L'Éthiopie est extrêmement diversifiée en termes de langues utilisées, avec plus de 80 langues parlées (Leyew, 2020). Pour des raisons de faisabilité et de contraintes de ressources, nous avons décidé de nous concentrer sur l'analyse du contenu dans seulement quatre langues prédominantes — l'amharique, l'afaan oromo, l'anglais et le tigrigna. La sélection de ces langues a été guidée par leur importance sur les plateformes de médias sociaux dans le pays (Zelalem, 2010).
 
 Pendant ce temps, trois plates-formes en ligne différentes ont été choisies comme source du contenu pour l'analyse, à savoir X (anciennement Twitter), Telegram et Facebook. Ces plateformes ont été sélectionnées en raison de leur usage répandu en Éthiopie (Daracho, 2020; Asale, 2020), ainsi que des possibilités offertes par leurs politiques en matière de collecte de données et de traitement (Sosa and Sharoff, 2022; Giglietto et al., 2012). En outre, il s’agissait de trois sites qui ont été signalés par les personnes interrogées (dans les recherches antérieures du CIR) comme étant les environnements dans lesquels elles étaient confrontées à des abus en ligne (Centre for Information Resilience, 2023).
 
@@ -114,11 +114,11 @@ Nous avons collecté deux types de données : des mots-clés qui forment un nouv
 
 ## 5.1.1. Développement du lexique
 
-Compte tenu du volume énorme de publications sur les médias sociaux publiées quotidiennement, nous avons développé un lexique de mots-clés pour faciliter la collecte de publications susceptibles de contenir du discours de haine. Plus précisément, nous avons recueilli des mots-clés dans quatre langues - amharique, afaan oromo, anglais et tigrigna - qui sont indicatifs de discours de haine le long de lignes genrées, ethniques et religieuses.
+Compte tenu du volume énorme de publications sur les médias sociaux publiées quotidiennement, nous avons développé un lexique de mots-clés pour faciliter la collecte de publications susceptibles de contenir du discours de haine. Plus précisément, nous avons recueilli des mots-clés dans quatre langues — amharique, afaan oromo, anglais et tigrigna — qui sont révélateurs de discours de haine selon des lignes de fracture genrées, ethniques et religieuses.
 
 Le lexique a été développé grâce à des recherches en bureau qui ont employé à la fois l'identification et l'affinement de lexiques existants de discours de haine (Minale, 2022; Degu, 2022; Getachew, 2020; James, 1998; Jha et Mamidi, 2017; Gashe, 2022; Gao et al., 2017; Peace Tech Lab, 2023; Hatebase.org, 2023; Thalikir, 2016; Centre, 2021; Shariatmadari, 2016; Center for the Advancement of Rights and Democracy, 2023), l'identification d'autres mots-clés et récits lors d'entretiens semi-structurés en personne réalisés lors de l'étude antérieure du CIR (Centre for Information Resilience, 2023) et une table ronde qui a rassemblé 21 individus issus d'une variété d'organisations de la société civile, d'agences des Nations Unies et de groupes de défense des droits des femmes et des filles.
 
-Une première version du lexique a été partagée avec les partenaires, les parties prenantes et les participants à la table ronde en Éthiopie pour recueillir leurs commentaires. Il est devenu évident à ce stade qu'il y avait confusion quant à savoir pourquoi certains termes avaient été inclus dans le lexique, car ils ne peuvent pas, à eux seuls, constituer un discours de haine. Il a été précisé aux parties prenantes que les mots-clés seront utilisés uniquement pour collecter le plus de messages possible (une approche à rappel élevé mais à faible précision), et l’inspection manuelle est toujours nécessaire, car nous reconnaissons que, comme avec tout dictionnaire, de nombreux mots-clés sont ambigus et donc leur présence dans un message ne signifie pas nécessairement que le message contient un discours de haine. Par conséquent, les annotateurs humains analyseront si le contenu contient effectivement des discours de haine, selon le schéma d'étiquetage développé.
+Une première version du lexique a été partagée avec les partenaires, les parties prenantes et les participants à la table ronde en Éthiopie pour recueillir leurs commentaires. Il est devenu évident à ce stade qu'il y avait confusion quant à savoir pourquoi certains termes avaient été inclus dans le lexique, car ils ne peuvent pas, à eux seuls, constituer un discours de haine. Il a été précisé aux parties prenantes que les mots-clés seront exploités uniquement pour collecter le plus grand nombre possible de messages (une approche à rappel élevé mais à faible précision), et qu'une inspection manuelle reste nécessaire, car nous reconnaissons que — comme pour toute approche fondée sur un dictionnaire — de nombreux mots-clés sont ambigus et que, par conséquent, leur présence dans un message ne signifie pas nécessairement que celui-ci contient un discours de haine. Par conséquent, les annotateurs humains analyseront si le contenu contient effectivement des discours de haine, selon le schéma d'étiquetage développé.
 
 Le lexique résultant se compose de 2 058 mots-clés inflammatoires dans les quatre langues relevant du champ de cette étude. Nous pensons qu'il s'agit, à ce jour, du lexique le plus complet pour le contexte éthiopien. Les figures 2 et 3 montrent respectivement le nombre et la distribution des mots-clés organisés pour chaque caractéristique protégée.
 
@@ -252,7 +252,7 @@ Ce matériel a été financé par le développement international du Royaume-Uni
 
 Moges Ayele Asale. 2020. The Tributes and Perils of Social Media Use Practices in Ethiopian Sociopolitical Landscape. In Proceedings of the 22nd HCI International Conference, volume 12427, page 199, Copenhagen, Denmark. Springer Nature.
 
-Abinew Ali Ayele, Skadi Dinter, Tadesse Destaw Belay, Tesfa Tegegne Asfaw, Seid Muhie Yimam, and Chris Biemann. 2022. The 5Js in Ethiopia: Amharic Hate Speech Data Annotation using Toloka Crowdsourcing Platform. In Proceedings of the 2022 International Conference on Information and Communication Technology for Development for Africa, pages 114-120. IEEE.
+Abinew Ali Ayele, Skadi Dinter, Tadesse Destaw Belay, Tesfa Tegegne Asfaw, Seid Muhie Yimam, and Chris Biemann. 2022. The 5Js in Ethiopia: Amharic Hate Speech Data Annotation using Toloka Crowdsourcing Platform. In Proceedings of the 2022 International Conference on Information and Communication Technology for Development for Africa, pages 114–120. IEEE.
 
 Weldemariam Bahre. 2022. Hate speech detection from Facebook social media posts and comments in Tigrigna language. Ph.D. thesis, St. Mary's University.
 
@@ -264,37 +264,37 @@ The Wilson Centre. 2021. Malign Creativity: How Gender, Sex, and Lies are Weapon
 
 Centre for Information Resilience. 2023. Silenced, shamed, and threatened: The online abuse of women who participate in Ethiopian public life.
 
-Lisanu Damene Daracho. 2020. Social Media Impact on Social Life of Public Servant in Mari Mansa District, Dawuro Zone, Southern Region, Ethiopia. New Media and Mass Communication, 93:1-7.
+Lisanu Damene Daracho. 2020. Social Media Impact on Social Life of Public Servant in Mari Mansa District, Dawuro Zone, Southern Region, Ethiopia. New Media and Mass Communication, 93:1–7.
 
-NB Defersha and KK Tune. 2021. Detection of Hate Speech Text in Afan Oromo Social Media Using Machine Learning Approach. Indian J Sci Technol, 14(31):2567-78.
+NB Defersha and KK Tune. 2021. Detection of Hate Speech Text in Afan Oromo Social Media Using Machine Learning Approach. Indian J Sci Technol, 14(31):2567–78.
 
 Mekuanent Degu. 2022. Amharic dataset for hate speech detection. Mendeley Data.
 
 Misganaw Delelegn. 2021. Hate Speech Regulation in Ethiopia: Lessons to Be Learned From Other Jurisdictions. Ph.D. thesis, Bahir Dar University.
 
-Mahmoud El-Haj, Udo Kruschwitz, and Chris Fox. 2015. Creating language resources for underresourced languages: methodologies, and experiments with Arabic. Language Resources and Evaluation, 49:549-580.
+Mahmoud El-Haj, Udo Kruschwitz, and Chris Fox. 2015. Creating language resources for under-resourced languages: methodologies, and experiments with Arabic. Language Resources and Evaluation, 49:549–580.
 
 Federal Democratic Republic of Ethiopia. 2020. Hate Speech and Disinformation Prevention and Suppression Proclamation (No. 1185/2020).
 
-Lei Gao, Alexis Kuppersmith, and Ruihong Huang. 2017. Recognizing Explicit and Implicit Hate Speech Using a Weakly Supervised Two-path Bootstrapping Approach. In Proceedings of the 8th International Joint Conference on Natural Language Processing, pages 774-782, Taipei, Taiwan. Asian Federation of Natural Language Processing.
+Lei Gao, Alexis Kuppersmith, and Ruihong Huang. 2017. Recognizing Explicit and Implicit Hate Speech Using a Weakly Supervised Two-path Bootstrapping Approach. In Proceedings of the 8th International Joint Conference on Natural Language Processing, pages 774–782, Taipei, Taiwan. Asian Federation of Natural Language Processing.
 
 S. M. Gashe. 2022. Hate Speech Detection and Classification System in Amharic Text with Deep Learning. List of Amharic Hate Speech Keywords (Lexicons).
 
 Surafel Getachew. 2020. Amharic Facebook Dataset for Hate Speech detection. Mendeley Data.
 
-Fabio Giglietto, Luca Rossi, and Davide Bennato. 2012. The Open Laboratory: Limits and Possibilities of Using Facebook, Twitter, and YouTube as a Research Data Source. Journal of Technology in Human Services, 30(3-4):145-159.
+Fabio Giglietto, Luca Rossi, and Davide Bennato. 2012. The Open Laboratory: Limits and Possibilities of Using Facebook, Twitter, and YouTube as a Research Data Source. Journal of Technology in Human Services, 30(3-4):145–159.
 
 Hatebase.org. 2023. Hatebase.org.
 
-Deborah James. 1998. Gender-linked derogatory terms and their use by women and men. American Speech, 73(4):399-420.
+Deborah James. 1998. Gender-linked derogatory terms and their use by women and men. American Speech, 73(4):399–420.
 
-Akshita Jha and Radhika Mamidi. 2017. When does a compliment become sexist? Analysis and classification of ambivalent sexism using twitter data. In Proceedings of the 2nd Workshop on NLP and Computational Social Science, pages 7-16.
+Akshita Jha and Radhika Mamidi. 2017. When does a compliment become sexist? Analysis and classification of ambivalent sexism using twitter data. In Proceedings of the 2nd Workshop on NLP and Computational Social Science, pages 7–16.
 
-Lata Guta Kanessa and Solomon Gizaw Tulu. 2021. Automatic Hate and Offensive speech detection framework from social media: the case of Afaan Oromoo language. In Proceedings of the 2021 International Conference on Information and Communication Technology for Development for Africa, pages 42-47. IEEE.
+Lata Guta Kanessa and Solomon Gizaw Tulu. 2021. Automatic Hate and Offensive speech detection framework from social media: the case of Afaan Oromoo language. In Proceedings of the 2021 International Conference on Information and Communication Technology for Development for Africa, pages 42–47. IEEE.
 
-György Kovács, Pedro Alonso, and Rajkumar Saini. 2021. Challenges of hate speech detection in social media: Data scarcity, and leveraging external resources. SN Computer Science, 2:1-15.
+György Kovács, Pedro Alonso, and Rajkumar Saini. 2021. Challenges of hate speech detection in social media: Data scarcity, and leveraging external resources. SN Computer Science, 2:1–15.
 
-J. Richard Landis and Gary G. Koch. 1977. The measurement of observer agreement for categorical data. Biometrics, 33(1):159-174.
+J. Richard Landis and Gary G. Koch. 1977. The measurement of observer agreement for categorical data. Biometrics, 33(1):159–174.
 
 Zelealem Leyew. 2020. Language and society in Ethiopia. Bulletin of the Department of Linguistics and Philology 40 years, page 64.
 
@@ -304,15 +304,15 @@ Hiroki Nakayama, Takahiro Kubo, Junya Kamura, Yasufumi Taniguchi, and Xu Liang. 
 
 Peace Tech Lab. 2023. Hateful Speech and Conflict in the Federal Democratic Republic of Ethiopia: A lexicon of hateful of inflammatory words and Phrases.
 
-Thomas Poell and José Van Dijck. 2015. Social media and activist communication. The Routledge companion to alternative and community media, pages 527-537.
+Thomas Poell and José Van Dijck. 2015. Social media and activist communication. The Routledge companion to alternative and community media, pages 527–537.
 
 David Shariatmadari. 2016. Eight words that reveal the sexism at the heart of the English language.
 
-Jose Sosa and Serge Sharoff. 2022. Multimodal Pipeline for Collection of Misinformation Data from Telegram. In Proceedings of the 13th Language Resources and Evaluation Conference, pages 1480-1489, Marseille, France. European Language Resources Association.
+Jose Sosa and Serge Sharoff. 2022. Multimodal Pipeline for Collection of Misinformation Data from Telegram. In Proceedings of the 13th Language Resources and Evaluation Conference, pages 1480–1489, Marseille, France. European Language Resources Association.
 
-Ayisha Tabassum and Rajendra R Patil. 2020. A Survey on Text Pre-Processing & Feature Extraction Techniques in Natural Language Processing. International Research Journal of Engineering and Technology, 7(06):4864-4867.
+Ayisha Tabassum and Rajendra R Patil. 2020. A Survey on Text Pre-Processing & Feature Extraction Techniques in Natural Language Processing. International Research Journal of Engineering and Technology, 7(06):4864–4867.
 
-Tordue Simon Targema and Joseph M Lucas. 2018. Hate speech in readers' comments and the challenge of democratic consolidation in Nigeria: A critical analysis. Jurnal Pengajian Media Malaysia, 20(2):23-38.
+Tordue Simon Targema and Joseph M Lucas. 2018. Hate speech in readers' comments and the challenge of democratic consolidation in Nigeria: A critical analysis. Jurnal Pengajian Media Malaysia, 20(2):23–38.
 
 Thalikir. 2016. Everyday misogyny: 122 subtly sexist words about women and girls (and what to do about them).
 
