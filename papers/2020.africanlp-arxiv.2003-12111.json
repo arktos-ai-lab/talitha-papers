@@ -1,0 +1,176 @@
+{
+ "id": "2020.africanlp-arxiv.2003-12111",
+ "title": "FFR V1.0: Fon-French Neural Machine Translation",
+ "authors": [
+  "Bonaventure F. P. Dossou",
+  "Chris C. Emezue"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.12111)",
+ "source_url": "https://arxiv.org/abs/2003.12111",
+ "doi": "",
+ "arxiv_id": "2003.12111",
+ "openalex_id": "W3013352134",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "fon",
+   "name": "Fon"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1993275567",
+   "doi": "10.1525/aa.1948.50.1.02a00050",
+   "title": "THE CLASSIFICATION OF AFRICAN LANGUAGES*",
+   "year": 1948,
+   "first_author": "Joseph H. Greenberg",
+   "venue": "American Anthropologist",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "first_author": "Kishore Papineni",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2152311128",
+   "doi": "10.3115/1654650.1654666",
+   "title": "Manual and automatic evaluation of machine translation between European languages",
+   "year": 2006,
+   "first_author": "Philipp Koehn",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251473834",
+   "doi": "",
+   "title": "Improving machine translation by training against an automatic semantic frame based evaluation metric",
+   "year": 2013,
+   "first_author": "Chi-kiu Lo",
+   "venue": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2260677151",
+   "doi": "10.1017/s1351324915000339",
+   "title": "Can machine translation systems be evaluated by the crowd alone",
+   "year": 2015,
+   "first_author": "Yvette Graham",
+   "venue": "Natural Language Engineering",
+   "internal_id": ""
+  },
+  {
+   "id": "W2525778437",
+   "doi": "10.48550/arxiv.1609.08144",
+   "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+   "year": 2016,
+   "first_author": "Yonghui Wu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2610850660",
+   "doi": "10.18653/v1/p17-2090",
+   "title": "Data Augmentation for Low-Resource Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Marzieh Fadaee",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807329388",
+   "doi": "10.1016/bs.host.2018.05.001",
+   "title": "Deep Learning for Natural Language Processing",
+   "year": 2018,
+   "first_author": "Ying Xie",
+   "venue": "Handbook of statistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2911227954",
+   "doi": "10.1162/tacl_a_00041",
+   "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+   "year": 2018,
+   "first_author": "Emily M. Bender",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013122861",
+   "doi": "10.48550/arxiv.2003.11529",
+   "title": "Masakhane -- Machine Translation For Africa",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7097023696",
+   "doi": "",
+   "title": "Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473",
+   "year": null,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 8,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2003-12111/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2003-12111/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2003-12111/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

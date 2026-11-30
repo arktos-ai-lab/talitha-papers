@@ -1,0 +1,90 @@
+{
+ "id": "2020.africanlp-arxiv.2003-12660",
+ "title": "Towards Supervised and Unsupervised Neural Machine Translation Baselines for Nigerian Pidgin",
+ "authors": [
+  "Orevaoghene Ahia",
+  "Kelechi Ogueji"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.12660)",
+ "source_url": "https://arxiv.org/abs/2003.12660",
+ "doi": "",
+ "arxiv_id": "2003.12660",
+ "openalex_id": "W3013306929",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2901616036",
+   "doi": "10.48550/arxiv.1811.05467",
+   "title": "Towards Neural Machine Translation for African Languages",
+   "year": 2018,
+   "first_author": "JZ Abbott",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2951165112",
+   "doi": "10.48550/arxiv.1906.05685",
+   "title": "A Focus on Neural Machine Translation for African Languages",
+   "year": 2019,
+   "first_author": "Laura Martinus",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2965087187",
+   "doi": "10.18653/v1/d19-3019",
+   "title": "Joey NMT: A Minimalist NMT Toolkit for Novices",
+   "year": 2019,
+   "first_author": "Julia Kreutzer",
+   "venue": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2992788665",
+   "doi": "10.48550/arxiv.1912.03444",
+   "title": "PidginUNMT: Unsupervised Neural Machine Translation from West African Pidgin to English",
+   "year": 2019,
+   "first_author": "Kelechi Ogueji",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 26,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2003-12660/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2003-12660/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2003-12660/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

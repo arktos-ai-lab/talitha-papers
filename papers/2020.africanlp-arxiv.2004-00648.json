@@ -1,0 +1,107 @@
+{
+ "id": "2020.africanlp-arxiv.2004-00648",
+ "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
+ "authors": [
+  "Ignatius Ezeani",
+  "Paul Rayson",
+  "Ikechukwu Onyenwe",
+  "Chinedu Uchechukwu",
+  "Mark Hepple"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.00648)",
+ "source_url": "https://arxiv.org/abs/2004.00648",
+ "doi": "",
+ "arxiv_id": "2004.00648",
+ "openalex_id": "W3014796930",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  }
+ ],
+ "licence": {
+  "id": "cc0-1.0",
+  "name": "Creative Commons CC0 1.0 Universal (Public Domain Dedication)",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "references": [
+  {
+   "id": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250900230",
+   "doi": "10.3115/v1/w14-4914",
+   "title": "Part-of-speech Tagset and Corpus Development for Igbo, an African Language",
+   "year": 2014,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "Linguistic Annotation Workshop",
+   "internal_id": ""
+  },
+  {
+   "id": "W2508579679",
+   "doi": "10.1007/978-3-319-45510-5_23",
+   "title": "Automatic Restoration of Diacritics for Igbo Language",
+   "year": 2016,
+   "first_author": "Ignatius Ezeani",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2558224492",
+   "doi": "",
+   "title": "Assessing Inter-Annotator Agreement for Translation Error Annotation",
+   "year": 2014,
+   "first_author": "Arle Lommel",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2946730224",
+   "doi": "10.1145/3314942",
+   "title": "Toward an Effective Igbo Part-of-Speech Tagger",
+   "year": 2019,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2978357053",
+   "doi": "",
+   "title": "Transferred Embeddings for Igbo Similarity, Analogy, and Diacritic Restoration Tasks",
+   "year": 2018,
+   "first_author": "Ignatius Ezeani",
+   "venue": "Lancaster EPrints (Lancaster University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7160280901",
+   "doi": "10.63317/59wvhpiwbv7y",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 42,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2004-00648/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2004-00648/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2004-00648/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

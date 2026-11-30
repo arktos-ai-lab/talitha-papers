@@ -1,0 +1,123 @@
+{
+ "id": "2020.africanlp-arxiv.2003-14386",
+ "title": "Evaluating Amharic Machine Translation",
+ "authors": [
+  "Asmelash Teka Hadgu",
+  "Adam Beaudoin",
+  "Abel Aregawi"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.14386)",
+ "source_url": "https://arxiv.org/abs/2003.14386",
+ "doi": "",
+ "arxiv_id": "2003.14386",
+ "openalex_id": "W3014460680",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1797158486",
+   "doi": "",
+   "title": "Multilingual Sentiment Analysis using Machine Translation",
+   "year": 2012,
+   "first_author": "Alexandra Balahur",
+   "venue": "Joint Research Centre (European Commission)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2525778437",
+   "doi": "10.48550/arxiv.1609.08144",
+   "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+   "year": 2016,
+   "first_author": "Yonghui Wu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2790246984",
+   "doi": "",
+   "title": "Interactive Assistance to Human Translators using Statistical Machine Translation Methods",
+   "year": 2009,
+   "first_author": "Philipp Koehn",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798362442",
+   "doi": "10.18653/v1/w18-6319",
+   "title": "A Call for Clarity in Reporting BLEU Scores",
+   "year": 2018,
+   "first_author": "Matt Post",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2888230425",
+   "doi": "10.1287/mnsc.2019.3388",
+   "title": "Does Machine Translation Affect International Trade? Evidence from a Large Digital Platform",
+   "year": 2018,
+   "first_author": "Erik Brynjolfsson",
+   "venue": "Management Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2942683110",
+   "doi": "",
+   "title": "Parallel Corpora for bi-Directional Statistical Machine Translation for Seven Ethiopian Language Pairs",
+   "year": 2018,
+   "first_author": "Solomon Teferra Abate",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3186689849",
+   "doi": "",
+   "title": "Machine translation for global e-commerce on eBay",
+   "year": 2014,
+   "first_author": "Jyoti Guha",
+   "venue": "Conference of the Association for Machine Translation in the Americas",
+   "internal_id": ""
+  },
+  {
+   "id": "W4393633737",
+   "doi": "10.5281/zenodo.3669948",
+   "title": "Machine Translation Evaluation Dataset for Amharic",
+   "year": 2020,
+   "first_author": "Asmelash Teka Hadgu",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W6968487046",
+   "doi": "10.5281/zenodo.2605412",
+   "title": "asmelashteka/twitteradvancedsearch: First release",
+   "year": 2019,
+   "first_author": "Asmelash Teka Hadgu",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 12,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2003-14386/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2003-14386/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2003-14386/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

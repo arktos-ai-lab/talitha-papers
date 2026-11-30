@@ -21,6 +21,12 @@
    "name": "Ethiopian Sign Language"
   },
   {
+   "id": "lang:fon",
+   "type": "language",
+   "iso639_3": "fon",
+   "name": "Fon"
+  },
+  {
    "id": "lang:gez",
    "type": "language",
    "iso639_3": "gez",
@@ -43,6 +49,12 @@
    "type": "language",
    "iso639_3": "hts",
    "name": "Hadza"
+  },
+  {
+   "id": "lang:ibo",
+   "type": "language",
+   "iso639_3": "ibo",
+   "name": "Igbo"
   },
   {
    "id": "lang:igl",
@@ -163,6 +175,174 @@
    "type": "language",
    "iso639_3": "zul",
    "name": "Zulu"
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-04986",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-04986",
+   "title": "Investigating an approach for low resource language dataset creation, curation and classification: Setswana and Sepedi",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.04986)",
+   "authors": "Vukosi Marivate, Tshephisho Sefara, Vongani Chabalala, Keamogetswe Makhaya, Tumisho Mokgonyane, Rethabile Mokoena, Abiodun Modupe",
+   "licence": "cc-by-sa-4.0",
+   "source_url": "https://arxiv.org/abs/2003.04986",
+   "openalex": "W3010987228",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-08272",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-08272",
+   "title": "Unsupervised Pidgin Text Generation By Pivoting English Data and Self-Training",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.08272)",
+   "authors": "Ernie Chang, David Ifeoluwa Adelani, Xiaoyu Shen, Vera Demberg",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.08272",
+   "openalex": "W3011506747",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-08370",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-08370",
+   "title": "Distant Supervision and Noisy Label Learning for Low Resource Named Entity Recognition: A Study on Hausa and Yorùbá",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.08370)",
+   "authors": "David Ifeoluwa Adelani, Michael A. Hedderich, Dawei Zhu, Esther van den Berg, Dietrich Klakow",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.08370",
+   "openalex": "W3011916326",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-10564",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-10564",
+   "title": "Improving Yorùbá Diacritic Restoration",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.10564)",
+   "authors": "Iroro Fred Ọ̀nọ̀mẹ̀ Orife, David I. Adélani, Timi Fasubaa, Victor Williamson, Wuraola Fisayo Oyewusi, Ọlámílékan Wahab, Kólá Túbọ̀sún",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.10564",
+   "openalex": "W3013173896",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-12111",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-12111",
+   "title": "FFR V1.0: Fon-French Neural Machine Translation",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.12111)",
+   "authors": "Bonaventure F. P. Dossou, Chris C. Emezue",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.12111",
+   "openalex": "W3013352134",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-12660",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-12660",
+   "title": "Towards Supervised and Unsupervised Neural Machine Translation Baselines for Nigerian Pidgin",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.12660)",
+   "authors": "Orevaoghene Ahia, Kelechi Ogueji",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.12660",
+   "openalex": "W3013306929",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-14386",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-14386",
+   "title": "Evaluating Amharic Machine Translation",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.14386)",
+   "authors": "Asmelash Teka Hadgu, Adam Beaudoin, Abel Aregawi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.14386",
+   "openalex": "W3014460680",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2003-14402",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2003-14402",
+   "title": "Low Resource Neural Machine Translation: A Benchmark for Five African Languages",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.14402)",
+   "authors": "Surafel M. Lakew, Matteo Negri, Marco Turchi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2003.14402",
+   "openalex": "W3014432386",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2004-00648",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2004-00648",
+   "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.00648)",
+   "authors": "Ignatius Ezeani, Paul Rayson, Ikechukwu Onyenwe, Chinedu Uchechukwu, Mark Hepple",
+   "licence": "cc0-1.0",
+   "source_url": "https://arxiv.org/abs/2004.00648",
+   "openalex": "W3014796930",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2004-14134",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2004-14134",
+   "title": "Using Punkt for Sentence Segmentation in non-Latin Scripts: Experiments on Kurdish (Sorani) Texts",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.14134)",
+   "authors": "Roshna Omer Abdulrahman, Hossein Hassani",
+   "licence": "cc-by-nc-sa-4.0",
+   "source_url": "https://arxiv.org/abs/2004.14134",
+   "openalex": "W3022283027",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2004-14303",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2004-14303",
+   "title": "TUNIZI: a Tunisian Arabizi sentiment analysis Dataset",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.14303)",
+   "authors": "Chayma Fourati, Abir Messaoudi, Hatem Haddad",
+   "licence": "cc0-1.0",
+   "source_url": "https://arxiv.org/abs/2004.14303",
+   "openalex": "W4287810359",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
+  },
+  {
+   "id": "paper:2020.africanlp-arxiv.2005-01497",
+   "type": "paper",
+   "paper_id": "2020.africanlp-arxiv.2005-01497",
+   "title": "Towards A Sign Language Gloss Representation Of Modern Standard Arabic",
+   "year": 2020,
+   "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2005.01497)",
+   "authors": "Salma El Anigri, Mohammed Majid Himmi, Abdelhak Mahmoudi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2005.01497",
+   "openalex": "W3022896567",
+   "match_method": "arxiv",
+   "match_confidence": 0.97
   },
   {
    "id": "paper:2020.rail-1.1",
@@ -1567,6 +1747,16 @@
    "venue": "Americanae (AECID Library)"
   },
   {
+   "id": "work:W1522301498",
+   "type": "work",
+   "openalex": "W1522301498",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "first_author": "Diederik P. Kingma",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W1523808037",
    "type": "work",
    "openalex": "W1523808037",
@@ -1657,6 +1847,16 @@
    "venue": "CERN Document Server (European Organization for Nuclear Research)"
   },
   {
+   "id": "work:W1614298861",
+   "type": "work",
+   "openalex": "W1614298861",
+   "doi": "10.48550/arxiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "first_author": "Tomáš Mikolov",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W1700952868",
    "type": "work",
    "openalex": "W1700952868",
@@ -1665,6 +1865,36 @@
    "year": 2012,
    "first_author": "Bevan Jones",
    "venue": "The Association for Computational Linguistics"
+  },
+  {
+   "id": "work:W1753482797",
+   "type": "work",
+   "openalex": "W1753482797",
+   "doi": "10.18653/v1/d13-1176",
+   "title": "Recurrent Continuous Translation Models",
+   "year": 2013,
+   "first_author": "Nal Kalchbrenner",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W1797158486",
+   "type": "work",
+   "openalex": "W1797158486",
+   "doi": "",
+   "title": "Multilingual Sentiment Analysis using Machine Translation",
+   "year": 2012,
+   "first_author": "Alexandra Balahur",
+   "venue": "Joint Research Centre (European Commission)"
+  },
+  {
+   "id": "work:W1816313093",
+   "type": "work",
+   "openalex": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
    "id": "work:W1845951405",
@@ -1695,6 +1925,36 @@
    "year": 1999,
    "first_author": "Neville Alexander",
    "venue": ""
+  },
+  {
+   "id": "work:W1921293667",
+   "type": "work",
+   "openalex": "W1921293667",
+   "doi": "10.1109/cvpr.2015.7298885",
+   "title": "Learning from massive noisy labeled data for image classification",
+   "year": 2015,
+   "first_author": "Tong Xiao",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+  },
+  {
+   "id": "work:W1930120112",
+   "type": "work",
+   "openalex": "W1930120112",
+   "doi": "",
+   "title": "Understanding Yoruba Life and Culture",
+   "year": 2004,
+   "first_author": "Nike S. Lawal",
+   "venue": ""
+  },
+  {
+   "id": "work:W1937192932",
+   "type": "work",
+   "openalex": "W1937192932",
+   "doi": "10.48550/arxiv.1212.0074",
+   "title": "Challenges in Kurdish Text Processing",
+   "year": 2012,
+   "first_author": "Kyumars Sheykh Esmaili",
+   "venue": "arXiv (Cornell University)"
   },
   {
    "id": "work:W1956762213",
@@ -1757,6 +2017,16 @@
    "venue": "Neurocomputing"
   },
   {
+   "id": "work:W1984708705",
+   "type": "work",
+   "openalex": "W1984708705",
+   "doi": "10.1145/1644879.1644881",
+   "title": "Arabic Natural Language Processing: Challenges and Solutions",
+   "year": 2009,
+   "first_author": "Ali Farghaly",
+   "venue": "ACM Transactions on Asian Language Information Processing"
+  },
+  {
    "id": "work:W1989857068",
    "type": "work",
    "openalex": "W1989857068",
@@ -1765,6 +2035,16 @@
    "year": 2008,
    "first_author": "Laurette Pretorius",
    "venue": "Literator"
+  },
+  {
+   "id": "work:W1993275567",
+   "type": "work",
+   "openalex": "W1993275567",
+   "doi": "10.1525/aa.1948.50.1.02a00050",
+   "title": "THE CLASSIFICATION OF AFRICAN LANGUAGES*",
+   "year": 1948,
+   "first_author": "Joseph H. Greenberg",
+   "venue": "American Anthropologist"
   },
   {
    "id": "work:W1997096837",
@@ -1805,6 +2085,16 @@
    "year": 2013,
    "first_author": "Emure Kadenge",
    "venue": "Language Matters"
+  },
+  {
+   "id": "work:W2004763266",
+   "type": "work",
+   "openalex": "W2004763266",
+   "doi": "10.3115/1596374.1596399",
+   "title": "Design challenges and misconceptions in named entity recognition",
+   "year": 2009,
+   "first_author": "Lev Ratinov",
+   "venue": "Conference on Computational Natural Language Learning"
   },
   {
    "id": "work:W2006073714",
@@ -1917,6 +2207,16 @@
    "venue": ""
   },
   {
+   "id": "work:W2041532239",
+   "type": "work",
+   "openalex": "W2041532239",
+   "doi": "10.1007/s10579-014-9287-y",
+   "title": "A massively parallel corpus: the Bible in 100 languages",
+   "year": 2014,
+   "first_author": "Christos Christodouloupoulos",
+   "venue": "Language Resources and Evaluation"
+  },
+  {
    "id": "work:W2041990224",
    "type": "work",
    "openalex": "W2041990224",
@@ -1977,6 +2277,16 @@
    "venue": "International World Wide Web Conference (WWW)"
   },
   {
+   "id": "work:W2067861964",
+   "type": "work",
+   "openalex": "W2067861964",
+   "doi": "10.1075/lplp.24.3.04wel",
+   "title": "Orthographic diacritics and multilingual computing",
+   "year": 2000,
+   "first_author": "J. C. Wells",
+   "venue": "Language Problems & Language Planning"
+  },
+  {
    "id": "work:W2074952134",
    "type": "work",
    "openalex": "W2074952134",
@@ -2025,6 +2335,26 @@
    "year": 2002,
    "first_author": "Rosalie Finlayson",
    "venue": "Current Issues in Language Planning"
+  },
+  {
+   "id": "work:W2095705004",
+   "type": "work",
+   "openalex": "W2095705004",
+   "doi": "",
+   "title": "Dropout: a simple way to prevent neural networks from overfitting",
+   "year": 2014,
+   "first_author": "Nitish Srivastava",
+   "venue": "Journal of Machine Learning Research"
+  },
+  {
+   "id": "work:W2101105183",
+   "type": "work",
+   "openalex": "W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "first_author": "Kishore Papineni",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
    "id": "work:W2102750252",
@@ -2107,6 +2437,56 @@
    "venue": ""
   },
   {
+   "id": "work:W2121764873",
+   "type": "work",
+   "openalex": "W2121764873",
+   "doi": "10.1162/coli.2006.32.4.485",
+   "title": "Unsupervised Multilingual Sentence Boundary Detection",
+   "year": 2006,
+   "first_author": "Tibor Kiss",
+   "venue": "Computational Linguistics"
+  },
+  {
+   "id": "work:W2122270629",
+   "type": "work",
+   "openalex": "W2122270629",
+   "doi": "10.3115/1626431.1626468",
+   "title": "Domain adaptation for statistical machine translation with monolingual resources",
+   "year": 2009,
+   "first_author": "Nicola Bertoldi",
+   "venue": "Conference on Machine Translation (WMT)"
+  },
+  {
+   "id": "work:W2124807415",
+   "type": "work",
+   "openalex": "W2124807415",
+   "doi": "10.3115/1557769.1557821",
+   "title": "Moses: open source toolkit for statistical machine translation",
+   "year": 2007,
+   "first_author": "Philipp Koehn",
+   "venue": ""
+  },
+  {
+   "id": "work:W2130942839",
+   "type": "work",
+   "openalex": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems"
+  },
+  {
+   "id": "work:W2133564696",
+   "type": "work",
+   "openalex": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2134036914",
    "type": "work",
    "openalex": "W2134036914",
@@ -2115,6 +2495,16 @@
    "year": 2015,
    "first_author": "Chris Dyer",
    "venue": ""
+  },
+  {
+   "id": "work:W2135363470",
+   "type": "work",
+   "openalex": "W2135363470",
+   "doi": "10.1017/s1351324907004664",
+   "title": "Automatic generation of weather forecast texts using comprehensive probabilistic generation-space models",
+   "year": 2008,
+   "first_author": "Anja Belz",
+   "venue": "Natural Language Engineering"
   },
   {
    "id": "work:W2143572684",
@@ -2137,6 +2527,16 @@
    "venue": "Journal of the American Medical Informatics Association"
   },
   {
+   "id": "work:W2144578941",
+   "type": "work",
+   "openalex": "W2144578941",
+   "doi": "10.3115/1119176.1119195",
+   "title": "Introduction to the CoNLL-2003 shared task: language-independent named entity recognition",
+   "year": 2003,
+   "first_author": "Erik Tjong Kim Sang",
+   "venue": "Conference on Computational Natural Language Learning"
+  },
+  {
    "id": "work:W2147074180",
    "type": "work",
    "openalex": "W2147074180",
@@ -2157,6 +2557,16 @@
    "venue": "Synthesis lectures on human language technologies"
   },
   {
+   "id": "work:W2149995043",
+   "type": "work",
+   "openalex": "W2149995043",
+   "doi": "10.1007/978-3-540-74628-7_24",
+   "title": "Automatic Diacritic Restoration for Resource-Scarce Languages",
+   "year": 2007,
+   "first_author": "Guy De Pauw",
+   "venue": "Lecture notes in computer science"
+  },
+  {
    "id": "work:W2150435764",
    "type": "work",
    "openalex": "W2150435764",
@@ -2165,6 +2575,16 @@
    "year": 2014,
    "first_author": "Thapelo Joseph Otlogetswe",
    "venue": "Lexikos"
+  },
+  {
+   "id": "work:W2152311128",
+   "type": "work",
+   "openalex": "W2152311128",
+   "doi": "10.3115/1654650.1654666",
+   "title": "Manual and automatic evaluation of machine translation between European languages",
+   "year": 2006,
+   "first_author": "Philipp Koehn",
+   "venue": "Conference on Machine Translation (WMT)"
   },
   {
    "id": "work:W2153579005",
@@ -2217,6 +2637,16 @@
    "venue": "Lexikos"
   },
   {
+   "id": "work:W2167460663",
+   "type": "work",
+   "openalex": "W2167460663",
+   "doi": "10.1109/tnnls.2013.2292894",
+   "title": "Classification in the Presence of Label Noise: A Survey",
+   "year": 2014,
+   "first_author": "Benoît Frénay‬",
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems"
+  },
+  {
    "id": "work:W2168088297",
    "type": "work",
    "openalex": "W2168088297",
@@ -2267,6 +2697,16 @@
    "venue": "Nordic journal of African studies"
   },
   {
+   "id": "work:W2184135559",
+   "type": "work",
+   "openalex": "W2184135559",
+   "doi": "",
+   "title": "WIT3: Web Inventory of Transcribed and Translated Talks",
+   "year": 2012,
+   "first_author": "Mauro Cettolo",
+   "venue": ""
+  },
+  {
    "id": "work:W2186250525",
    "type": "work",
    "openalex": "W2186250525",
@@ -2285,6 +2725,16 @@
    "year": 2015,
    "first_author": "Θεόδωρος Γιαννακόπουλος",
    "venue": "PLoS ONE"
+  },
+  {
+   "id": "work:W2229833550",
+   "type": "work",
+   "openalex": "W2229833550",
+   "doi": "10.18653/v1/n16-1101",
+   "title": "Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism",
+   "year": 2016,
+   "first_author": "Orhan Fırat",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
   },
   {
    "id": "work:W2250471514",
@@ -2307,6 +2757,16 @@
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
   },
   {
+   "id": "work:W2250783208",
+   "type": "work",
+   "openalex": "W2250783208",
+   "doi": "10.63317/5mf7vmsqm8co",
+   "title": "A Multidialectal Parallel Corpus of Arabic",
+   "year": 2014,
+   "first_author": "Houda Bouamor",
+   "venue": "Language Resources and Evaluation Conference (LREC)"
+  },
+  {
    "id": "work:W2250861254",
    "type": "work",
    "openalex": "W2250861254",
@@ -2315,6 +2775,36 @@
    "year": 2014,
    "first_author": "Danqi Chen",
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2250900230",
+   "type": "work",
+   "openalex": "W2250900230",
+   "doi": "10.3115/v1/w14-4914",
+   "title": "Part-of-speech Tagset and Corpus Development for Igbo, an African Language",
+   "year": 2014,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "Linguistic Annotation Workshop"
+  },
+  {
+   "id": "work:W2250978584",
+   "type": "work",
+   "openalex": "W2250978584",
+   "doi": "",
+   "title": "Sentence Boundary Detection: A Long Solved Problem?",
+   "year": 2012,
+   "first_author": "Jonathon Read",
+   "venue": "International Conference on Computational Linguistics"
+  },
+  {
+   "id": "work:W2251473834",
+   "type": "work",
+   "openalex": "W2251473834",
+   "doi": "",
+   "title": "Improving machine translation by training against an automatic semantic frame based evaluation metric",
+   "year": 2013,
+   "first_author": "Chi-kiu Lo",
+   "venue": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)"
   },
   {
    "id": "work:W2251648400",
@@ -2357,6 +2847,16 @@
    "venue": "Language Resources and Evaluation Conference (LREC)"
   },
   {
+   "id": "work:W2251743902",
+   "type": "work",
+   "openalex": "W2251743902",
+   "doi": "10.3115/v1/p15-1166",
+   "title": "Multi-Task Learning for Multiple Language Translation",
+   "year": 2015,
+   "first_author": "Daxiang Dong",
+   "venue": ""
+  },
+  {
    "id": "work:W2251939518",
    "type": "work",
    "openalex": "W2251939518",
@@ -2365,6 +2865,36 @@
    "year": 2013,
    "first_author": "Richard Socher",
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2260677151",
+   "type": "work",
+   "openalex": "W2260677151",
+   "doi": "10.1017/s1351324915000339",
+   "title": "Can machine translation systems be evaluated by the crowd alone",
+   "year": 2015,
+   "first_author": "Yvette Graham",
+   "venue": "Natural Language Engineering"
+  },
+  {
+   "id": "work:W2279116787",
+   "type": "work",
+   "openalex": "W2279116787",
+   "doi": "10.1007/978-3-319-33500-1_4",
+   "title": "Helping Domain Experts Build Phrasal Speech Translation Systems",
+   "year": 2016,
+   "first_author": "Manny Rayner",
+   "venue": "Lecture notes in computer science"
+  },
+  {
+   "id": "work:W2284660317",
+   "type": "work",
+   "openalex": "W2284660317",
+   "doi": "10.18653/v1/p16-1009",
+   "title": "Improving Neural Machine Translation Models with Monolingual Data",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
    "id": "work:W2289899728",
@@ -2447,6 +2977,46 @@
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
   },
   {
+   "id": "work:W2338266296",
+   "type": "work",
+   "openalex": "W2338266296",
+   "doi": "10.18653/v1/p16-2067",
+   "title": "Multilingual Part-of-Speech Tagging with Bidirectional Long Short-Term Memory Models and Auxiliary Loss",
+   "year": 2016,
+   "first_author": "Barbara Plank",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+  },
+  {
+   "id": "work:W2396775433",
+   "type": "work",
+   "openalex": "W2396775433",
+   "doi": "",
+   "title": "Quantifying the effect of corpus size on the quality of automatic diacritization of Yorùbá texts.",
+   "year": 2012,
+   "first_author": "Tunde Adegbola",
+   "venue": ""
+  },
+  {
+   "id": "work:W2403681572",
+   "type": "work",
+   "openalex": "W2403681572",
+   "doi": "10.1109/icassp.2016.7472164",
+   "title": "Training deep neural-networks based on unreliable labels",
+   "year": 2016,
+   "first_author": "Alan Joseph Bekker",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing"
+  },
+  {
+   "id": "work:W2404161646",
+   "type": "work",
+   "openalex": "W2404161646",
+   "doi": "10.48550/arxiv.1605.07723",
+   "title": "Data Programming: Creating Large Training Sets, Quickly",
+   "year": 2016,
+   "first_author": "Alexander Ratner",
+   "venue": "PubMed"
+  },
+  {
    "id": "work:W2489487449",
    "type": "work",
    "openalex": "W2489487449",
@@ -2477,6 +3047,16 @@
    "venue": "Transactions of the Association for Computational Linguistics"
   },
   {
+   "id": "work:W2495310730",
+   "type": "work",
+   "openalex": "W2495310730",
+   "doi": "10.1007/978-3-031-02163-3",
+   "title": "Domain-Sensitive Temporal Tagging",
+   "year": 2016,
+   "first_author": "Jannik Strötgen",
+   "venue": "Synthesis lectures on human language technologies"
+  },
+  {
    "id": "work:W2507609724",
    "type": "work",
    "openalex": "W2507609724",
@@ -2487,6 +3067,46 @@
    "venue": ""
   },
   {
+   "id": "work:W2508579679",
+   "type": "work",
+   "openalex": "W2508579679",
+   "doi": "10.1007/978-3-319-45510-5_23",
+   "title": "Automatic Restoration of Diacritics for Igbo Language",
+   "year": 2016,
+   "first_author": "Ignatius Ezeani",
+   "venue": "Lecture notes in computer science"
+  },
+  {
+   "id": "work:W2513235117",
+   "type": "work",
+   "openalex": "W2513235117",
+   "doi": "10.1007/978-3-319-45510-5_34",
+   "title": "Annotated Amharic Corpora",
+   "year": 2016,
+   "first_author": "Pavel Rychlý",
+   "venue": "Lecture notes in computer science"
+  },
+  {
+   "id": "work:W2523790121",
+   "type": "work",
+   "openalex": "W2523790121",
+   "doi": "10.18653/v1/d16-1128",
+   "title": "Neural Text Generation from Structured Data with Application to the Biography Domain",
+   "year": 2016,
+   "first_author": "Rémi Lebret",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2525778437",
+   "type": "work",
+   "openalex": "W2525778437",
+   "doi": "10.48550/arxiv.1609.08144",
+   "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+   "year": 2016,
+   "first_author": "Yonghui Wu",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2541358921",
    "type": "work",
    "openalex": "W2541358921",
@@ -2495,6 +3115,16 @@
    "year": 2016,
    "first_author": "Ketiwe Ndhlovu",
    "venue": "Literator"
+  },
+  {
+   "id": "work:W2545807275",
+   "type": "work",
+   "openalex": "W2545807275",
+   "doi": "10.1109/icta.2015.7426932",
+   "title": "Arab gloss annotation system for Arabic Sign Language",
+   "year": 2015,
+   "first_author": "Nadia Aouiti",
+   "venue": "Information and Communication Technologies and Accessibility"
   },
   {
    "id": "work:W2547919451",
@@ -2527,6 +3157,16 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W2558224492",
+   "type": "work",
+   "openalex": "W2558224492",
+   "doi": "",
+   "title": "Assessing Inter-Annotator Agreement for Translation Error Annotation",
+   "year": 2014,
+   "first_author": "Arle Lommel",
+   "venue": ""
+  },
+  {
    "id": "work:W2567464248",
    "type": "work",
    "openalex": "W2567464248",
@@ -2557,6 +3197,16 @@
    "venue": "Language Resources and Evaluation Conference (LREC)"
   },
   {
+   "id": "work:W2574872930",
+   "type": "work",
+   "openalex": "W2574872930",
+   "doi": "10.18653/v1/p17-4012",
+   "title": "OpenNMT: Open-Source Toolkit for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Guillaume Klein",
+   "venue": "Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo)"
+  },
+  {
    "id": "work:W2577569078",
    "type": "work",
    "openalex": "W2577569078",
@@ -2565,6 +3215,16 @@
    "year": 2016,
    "first_author": "Alberto Lavelli",
    "venue": "Accademia University Press eBooks"
+  },
+  {
+   "id": "work:W2577784528",
+   "type": "work",
+   "openalex": "W2577784528",
+   "doi": "10.1109/cvpr.2017.696",
+   "title": "Learning from Noisy Large-Scale Datasets with Minimal Supervision",
+   "year": 2017,
+   "first_author": "Andreas Veit",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
   },
   {
    "id": "work:W2597513101",
@@ -2587,6 +3247,16 @@
    "venue": ""
   },
   {
+   "id": "work:W2602596682",
+   "type": "work",
+   "openalex": "W2602596682",
+   "doi": "10.18653/v1/s17-2023",
+   "title": "Neobility at SemEval-2017 Task 1: An Attention-based Sentence Similarity Model",
+   "year": 2017,
+   "first_author": "Wenli Zhuang",
+   "venue": "International Workshop on Semantic Evaluation (SemEval)"
+  },
+  {
    "id": "work:W2606089314",
    "type": "work",
    "openalex": "W2606089314",
@@ -2595,6 +3265,16 @@
    "year": 2017,
    "first_author": "Yoav Goldberg",
    "venue": "Synthesis lectures on human language technologies"
+  },
+  {
+   "id": "work:W2610850660",
+   "type": "work",
+   "openalex": "W2610850660",
+   "doi": "10.18653/v1/p17-2090",
+   "title": "Data Augmentation for Low-Resource Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Marzieh Fadaee",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
    "id": "work:W2613379905",
@@ -2607,6 +3287,46 @@
    "venue": "RELC Journal"
   },
   {
+   "id": "work:W2613904329",
+   "type": "work",
+   "openalex": "W2613904329",
+   "doi": "10.48550/arxiv.1705.03122",
+   "title": "Convolutional Sequence to Sequence Learning",
+   "year": 2017,
+   "first_author": "Jonas Gehring",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2625092622",
+   "type": "work",
+   "openalex": "W2625092622",
+   "doi": "10.18653/v1/w17-3204",
+   "title": "Six Challenges for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Philipp Koehn",
+   "venue": ""
+  },
+  {
+   "id": "work:W2626778328",
+   "type": "work",
+   "openalex": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems"
+  },
+  {
+   "id": "work:W2732004306",
+   "type": "work",
+   "openalex": "W2732004306",
+   "doi": "10.18653/v1/w17-5525",
+   "title": "The E2E Dataset: New Challenges For End-to-End Generation",
+   "year": 2017,
+   "first_author": "Jekaterina Novikova",
+   "venue": "Annual Meeting of the Special Interest Group on Discourse and Dialogue"
+  },
+  {
    "id": "work:W2735853219",
    "type": "work",
    "openalex": "W2735853219",
@@ -2615,6 +3335,16 @@
    "year": 1988,
    "first_author": "Tessa Dowling",
    "venue": "Open University of Cape Town (University of Cape Town)"
+  },
+  {
+   "id": "work:W2739643355",
+   "type": "work",
+   "openalex": "W2739643355",
+   "doi": "10.18653/v1/p17-1107",
+   "title": "Detecting annotation noise in automatically labelled data",
+   "year": 2017,
+   "first_author": "Ines Rehbein",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
    "id": "work:W2739827909",
@@ -2657,6 +3387,46 @@
    "venue": "Conference of the European Chapter of the Association for Computational Linguistics"
   },
   {
+   "id": "work:W2742113707",
+   "type": "work",
+   "openalex": "W2742113707",
+   "doi": "10.18653/v1/p17-1178",
+   "title": "Cross-lingual Name Tagging and Linking for 282 Languages",
+   "year": 2017,
+   "first_author": "Xiaoman Pan",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+  },
+  {
+   "id": "work:W2742700688",
+   "type": "work",
+   "openalex": "W2742700688",
+   "doi": "10.7494/csci.2017.18.3.2128",
+   "title": "RESTORING TONE-MARKS IN STANDARD YORÙBÁ ELECTRONIC TEXT: IMPROVED MODEL",
+   "year": 2017,
+   "first_author": "Franklin Ọládiípọ̀ Asahiah",
+   "venue": "Computer Science"
+  },
+  {
+   "id": "work:W2743200750",
+   "type": "work",
+   "openalex": "W2743200750",
+   "doi": "10.48550/arxiv.1708.02862",
+   "title": "WebVision Database: Visual Learning and Understanding from Web Data",
+   "year": 2017,
+   "first_author": "Wen Li",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2752630748",
+   "type": "work",
+   "openalex": "W2752630748",
+   "doi": "10.48550/arxiv.1708.09803",
+   "title": "Transfer Learning across Low-Resource, Related Languages for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Toan Quang Nguyen",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2752672336",
    "type": "work",
    "openalex": "W2752672336",
@@ -2675,6 +3445,16 @@
    "year": 2017,
    "first_author": "",
    "venue": ""
+  },
+  {
+   "id": "work:W2755307364",
+   "type": "work",
+   "openalex": "W2755307364",
+   "doi": "10.1007/s10579-017-9400-0",
+   "title": "BLARK for multi-dialect languages: towards the Kurdish BLARK",
+   "year": 2017,
+   "first_author": "Hossein Hassani",
+   "venue": "Language Resources and Evaluation"
   },
   {
    "id": "work:W2757376562",
@@ -2697,6 +3477,56 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W2765961751",
+   "type": "work",
+   "openalex": "W2765961751",
+   "doi": "10.48550/arxiv.1711.00043",
+   "title": "Unsupervised Machine Translation Using Monolingual Corpora Only",
+   "year": 2017,
+   "first_author": "Guillaume Lample",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2766182427",
+   "type": "work",
+   "openalex": "W2766182427",
+   "doi": "10.48550/arxiv.1710.11041",
+   "title": "Unsupervised Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Mikel Artetxe",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2768123736",
+   "type": "work",
+   "openalex": "W2768123736",
+   "doi": "10.1016/j.csl.2017.11.004",
+   "title": "Neural versus phrase-based MT quality: An in-depth analysis on English–German and English–French",
+   "year": 2017,
+   "first_author": "Luisa Bentivogli",
+   "venue": "Computer Speech & Language"
+  },
+  {
+   "id": "work:W2769041395",
+   "type": "work",
+   "openalex": "W2769041395",
+   "doi": "10.14778/3157794.3157797",
+   "title": "Snorkel: rapid training data creation with weak supervision",
+   "year": 2017,
+   "first_author": "Alexander Ratner",
+   "venue": "Proceedings of the VLDB Endowment"
+  },
+  {
+   "id": "work:W2772120246",
+   "type": "work",
+   "openalex": "W2772120246",
+   "doi": "10.4000/books.aaccademia.2419",
+   "title": "Multilingual Neural Machine Translation for Low Resource Languages",
+   "year": 2017,
+   "first_author": "Surafel M. Lakew",
+   "venue": "Accademia University Press eBooks"
+  },
+  {
    "id": "work:W2787481916",
    "type": "work",
    "openalex": "W2787481916",
@@ -2705,6 +3535,16 @@
    "year": 2018,
    "first_author": "Amir Bakarov",
    "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2787560479",
+   "type": "work",
+   "openalex": "W2787560479",
+   "doi": "10.18653/v1/n18-1202",
+   "title": "Deep Contextualized Word Representations",
+   "year": 2018,
+   "first_author": "Matthew E. Peters",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
   },
   {
    "id": "work:W2787833597",
@@ -2725,6 +3565,16 @@
    "year": 2018,
    "first_author": "Édouard Grave",
    "venue": "Language Resources and Evaluation Conference (LREC)"
+  },
+  {
+   "id": "work:W2790246984",
+   "type": "work",
+   "openalex": "W2790246984",
+   "doi": "",
+   "title": "Interactive Assistance to Human Translators using Statistical Machine Translation Methods",
+   "year": 2009,
+   "first_author": "Philipp Koehn",
+   "venue": ""
   },
   {
    "id": "work:W2792736048",
@@ -2757,6 +3607,16 @@
    "venue": ""
   },
   {
+   "id": "work:W2798362442",
+   "type": "work",
+   "openalex": "W2798362442",
+   "doi": "10.18653/v1/w18-6319",
+   "title": "A Call for Clarity in Reporting BLEU Scores",
+   "year": 2018,
+   "first_author": "Matt Post",
+   "venue": "Conference on Machine Translation (WMT)"
+  },
+  {
    "id": "work:W2798517054",
    "type": "work",
    "openalex": "W2798517054",
@@ -2777,6 +3637,36 @@
    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
   },
   {
+   "id": "work:W2799269579",
+   "type": "work",
+   "openalex": "W2799269579",
+   "doi": "10.1007/978-3-030-01216-8_12",
+   "title": "Exploring the Limits of Weakly Supervised Pretraining",
+   "year": 2018,
+   "first_author": "Dhruv Kumar Mahajan",
+   "venue": "Lecture notes in computer science"
+  },
+  {
+   "id": "work:W2804382298",
+   "type": "work",
+   "openalex": "W2804382298",
+   "doi": "10.18653/v1/p18-4014",
+   "title": "TALEN: Tool for Annotation of Low-resource ENtities",
+   "year": 2018,
+   "first_author": "Stephen Mayhew",
+   "venue": "Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo)"
+  },
+  {
+   "id": "work:W2805219339",
+   "type": "work",
+   "openalex": "W2805219339",
+   "doi": "10.18653/v1/n18-5009",
+   "title": "ELISA-EDL: A Cross-lingual Entity Extraction, Linking and Localization System",
+   "year": 2018,
+   "first_author": "Boliang Zhang",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+  },
+  {
    "id": "work:W2805699599",
    "type": "work",
    "openalex": "W2805699599",
@@ -2785,6 +3675,46 @@
    "year": 2018,
    "first_author": "Binyam Ephrem Seyoum",
    "venue": "Language Resources and Evaluation Conference (LREC)"
+  },
+  {
+   "id": "work:W2806921177",
+   "type": "work",
+   "openalex": "W2806921177",
+   "doi": "10.1007/s10590-017-9212-4",
+   "title": "Overview of the DARPA LORELEI Program",
+   "year": 2018,
+   "first_author": "Caitlin Christianson",
+   "venue": "Machine Translation"
+  },
+  {
+   "id": "work:W2807278718",
+   "type": "work",
+   "openalex": "W2807278718",
+   "doi": "10.1609/aaai.v32i1.12158",
+   "title": "Dialogue Generation With GAN",
+   "year": 2018,
+   "first_author": "Hui Su",
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+  },
+  {
+   "id": "work:W2807329388",
+   "type": "work",
+   "openalex": "W2807329388",
+   "doi": "10.1016/bs.host.2018.05.001",
+   "title": "Deep Learning for Natural Language Processing",
+   "year": 2018,
+   "first_author": "Ying Xie",
+   "venue": "Handbook of statistics"
+  },
+  {
+   "id": "work:W2808328968",
+   "type": "work",
+   "openalex": "W2808328968",
+   "doi": "10.1007/s10209-018-0622-8",
+   "title": "Automatic translation of Arabic text-to-Arabic sign language",
+   "year": 2018,
+   "first_author": "Hamzah Luqman",
+   "venue": "Universal Access in the Information Society"
   },
   {
    "id": "work:W2808481912",
@@ -2797,6 +3727,56 @@
    "venue": "International Joint Conference on Artificial Intelligence"
   },
   {
+   "id": "work:W2809951251",
+   "type": "work",
+   "openalex": "W2809951251",
+   "doi": "10.18653/v1/w18-3402",
+   "title": "Training a Neural Network in a Low-Resource Setting on Automatically Annotated Noisy Data",
+   "year": 2018,
+   "first_author": "Michael A. Hedderich",
+   "venue": "Workshop on Deep Learning Approaches for Low-Resource NLP (DeepLo)"
+  },
+  {
+   "id": "work:W2812538530",
+   "type": "work",
+   "openalex": "W2812538530",
+   "doi": "",
+   "title": "Distantly Supervised NER with Partial Annotation Learning and Reinforcement Learning",
+   "year": 2018,
+   "first_author": "YaoSheng Yang",
+   "venue": "International Conference on Computational Linguistics"
+  },
+  {
+   "id": "work:W2880875857",
+   "type": "work",
+   "openalex": "W2880875857",
+   "doi": "",
+   "title": "Contextual String Embeddings for Sequence Labeling",
+   "year": 2018,
+   "first_author": "Alan Akbik",
+   "venue": "International Conference on Computational Linguistics"
+  },
+  {
+   "id": "work:W2885185669",
+   "type": "work",
+   "openalex": "W2885185669",
+   "doi": "10.18653/v1/d18-2012",
+   "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+   "year": 2018,
+   "first_author": "Taku Kudo",
+   "venue": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)"
+  },
+  {
+   "id": "work:W28870373",
+   "type": "work",
+   "openalex": "W28870373",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": ""
+  },
+  {
    "id": "work:W2887875660",
    "type": "work",
    "openalex": "W2887875660",
@@ -2807,6 +3787,26 @@
    "venue": "Boloka Institutional Repository (North-west University)"
   },
   {
+   "id": "work:W2887920589",
+   "type": "work",
+   "openalex": "W2887920589",
+   "doi": "10.18653/v1/d18-1103",
+   "title": "Rapid Adaptation of Neural Machine Translation to New Languages",
+   "year": 2018,
+   "first_author": "Graham Neubig",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2888230425",
+   "type": "work",
+   "openalex": "W2888230425",
+   "doi": "10.1287/mnsc.2019.3388",
+   "title": "Does Machine Translation Affect International Trade? Evidence from a Large Digital Platform",
+   "year": 2018,
+   "first_author": "Erik Brynjolfsson",
+   "venue": "Management Science"
+  },
+  {
    "id": "work:W2889197485",
    "type": "work",
    "openalex": "W2889197485",
@@ -2815,6 +3815,26 @@
    "year": 2018,
    "first_author": "Aaron Smith",
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2890007195",
+   "type": "work",
+   "openalex": "W2890007195",
+   "doi": "10.18653/v1/d18-1399",
+   "title": "Unsupervised Statistical Machine Translation",
+   "year": 2018,
+   "first_author": "Mikel Artetxe",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2892004290",
+   "type": "work",
+   "openalex": "W2892004290",
+   "doi": "10.18653/v1/w18-6325",
+   "title": "Trivial Transfer Learning for Low-Resource Neural Machine Translation",
+   "year": 2018,
+   "first_author": "Tom Kocmi",
+   "venue": "Conference on Machine Translation (WMT)"
   },
   {
    "id": "work:W2893191669",
@@ -2837,6 +3857,16 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W2898793635",
+   "type": "work",
+   "openalex": "W2898793635",
+   "doi": "10.48550/arxiv.1811.01137",
+   "title": "Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary",
+   "year": 2018,
+   "first_author": "Surafel M. Lakew",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2898796642",
    "type": "work",
    "openalex": "W2898796642",
@@ -2845,6 +3875,26 @@
    "year": 2018,
    "first_author": "Jenna Kanerva",
    "venue": "Proceedings of the"
+  },
+  {
+   "id": "work:W2901616036",
+   "type": "work",
+   "openalex": "W2901616036",
+   "doi": "10.48550/arxiv.1811.05467",
+   "title": "Towards Neural Machine Translation for African Languages",
+   "year": 2018,
+   "first_author": "JZ Abbott",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2902375724",
+   "type": "work",
+   "openalex": "W2902375724",
+   "doi": "10.18653/v1/w18-6530",
+   "title": "Generating E-Commerce Product Titles and Predicting their Quality",
+   "year": 2018,
+   "first_author": "José G. C. de Souza",
+   "venue": "International Conference on Natural Language Generation"
   },
   {
    "id": "work:W290360069",
@@ -2867,6 +3917,26 @@
    "venue": "Transactions of the Association for Computational Linguistics"
   },
   {
+   "id": "work:W2911227954",
+   "type": "work",
+   "openalex": "W2911227954",
+   "doi": "10.1162/tacl_a_00041",
+   "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+   "year": 2018,
+   "first_author": "Emily M. Bender",
+   "venue": "Transactions of the Association for Computational Linguistics"
+  },
+  {
+   "id": "work:W2911857949",
+   "type": "work",
+   "openalex": "W2911857949",
+   "doi": "10.33633/jais.v3i2.2041",
+   "title": "Translation System from Arabic Text to Arabic Sign Language",
+   "year": 2018,
+   "first_author": "Nadia Aouiti",
+   "venue": "Journal of Applied Intelligent System"
+  },
+  {
    "id": "work:W2912172494",
    "type": "work",
    "openalex": "W2912172494",
@@ -2887,6 +3957,16 @@
    "venue": "Transactions of the Association for Computational Linguistics"
   },
   {
+   "id": "work:W2913659301",
+   "type": "work",
+   "openalex": "W2913659301",
+   "doi": "10.18653/v1/d19-1632",
+   "title": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English",
+   "year": 2019,
+   "first_author": "Francisco Guzmán",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
    "id": "work:W2914096745",
    "type": "work",
    "openalex": "W2914096745",
@@ -2905,6 +3985,56 @@
    "year": 2019,
    "first_author": "Francesca Fallucchi",
    "venue": "Communications in computer and information science"
+  },
+  {
+   "id": "work:W2920812691",
+   "type": "work",
+   "openalex": "W2920812691",
+   "doi": "10.18653/v1/d19-1539",
+   "title": "Cloze-driven Pretraining of Self-attention Networks",
+   "year": 2019,
+   "first_author": "Alexei Baevski",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2924983864",
+   "type": "work",
+   "openalex": "W2924983864",
+   "doi": "10.18653/v1/n19-3005",
+   "title": "Handling Noisy Labels for Robustly Learning from Self-Training Data for Low-Resource Sequence Labeling",
+   "year": 2019,
+   "first_author": "Debjit Paul",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Student Research Workshop (NAACL SRW)"
+  },
+  {
+   "id": "work:W2942683110",
+   "type": "work",
+   "openalex": "W2942683110",
+   "doi": "",
+   "title": "Parallel Corpora for bi-Directional Statistical Machine Translation for Seven Ethiopian Language Pairs",
+   "year": 2018,
+   "first_author": "Solomon Teferra Abate",
+   "venue": ""
+  },
+  {
+   "id": "work:W2946730224",
+   "type": "work",
+   "openalex": "W2946730224",
+   "doi": "10.1145/3314942",
+   "title": "Toward an Effective Igbo Part-of-Speech Tagger",
+   "year": 2019,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing"
+  },
+  {
+   "id": "work:W2947999816",
+   "type": "work",
+   "openalex": "W2947999816",
+   "doi": "10.1109/icca-ticet.2018.8726213",
+   "title": "Survey on Corpora Availability for the Tunisian Dialect Automatic Processing",
+   "year": 2018,
+   "first_author": "Jihene Younes",
+   "venue": "JCCO Joint International Conference on ICT in Education and Training, International Conference on Computing in Arabic, and International Conference on Geocomputing (JCCO: TICET-ICCA-GECO)"
   },
   {
    "id": "work:W2949303037",
@@ -2937,6 +4067,16 @@
    "venue": "Proceedings of the"
   },
   {
+   "id": "work:W2950169745",
+   "type": "work",
+   "openalex": "W2950169745",
+   "doi": "10.18653/v1/w19-5206",
+   "title": "Tagged Back-Translation",
+   "year": 2019,
+   "first_author": "Isaac Rayburn Caswell",
+   "venue": "Conference on Machine Translation (WMT)"
+  },
+  {
    "id": "work:W2950635152",
    "type": "work",
    "openalex": "W2950635152",
@@ -2947,6 +4087,16 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W2951053127",
+   "type": "work",
+   "openalex": "W2951053127",
+   "doi": "10.18653/v1/p19-1015",
+   "title": "Massively Multilingual Transfer for NER",
+   "year": 2019,
+   "first_author": "Afshin Rahimi",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+  },
+  {
    "id": "work:W2951165112",
    "type": "work",
    "openalex": "W2951165112",
@@ -2954,6 +4104,26 @@
    "title": "A Focus on Neural Machine Translation for African Languages",
    "year": 2019,
    "first_author": "Laura Martinus",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2952153923",
+   "type": "work",
+   "openalex": "W2952153923",
+   "doi": "10.18653/v1/p19-1121",
+   "title": "Improved Zero-shot Neural Machine Translation via Ignoring Spurious Correlations",
+   "year": 2019,
+   "first_author": "Jiatao Gu",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+  },
+  {
+   "id": "work:W2952444318",
+   "type": "work",
+   "openalex": "W2952444318",
+   "doi": "10.48550/arxiv.1808.09381",
+   "title": "Understanding Back-Translation at Scale",
+   "year": 2018,
+   "first_author": "Sergey Edunov",
    "venue": "arXiv (Cornell University)"
   },
   {
@@ -2987,6 +4157,16 @@
    "venue": "Unisa Institutional Repository (University of South Africa)"
   },
   {
+   "id": "work:W2958953787",
+   "type": "work",
+   "openalex": "W2958953787",
+   "doi": "10.48550/arxiv.1907.05019",
+   "title": "Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges",
+   "year": 2019,
+   "first_author": "Naveen Arivazhagan",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2961125888",
    "type": "work",
    "openalex": "W2961125888",
@@ -2995,6 +4175,36 @@
    "year": 2020,
    "first_author": "Vukosi N. Marivate",
    "venue": "Lecture notes in computer science"
+  },
+  {
+   "id": "work:W2962762068",
+   "type": "work",
+   "openalex": "W2962762068",
+   "doi": "10.1109/cvpr.2018.00571",
+   "title": "CleanNet: Transfer Learning for Scalable Image Classifier Training with Label Noise",
+   "year": 2018,
+   "first_author": "Kuang-Huei Lee",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+  },
+  {
+   "id": "work:W2962784628",
+   "type": "work",
+   "openalex": "W2962784628",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": ""
+  },
+  {
+   "id": "work:W2963051485",
+   "type": "work",
+   "openalex": "W2963051485",
+   "doi": "10.1109/ialp.2018.8629107",
+   "title": "Learning How to Self-Learn: Enhancing Self-Training Using Neural Reinforcement Learning",
+   "year": 2018,
+   "first_author": "Chenhua Chen",
+   "venue": "International Conference on Asian Language Processing"
   },
   {
    "id": "work:W2963118869",
@@ -3007,6 +4217,36 @@
    "venue": "International Conference on Learning Representations"
   },
   {
+   "id": "work:W2963216553",
+   "type": "work",
+   "openalex": "W2963216553",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": ""
+  },
+  {
+   "id": "work:W2963341956",
+   "type": "work",
+   "openalex": "W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "first_author": "Jacob Devlin",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+  },
+  {
+   "id": "work:W2963506925",
+   "type": "work",
+   "openalex": "W2963506925",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": ""
+  },
+  {
    "id": "work:W2963545917",
    "type": "work",
    "openalex": "W2963545917",
@@ -3015,6 +4255,96 @@
    "year": 2018,
    "first_author": "Sosuke Kobayashi",
    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+  },
+  {
+   "id": "work:W2963907318",
+   "type": "work",
+   "openalex": "W2963907318",
+   "doi": "10.18653/v1/k16-1018",
+   "title": "Learning when to trust distant supervision: An application to low-resource POS tagging using cross-lingual projection",
+   "year": 2016,
+   "first_author": "Meng Fang",
+   "venue": "Conference on Computational Natural Language Learning"
+  },
+  {
+   "id": "work:W2964085268",
+   "type": "work",
+   "openalex": "W2964085268",
+   "doi": "10.18653/v1/n18-2084",
+   "title": "When and Why Are Pre-Trained Word Embeddings Useful for Neural Machine Translation?",
+   "year": 2018,
+   "first_author": "Qi Ye",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+  },
+  {
+   "id": "work:W2964090065",
+   "type": "work",
+   "openalex": "W2964090065",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": ""
+  },
+  {
+   "id": "work:W2964121744",
+   "type": "work",
+   "openalex": "W2964121744",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2015,
+   "first_author": "D.P. Kingma",
+   "venue": "UvA-DARE (University of Amsterdam)"
+  },
+  {
+   "id": "work:W2965087187",
+   "type": "work",
+   "openalex": "W2965087187",
+   "doi": "10.18653/v1/d19-3019",
+   "title": "Joey NMT: A Minimalist NMT Toolkit for Novices",
+   "year": 2019,
+   "first_author": "Julia Kreutzer",
+   "venue": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)"
+  },
+  {
+   "id": "work:W2970297748",
+   "type": "work",
+   "openalex": "W2970297748",
+   "doi": "10.18653/v1/d19-1655",
+   "title": "Learning with Noisy Labels for Sentence-level Sentiment Classification",
+   "year": 2019,
+   "first_author": "Hao Wang",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2970961772",
+   "type": "work",
+   "openalex": "W2970961772",
+   "doi": "10.18653/v1/d19-1362",
+   "title": "Feature-Dependent Confusion Matrices for Low-Resource NER Labeling with Noisy Labels",
+   "year": 2019,
+   "first_author": "Lukas Lange",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2971033270",
+   "type": "work",
+   "openalex": "W2971033270",
+   "doi": "10.18653/v1/d19-1390",
+   "title": "Improving Latent Alignment in Text Summarization by Generalizing the Pointer Generator",
+   "year": 2019,
+   "first_author": "Xiaoyu Shen",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  },
+  {
+   "id": "work:W2971071849",
+   "type": "work",
+   "openalex": "W2971071849",
+   "doi": "10.18653/v1/d19-1025",
+   "title": "Low-Resource Name Tagging Learned with Weakly Labeled Data",
+   "year": 2019,
+   "first_author": "Yixin Cao",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
   },
   {
    "id": "work:W2971222421",
@@ -3047,6 +4377,66 @@
    "venue": "Lecture notes in computer science"
   },
   {
+   "id": "work:W2976223659",
+   "type": "work",
+   "openalex": "W2976223659",
+   "doi": "10.48550/arxiv.1909.13788",
+   "title": "Revisiting Self-Training for Neural Sequence Generation",
+   "year": 2019,
+   "first_author": "Junxian He",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2977486055",
+   "type": "work",
+   "openalex": "W2977486055",
+   "doi": "10.48550/arxiv.1906.11751",
+   "title": "The Impact of Preprocessing on Arabic-English Statistical and Neural Machine Translation",
+   "year": 2019,
+   "first_author": "Mai Oudah",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2978017171",
+   "type": "work",
+   "openalex": "W2978017171",
+   "doi": "10.48550/arxiv.1910.01108",
+   "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+   "year": 2019,
+   "first_author": "Victor Sanh",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2978357053",
+   "type": "work",
+   "openalex": "W2978357053",
+   "doi": "",
+   "title": "Transferred Embeddings for Igbo Similarity, Analogy, and Diacritic Restoration Tasks",
+   "year": 2018,
+   "first_author": "Ignatius Ezeani",
+   "venue": "Lancaster EPrints (Lancaster University)"
+  },
+  {
+   "id": "work:W2978471258",
+   "type": "work",
+   "openalex": "W2978471258",
+   "doi": "10.48550/arxiv.1910.01842",
+   "title": "SELF: Learning to Filter Noisy Labels with Self-Ensembling",
+   "year": 2019,
+   "first_author": "Duc Tam Nguyen",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2981169085",
+   "type": "work",
+   "openalex": "W2981169085",
+   "doi": "10.13025/20993",
+   "title": "Towards Electronic Lexicography for the Kurdish Language",
+   "year": 2019,
+   "first_author": "Sina Ahmadi",
+   "venue": "Arrow@dit (Dublin Institute of Technology)"
+  },
+  {
    "id": "work:W2982180741",
    "type": "work",
    "openalex": "W2982180741",
@@ -3055,6 +4445,26 @@
    "year": 2020,
    "first_author": "Mikel Artetxe",
    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+  },
+  {
+   "id": "work:W2982951928",
+   "type": "work",
+   "openalex": "W2982951928",
+   "doi": "10.18653/v1/d19-6310",
+   "title": "Improving Language Generation from Feature-Rich Tree-Structured Data with Relational Graph Convolutional Encoders",
+   "year": 2019,
+   "first_author": "Xudong Hong",
+   "venue": "Workshop on Multilingual Surface Realisation (MSR)"
+  },
+  {
+   "id": "work:W2986896820",
+   "type": "work",
+   "openalex": "W2986896820",
+   "doi": "10.18653/v1/k19-1060",
+   "title": "Named Entity Recognition with Partially Annotated Training Data",
+   "year": 2019,
+   "first_author": "Stephen Mayhew",
+   "venue": "Conference on Computational Natural Language Learning"
   },
   {
    "id": "work:W2988304195",
@@ -3067,6 +4477,26 @@
    "venue": "Conference on Computational Natural Language Learning"
   },
   {
+   "id": "work:W2988609720",
+   "type": "work",
+   "openalex": "W2988609720",
+   "doi": "10.48550/arxiv.1911.03597",
+   "title": "Zero-Shot Paraphrase Generation with Multilingual Language Models",
+   "year": 2019,
+   "first_author": "Yinpeng Guo",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W2992788665",
+   "type": "work",
+   "openalex": "W2992788665",
+   "doi": "10.48550/arxiv.1912.03444",
+   "title": "PidginUNMT: Unsupervised Neural Machine Translation from West African Pidgin to English",
+   "year": 2019,
+   "first_author": "Kelechi Ogueji",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W2995253144",
    "type": "work",
    "openalex": "W2995253144",
@@ -3077,6 +4507,16 @@
    "venue": "IEEE Access"
   },
   {
+   "id": "work:W2996060033",
+   "type": "work",
+   "openalex": "W2996060033",
+   "doi": "10.1016/j.knosys.2021.106771",
+   "title": "Image classification with deep learning in the presence of noisy labels: A survey",
+   "year": 2021,
+   "first_author": "Görkem Algan",
+   "venue": "Knowledge-Based Systems"
+  },
+  {
    "id": "work:W3000562670",
    "type": "work",
    "openalex": "W3000562670",
@@ -3085,6 +4525,26 @@
    "year": 2020,
    "first_author": "Cindy A. McKellar",
    "venue": "Data in Brief"
+  },
+  {
+   "id": "work:W3013122861",
+   "type": "work",
+   "openalex": "W3013122861",
+   "doi": "10.48550/arxiv.2003.11529",
+   "title": "Masakhane -- Machine Translation For Africa",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
+   "id": "work:W3019421297",
+   "type": "work",
+   "openalex": "W3019421297",
+   "doi": "10.48550/arxiv.1811.01389",
+   "title": "Improving Zero-Shot Translation of Low-Resource Languages",
+   "year": 2018,
+   "first_author": "Surafel M. Lakew",
+   "venue": "arXiv (Cornell University)"
   },
   {
    "id": "work:W3022046731",
@@ -3137,6 +4597,16 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W3037130399",
+   "type": "work",
+   "openalex": "W3037130399",
+   "doi": "10.13025/fbpt-e181",
+   "title": "Developing a Fine-Grained Corpus for a Less-resourced Language: the case of Kurdish",
+   "year": 2019,
+   "first_author": "Roshna Omer Abdulrahman",
+   "venue": "ARAN (University of Galway Research Repository) (Ollscoil na Gaillimhe – University of Galway)"
+  },
+  {
    "id": "work:W3092996096",
    "type": "work",
    "openalex": "W3092996096",
@@ -3187,6 +4657,16 @@
    "venue": "arXiv (Cornell University)"
   },
   {
+   "id": "work:W3153495647",
+   "type": "work",
+   "openalex": "W3153495647",
+   "doi": "10.18653/v1/2021.eacl-main.69",
+   "title": "Jointly Improving Language Understanding and Generation with Quality-Weighted Weak Supervision of Automatic Labeling",
+   "year": 2021,
+   "first_author": "Ernie Chang",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics"
+  },
+  {
    "id": "work:W3153969171",
    "type": "work",
    "openalex": "W3153969171",
@@ -3195,6 +4675,16 @@
    "year": 1997,
    "first_author": "Rigardt Pretorius",
    "venue": "Boloka Institutional Repository (North-west University)"
+  },
+  {
+   "id": "work:W3154566553",
+   "type": "work",
+   "openalex": "W3154566553",
+   "doi": "10.18653/v1/2021.eacl-main.64",
+   "title": "Neural Data-to-Text Generation with LM-based Text Augmentation",
+   "year": 2021,
+   "first_author": "Ernie Chang",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics"
   },
   {
    "id": "work:W3155116954",
@@ -3255,6 +4745,16 @@
    "year": 2023,
    "first_author": "Surangika Ranathunga",
    "venue": "ACM Computing Surveys"
+  },
+  {
+   "id": "work:W3186689849",
+   "type": "work",
+   "openalex": "W3186689849",
+   "doi": "",
+   "title": "Machine translation for global e-commerce on eBay",
+   "year": 2014,
+   "first_author": "Jyoti Guha",
+   "venue": "Conference of the Association for Machine Translation in the Americas"
   },
   {
    "id": "work:W3187029459",
@@ -3395,6 +4895,16 @@
    "year": 2015,
    "first_author": "",
    "venue": ""
+  },
+  {
+   "id": "work:W4235216760",
+   "type": "work",
+   "openalex": "W4235216760",
+   "doi": "10.1007/s00778-019-00552-1",
+   "title": "Snorkel: rapid training data creation with weak supervision",
+   "year": 2019,
+   "first_author": "Alexander Ratner",
+   "venue": "The VLDB Journal"
   },
   {
    "id": "work:W4239699010",
@@ -3677,6 +5187,16 @@
    "venue": "Applied AI Letters"
   },
   {
+   "id": "work:W4393633737",
+   "type": "work",
+   "openalex": "W4393633737",
+   "doi": "10.5281/zenodo.3669948",
+   "title": "Machine Translation Evaluation Dataset for Amharic",
+   "year": 2020,
+   "first_author": "Asmelash Teka Hadgu",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+  },
+  {
    "id": "work:W4393735941",
    "type": "work",
    "openalex": "W4393735941",
@@ -3897,6 +5417,16 @@
    "venue": ""
   },
   {
+   "id": "work:W630532510",
+   "type": "work",
+   "openalex": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation"
+  },
+  {
    "id": "work:W63070711",
    "type": "work",
    "openalex": "W63070711",
@@ -3937,6 +5467,16 @@
    "venue": ""
   },
   {
+   "id": "work:W6950195680",
+   "type": "work",
+   "openalex": "W6950195680",
+   "doi": "10.48550/arxiv.1611.04798",
+   "title": "Toward Multilingual Neural Machine Translation with Universal Encoder and Decoder",
+   "year": 2016,
+   "first_author": "Ha, Thanh-Le",
+   "venue": "arXiv (Cornell University)"
+  },
+  {
    "id": "work:W6960308769",
    "type": "work",
    "openalex": "W6960308769",
@@ -3945,6 +5485,16 @@
    "year": 2011,
    "first_author": "Ramesh Krishnamurthy",
    "venue": ""
+  },
+  {
+   "id": "work:W6968487046",
+   "type": "work",
+   "openalex": "W6968487046",
+   "doi": "10.5281/zenodo.2605412",
+   "title": "asmelashteka/twitteradvancedsearch: First release",
+   "year": 2019,
+   "first_author": "Asmelash Teka Hadgu",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
   },
   {
    "id": "work:W6968519878",
@@ -3987,6 +5537,16 @@
    "venue": ""
   },
   {
+   "id": "work:W7095080127",
+   "type": "work",
+   "openalex": "W7095080127",
+   "doi": "",
+   "title": "SUMTIME-METEO: Parallel Corpus of Forecast Texts and Weather Data SUMTIME-METEO: Parallel Corpus of Naturally Occurring Forecast Texts and Weather Data",
+   "year": null,
+   "first_author": "Somayajulu Gowri Sripada",
+   "venue": ""
+  },
+  {
    "id": "work:W7095193677",
    "type": "work",
    "openalex": "W7095193677",
@@ -3994,6 +5554,16 @@
    "title": "Survey of learner corpora",
    "year": null,
    "first_author": "Norma A. Pravec",
+   "venue": ""
+  },
+  {
+   "id": "work:W7097023696",
+   "type": "work",
+   "openalex": "W7097023696",
+   "doi": "",
+   "title": "Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473",
+   "year": null,
+   "first_author": "Dzmitry Bahdanau",
    "venue": ""
   },
   {
@@ -4067,6 +5637,16 @@
    "venue": "theses.fr (ABES)"
   },
   {
+   "id": "work:W7160280901",
+   "type": "work",
+   "openalex": "W7160280901",
+   "doi": "10.63317/59wvhpiwbv7y",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation Conference (LREC)"
+  },
+  {
    "id": "work:W7164912255",
    "type": "work",
    "openalex": "W7164912255",
@@ -4138,6 +5718,956 @@
   }
  ],
  "edges": [
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "lang:tsn",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2006085521",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2153579005",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2170240176",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2251658415",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2337363174",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2493916176",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2550821151",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2573062194",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2740149041",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2793381978",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2949736877",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2961125888",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2963545917",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2971296908",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W2995253144",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W3158986179",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-04986",
+   "target": "work:W4393735941",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2135363470",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2493916176",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2523790121",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2602596682",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2732004306",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2765961751",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2766182427",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2807278718",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W28870373",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2902375724",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2971033270",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2976223659",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2982951928",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2988609720",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W2992788665",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W3153495647",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W3154566553",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08272",
+   "target": "work:W7095080127",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W1614298861",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W1921293667",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2004763266",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2144578941",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2167460663",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2250539671",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2338266296",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2403681572",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2404161646",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2493916176",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2495310730",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2577784528",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2739643355",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2742113707",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2742700688",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2743200750",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2769041395",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2787560479",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2799269579",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2804382298",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2805219339",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2806921177",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2809951251",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2812538530",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2880875857",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2920812691",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2924983864",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2951053127",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2962762068",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2963051485",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2963341956",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2963907318",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2964090065",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2970297748",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2970961772",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2971071849",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2978017171",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2978471258",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2986896820",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W2996060033",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W3031473890",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-08370",
+   "target": "work:W4235216760",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W1930120112",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2067861964",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2149995043",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2396775433",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2493916176",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2574872930",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W2742700688",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-10564",
+   "target": "work:W3031473890",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "lang:fon",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W1993275567",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2101105183",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2130942839",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2133564696",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2152311128",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2251473834",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2260677151",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2525778437",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2610850660",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2626778328",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2807329388",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2911227954",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W2949303037",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W3013122861",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12111",
+   "target": "work:W7097023696",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W1816313093",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W2901616036",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W2949303037",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W2951165112",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W2965087187",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "work:W2992788665",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W1797158486",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W2525778437",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W2790246984",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W2798362442",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W2888230425",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W2942683110",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W3186689849",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W4393633737",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14386",
+   "target": "work:W6968487046",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W1522301498",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W1753482797",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W1816313093",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2041532239",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2095705004",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2101105183",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2122270629",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2124807415",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2133564696",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2184135559",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2229833550",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2251743902",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2284660317",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2337363174",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2513235117",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2550821151",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2574872930",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2613904329",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2625092622",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2626778328",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2752630748",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2765961751",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2768123736",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2772120246",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2885185669",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2887920589",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2890007195",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2892004290",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2898793635",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2913659301",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2949303037",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2950169745",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2950635152",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2952153923",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2952444318",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2958953787",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2962784628",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2963216553",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2963506925",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2964085268",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W2964121744",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W3019421297",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W630532510",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W6950195680",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-14402",
+   "target": "work:W7160280901",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W2250900230",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W2508579679",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W2558224492",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W2946730224",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W2978357053",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W630532510",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-00648",
+   "target": "work:W7160280901",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W1937192932",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W2121764873",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W2250978584",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W2755307364",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W2981169085",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14134",
+   "target": "work:W3037130399",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14303",
+   "target": "work:W2250783208",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2004-14303",
+   "target": "work:W2947999816",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W1984708705",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W2279116787",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W2545807275",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W2808328968",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W2911857949",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2005-01497",
+   "target": "work:W2977486055",
+   "type": "cites"
+  },
   {
    "source": "paper:2020.rail-1.1",
    "target": "lang:afr",
@@ -4922,6 +7452,11 @@
    "source": "paper:2021.rail-jdhasa.3822",
    "target": "lang:tsn",
    "type": "studies_language"
+  },
+  {
+   "source": "paper:2021.rail-jdhasa.3822",
+   "target": "paper:2020.africanlp-arxiv.2003-04986",
+   "type": "cites"
   },
   {
    "source": "paper:2021.rail-jdhasa.3822",

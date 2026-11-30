@@ -1,0 +1,200 @@
+{
+ "id": "2020.africanlp-arxiv.2003-08272",
+ "title": "Unsupervised Pidgin Text Generation By Pivoting English Data and Self-Training",
+ "authors": [
+  "Ernie Chang",
+  "David Ifeoluwa Adelani",
+  "Xiaoyu Shen",
+  "Vera Demberg"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.08272)",
+ "source_url": "https://arxiv.org/abs/2003.08272",
+ "doi": "",
+ "arxiv_id": "2003.08272",
+ "openalex_id": "W3011506747",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W28870373",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2135363470",
+   "doi": "10.1017/s1351324907004664",
+   "title": "Automatic generation of weather forecast texts using comprehensive probabilistic generation-space models",
+   "year": 2008,
+   "first_author": "Anja Belz",
+   "venue": "Natural Language Engineering",
+   "internal_id": ""
+  },
+  {
+   "id": "W2493916176",
+   "doi": "10.1162/tacl_a_00051",
+   "title": "Enriching Word Vectors with Subword Information",
+   "year": 2017,
+   "first_author": "Piotr Bojanowski",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2523790121",
+   "doi": "10.18653/v1/d16-1128",
+   "title": "Neural Text Generation from Structured Data with Application to the Biography Domain",
+   "year": 2016,
+   "first_author": "Rémi Lebret",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2602596682",
+   "doi": "10.18653/v1/s17-2023",
+   "title": "Neobility at SemEval-2017 Task 1: An Attention-based Sentence Similarity Model",
+   "year": 2017,
+   "first_author": "Wenli Zhuang",
+   "venue": "International Workshop on Semantic Evaluation (SemEval)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2732004306",
+   "doi": "10.18653/v1/w17-5525",
+   "title": "The E2E Dataset: New Challenges For End-to-End Generation",
+   "year": 2017,
+   "first_author": "Jekaterina Novikova",
+   "venue": "Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+   "internal_id": ""
+  },
+  {
+   "id": "W2765961751",
+   "doi": "10.48550/arxiv.1711.00043",
+   "title": "Unsupervised Machine Translation Using Monolingual Corpora Only",
+   "year": 2017,
+   "first_author": "Guillaume Lample",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2766182427",
+   "doi": "10.48550/arxiv.1710.11041",
+   "title": "Unsupervised Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Mikel Artetxe",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807278718",
+   "doi": "10.1609/aaai.v32i1.12158",
+   "title": "Dialogue Generation With GAN",
+   "year": 2018,
+   "first_author": "Hui Su",
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W2902375724",
+   "doi": "10.18653/v1/w18-6530",
+   "title": "Generating E-Commerce Product Titles and Predicting their Quality",
+   "year": 2018,
+   "first_author": "José G. C. de Souza",
+   "venue": "International Conference on Natural Language Generation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2971033270",
+   "doi": "10.18653/v1/d19-1390",
+   "title": "Improving Latent Alignment in Text Summarization by Generalizing the Pointer Generator",
+   "year": 2019,
+   "first_author": "Xiaoyu Shen",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2976223659",
+   "doi": "10.48550/arxiv.1909.13788",
+   "title": "Revisiting Self-Training for Neural Sequence Generation",
+   "year": 2019,
+   "first_author": "Junxian He",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2982951928",
+   "doi": "10.18653/v1/d19-6310",
+   "title": "Improving Language Generation from Feature-Rich Tree-Structured Data with Relational Graph Convolutional Encoders",
+   "year": 2019,
+   "first_author": "Xudong Hong",
+   "venue": "Workshop on Multilingual Surface Realisation (MSR)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2988609720",
+   "doi": "10.48550/arxiv.1911.03597",
+   "title": "Zero-Shot Paraphrase Generation with Multilingual Language Models",
+   "year": 2019,
+   "first_author": "Yinpeng Guo",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2992788665",
+   "doi": "10.48550/arxiv.1912.03444",
+   "title": "PidginUNMT: Unsupervised Neural Machine Translation from West African Pidgin to English",
+   "year": 2019,
+   "first_author": "Kelechi Ogueji",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3153495647",
+   "doi": "10.18653/v1/2021.eacl-main.69",
+   "title": "Jointly Improving Language Understanding and Generation with Quality-Weighted Weak Supervision of Automatic Labeling",
+   "year": 2021,
+   "first_author": "Ernie Chang",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3154566553",
+   "doi": "10.18653/v1/2021.eacl-main.64",
+   "title": "Neural Data-to-Text Generation with LM-based Text Augmentation",
+   "year": 2021,
+   "first_author": "Ernie Chang",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W7095080127",
+   "doi": "",
+   "title": "SUMTIME-METEO: Parallel Corpus of Forecast Texts and Weather Data SUMTIME-METEO: Parallel Corpus of Naturally Occurring Forecast Texts and Weather Data",
+   "year": null,
+   "first_author": "Somayajulu Gowri Sripada",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 18,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2003-08272/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2003-08272/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2003-08272/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

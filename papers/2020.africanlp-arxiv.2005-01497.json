@@ -1,0 +1,91 @@
+{
+ "id": "2020.africanlp-arxiv.2005-01497",
+ "title": "Towards A Sign Language Gloss Representation Of Modern Standard Arabic",
+ "authors": [
+  "Salma El Anigri",
+  "Mohammed Majid Himmi",
+  "Abdelhak Mahmoudi"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2005.01497)",
+ "source_url": "https://arxiv.org/abs/2005.01497",
+ "doi": "",
+ "arxiv_id": "2005.01497",
+ "openalex_id": "W3022896567",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1984708705",
+   "doi": "10.1145/1644879.1644881",
+   "title": "Arabic Natural Language Processing: Challenges and Solutions",
+   "year": 2009,
+   "first_author": "Ali Farghaly",
+   "venue": "ACM Transactions on Asian Language Information Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2279116787",
+   "doi": "10.1007/978-3-319-33500-1_4",
+   "title": "Helping Domain Experts Build Phrasal Speech Translation Systems",
+   "year": 2016,
+   "first_author": "Manny Rayner",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2545807275",
+   "doi": "10.1109/icta.2015.7426932",
+   "title": "Arab gloss annotation system for Arabic Sign Language",
+   "year": 2015,
+   "first_author": "Nadia Aouiti",
+   "venue": "Information and Communication Technologies and Accessibility",
+   "internal_id": ""
+  },
+  {
+   "id": "W2808328968",
+   "doi": "10.1007/s10209-018-0622-8",
+   "title": "Automatic translation of Arabic text-to-Arabic sign language",
+   "year": 2018,
+   "first_author": "Hamzah Luqman",
+   "venue": "Universal Access in the Information Society",
+   "internal_id": ""
+  },
+  {
+   "id": "W2911857949",
+   "doi": "10.33633/jais.v3i2.2041",
+   "title": "Translation System from Arabic Text to Arabic Sign Language",
+   "year": 2018,
+   "first_author": "Nadia Aouiti",
+   "venue": "Journal of Applied Intelligent System",
+   "internal_id": ""
+  },
+  {
+   "id": "W2977486055",
+   "doi": "10.48550/arxiv.1906.11751",
+   "title": "The Impact of Preprocessing on Arabic-English Statistical and Neural Machine Translation",
+   "year": 2019,
+   "first_author": "Mai Oudah",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 2,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2005-01497/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2005-01497/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2005-01497/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

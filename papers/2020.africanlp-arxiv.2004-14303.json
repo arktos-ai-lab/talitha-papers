@@ -1,0 +1,55 @@
+{
+ "id": "2020.africanlp-arxiv.2004-14303",
+ "title": "TUNIZI: a Tunisian Arabizi sentiment analysis Dataset",
+ "authors": [
+  "Chayma Fourati",
+  "Abir Messaoudi",
+  "Hatem Haddad"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.14303)",
+ "source_url": "https://arxiv.org/abs/2004.14303",
+ "doi": "",
+ "arxiv_id": "2004.14303",
+ "openalex_id": "W4287810359",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc0-1.0",
+  "name": "Creative Commons CC0 1.0 Universal (Public Domain Dedication)",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "references": [
+  {
+   "id": "W2250783208",
+   "doi": "10.63317/5mf7vmsqm8co",
+   "title": "A Multidialectal Parallel Corpus of Arabic",
+   "year": 2014,
+   "first_author": "Houda Bouamor",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2947999816",
+   "doi": "10.1109/icca-ticet.2018.8726213",
+   "title": "Survey on Corpora Availability for the Tunisian Dialect Automatic Processing",
+   "year": 2018,
+   "first_author": "Jihene Younes",
+   "venue": "JCCO Joint International Conference on ICT in Education and Training, International Conference on Computing in Arabic, and International Conference on Geocomputing (JCCO: TICET-ICCA-GECO)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 35,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2004-14303/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2004-14303/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2004-14303/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

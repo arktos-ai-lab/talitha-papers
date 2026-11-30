@@ -17,9 +17,11 @@ paper's original language reproduces, stays under the licence its authors chose.
 
 | Original paper | Translation | What you may do | Papers |
 |---|---|---|---|
-| CC BY 4.0 | CC BY 4.0 | Reuse allowed, including commercial, with attribution. | 14 |
+| CC BY 4.0 | CC BY 4.0 | Reuse allowed, including commercial, with attribution. | 22 |
 | CC BY-NC 4.0 | CC BY-NC 4.0 | Reuse allowed with attribution, non-commercial only. | 39 |
-| CC BY-SA 4.0 | CC BY-SA 4.0 | Reuse allowed with attribution; share adaptations alike. | 40 |
+| CC BY-NC-SA 4.0 | CC BY-NC-SA 4.0 | Reuse allowed with attribution, non-commercial only; share adaptations alike. | 1 |
+| CC BY-SA 4.0 | CC BY-SA 4.0 | Reuse allowed with attribution; share adaptations alike. | 41 |
+| CC0 1.0 | CC0 1.0 | Public domain: no restrictions; credit appreciated. | 2 |
 
 **Authorship.** Copyright in each original paper stays with its authors. The translations are by
 Ernst van Gassen (Arktos AI Lab), 2026. To the extent a translation carries rights of its own, those rights

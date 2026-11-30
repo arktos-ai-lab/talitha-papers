@@ -1,0 +1,90 @@
+{
+ "id": "2020.africanlp-arxiv.2004-14134",
+ "title": "Using Punkt for Sentence Segmentation in non-Latin Scripts: Experiments on Kurdish (Sorani) Texts",
+ "authors": [
+  "Roshna Omer Abdulrahman",
+  "Hossein Hassani"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2004.14134)",
+ "source_url": "https://arxiv.org/abs/2004.14134",
+ "doi": "",
+ "arxiv_id": "2004.14134",
+ "openalex_id": "W3022283027",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-nc-sa-4.0",
+  "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1937192932",
+   "doi": "10.48550/arxiv.1212.0074",
+   "title": "Challenges in Kurdish Text Processing",
+   "year": 2012,
+   "first_author": "Kyumars Sheykh Esmaili",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2121764873",
+   "doi": "10.1162/coli.2006.32.4.485",
+   "title": "Unsupervised Multilingual Sentence Boundary Detection",
+   "year": 2006,
+   "first_author": "Tibor Kiss",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250978584",
+   "doi": "",
+   "title": "Sentence Boundary Detection: A Long Solved Problem?",
+   "year": 2012,
+   "first_author": "Jonathon Read",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2755307364",
+   "doi": "10.1007/s10579-017-9400-0",
+   "title": "BLARK for multi-dialect languages: towards the Kurdish BLARK",
+   "year": 2017,
+   "first_author": "Hossein Hassani",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2981169085",
+   "doi": "10.13025/20993",
+   "title": "Towards Electronic Lexicography for the Kurdish Language",
+   "year": 2019,
+   "first_author": "Sina Ahmadi",
+   "venue": "Arrow@dit (Dublin Institute of Technology)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3037130399",
+   "doi": "10.13025/fbpt-e181",
+   "title": "Developing a Fine-Grained Corpus for a Less-resourced Language: the case of Kurdish",
+   "year": 2019,
+   "first_author": "Roshna Omer Abdulrahman",
+   "venue": "ARAN (University of Galway Research Repository) (Ollscoil na Gaillimhe – University of Galway)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 3,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2004-14134/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2004-14134/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2004-14134/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

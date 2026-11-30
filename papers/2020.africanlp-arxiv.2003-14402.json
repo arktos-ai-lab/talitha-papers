@@ -1,0 +1,447 @@
+{
+ "id": "2020.africanlp-arxiv.2003-14402",
+ "title": "Low Resource Neural Machine Translation: A Benchmark for Five African Languages",
+ "authors": [
+  "Surafel M. Lakew",
+  "Matteo Negri",
+  "Marco Turchi"
+ ],
+ "year": 2020,
+ "venue": "AfricaNLP 2020 workshop at ICLR 2020 (arXiv version 2003.14402)",
+ "source_url": "https://arxiv.org/abs/2003.14402",
+ "doi": "",
+ "arxiv_id": "2003.14402",
+ "openalex_id": "W3014432386",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W1522301498",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "first_author": "Diederik P. Kingma",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1753482797",
+   "doi": "10.18653/v1/d13-1176",
+   "title": "Recurrent Continuous Translation Models",
+   "year": 2013,
+   "first_author": "Nal Kalchbrenner",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2041532239",
+   "doi": "10.1007/s10579-014-9287-y",
+   "title": "A massively parallel corpus: the Bible in 100 languages",
+   "year": 2014,
+   "first_author": "Christos Christodouloupoulos",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2095705004",
+   "doi": "",
+   "title": "Dropout: a simple way to prevent neural networks from overfitting",
+   "year": 2014,
+   "first_author": "Nitish Srivastava",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "first_author": "Kishore Papineni",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2122270629",
+   "doi": "10.3115/1626431.1626468",
+   "title": "Domain adaptation for statistical machine translation with monolingual resources",
+   "year": 2009,
+   "first_author": "Nicola Bertoldi",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2124807415",
+   "doi": "10.3115/1557769.1557821",
+   "title": "Moses: open source toolkit for statistical machine translation",
+   "year": 2007,
+   "first_author": "Philipp Koehn",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2184135559",
+   "doi": "",
+   "title": "WIT3: Web Inventory of Transcribed and Translated Talks",
+   "year": 2012,
+   "first_author": "Mauro Cettolo",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2229833550",
+   "doi": "10.18653/v1/n16-1101",
+   "title": "Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism",
+   "year": 2016,
+   "first_author": "Orhan Fırat",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251743902",
+   "doi": "10.3115/v1/p15-1166",
+   "title": "Multi-Task Learning for Multiple Language Translation",
+   "year": 2015,
+   "first_author": "Daxiang Dong",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2284660317",
+   "doi": "10.18653/v1/p16-1009",
+   "title": "Improving Neural Machine Translation Models with Monolingual Data",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337363174",
+   "doi": "10.18653/v1/d16-1163",
+   "title": "Transfer Learning for Low-Resource Neural Machine Translation",
+   "year": 2016,
+   "first_author": "Barret Zoph",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2513235117",
+   "doi": "10.1007/978-3-319-45510-5_34",
+   "title": "Annotated Amharic Corpora",
+   "year": 2016,
+   "first_author": "Pavel Rychlý",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2550821151",
+   "doi": "10.1162/tacl_a_00065",
+   "title": "Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation",
+   "year": 2017,
+   "first_author": "Melvin Johnson",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2574872930",
+   "doi": "10.18653/v1/p17-4012",
+   "title": "OpenNMT: Open-Source Toolkit for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Guillaume Klein",
+   "venue": "Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2613904329",
+   "doi": "10.48550/arxiv.1705.03122",
+   "title": "Convolutional Sequence to Sequence Learning",
+   "year": 2017,
+   "first_author": "Jonas Gehring",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2625092622",
+   "doi": "10.18653/v1/w17-3204",
+   "title": "Six Challenges for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Philipp Koehn",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2752630748",
+   "doi": "10.48550/arxiv.1708.09803",
+   "title": "Transfer Learning across Low-Resource, Related Languages for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Toan Quang Nguyen",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2765961751",
+   "doi": "10.48550/arxiv.1711.00043",
+   "title": "Unsupervised Machine Translation Using Monolingual Corpora Only",
+   "year": 2017,
+   "first_author": "Guillaume Lample",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2768123736",
+   "doi": "10.1016/j.csl.2017.11.004",
+   "title": "Neural versus phrase-based MT quality: An in-depth analysis on English–German and English–French",
+   "year": 2017,
+   "first_author": "Luisa Bentivogli",
+   "venue": "Computer Speech & Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2772120246",
+   "doi": "10.4000/books.aaccademia.2419",
+   "title": "Multilingual Neural Machine Translation for Low Resource Languages",
+   "year": 2017,
+   "first_author": "Surafel M. Lakew",
+   "venue": "Accademia University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2885185669",
+   "doi": "10.18653/v1/d18-2012",
+   "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+   "year": 2018,
+   "first_author": "Taku Kudo",
+   "venue": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2887920589",
+   "doi": "10.18653/v1/d18-1103",
+   "title": "Rapid Adaptation of Neural Machine Translation to New Languages",
+   "year": 2018,
+   "first_author": "Graham Neubig",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2890007195",
+   "doi": "10.18653/v1/d18-1399",
+   "title": "Unsupervised Statistical Machine Translation",
+   "year": 2018,
+   "first_author": "Mikel Artetxe",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2892004290",
+   "doi": "10.18653/v1/w18-6325",
+   "title": "Trivial Transfer Learning for Low-Resource Neural Machine Translation",
+   "year": 2018,
+   "first_author": "Tom Kocmi",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2898793635",
+   "doi": "10.48550/arxiv.1811.01137",
+   "title": "Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary",
+   "year": 2018,
+   "first_author": "Surafel M. Lakew",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2913659301",
+   "doi": "10.18653/v1/d19-1632",
+   "title": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English",
+   "year": 2019,
+   "first_author": "Francisco Guzmán",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2950169745",
+   "doi": "10.18653/v1/w19-5206",
+   "title": "Tagged Back-Translation",
+   "year": 2019,
+   "first_author": "Isaac Rayburn Caswell",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2950635152",
+   "doi": "10.48550/arxiv.1406.1078",
+   "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+   "year": 2014,
+   "first_author": "Kyunghyun Cho",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2952153923",
+   "doi": "10.18653/v1/p19-1121",
+   "title": "Improved Zero-shot Neural Machine Translation via Ignoring Spurious Correlations",
+   "year": 2019,
+   "first_author": "Jiatao Gu",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2952444318",
+   "doi": "10.48550/arxiv.1808.09381",
+   "title": "Understanding Back-Translation at Scale",
+   "year": 2018,
+   "first_author": "Sergey Edunov",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2958953787",
+   "doi": "10.48550/arxiv.1907.05019",
+   "title": "Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges",
+   "year": 2019,
+   "first_author": "Naveen Arivazhagan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962784628",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963216553",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963506925",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964085268",
+   "doi": "10.18653/v1/n18-2084",
+   "title": "When and Why Are Pre-Trained Word Embeddings Useful for Neural Machine Translation?",
+   "year": 2018,
+   "first_author": "Qi Ye",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964121744",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2015,
+   "first_author": "D.P. Kingma",
+   "venue": "UvA-DARE (University of Amsterdam)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3019421297",
+   "doi": "10.48550/arxiv.1811.01389",
+   "title": "Improving Zero-Shot Translation of Low-Resource Languages",
+   "year": 2018,
+   "first_author": "Surafel M. Lakew",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W6950195680",
+   "doi": "10.48550/arxiv.1611.04798",
+   "title": "Toward Multilingual Neural Machine Translation with Universal Encoder and Decoder",
+   "year": 2016,
+   "first_author": "Ha, Thanh-Le",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7160280901",
+   "doi": "10.63317/59wvhpiwbv7y",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 41,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.africanlp-arxiv.2003-14402/",
+  "fr": "https://talithapapers.com/fr/papers/2020.africanlp-arxiv.2003-14402/",
+  "sw": "https://talithapapers.com/sw/papers/2020.africanlp-arxiv.2003-14402/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
