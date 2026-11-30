@@ -174,7 +174,7 @@ Kwa upande wa kitenzi kikopulati cha ushirikisho, mzizi wa kishazi ni kitenzi ki
 
 p06-04.png
 
-## 6.3. Matumizi ya Uhusiano wa mark
+## 6.3. Matumizi ya Uhusiano wa 'mark'
 
 Viunganishi vinavyoashiria sentensi kuwa chini ya sentensi nyingine hufasiliwa kama mark katika UD. Katika Tswana, alama ni mwanachama wa kuanzisha wa sentensi ambayo inajumuisha kitendo katika hali ya subjunctive au participial. Kwa subjunctive, kiunganishi gore 'that, so that' kinatumika, kama inavyoonyeshwa katika sentensi 8 na kielelezo 8. Kwa participial, kiunganishi kama vile fa 'as, while, when, if' , le fa 'even if, although, while' na ka 'since' vinatumika.
 
