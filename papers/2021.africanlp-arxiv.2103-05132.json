@@ -1,0 +1,213 @@
+{
+ "id": "2021.africanlp-arxiv.2103-05132",
+ "title": "AfriVEC: Word Embedding Models for African Languages. Case Study of Fon and Nobiin",
+ "authors": [
+  "Bonaventure F. P. Dossou",
+  "Mohammed Sabry"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.05132)",
+ "source_url": "https://arxiv.org/abs/2103.05132",
+ "doi": "",
+ "arxiv_id": "2103.05132",
+ "openalex_id": "W3134606166",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "fia",
+   "name": "Nobiin"
+  },
+  {
+   "iso639_3": "fon",
+   "name": "Fon"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W93016980",
+   "doi": "10.48550/arxiv.1312.5650",
+   "title": "Zero-Shot Learning by Convex Combination of Semantic Embeddings",
+   "year": 2013,
+   "first_author": "Mohammad Norouzi",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1614298861",
+   "doi": "10.48550/arxiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "first_author": "Tomáš Mikolov",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2018049970",
+   "doi": "10.1103/physreve.67.026112",
+   "title": "Hierarchical organization in complex networks",
+   "year": 2003,
+   "first_author": "Erzsébet Ravasz Regan",
+   "venue": "Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250539671",
+   "doi": "10.3115/v1/d14-1162",
+   "title": "Glove: Global Vectors for Word Representation",
+   "year": 2014,
+   "first_author": "Jeffrey Pennington",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2483215953",
+   "doi": "10.48550/arxiv.1607.06520",
+   "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+   "year": 2016,
+   "first_author": "Tolga Bolukbasi",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2519468206",
+   "doi": "10.1162/coli_a_00301",
+   "title": "HyperLex: A Large-Scale Evaluation of Graded Lexical Entailment",
+   "year": 2017,
+   "first_author": "Ivan Vulić",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2618798060",
+   "doi": "10.48550/arxiv.1705.08039",
+   "title": "Poincaré Embeddings for Learning Hierarchical Representations",
+   "year": 2017,
+   "first_author": "Maximilian Nickel",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2745821291",
+   "doi": "10.21437/interspeech.2017-1437",
+   "title": "Synthesising isiZulu-English Code-Switch Bigrams Using Word Embeddings",
+   "year": 2017,
+   "first_author": "Ewald van der Westhuizen",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807329388",
+   "doi": "10.1016/bs.host.2018.05.001",
+   "title": "Deep Learning for Natural Language Processing",
+   "year": 2018,
+   "first_author": "Ying Xie",
+   "venue": "Handbook of statistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2896457183",
+   "doi": "10.48550/arxiv.1810.04805",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2018,
+   "first_author": "Jacob Devlin",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2903190209",
+   "doi": "",
+   "title": "Using Semantic Similarity for Multi-Label Zero-Shot Classification of Text Documents",
+   "year": 2016,
+   "first_author": "Prateek Veeranna Sappadla",
+   "venue": "The European Symposium on Artificial Neural Networks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2929071855",
+   "doi": "10.18653/v1/n19-1062",
+   "title": "Black is to Criminal as Caucasian is to Police: Detecting and Removing Multiclass Bias in Word Embeddings",
+   "year": 2019,
+   "first_author": "Thomas Manzini",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2950018712",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963499153",
+   "doi": "10.1109/tpami.2018.2857768",
+   "title": "Zero-Shot Learning—A Comprehensive Evaluation of the Good, the Bad and the Ugly",
+   "year": 2018,
+   "first_author": "Yongqin Xian",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963500086",
+   "doi": "10.21437/interspeech.2018-42",
+   "title": "Attentive Sequence-to-Sequence Learning for Diacritic Restoration of YorùBá Language Text",
+   "year": 2018,
+   "first_author": "Iroro Orife",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3031473890",
+   "doi": "10.48550/arxiv.1912.02481",
+   "title": "Massive vs. Curated Word Embeddings for Low-Resourced Languages. The Case of Yorùbá and Twi",
+   "year": 2019,
+   "first_author": "Jesujoba Oluwadara Alabi",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3034854768",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4287757874",
+   "doi": "10.48550/arxiv.2006.09217",
+   "title": "FFR v1.1: Fon-French Neural Machine Translation",
+   "year": 2020,
+   "first_author": "Bonaventure F. P. Dossou",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2103-07762"
+ ],
+ "cited_by_count_openalex": 6,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-05132/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-05132/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-05132/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

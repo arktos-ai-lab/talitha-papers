@@ -1,0 +1,667 @@
+{
+ "id": "2021.africanlp-arxiv.2103-11811",
+ "title": "MasakhaNER: Named Entity Recognition for African Languages",
+ "authors": [
+  "David Ifeoluwa Adelani",
+  "Jade Abbott",
+  "Graham Neubig",
+  "Daniel D'souza",
+  "Julia Kreutzer",
+  "Constantine Lignos",
+  "Chester Palen-Michel",
+  "Happy Buzaaba",
+  "Shruti Rijhwani",
+  "Sebastian Ruder",
+  "Stephen Mayhew",
+  "Israel Abebe Azime",
+  "Shamsuddeen H. Muhammad",
+  "Chris Chinenye Emezue",
+  "Joyce Nakatumba-Nabende",
+  "Perez Ogayo",
+  "Anuoluwapo Aremu",
+  "Catherine Gitau",
+  "Derguene Mbaye",
+  "Jesujoba Alabi",
+  "Seid Muhie Yimam",
+  "Tajuddeen Rabiu Gwadabe",
+  "Ignatius Ezeani",
+  "Rubungo Andre Niyongabo",
+  "Jonathan Mukiibi",
+  "Verrah Otiende",
+  "Iroro Orife",
+  "Davis David",
+  "Samba Ngom",
+  "Tosin Adewumi",
+  "Paul Rayson",
+  "Mofetoluwa Adeyemi",
+  "Gerald Muriuki",
+  "Emmanuel Anebi",
+  "Chiamaka Chukwuneke",
+  "Nkiruka Odu",
+  "Eric Peter Wairagala",
+  "Samuel Oyerinde",
+  "Clemencia Siro",
+  "Tobius Saul Bateesa",
+  "Temilola Oloyede",
+  "Yvonne Wambui",
+  "Victor Akinode",
+  "Deborah Nabagereka",
+  "Maurice Katusiime",
+  "Ayodele Awokoya",
+  "Mouhamadane MBOUP",
+  "Dibora Gebreyohannes",
+  "Henok Tilaye",
+  "Kelechi Nwaike",
+  "Degaga Wolde",
+  "Abdoulaye Faye",
+  "Blessing Sibanda",
+  "Orevaoghene Ahia",
+  "Bonaventure F. P. Dossou",
+  "Kelechi Ogueji",
+  "Thierno Ibrahima DIOP",
+  "Abdoulaye Diallo",
+  "Adewale Akinfaderin",
+  "Tendai Marengereke",
+  "Salomey Osei"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.11811)",
+ "source_url": "https://arxiv.org/abs/2103.11811",
+ "doi": "",
+ "arxiv_id": "2103.11811",
+ "openalex_id": "W3207937903",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W273093436",
+   "doi": "10.1163/_afco_asc_441",
+   "title": "Ethnologue. Languages of the World",
+   "year": 2014,
+   "first_author": "Paul M. Lewis",
+   "venue": "African Studies Companion Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W1515693253",
+   "doi": "",
+   "title": "Perspectives and Problems of Codifying Nigerian Pidgin English Orthography",
+   "year": 2013,
+   "first_author": "Anthony Ojarikre",
+   "venue": "Developing Country Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1528012351",
+   "doi": "",
+   "title": "Proceedings of the Eighteenth International Conference on Machine Learning",
+   "year": 2001,
+   "first_author": "Carla E. Brodley",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1594560709",
+   "doi": "10.1108/err.1999.3.11.129.120",
+   "title": "Ethnologue: Languages of the World",
+   "year": 1999,
+   "first_author": "",
+   "venue": "Electronic Resources Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W1870904505",
+   "doi": "10.17533/udea.ikala.10748",
+   "title": "Grammaticalization in Nigerian Pidgin",
+   "year": 2012,
+   "first_author": "Eyo Offiong Mensah",
+   "venue": "Íkala Revista de Lenguaje y Cultura",
+   "internal_id": ""
+  },
+  {
+   "id": "W1940872118",
+   "doi": "10.48550/arxiv.1508.01991",
+   "title": "Bidirectional LSTM-CRF Models for Sequence Tagging",
+   "year": 2015,
+   "first_author": "Huang, Zhiheng",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975879668",
+   "doi": "10.1037/h0031619",
+   "title": "Measuring nominal scale agreement among many raters.",
+   "year": 1971,
+   "first_author": "Joseph L. Fleiss",
+   "venue": "Psychological Bulletin",
+   "internal_id": ""
+  },
+  {
+   "id": "W2004763266",
+   "doi": "10.3115/1596374.1596399",
+   "title": "Design challenges and misconceptions in named entity recognition",
+   "year": 2009,
+   "first_author": "Lev Ratinov",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2033599040",
+   "doi": "10.1162/coli_a_00178",
+   "title": "A Survey of Arabic Named Entity Recognition and Classification",
+   "year": 2013,
+   "first_author": "Khaled F. Shaalan",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2127136515",
+   "doi": "",
+   "title": "Elements of modern Igbo grammar : a descriptive approach",
+   "year": 1987,
+   "first_author": "E. Nọlue Emenanjọ",
+   "venue": "MPG.PuRe (Max Planck Society)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2144578941",
+   "doi": "10.3115/1119176.1119195",
+   "title": "Introduction to the CoNLL-2003 shared task: language-independent named entity recognition",
+   "year": 2003,
+   "first_author": "Erik Tjong Kim Sang",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147880316",
+   "doi": "",
+   "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+   "year": 2001,
+   "first_author": "John Lafferty",
+   "venue": "ScholarlyCommons (University of Pennsylvania)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2153579005",
+   "doi": "10.48550/arxiv.1310.4546",
+   "title": "Distributed Representations of Words and Phrases and their Compositionality",
+   "year": 2013,
+   "first_author": "Tomáš Mikolov",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2179519966",
+   "doi": "10.1162/tacl_a_00104",
+   "title": "Named Entity Recognition with Bidirectional LSTM-CNNs",
+   "year": 2016,
+   "first_author": "Jason Chiu",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250539671",
+   "doi": "10.3115/v1/d14-1162",
+   "title": "Glove: Global Vectors for Word Representation",
+   "year": 2014,
+   "first_author": "Jeffrey Pennington",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251160521",
+   "doi": "10.63317/4kdtmaceeavd",
+   "title": "NoSta-D Named Entity Annotation for German: Guidelines and Dataset",
+   "year": 2014,
+   "first_author": "Darina Benikova",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2296283641",
+   "doi": "10.18653/v1/n16-1030",
+   "title": "Neural Architectures for Named Entity Recognition",
+   "year": 2016,
+   "first_author": "Guillaume Lample",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2489487449",
+   "doi": "10.18653/v1/2020.emnlp-main",
+   "title": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "year": 2020,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2493916176",
+   "doi": "10.1162/tacl_a_00051",
+   "title": "Enriching Word Vectors with Subword Information",
+   "year": 2017,
+   "first_author": "Piotr Bojanowski",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2513675806",
+   "doi": "10.1007/978-3-319-45510-5_24",
+   "title": "Predicting Morphologically-Complex Unknown Words in Igbo",
+   "year": 2016,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2524643686",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2531638282",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2573062194",
+   "doi": "10.63317/3xtxb975en3d",
+   "title": "LORELEI Language Packs: Data, Tools, and Resources for Technology Development in Low Resource Languages",
+   "year": 2016,
+   "first_author": "Stephanie M. Strassel",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2577255746",
+   "doi": "10.48550/arxiv.1701.03980",
+   "title": "DyNet: The Dynamic Neural Network Toolkit",
+   "year": 2017,
+   "first_author": "Graham Neubig",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2579153919",
+   "doi": "10.63317/5mcyozqscxag",
+   "title": "Government Domain Named Entity Recognition for South African Languages",
+   "year": 2016,
+   "first_author": "Roald Eiselen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2590798831",
+   "doi": "",
+   "title": "Unsupervised induction of Dholuo word classes using maximum entropy learning",
+   "year": 2013,
+   "first_author": "Guy De Pauw",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2604272474",
+   "doi": "",
+   "title": "Advances in Neural Information Processing Systems 25",
+   "year": 2012,
+   "first_author": "Yichuan Zhang",
+   "venue": "The MIT Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2742113707",
+   "doi": "10.18653/v1/p17-1178",
+   "title": "Cross-lingual Name Tagging and Linking for 282 Languages",
+   "year": 2017,
+   "first_author": "Xiaoman Pan",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2771976988",
+   "doi": "",
+   "title": "Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC-2014)",
+   "year": 2014,
+   "first_author": "Nicoletta Calzolari",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798812533",
+   "doi": "10.18653/v1/p18-1031",
+   "title": "Universal Language Model Fine-tuning for Text Classification",
+   "year": 2018,
+   "first_author": "Jeremy Howard",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2804670900",
+   "doi": "10.18653/v1/p18-4001",
+   "title": "Platforms for Non-speakers Annotating Names in Any Language",
+   "year": 2018,
+   "first_author": "Ying Lin",
+   "venue": "Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2857028992",
+   "doi": "10.48550/arxiv.1910.11470",
+   "title": "A Survey on Recent Advances in Named Entity Recognition from Deep Learning models",
+   "year": 2019,
+   "first_author": "Vikas Yadav",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2915429162",
+   "doi": "10.3115/1118853.1118877",
+   "title": "Introduction to the CoNLL-2002 shared task: language-independent named entity recognition",
+   "year": 2002,
+   "first_author": "Erik Tjong Kim Sang",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2951165112",
+   "doi": "10.48550/arxiv.1906.05685",
+   "title": "A Focus on Neural Machine Translation for African Languages",
+   "year": 2019,
+   "first_author": "Laura Martinus",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2952087486",
+   "doi": "10.48550/arxiv.cs/0209010",
+   "title": "Introduction to the CoNLL-2002 Shared Task: Language-Independent Named Entity Recognition",
+   "year": 2002,
+   "first_author": "Erik Tjong Kim Sang",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962902328",
+   "doi": "10.18653/v1/p16-1101",
+   "title": "End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF",
+   "year": 2016,
+   "first_author": "Xuezhe Ma",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "first_author": "Jacob Devlin",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2965373594",
+   "doi": "10.48550/arxiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "first_author": "Liu, Yinhan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2970641574",
+   "doi": "10.18653/v1/d19-1410",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "year": 2019,
+   "first_author": "Nils Reimers",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2980282514",
+   "doi": "10.48550/arxiv.1910.03771",
+   "title": "HuggingFace's Transformers: State-of-the-art Natural Language Processing",
+   "year": 2019,
+   "first_author": "Thomas Wolf",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2983040767",
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+   "year": 2020,
+   "first_author": "Alexis Conneau",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013840636",
+   "doi": "10.48550/arxiv.2003.11080",
+   "title": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization",
+   "year": 2020,
+   "first_author": "Junjie Hu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3014796930",
+   "doi": "10.48550/arxiv.2004.00648",
+   "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
+   "year": 2020,
+   "first_author": "Ignatius Ezeani",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2004-00648"
+  },
+  {
+   "id": "W3017961061",
+   "doi": "10.18653/v1/2020.acl-main.740",
+   "title": "Don’t Stop Pretraining: Adapt Language Models to Domains and Tasks",
+   "year": 2020,
+   "first_author": "Suchin Gururangan",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3023720677",
+   "doi": "10.18653/v1/2020.acl-main.722",
+   "title": "Soft Gazetteers for Low-Resource Named Entity Recognition",
+   "year": 2020,
+   "first_author": "Shruti Rijhwani",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3023911605",
+   "doi": "10.18653/v1/2020.emnlp-main.617",
+   "title": "MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer",
+   "year": 2020,
+   "first_author": "Jonas Pfeiffer",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3031473890",
+   "doi": "10.48550/arxiv.1912.02481",
+   "title": "Massive vs. Curated Word Embeddings for Low-Resourced Languages. The Case of Yorùbá and Twi",
+   "year": 2019,
+   "first_author": "Jesujoba Oluwadara Alabi",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3035579820",
+   "doi": "",
+   "title": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalisation",
+   "year": 2020,
+   "first_author": "Junjie Hu",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092010805",
+   "doi": "10.18653/v1/2020.emnlp-main.204",
+   "title": "Transfer Learning and Distant Supervision for Multilingual Transformer Models: A Study on African Languages",
+   "year": 2020,
+   "first_author": "Michael A. Hedderich",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092100113",
+   "doi": "10.18653/v1/2020.emnlp-main.480",
+   "title": "CCAligned: A Massive Collection of Cross-Lingual Web-Document Pairs",
+   "year": 2020,
+   "first_author": "Ahmed El-Kishky",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3098886914",
+   "doi": "10.18653/v1/2020.emnlp-main.489",
+   "title": "Interpretable Multi-dataset Evaluation for Named Entity Recognition",
+   "year": 2020,
+   "first_author": "Jinlan Fu",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3100198908",
+   "doi": "10.18653/v1/2020.emnlp-main.363",
+   "title": "From Zero to Hero: On the Limitations of Zero-Shot Language Transfer with Multilingual Transformers",
+   "year": 2020,
+   "first_author": "Anne Lauscher",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3104415840",
+   "doi": "10.18653/v1/2020.emnlp-main.523",
+   "title": "LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention",
+   "year": 2020,
+   "first_author": "Ikuya Yamada",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3117519745",
+   "doi": "10.18653/v1/2020.coling-main.480",
+   "title": "KINNEWS and KIRNEWS: Benchmarking Cross-Lingual Text Classification for Kinyarwanda and Kirundi",
+   "year": 2020,
+   "first_author": "Rubungo Andre Niyongabo",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3128424785",
+   "doi": "10.18653/v1/2021.emnlp-main.800",
+   "title": "UNKs Everywhere: Adapting Multilingual Language Models to New Scripts",
+   "year": 2021,
+   "first_author": "Jonas Pfeiffer",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3142103593",
+   "doi": "",
+   "title": "Elements of modern Igbo grammar : a descriptive approach",
+   "year": 1978,
+   "first_author": "E. Nọlue Emenanjọ",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3197966603",
+   "doi": "10.48550/arxiv.2103.08647",
+   "title": "The Effect of Domain and Diacritics in Yorùbá-English Neural Machine Translation",
+   "year": 2021,
+   "first_author": "David Ifeoluwa Adelani",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2021.africanlp-arxiv.2103-08647"
+  },
+  {
+   "id": "W4205509257",
+   "doi": "10.3115/980432",
+   "title": "Proceedings of the 17th international conference on Computational linguistics -",
+   "year": 1998,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7037943041",
+   "doi": "",
+   "title": "Ethnologue languages of the world",
+   "year": 2022,
+   "first_author": "David M. Eberhard",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7160280901",
+   "doi": "10.63317/59wvhpiwbv7y",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 428,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-11811/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-11811/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-11811/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

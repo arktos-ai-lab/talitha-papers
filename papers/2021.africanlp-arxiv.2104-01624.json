@@ -1,0 +1,220 @@
+{
+ "id": "2021.africanlp-arxiv.2104-01624",
+ "title": "Phoneme Recognition through Fine Tuning of Phonetic Representations: a Case Study on Luhya Language Varieties",
+ "authors": [
+  "Kathleen Siminyu",
+  "Xinjian Li",
+  "Antonios Anastasopoulos",
+  "David Mortensen",
+  "Michael R. Marlo",
+  "Graham Neubig"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.01624)",
+ "source_url": "https://arxiv.org/abs/2104.01624",
+ "doi": "",
+ "arxiv_id": "2104.01624",
+ "openalex_id": "W3142135748",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W425337973",
+   "doi": "",
+   "title": "Aspects of Bukusu morphology and phonology",
+   "year": 2001,
+   "first_author": "Nasiombe Mutonyi",
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "internal_id": ""
+  },
+  {
+   "id": "W581390210",
+   "doi": "",
+   "title": "A grammatical sketch of the Lusaamia verb",
+   "year": 2006,
+   "first_author": "Robert Botne",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W607509161",
+   "doi": "",
+   "title": "Unity in diversity : a linguistic survey of the Abaluyia of Western Kenya",
+   "year": 1983,
+   "first_author": "Rachel Angogo",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2060277733",
+   "doi": "10.1016/s1364-6613(99)01294-2",
+   "title": "Catastrophic forgetting in connectionist networks",
+   "year": 1999,
+   "first_author": "Robert M. French",
+   "venue": "Trends in Cognitive Sciences",
+   "internal_id": ""
+  },
+  {
+   "id": "W2127141656",
+   "doi": "10.1145/1143844.1143891",
+   "title": "Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks",
+   "year": 2006,
+   "first_author": "Alex Graves",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2792521763",
+   "doi": "10.1080/00087041.2017.1419894",
+   "title": "Cartography and the Political Imagination, Mapping Community in Colonial Kenya",
+   "year": 2017,
+   "first_author": "Lindsay Frederick Braun",
+   "venue": "The Cartographic Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798812533",
+   "doi": "10.18653/v1/p18-1031",
+   "title": "Universal Language Model Fine-tuning for Text Classification",
+   "year": 2018,
+   "first_author": "Jeremy Howard",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2805993470",
+   "doi": "10.63317/57n9v6em7ihu",
+   "title": "Epitran: Precision G2P for Many Languages",
+   "year": 2018,
+   "first_author": "David R. Mortensen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2887920589",
+   "doi": "10.18653/v1/d18-1103",
+   "title": "Rapid Adaptation of Neural Machine Translation to New Languages",
+   "year": 2018,
+   "first_author": "Graham Neubig",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2891066653",
+   "doi": "10.18653/v1/n19-1006",
+   "title": "Pre-training on high-resource speech recognition improves low-resource speech-to-text translation",
+   "year": 2019,
+   "first_author": "Sameer Bansal",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964172053",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2966841179",
+   "doi": "10.21437/interspeech.2019-3254",
+   "title": "Pretraining by Backtranslation for End-to-End ASR in Low-Resource Settings",
+   "year": 2019,
+   "first_author": "Matthew Wiesner",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2981622296",
+   "doi": "10.1109/icassp40776.2020.9053847",
+   "title": "Analyzing ASR Pretraining for Low-Resource Speech-to-Text Translation",
+   "year": 2020,
+   "first_author": "Mihaela Cătălina Stoian",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2981858587",
+   "doi": "10.1109/icassp40776.2020.9053112",
+   "title": "Meta Learning for End-To-End Low-Resource Speech Recognition",
+   "year": 2020,
+   "first_author": "Jui-Yang Hsu",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W3006988520",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3015877095",
+   "doi": "10.1109/icassp40776.2020.9054362",
+   "title": "Universal Phone Recognition with a Multilingual Allophone System",
+   "year": 2020,
+   "first_author": "Xinjian Li",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W3036601975",
+   "doi": "10.48550/arxiv.2006.11477",
+   "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+   "year": 2020,
+   "first_author": "Baevski, Alexei",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W3096710170",
+   "doi": "10.21437/interspeech.2020-2955",
+   "title": "Improving Cross-Lingual Transfer Learning for End-to-End Speech Recognition with Speech Translation",
+   "year": 2020,
+   "first_author": "Changhan Wang",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3099782249",
+   "doi": "",
+   "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+   "year": 2020,
+   "first_author": "Alexei Baevski",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W4233782777",
+   "doi": "10.2307/j.ctv224twr1",
+   "title": "Cartography and the Political Imagination: Mapping Community in Colonial Kenya",
+   "year": 2016,
+   "first_author": "Julie MacArthur",
+   "venue": "Ohio University Press eBooks",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 10,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-01624/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-01624/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-01624/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -1,0 +1,185 @@
+{
+ "id": "2021.africanlp-arxiv.2104-02516",
+ "title": "AI4D -- African Language Program",
+ "authors": [
+  "Kathleen Siminyu",
+  "Godson Kalipe",
+  "Davor Orlic",
+  "Jade Abbott",
+  "Vukosi Marivate",
+  "Sackey Freshia",
+  "Prateek Sibal",
+  "Bhanu Neupane",
+  "David I. Adelani",
+  "Amelia Taylor",
+  "Jamiil Toure Ali",
+  "Kevin Degila",
+  "Momboladji Balogoun",
+  "Thierno Ibrahima Diop",
+  "Davis David",
+  "Chayma Fourati",
+  "Hatem Haddad",
+  "Malek Naski"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.02516)",
+ "source_url": "https://arxiv.org/abs/2104.02516",
+ "doi": "",
+ "arxiv_id": "2104.02516",
+ "openalex_id": "W3143109105",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1483281224",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1978555201",
+   "doi": "10.1007/s10579-011-9157-9",
+   "title": "Introduction to the special issue on African Language Technology",
+   "year": 2011,
+   "first_author": "Guy De Pauw",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2347145335",
+   "doi": "10.1016/j.procs.2016.04.023",
+   "title": "Breaking the Unwritten Language Barrier: The BULB Project",
+   "year": 2016,
+   "first_author": "Gilles Adda",
+   "venue": "Procedia Computer Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2795038878",
+   "doi": "10.1145/3458723",
+   "title": "Datasheets for datasets",
+   "year": 2021,
+   "first_author": "Timnit Gebru",
+   "venue": "Communications of the ACM",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2967238151",
+   "doi": "10.1093/oxfordhb/9780190610029.013.29",
+   "title": "Language Revitalization in Africa",
+   "year": 2018,
+   "first_author": "Bonny E. Sands",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013122861",
+   "doi": "10.48550/arxiv.2003.11529",
+   "title": "Masakhane -- Machine Translation For Africa",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013173896",
+   "doi": "10.48550/arxiv.2003.10564",
+   "title": "Improving Yorùbá Diacritic Restoration",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2003-10564"
+  },
+  {
+   "id": "W3024861126",
+   "doi": "10.48550/arxiv.2005.06609",
+   "title": "Neural Machine Translation for South Africa's Official Languages",
+   "year": 2020,
+   "first_author": "Laura Martinus",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3044684492",
+   "doi": "10.18653/v1/2020.winlp-1.18",
+   "title": "AI4D - African Language Dataset Challenge",
+   "year": 2020,
+   "first_author": "Kathleen Siminyu",
+   "venue": "Widening Natural Language Processing Workshop (WiNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3197966603",
+   "doi": "10.48550/arxiv.2103.08647",
+   "title": "The Effect of Domain and Diacritics in Yorùbá-English Neural Machine Translation",
+   "year": 2021,
+   "first_author": "David Ifeoluwa Adelani",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2021.africanlp-arxiv.2103-08647"
+  },
+  {
+   "id": "W4234925975",
+   "doi": "10.1093/oso/9780190256340.003.0002",
+   "title": "The Challenge of Documenting Africa’s Least-Known Languages",
+   "year": 2017,
+   "first_author": "Bonny E. Sands",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4393471666",
+   "doi": "10.5281/zenodo.4297447",
+   "title": "MENYO-20k: A Multi-domain English - Yorùbá Corpus for Machine Translation",
+   "year": 2020,
+   "first_author": "David Ifeoluwa Adelani",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2103-08647"
+ ],
+ "cited_by_count_openalex": 42,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-02516/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-02516/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-02516/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

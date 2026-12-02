@@ -38,12 +38,18 @@
     var empty = document.querySelector('.empty');
     var apply = function () {
       var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-      var lics = [];
-      chips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true') lics.push(c.dataset.lic); });
+      // chips of one kind (licence, venue) combine with OR; the kinds combine with AND
+      var lics = [], venues = [];
+      chips.forEach(function (c) {
+        if (c.getAttribute('aria-pressed') !== 'true') return;
+        if (c.dataset.lic) lics.push(c.dataset.lic);
+        if (c.dataset.venue) venues.push(c.dataset.venue);
+      });
       var shown = 0;
       items.forEach(function (li) {
         var ok = words.every(function (w) { return li.dataset.q.indexOf(w) >= 0; }) &&
-                 (!lics.length || lics.indexOf(li.dataset.lic) >= 0);
+                 (!lics.length || lics.indexOf(li.dataset.lic) >= 0) &&
+                 (!venues.length || venues.indexOf(li.dataset.venue) >= 0);
         li.hidden = !ok;
         if (ok) shown++;
       });

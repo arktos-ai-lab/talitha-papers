@@ -1,0 +1,745 @@
+{
+ "id": "2021.africanlp-arxiv.2103-12028",
+ "title": "Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets",
+ "authors": [
+  "Julia Kreutzer",
+  "Isaac Caswell",
+  "Lisa Wang",
+  "Ahsan Wahab",
+  "Daan van Esch",
+  "Nasanbayar Ulzii-Orshikh",
+  "Allahsera Tapo",
+  "Nishant Subramani",
+  "Artem Sokolov",
+  "Claytone Sikasote",
+  "Monang Setyawan",
+  "Supheakmungkol Sarin",
+  "Sokhar Samb",
+  "Benoît Sagot",
+  "Clara Rivera",
+  "Annette Rios",
+  "Isabel Papadimitriou",
+  "Salomey Osei",
+  "Pedro Ortiz Suarez",
+  "Iroro Orife",
+  "Kelechi Ogueji",
+  "Andre Niyongabo Rubungo",
+  "Toan Q. Nguyen",
+  "Mathias Müller",
+  "André Müller",
+  "Shamsuddeen Hassan Muhammad",
+  "Nanda Muhammad",
+  "Ayanda Mnyakeni",
+  "Jamshidbek Mirzakhalov",
+  "Tapiwanashe Matangira",
+  "Colin Leong",
+  "Nze Lawson",
+  "Sneha Kudugunta",
+  "Yacine Jernite",
+  "Mathias Jenny",
+  "Orhan Firat",
+  "Bonaventure F. P. Dossou",
+  "Sakhile Dlamini",
+  "Nisansa de Silva",
+  "Sakine Çabuk Ballı",
+  "Stella Biderman",
+  "Alessia Battisti",
+  "Ahmed Baruwa",
+  "Ankur Bapna",
+  "Pallavi Baljekar",
+  "Israel Abebe Azime",
+  "Ayodele Awokoya",
+  "Duygu Ataman",
+  "Orevaoghene Ahia",
+  "Oghenefego Ahia",
+  "Sweta Agrawal",
+  "Mofetoluwa Adeyemi"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.12028)",
+ "source_url": "https://arxiv.org/abs/2103.12028",
+ "doi": "",
+ "arxiv_id": "2103.12028",
+ "openalex_id": "W3137010024",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W37508832",
+   "doi": "",
+   "title": "MT Detection in Web-Scraped Parallel Corpora",
+   "year": 2011,
+   "first_author": "Spencer Rarrick",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1554540371",
+   "doi": "10.18653/v1/2025.emnlp-main",
+   "title": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+   "year": 2025,
+   "first_author": "Kristian Woodsend",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1583837637",
+   "doi": "10.1145/1273496",
+   "title": "Proceedings of the 24th international conference on Machine learning",
+   "year": 2007,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1905522558",
+   "doi": "",
+   "title": "Domain Adaptation via Pseudo In-Domain Data Selection",
+   "year": 2011,
+   "first_author": "Amittai E. Axelrod",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2081011876",
+   "doi": "10.1006/ijhc.1999.0252",
+   "title": "Does automation bias decision-making?",
+   "year": 1999,
+   "first_author": "Linda J. Skitka",
+   "venue": "International Journal of Human-Computer Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2117278770",
+   "doi": "",
+   "title": "Intelligent Selection of Language Model Training Data",
+   "year": 2010,
+   "first_author": "Robert C. Moore",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2138679451",
+   "doi": "",
+   "title": "Proceedings of the ACL 2010 Conference Short Papers",
+   "year": 2010,
+   "first_author": "Myrosia Dzikovska",
+   "venue": "The Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2199580741",
+   "doi": "10.17487/rfc5646",
+   "title": "Tags for Identifying Languages",
+   "year": 2009,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2252046065",
+   "doi": "10.63317/3pe8737ay4fh",
+   "title": "PanLex: Building a Resource for Panlingual Lexical Translation",
+   "year": 2014,
+   "first_author": "David Kamholz",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2468328197",
+   "doi": "10.18653/v1/e17-2068",
+   "title": "Bag of Tricks for Efficient Text Classification",
+   "year": 2017,
+   "first_author": "Armand Joulin",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2563351168",
+   "doi": "10.48550/arxiv.1612.03651",
+   "title": "FastText.zip: Compressing text classification models",
+   "year": 2016,
+   "first_author": "Armand Joulin",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2607303097",
+   "doi": "10.18653/v1/d18-1",
+   "title": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+   "year": 2018,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2739997338",
+   "doi": "10.18653/v1/d17-1309",
+   "title": "Natural Language Processing with Small Feed-Forward Networks",
+   "year": 2017,
+   "first_author": "Jan A. Botha",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2750779823",
+   "doi": "10.18653/v1/2021.naacl-main",
+   "title": "Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+   "year": 2021,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2771976988",
+   "doi": "",
+   "title": "Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC-2014)",
+   "year": 2014,
+   "first_author": "Nicoletta Calzolari",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2773493195",
+   "doi": "10.18653/v1/d17-1319",
+   "title": "Zipporah: a Fast and Scalable Data Cleaning System for Noisy Web-Crawled Parallel Corpora",
+   "year": 2017,
+   "first_author": "Hainan Xu",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2788784374",
+   "doi": "10.63317/2dwkd5xar3i5",
+   "title": "Learning Word Vectors for 157 Languages",
+   "year": 2018,
+   "first_author": "Édouard Grave",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2795038878",
+   "doi": "10.1145/3458723",
+   "title": "Datasheets for datasets",
+   "year": 2021,
+   "first_author": "Timnit Gebru",
+   "venue": "Communications of the ACM",
+   "internal_id": ""
+  },
+  {
+   "id": "W2802642435",
+   "doi": "10.48550/arxiv.1805.03677",
+   "title": "The Dataset Nutrition Label: A Framework To Drive Higher Data Quality Standards",
+   "year": 2018,
+   "first_author": "Sarah Holland",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2805411799",
+   "doi": "10.18653/v1/w18-2709",
+   "title": "On the Impact of Various Types of Noise on Neural Machine Translation",
+   "year": 2018,
+   "first_author": "Huda Khayrallah",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2891520362",
+   "doi": "10.18653/v1/w18-6478",
+   "title": "Dual Conditional Cross-Entropy Filtering of Noisy Parallel Corpora",
+   "year": 2018,
+   "first_author": "Marcin Junczys-Dowmunt",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2891555348",
+   "doi": "10.18653/v1/d18-1269",
+   "title": "XNLI: Evaluating Cross-lingual Sentence Representations",
+   "year": 2018,
+   "first_author": "Alexis Conneau",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2905749056",
+   "doi": "10.1162/tacl_a_00288",
+   "title": "Massively Multilingual Sentence Embeddings for Zero-Shot Cross-Lingual Transfer and Beyond",
+   "year": 2019,
+   "first_author": "Mikel Artetxe",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2911227954",
+   "doi": "10.1162/tacl_a_00041",
+   "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+   "year": 2018,
+   "first_author": "Emily M. Bender",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2948902769",
+   "doi": "10.14618/ids-pub-9021",
+   "title": "Asynchronous pipelines for processing huge corpora on medium to low resource infrastructures",
+   "year": 2019,
+   "first_author": "Pedro Ortiz Suárez",
+   "venue": "Publication Server of the Institute for German Language (Institute for German Language)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2954265451",
+   "doi": "10.18653/v1/w18-5505",
+   "title": "Information Nutrition Labels: A Plugin for Online News Evaluation",
+   "year": 2018,
+   "first_author": "Vincentius Kevin",
+   "venue": "Fact Extraction and VERification Workshop (FEVER)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2956301977",
+   "doi": "10.18653/v1/w19-5321",
+   "title": "Microsoft Translator at WMT 2019: Towards Large-Scale Document-Level Neural Machine Translation",
+   "year": 2019,
+   "first_author": "Marcin Junczys-Dowmunt",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2958953787",
+   "doi": "10.48550/arxiv.1907.05019",
+   "title": "Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges",
+   "year": 2019,
+   "first_author": "Naveen Arivazhagan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2960374072",
+   "doi": "10.18653/v1/2021.eacl-main.115",
+   "title": "WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia",
+   "year": 2021,
+   "first_author": "Holger Schwenk",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962890089",
+   "doi": "10.18653/v1/w18-6314",
+   "title": "Denoising Neural Machine Translation Training with Trusted Data and Online Data Selection",
+   "year": 2018,
+   "first_author": "Wei Wang",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "first_author": "Jacob Devlin",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964085268",
+   "doi": "10.18653/v1/n18-2084",
+   "title": "When and Why Are Pre-Trained Word Embeddings Useful for Neural Machine Translation?",
+   "year": 2018,
+   "first_author": "Qi Ye",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2977458338",
+   "doi": "",
+   "title": "ParaCrawl: Web-scale parallel corpora for the languages of the EU",
+   "year": 2019,
+   "first_author": "Miquel Esplà-Gomis",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2981852735",
+   "doi": "10.48550/arxiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "first_author": "Colin Raffel",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2983040767",
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+   "year": 2020,
+   "first_author": "Alexis Conneau",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2986154550",
+   "doi": "10.18653/v1/2020.acl-main.645",
+   "title": "CamemBERT: a Tasty French Language Model",
+   "year": 2020,
+   "first_author": "Louis Martin",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2987103574",
+   "doi": "10.1145/3357384.3357853",
+   "title": "MithraLabel: Flexible Dataset Nutritional Labels for Responsible Data Science",
+   "year": 2019,
+   "first_author": "Chenkai Sun",
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2999168658",
+   "doi": "10.18653/v1/2020.findings-emnlp.292",
+   "title": "RobBERT: a Dutch RoBERTa-based Language Model",
+   "year": 2020,
+   "first_author": "Pieter Delobelle",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013840636",
+   "doi": "10.48550/arxiv.2003.11080",
+   "title": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization",
+   "year": 2020,
+   "first_author": "Junjie Hu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3030163527",
+   "doi": "10.48550/arxiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "first_author": "Brown, Tom B.",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W3034617741",
+   "doi": "10.18653/v1/2020.acl-main.156",
+   "title": "A Monolingual Approach to Contextualized Word Embeddings for Mid-Resource Languages",
+   "year": 2020,
+   "first_author": "Pedro Ortiz Suárez",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3035016936",
+   "doi": "10.18653/v1/2020.acl-main.417",
+   "title": "ParaCrawl: Web-Scale Acquisition of Parallel Corpora",
+   "year": 2020,
+   "first_author": "Marta Bañón",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3035579820",
+   "doi": "",
+   "title": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalisation",
+   "year": 2020,
+   "first_author": "Junjie Hu",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W3080175947",
+   "doi": "10.1145/3411408.3411440",
+   "title": "GREEK-BERT: The Greeks visiting Sesame Street",
+   "year": 2020,
+   "first_author": "John Koutsikakis",
+   "venue": "Hellenic Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W3087606965",
+   "doi": "10.18653/v1/2020.findings-emnlp.387",
+   "title": "The birth of Romanian BERT",
+   "year": 2020,
+   "first_author": "Ștefan Daniel Dumitrescu",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092100113",
+   "doi": "10.18653/v1/2020.emnlp-main.480",
+   "title": "CCAligned: A Massive Collection of Cross-Lingual Web-Document Pairs",
+   "year": 2020,
+   "first_author": "Ahmed El-Kishky",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3093517588",
+   "doi": "10.48550/arxiv.2010.11934",
+   "title": "mT5: A massively multilingual pre-trained text-to-text transformer",
+   "year": 2020,
+   "first_author": "Linting Xue",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3094737233",
+   "doi": "10.48550/arxiv.2011.02832",
+   "title": "Pitfalls in Machine Learning Research: Reexamining the Development Cycle",
+   "year": 2020,
+   "first_author": "Stella Biderman",
+   "venue": "Proceedings of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W3095845993",
+   "doi": "10.18653/v1/2020.coling-main.579",
+   "title": "Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus",
+   "year": 2020,
+   "first_author": "Isaac Rayburn Caswell",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3099919888",
+   "doi": "10.18653/v1/2020.findings-emnlp.445",
+   "title": "IndicNLPSuite: Monolingual Corpora, Evaluation Benchmarks and Pre-trained Multilingual Language Models for Indian Languages",
+   "year": 2020,
+   "first_author": "Divyanshu Kakwani",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3102046836",
+   "doi": "",
+   "title": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+   "year": 2022,
+   "first_author": "Stefan Dumitrescu",
+   "venue": "UTUPub (University of Turku)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3114757058",
+   "doi": "10.18653/v1/2020.coling-main.581",
+   "title": "RoBERT – A Romanian BERT Model",
+   "year": 2020,
+   "first_author": "Mihai Masala",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3114950584",
+   "doi": "10.18653/v1/2020.coling-main.598",
+   "title": "German’s Next Language Model",
+   "year": 2020,
+   "first_author": "Branden Chan",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3116407756",
+   "doi": "10.18653/v1/2020.aacl-main.85",
+   "title": "IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding",
+   "year": 2020,
+   "first_author": "Bryan Wilie",
+   "venue": "Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3118781290",
+   "doi": "10.48550/arxiv.2101.00027",
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "year": 2021,
+   "first_author": "Leo Gao",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3119746452",
+   "doi": "10.1109/wacv48630.2021.00158",
+   "title": "Large image datasets: A pyrrhic win for computer vision?",
+   "year": 2021,
+   "first_author": "Abeba Birhane",
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "internal_id": ""
+  },
+  {
+   "id": "W3119872155",
+   "doi": "10.18653/v1/2020.wmt-1.78",
+   "title": "Findings of the WMT 2020 Shared Task on Parallel Corpus Filtering and Alignment",
+   "year": 2020,
+   "first_author": "Philipp Koehn",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3128029819",
+   "doi": "10.48550/arxiv.2012.15516",
+   "title": "AraELECTRA: Pre-Training Text Discriminators for Arabic Language Understanding",
+   "year": 2020,
+   "first_author": "Wissam Antoun",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3133702157",
+   "doi": "10.1145/3442188.3445922",
+   "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜",
+   "year": 2021,
+   "first_author": "Emily M. Bender",
+   "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3154147337",
+   "doi": "10.48550/arxiv.2104.04052",
+   "title": "AlephBERT:A Hebrew Large Pre-Trained Language Model to Start-off your Hebrew NLP Application With",
+   "year": 2021,
+   "first_author": "Amit Seker",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3158822421",
+   "doi": "10.18653/v1/2021.acl-short.24",
+   "title": "What’s in the Box? An Analysis of Undesirable Content in the Common Crawl Corpus",
+   "year": 2021,
+   "first_author": "Alexandra Sasha Luccioni",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3167303983",
+   "doi": "10.48550/arxiv.2010.11125",
+   "title": "Beyond English-Centric Multilingual Machine Translation",
+   "year": 2020,
+   "first_author": "Angela Fan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3169369929",
+   "doi": "10.1162/tacl_a_00474",
+   "title": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation",
+   "year": 2022,
+   "first_author": "Naman Goyal",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W3169483174",
+   "doi": "10.18653/v1/2021.naacl-main.41",
+   "title": "mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer",
+   "year": 2021,
+   "first_author": "Linting Xue",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3169705981",
+   "doi": "10.48550/arxiv.2105.02732",
+   "title": "What's in the Box? A Preliminary Analysis of Undesirable Content in the Common Crawl Corpus",
+   "year": 2021,
+   "first_author": "Alexandra Sasha Luccioni",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3204096139",
+   "doi": "10.18653/v1/2021.emnlp-main.98",
+   "title": "Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus",
+   "year": 2021,
+   "first_author": "Jesse Dodge",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4212774754",
+   "doi": "10.1016/s0898-1221(96)90463-0",
+   "title": "Advances in neural information processing systems 7",
+   "year": 1996,
+   "first_author": "",
+   "venue": "Computers & Mathematics with Applications",
+   "internal_id": ""
+  },
+  {
+   "id": "W4281673713",
+   "doi": "10.1287/ijds.2022.0016",
+   "title": "HeBERT and HebEMO: A Hebrew BERT Model and a Tool for Polarity Analysis and Emotion Recognition",
+   "year": 2022,
+   "first_author": "Avihay Chriqui",
+   "venue": "INFORMS Journal on Data Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W4298338448",
+   "doi": "10.17487/rfc4646",
+   "title": "Tags for Identifying Languages",
+   "year": 2006,
+   "first_author": "A. Phillips",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4391156274",
+   "doi": "",
+   "title": "Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)",
+   "year": 2018,
+   "first_author": "Joseph Mariani",
+   "venue": "HAL",
+   "internal_id": ""
+  },
+  {
+   "id": "W4404783772",
+   "doi": "10.18653/v1/2020.aacl-main",
+   "title": "Proceedings of the 1st Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 10th International Joint Conference on Natural Language Processing",
+   "year": 2020,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2103-08647"
+ ],
+ "cited_by_count_openalex": 527,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-12028/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-12028/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-12028/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

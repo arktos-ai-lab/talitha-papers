@@ -1,0 +1,509 @@
+{
+ "id": "2021.africanlp-arxiv.2103-08647",
+ "title": "The Effect of Domain and Diacritics in Yorùbá-English Neural Machine Translation",
+ "authors": [
+  "David Ifeoluwa Adelani",
+  "Dana Ruiter",
+  "Jesujoba O. Alabi",
+  "Damilola Adebonojo",
+  "Adesina Ayeni",
+  "Mofe Adeyemi",
+  "Ayodele Awokoya",
+  "Cristina España-Bonet"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.08647)",
+ "source_url": "https://arxiv.org/abs/2103.08647",
+ "doi": "",
+ "arxiv_id": "2103.08647",
+ "openalex_id": "W3197966603",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W1588612820",
+   "doi": "10.1023/a:1001798929185",
+   "title": "The Bible as a Parallel Corpus: Annotating the ‘Book of 2000 Tongues’",
+   "year": 1999,
+   "first_author": "Philip Resnik",
+   "venue": "Computers and the Humanities",
+   "internal_id": ""
+  },
+  {
+   "id": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W1915251500",
+   "doi": "10.48550/arxiv.1503.03535",
+   "title": "On Using Monolingual Corpora in Neural Machine Translation",
+   "year": 2015,
+   "first_author": "Çağlar Gülçehre",
+   "venue": "HAL",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "first_author": "Kishore Papineni",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2118992666",
+   "doi": "",
+   "title": "Introducing the Autshumato Integrated Translation Environment",
+   "year": 2009,
+   "first_author": "Hendrik J. Groenewald",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2124807415",
+   "doi": "10.3115/1557769.1557821",
+   "title": "Moses: open source toolkit for statistical machine translation",
+   "year": 2007,
+   "first_author": "Philipp Koehn",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2134800885",
+   "doi": "",
+   "title": "KenLM: Faster and Smaller Language Model Queries",
+   "year": 2011,
+   "first_author": "Kenneth Heafield",
+   "venue": "Workshop on Statistical Machine Translation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250342921",
+   "doi": "10.18653/v1/w15-3049",
+   "title": "chrF: character n-gram F-score for automatic MT evaluation",
+   "year": 2015,
+   "first_author": "Maja Popović",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337363174",
+   "doi": "10.18653/v1/d16-1163",
+   "title": "Transfer Learning for Low-Resource Neural Machine Translation",
+   "year": 2016,
+   "first_author": "Barret Zoph",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2524218611",
+   "doi": "",
+   "title": "Polyglot: A Massive Multilingual Natural Language Processing Pipeline",
+   "year": 2015,
+   "first_author": "Rami Al‐Rfou",
+   "venue": "Academic Commons (Stony Brook University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2550821151",
+   "doi": "10.1162/tacl_a_00065",
+   "title": "Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation",
+   "year": 2017,
+   "first_author": "Melvin Johnson",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2555428947",
+   "doi": "10.18653/v1/d17-1039",
+   "title": "Unsupervised Pretraining for Sequence to Sequence Learning",
+   "year": 2017,
+   "first_author": "Prajit Ramachandran",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2573062194",
+   "doi": "10.63317/3xtxb975en3d",
+   "title": "LORELEI Language Packs: Data, Tools, and Resources for Technology Development in Low Resource Languages",
+   "year": 2016,
+   "first_author": "Stephanie M. Strassel",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2613904329",
+   "doi": "10.48550/arxiv.1705.03122",
+   "title": "Convolutional Sequence to Sequence Learning",
+   "year": 2017,
+   "first_author": "Jonas Gehring",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2742700688",
+   "doi": "10.7494/csci.2017.18.3.2128",
+   "title": "RESTORING TONE-MARKS IN STANDARD YORÙBÁ ELECTRONIC TEXT: IMPROVED MODEL",
+   "year": 2017,
+   "first_author": "Franklin Ọládiípọ̀ Asahiah",
+   "venue": "Computer Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2756566411",
+   "doi": "10.18653/v1/w17-4715",
+   "title": "Copied Monolingual Data Improves Low-Resource Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Anna Currey",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798389157",
+   "doi": "10.18653/v1/p18-2037",
+   "title": "Filtering and Mining Parallel Data in a Joint Multilingual Space",
+   "year": 2018,
+   "first_author": "Holger Schwenk",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2888159079",
+   "doi": "10.18653/v1/d18-1512",
+   "title": "Has Machine Translation Achieved Human Parity? A Case for Document-level Evaluation",
+   "year": 2018,
+   "first_author": "Samuel Läubli",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2899337869",
+   "doi": "10.18653/v1/p19-1309",
+   "title": "Margin-based Parallel Corpus Mining with Multilingual Sentence Embeddings",
+   "year": 2019,
+   "first_author": "Mikel Artetxe",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2913659301",
+   "doi": "10.18653/v1/d19-1632",
+   "title": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English",
+   "year": 2019,
+   "first_author": "Francisco Guzmán",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2933138175",
+   "doi": "10.18653/v1/n19-4009",
+   "title": "fairseq: A Fast, Extensible Toolkit for Sequence Modeling",
+   "year": 2019,
+   "first_author": "Myle Ott",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949973181",
+   "doi": "10.18653/v1/p19-1021",
+   "title": "Revisiting Low-Resource Neural Machine Translation: A Case Study",
+   "year": 2019,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2950485982",
+   "doi": "10.18653/v1/p19-1178",
+   "title": "Self-Supervised Neural Machine Translation",
+   "year": 2019,
+   "first_author": "Dana Ruiter",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2951165112",
+   "doi": "10.48550/arxiv.1906.05685",
+   "title": "A Focus on Neural Machine Translation for African Languages",
+   "year": 2019,
+   "first_author": "Laura Martinus",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2958953787",
+   "doi": "10.48550/arxiv.1907.05019",
+   "title": "Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges",
+   "year": 2019,
+   "first_author": "Naveen Arivazhagan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2960374072",
+   "doi": "10.18653/v1/2021.eacl-main.115",
+   "title": "WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia",
+   "year": 2021,
+   "first_author": "Holger Schwenk",
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962784628",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "first_author": "Jacob Devlin",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963532104",
+   "doi": "10.18653/v1/p19-1017",
+   "title": "Unsupervised Pivot Translation for Distant Languages",
+   "year": 2019,
+   "first_author": "Yichong Leng",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964121744",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2015,
+   "first_author": "D.P. Kingma",
+   "venue": "UvA-DARE (University of Amsterdam)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2970049541",
+   "doi": "10.48550/arxiv.1901.07291",
+   "title": "Cross-lingual Language Model Pretraining",
+   "year": 2019,
+   "first_author": "Guillaume Lample",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2988451549",
+   "doi": "10.18653/v1/2021.acl-long.507",
+   "title": "CCMatrix: Mining Billions of High-Quality Parallel Sentences on the Web",
+   "year": 2021,
+   "first_author": "Holger Schwenk",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013173896",
+   "doi": "10.48550/arxiv.2003.10564",
+   "title": "Improving Yorùbá Diacritic Restoration",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2003-10564"
+  },
+  {
+   "id": "W3014460680",
+   "doi": "10.48550/arxiv.2003.14386",
+   "title": "Evaluating Amharic Machine Translation",
+   "year": 2020,
+   "first_author": "Asmelash Teka Hadgu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2003-14386"
+  },
+  {
+   "id": "W3014796930",
+   "doi": "10.48550/arxiv.2004.00648",
+   "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
+   "year": 2020,
+   "first_author": "Ignatius Ezeani",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2004-00648"
+  },
+  {
+   "id": "W3022961397",
+   "doi": "10.1007/s10115-022-01767-5",
+   "title": "Tailoring and evaluating the Wikipedia for in-domain comparable corpora extraction",
+   "year": 2022,
+   "first_author": "Cristina España-Bonet",
+   "venue": "Knowledge and Information Systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W3032663350",
+   "doi": "",
+   "title": "Embedding Space Correlation as a Measure of Domain Similarity",
+   "year": 2020,
+   "first_author": "Anne Beyer",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W3046368065",
+   "doi": "10.48550/arxiv.2008.00401",
+   "title": "Multilingual Translation with Extensible Multilingual Pretraining and Finetuning",
+   "year": 2020,
+   "first_author": "Yuqing Tang",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3082928416",
+   "doi": "",
+   "title": "OPUS-MT – Building open translation services for the World",
+   "year": 2020,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Helda - University of Helsinki Institutional Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3137010024",
+   "doi": "10.1162/tacl_a_00447",
+   "title": "Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets",
+   "year": 2022,
+   "first_author": "Julia Kreutzer",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "internal_id": "2021.africanlp-arxiv.2103-12028"
+  },
+  {
+   "id": "W3143109105",
+   "doi": "10.48550/arxiv.2104.02516",
+   "title": "AI4D -- African Language Program",
+   "year": 2021,
+   "first_author": "Kathleen Siminyu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2021.africanlp-arxiv.2104-02516"
+  },
+  {
+   "id": "W3167303983",
+   "doi": "10.48550/arxiv.2010.11125",
+   "title": "Beyond English-Centric Multilingual Machine Translation",
+   "year": 2020,
+   "first_author": "Angela Fan",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3169483174",
+   "doi": "10.18653/v1/2021.naacl-main.41",
+   "title": "mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer",
+   "year": 2021,
+   "first_author": "Linting Xue",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3186667189",
+   "doi": "10.48550/arxiv.2107.08772",
+   "title": "Integrating Unsupervised Data Generation into Self-Supervised Neural Machine Translation for Low-Resource Languages",
+   "year": 2021,
+   "first_author": "Dana Ruiter",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4307859935",
+   "doi": "10.48550/arxiv.2005.01177",
+   "title": "Tailoring and Evaluating the Wikipedia for in-Domain Comparable Corpora Extraction",
+   "year": 2020,
+   "first_author": "Cristina España-Bonet",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2103-11811",
+  "2021.africanlp-arxiv.2104-02516"
+ ],
+ "cited_by_count_openalex": 31,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-08647/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-08647/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-08647/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

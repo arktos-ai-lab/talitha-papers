@@ -1,0 +1,163 @@
+{
+ "id": "2021.africanlp-arxiv.2104-05753",
+ "title": "Towards a parallel corpus of Portuguese and the Bantu language Emakhuwa of Mozambique",
+ "authors": [
+  "Felermino D. M. A. Ali",
+  "Andrew Caines",
+  "Jaimito L. A. Malavi"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.05753)",
+ "source_url": "https://arxiv.org/abs/2104.05753",
+ "doi": "",
+ "arxiv_id": "2104.05753",
+ "openalex_id": "W3155165709",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "mzy",
+   "name": "Mozambican Sign Language"
+  },
+  {
+   "iso639_3": "vmw",
+   "name": "Makhuwa"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W630532510",
+   "doi": "",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W1538621122",
+   "doi": "10.70778/k54kxz09",
+   "title": "Interferências de Línguas Moçambicanas em Português falado em Moçambique",
+   "year": 2012,
+   "first_author": "Armindo Ngunga",
+   "venue": "Revista Científica da Universidade Eduardo Mondlane Série Letras e Ciências Sociais",
+   "internal_id": ""
+  },
+  {
+   "id": "W1753482797",
+   "doi": "10.18653/v1/d13-1176",
+   "title": "Recurrent Continuous Translation Models",
+   "year": 2013,
+   "first_author": "Nal Kalchbrenner",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101105183",
+   "doi": "10.3115/1073083.1073135",
+   "title": "BLEU: a method for automatic evaluation of machine translation",
+   "year": 2001,
+   "first_author": "Kishore Papineni",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2236027302",
+   "doi": "",
+   "title": "Padronização da Ortografia de Línguas Moçambicanas: relatorio do III Seminário",
+   "year": 2012,
+   "first_author": "Armindo Ngunga",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2560134295",
+   "doi": "10.5151/9788580392111-19",
+   "title": "Diversidade linguística em Moçambique",
+   "year": 2016,
+   "first_author": "Ronaldo Rodrigues de Paula",
+   "venue": "Editora Blucher eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2574872930",
+   "doi": "10.18653/v1/p17-4012",
+   "title": "OpenNMT: Open-Source Toolkit for Neural Machine Translation",
+   "year": 2017,
+   "first_author": "Guillaume Klein",
+   "venue": "Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2611235244",
+   "doi": "10.18653/v1/d17-1011",
+   "title": "Past, Present, Future: A Computational Investigation of the Typology of Tense in 1000 Languages",
+   "year": 2017,
+   "first_author": "Ehsaneddin Asgari",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949303037",
+   "doi": "10.18653/v1/p19-1310",
+   "title": "JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages",
+   "year": 2019,
+   "first_author": "Żeljko Agić",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7160280901",
+   "doi": "10.63317/59wvhpiwbv7y",
+   "title": "Parallel Data, Tools and Interfaces in OPUS",
+   "year": 2012,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 11,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-05753/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-05753/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-05753/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

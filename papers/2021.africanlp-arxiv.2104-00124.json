@@ -1,0 +1,395 @@
+{
+ "id": "2021.africanlp-arxiv.2104-00124",
+ "title": "Misinformation detection in Luganda-English code-mixed social media text",
+ "authors": [
+  "Peter Nabende",
+  "David Kabiito",
+  "Claire Babirye",
+  "Hewitt Tusiime",
+  "Joyce Nakatumba-Nabende"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.00124)",
+ "source_url": "https://arxiv.org/abs/2104.00124",
+ "doi": "",
+ "arxiv_id": "2104.00124",
+ "openalex_id": "W3142763366",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1572964175",
+   "doi": "",
+   "title": "Decision tree grafting from the all-tests-but-one partition",
+   "year": 1999,
+   "first_author": "Geoffrey I. Webb",
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W1679846099",
+   "doi": "10.1016/b978-1-55860-377-6.50022-0",
+   "title": "K*: An Instance-based Learner Using an Entropic Distance Measure",
+   "year": 1995,
+   "first_author": "John G. Cleary",
+   "venue": "Elsevier eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1689445748",
+   "doi": "10.1023/a:1006559212014",
+   "title": "Locally Weighted Learning",
+   "year": 1997,
+   "first_author": "Christopher G. Atkeson",
+   "venue": "Artificial Intelligence Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W1880262756",
+   "doi": "10.5555/944919.944937",
+   "title": "Latent dirichlet allocation",
+   "year": 2003,
+   "first_author": "David M. Blei",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W1912123407",
+   "doi": "10.48550/arxiv.1302.4964",
+   "title": "Estimating Continuous Distributions in Bayesian Classifiers",
+   "year": 2013,
+   "first_author": "George H. John",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1948795378",
+   "doi": "10.25501/soas.00015950",
+   "title": "The sociolinguistics of multilingualism in Uganda: a case study of the official and non-official language policy, planning and management of Luruuri-Lunyara and Luganda",
+   "year": 2013,
+   "first_author": "Judith Nakayiza",
+   "venue": "SOAS Research Online (SOAS University of London)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1981039744",
+   "doi": "10.1007/s10994-005-0466-3",
+   "title": "Logistic Model Trees",
+   "year": 2005,
+   "first_author": "Niels Landwehr",
+   "venue": "Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2118585731",
+   "doi": "10.5555/1390681.1442794",
+   "title": "LIBLINEAR: A Library for Large Linear Classification",
+   "year": 2008,
+   "first_author": "Rong-En Fan",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W2121360488",
+   "doi": "10.1145/1390156.1390284",
+   "title": "Discriminative parameter learning for Bayesian networks",
+   "year": 2008,
+   "first_author": "Jiang Su",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2125993116",
+   "doi": "10.1007/s10107-010-0420-4",
+   "title": "Pegasos: primal estimated sub-gradient solver for SVM",
+   "year": 2010,
+   "first_author": "Shai Shalev‐Shwartz",
+   "venue": "Mathematical Programming",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147169507",
+   "doi": "10.1007/bf00153759",
+   "title": "Instance-Based Learning Algorithms",
+   "year": 1991,
+   "first_author": "David W. Aha",
+   "venue": "Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2152344896",
+   "doi": "10.1177/1461444811425222",
+   "title": "The rise of blogging: Articulation as a dynamic of technological stabilization",
+   "year": 2011,
+   "first_author": "Ignacio Siles",
+   "venue": "New Media & Society",
+   "internal_id": ""
+  },
+  {
+   "id": "W2153635508",
+   "doi": "10.1145/1961189.1961199",
+   "title": "LIBSVM: A library for support vector machines",
+   "year": 2011,
+   "first_author": "Chih-Chung Chang",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2156413587",
+   "doi": "10.1613/jair.4272",
+   "title": "Sentiment Analysis of Short Informal Texts",
+   "year": 2014,
+   "first_author": "Svetlana Kiritchenko",
+   "venue": "Journal of Artificial Intelligence Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W2164641162",
+   "doi": "",
+   "title": "Sequential Minimal Optimization : A Fast Algorithm for Training Support Vector Machines",
+   "year": 1998,
+   "first_author": "John C. Platt",
+   "venue": "Microsoft Research Technical Report",
+   "internal_id": ""
+  },
+  {
+   "id": "W2166183437",
+   "doi": "10.1198/004017007000000245",
+   "title": "Large-Scale Bayesian Logistic Regression for Text Categorization",
+   "year": 2007,
+   "first_author": "Alexander Genkin",
+   "venue": "Technometrics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2472161733",
+   "doi": "10.63317/4k7y3e9amc35",
+   "title": "Functions of Code-Switching in Tweets: An Annotation Framework and Some Initial Experiments",
+   "year": 2016,
+   "first_author": "Rafiya Begum",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2475829106",
+   "doi": "10.1016/j.knosys.2014.12.023",
+   "title": "Coverage-based resampling: Building robust consolidated decision trees",
+   "year": 2015,
+   "first_author": "Igor Ibarguren",
+   "venue": "Knowledge-Based Systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2547213877",
+   "doi": "10.1109/icacci.2016.7732347",
+   "title": "Towards automated real-time detection of misinformation on Twitter",
+   "year": 2016,
+   "first_author": "Suchita Jain",
+   "venue": "International Conference on Advances in Computing, Communications and Informatics (ICACCI)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2742330194",
+   "doi": "10.1145/3137597.3137600",
+   "title": "Fake News Detection on Social Media: A Data Mining Perspective",
+   "year": 2017,
+   "first_author": "Kai Shu",
+   "venue": "ACM SIGKDD Explorations Newsletter",
+   "internal_id": ""
+  },
+  {
+   "id": "W2757311548",
+   "doi": "",
+   "title": "Automatic Detection of Fake News on Social Media Platforms.",
+   "year": 2017,
+   "first_author": "Christian Janze",
+   "venue": "AIS Electronic Library (AISeL)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2911710347",
+   "doi": "10.48550/arxiv.1902.06673",
+   "title": "Fake News Detection on Social Media using Geometric Deep Learning",
+   "year": 2019,
+   "first_author": "Federico Monti",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2911964244",
+   "doi": "10.1023/a:1010933404324",
+   "title": "Random Forests",
+   "year": 2001,
+   "first_author": "Leo Breiman",
+   "venue": "Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013473577",
+   "doi": "10.1177/0956797620939054",
+   "title": "Fighting COVID-19 Misinformation on Social Media: Experimental Evidence for a Scalable Accuracy-Nudge Intervention",
+   "year": 2020,
+   "first_author": "Gordon Pennycook",
+   "venue": "Psychological Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W3025242155",
+   "doi": "10.48550/arxiv.2005.05447",
+   "title": "Luganda Text-to-Speech Machine",
+   "year": 2020,
+   "first_author": "Irene Nandutu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3027694197",
+   "doi": "10.37016/mr-2020-021",
+   "title": "Leveraging volunteer fact checking to identify misinformation about COVID-19 in social media",
+   "year": 2020,
+   "first_author": "Hyunuk Kim",
+   "venue": "Harvard Kennedy School Misinformation Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W3032089915",
+   "doi": "10.48550/arxiv.2006.00885",
+   "title": "CoAID: COVID-19 Healthcare Misinformation Dataset",
+   "year": 2020,
+   "first_author": "Limeng Cui",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3032832148",
+   "doi": "10.9728/dcs.2020.21.5.951",
+   "title": "Low-resource YouTube comment encoding for Luganda sentiment classification performance",
+   "year": 2020,
+   "first_author": "Abdul Male Ssentumbwe",
+   "venue": "Journal of Digital Contents Society",
+   "internal_id": ""
+  },
+  {
+   "id": "W3033827036",
+   "doi": "10.20944/preprints202006.0009.v1",
+   "title": "Infodemic: How an Epidemic of Misinformation Could Lead to a High Number of the Novel Corona Virus Disease Cases in Uganda",
+   "year": 2020,
+   "first_author": "Betty Nannyonga",
+   "venue": "Preprints.org",
+   "internal_id": ""
+  },
+  {
+   "id": "W3046340454",
+   "doi": "10.48550/arxiv.2008.00791",
+   "title": "Characterizing COVID-19 Misinformation Communities Using a Novel Twitter Dataset",
+   "year": 2020,
+   "first_author": "Shahan Ali Memon",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3080644557",
+   "doi": "10.1007/978-3-030-57796-4_25",
+   "title": "COVID-19-FAKES: A Twitter (Arabic/English) Dataset for Detecting Misleading Information on COVID-19",
+   "year": 2020,
+   "first_author": "Mohamed K. Elhadad",
+   "venue": "Advances in intelligent systems and computing",
+   "internal_id": ""
+  },
+  {
+   "id": "W3098106685",
+   "doi": "10.1007/978-3-030-73696-5_3",
+   "title": "Fighting an Infodemic: COVID-19 Fake News Dataset",
+   "year": 2021,
+   "first_author": "Parth Patwa",
+   "venue": "Communications in computer and information science",
+   "internal_id": ""
+  },
+  {
+   "id": "W3107199975",
+   "doi": "",
+   "title": "NLP-based Feature Extraction for the Detection of COVID-19 Misinformation Videos on YouTube",
+   "year": 2020,
+   "first_author": "Juan Carlos Medina Serrano",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3121516231",
+   "doi": "",
+   "title": "Model for Translation of English Language Noun Phrases to Luganda",
+   "year": 2019,
+   "first_author": "Fagbolu Olutola Olaide",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3138053709",
+   "doi": "10.3390/journalmedia2010007",
+   "title": "COVID-19-Related Social Media Fake News in India",
+   "year": 2021,
+   "first_author": "Md. Sayeed Al-Zaman",
+   "venue": "Journalism and Media",
+   "internal_id": ""
+  },
+  {
+   "id": "W3163892065",
+   "doi": "10.60625/risj-awvq-sr55",
+   "title": "Types, sources, and claims of Covid-19 misinformation",
+   "year": 2020,
+   "first_author": "J. Scott Brennen",
+   "venue": "Oxford University Research Archive (ORA) (University of Oxford)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4210969899",
+   "doi": "10.1007/978-94-017-2053-3_2",
+   "title": "Locally Weighted Learning",
+   "year": 1997,
+   "first_author": "Christopher G. Atkeson",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4287810359",
+   "doi": "10.48550/arxiv.2004.14303",
+   "title": "TUNIZI: a Tunisian Arabizi sentiment analysis Dataset",
+   "year": 2020,
+   "first_author": "Chayma Fourati",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2004-14303"
+  },
+  {
+   "id": "W4394050744",
+   "doi": "10.5281/zenodo.4271535",
+   "title": "Tunizi: Tunisian Arabizi Sentiment Analysis Dataset",
+   "year": 2020,
+   "first_author": "Chayma Fourati",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 10,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00124/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00124/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00124/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -1,0 +1,367 @@
+{
+ "id": "2021.africanlp-arxiv.2104-00772",
+ "title": "Low-Resource Language Modelling of South African Languages",
+ "authors": [
+  "Stuart Mesham",
+  "Luc Hayward",
+  "Jared Shapiro",
+  "Jan Buys"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.00772)",
+ "source_url": "https://arxiv.org/abs/2104.00772",
+ "doi": "",
+ "arxiv_id": "2104.00772",
+ "openalex_id": "W3139663946",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W4919037",
+   "doi": "",
+   "title": "Regularization of Neural Networks using DropConnect",
+   "year": 2013,
+   "first_author": "Li Wan",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W46679369",
+   "doi": "10.5555/177910.177914",
+   "title": "A new algorithm for data compression",
+   "year": 1994,
+   "first_author": "Philip Gage",
+   "venue": "C/C++ users journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W1591801644",
+   "doi": "10.48550/arxiv.1409.2329",
+   "title": "Recurrent Neural Network Regularization",
+   "year": 2014,
+   "first_author": "Wojciech Zaremba",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W1934041838",
+   "doi": "10.1109/icassp.1995.479394",
+   "title": "Improved backing-off for M-gram language modeling",
+   "year": 2002,
+   "first_author": "Reinhard Kneser",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W1985057352",
+   "doi": "10.3115/1564508.1564526",
+   "title": "Exploiting cross-linguistic similarities in Zulu and Xhosa computational morphology",
+   "year": 2009,
+   "first_author": "Laurette Pretorius",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1992306964",
+   "doi": "10.3115/1071884.1071887",
+   "title": "Searching the Web by voice",
+   "year": 2002,
+   "first_author": "Alexander Franz",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W1995875735",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+   "title": "A Mathematical Theory of Communication",
+   "year": 1948,
+   "first_author": "Claude E. Shannon",
+   "venue": "Bell System Technical Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2064675550",
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "title": "Long Short-Term Memory",
+   "year": 1997,
+   "first_author": "Sepp Hochreiter",
+   "venue": "Neural Computation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2095705004",
+   "doi": "",
+   "title": "Dropout: a simple way to prevent neural networks from overfitting",
+   "year": 2014,
+   "first_author": "Nitish Srivastava",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131494463",
+   "doi": "10.48550/arxiv.1506.07285",
+   "title": "Ask Me Anything: Dynamic Memory Networks for Natural Language Processing",
+   "year": 2016,
+   "first_author": "Ankit Kumar",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2132339004",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2153579005",
+   "doi": "10.48550/arxiv.1310.4546",
+   "title": "Distributed Representations of Words and Phrases and their Compositionality",
+   "year": 2013,
+   "first_author": "Tomáš Mikolov",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2158195707",
+   "doi": "10.1006/csla.1999.0128",
+   "title": "An empirical study of smoothing techniques for language modeling",
+   "year": 1999,
+   "first_author": "Stanley F. Chen",
+   "venue": "Computer Speech & Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251689968",
+   "doi": "10.63317/3ra22d4bqjf4",
+   "title": "Developing Text Resources for Ten South African Languages",
+   "year": 2014,
+   "first_author": "Roald Eiselen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2514728809",
+   "doi": "10.1109/istafrica.2016.7530643",
+   "title": "The effects of a corpus on isiZulu spellcheckers based on N-grams",
+   "year": 2016,
+   "first_author": "Ndaba Balone",
+   "venue": "IST-Africa Conference (IST-Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2525778437",
+   "doi": "10.48550/arxiv.1609.08144",
+   "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+   "year": 2016,
+   "first_author": "Yonghui Wu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2553397501",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2560082712",
+   "doi": "10.1145/3015157.3015160",
+   "title": "Assessing the Impact of Vocabulary Similarity on Multilingual Information Retrieval for Bantu Languages",
+   "year": 2016,
+   "first_author": "Catherine Chavula",
+   "venue": "Annual Meeting of the Forum for Information Retrieval Evaluation (FIRE)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2571859396",
+   "doi": "10.48550/arxiv.1612.04426",
+   "title": "Improving Neural Language Models with a Continuous Cache",
+   "year": 2016,
+   "first_author": "Édouard Grave",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2742448943",
+   "doi": "10.48550/arxiv.1708.01009",
+   "title": "Revisiting Activation Regularization for Language RNNs",
+   "year": 2017,
+   "first_author": "Stephen Merity",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2743945814",
+   "doi": "10.48550/arxiv.1708.02182",
+   "title": "Regularizing and Optimizing LSTM Language Models",
+   "year": 2017,
+   "first_author": "Stephen Merity",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2787214294",
+   "doi": "10.48550/arxiv.1801.10198",
+   "title": "Generating Wikipedia by Summarizing Long Sequences",
+   "year": 2018,
+   "first_author": "Peter J. Liu",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2792376130",
+   "doi": "10.48550/arxiv.1803.08240",
+   "title": "An Analysis of Neural Language Modeling at Multiple Scales",
+   "year": 2018,
+   "first_author": "Stephen Merity",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798597276",
+   "doi": "10.1609/aaai.v33i01.33016843",
+   "title": "Spell Once, Summon Anywhere: A Two-Level Open-Vocabulary Language Model",
+   "year": 2019,
+   "first_author": "Sebastian J. Mielke",
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W2888799392",
+   "doi": "10.18653/v1/d18-1489",
+   "title": "Direct Output Connection for a High-Rank Language Model",
+   "year": 2018,
+   "first_author": "Sho Takase",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2950813464",
+   "doi": "10.48550/arxiv.1906.08237",
+   "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+   "year": 2019,
+   "first_author": "Zhilin Yang",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962784628",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963266340",
+   "doi": "",
+   "title": "A theoretically grounded application of dropout in recurrent neural networks",
+   "year": 2016,
+   "first_author": "Yarin Gal",
+   "venue": "Cambridge University Engineering Department Publications Database",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963341956",
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "first_author": "Jacob Devlin",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963357986",
+   "doi": "10.1609/aaai.v33i01.33016843",
+   "title": "Spell Once, Summon Anywhere: A Two-Level Open-Vocabulary Language Model",
+   "year": 2019,
+   "first_author": "Sebastian J. Mielke",
+   "venue": "AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964110616",
+   "doi": "10.18653/v1/p19-1285",
+   "title": "Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+   "year": 2019,
+   "first_author": "Zihang Dai",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3098648677",
+   "doi": "10.18653/v1/2020.emnlp-main.103",
+   "title": "Scaling Hidden Markov Language Models",
+   "year": 2020,
+   "first_author": "Justin Chiu",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7097023696",
+   "doi": "",
+   "title": "Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473",
+   "year": null,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 24,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00772/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00772/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00772/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

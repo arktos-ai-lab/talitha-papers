@@ -1,0 +1,150 @@
+{
+ "id": "2021.africanlp-arxiv.2103-15845",
+ "title": "Text Normalization for Low-Resource Languages of Africa",
+ "authors": [
+  "Andrew Zupon",
+  "Evan Crew",
+  "Sandy Ritchie"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.15845)",
+ "source_url": "https://arxiv.org/abs/2103.15845",
+ "doi": "",
+ "arxiv_id": "2103.15845",
+ "openalex_id": "W3142309261",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W658982084",
+   "doi": "",
+   "title": "Igbo-English English-Igbo Dictionary and Phrasebook",
+   "year": 1999,
+   "first_author": "Nicholas Awde",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1510207615",
+   "doi": "10.53228/njas.v13i3.293",
+   "title": "Swahili Language Manager: A Storehouse for Developing Multiple Computational Applications",
+   "year": 2004,
+   "first_author": "Arvi Hurskainen",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1532325895",
+   "doi": "10.5860/choice.46-2715",
+   "title": "Introduction to information retrieval",
+   "year": 2009,
+   "first_author": "Christopher D. Manning",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W1998449347",
+   "doi": "",
+   "title": "The World's Major Languages",
+   "year": 1987,
+   "first_author": "Bernard Comrie",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2044497189",
+   "doi": "10.2989/16073610309486348",
+   "title": "Computational aids for Zulu natural language processing",
+   "year": 2003,
+   "first_author": "Laurette Pretorius",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2095898735",
+   "doi": "10.23919/saiee.2009.8531857",
+   "title": "Development of a Spoken Language Identification System for South African Languages",
+   "year": 2009,
+   "first_author": "Marius Peche",
+   "venue": "SAIEE Africa Research Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2113249278",
+   "doi": "10.1080/10228195.2013.860185",
+   "title": "Igbo language research: Yesterday and today",
+   "year": 2014,
+   "first_author": "Esther N. Oluikpe",
+   "venue": "Language Matters",
+   "internal_id": ""
+  },
+  {
+   "id": "W2516386219",
+   "doi": "10.18653/v1/w16-2409",
+   "title": "Pynini: A Python library for weighted finite-state grammar compilation",
+   "year": 2016,
+   "first_author": "Kyle Gorman",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2742700688",
+   "doi": "10.7494/csci.2017.18.3.2128",
+   "title": "RESTORING TONE-MARKS IN STANDARD YORÙBÁ ELECTRONIC TEXT: IMPROVED MODEL",
+   "year": 2017,
+   "first_author": "Franklin Ọládiípọ̀ Asahiah",
+   "venue": "Computer Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2805275761",
+   "doi": "10.63317/57m3aa8gyujx",
+   "title": "Text Normalization Infrastructure that Scales to Hundreds of Language Varieties",
+   "year": 2018,
+   "first_author": "Mason Chua",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3008133643",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4205749566",
+   "doi": "10.1002/9781118932667",
+   "title": "The Blackwell Encyclopedia of Writing Systems",
+   "year": 1999,
+   "first_author": "Florian Coulmas",
+   "venue": "Wiley eBooks",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 18,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-15845/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-15845/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-15845/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

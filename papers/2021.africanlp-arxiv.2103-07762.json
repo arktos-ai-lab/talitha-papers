@@ -1,0 +1,558 @@
+{
+ "id": "2021.africanlp-arxiv.2103-07762",
+ "title": "OkwuGbé: End-to-End Speech Recognition for Fon and Igbo",
+ "authors": [
+  "Bonaventure F. P. Dossou",
+  "Chris C. Emezue"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.07762)",
+ "source_url": "https://arxiv.org/abs/2103.07762",
+ "doi": "",
+ "arxiv_id": "2103.07762",
+ "openalex_id": "W3136219906",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "fon",
+   "name": "Fon"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W570440754",
+   "doi": "10.1515/9783110880182",
+   "title": "A Grammar of Fongbe",
+   "year": 2002,
+   "first_author": "Claire Lefebvre",
+   "venue": "Mouton eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W571987451",
+   "doi": "10.1515/9783110870534",
+   "title": "A Comparative Phonology of Gbe",
+   "year": 1991,
+   "first_author": "Hounkpati B.C. Capo",
+   "venue": "Mouton eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1586532344",
+   "doi": "10.48550/arxiv.1412.1602",
+   "title": "End-to-end Continuous Speech Recognition using Attention-based Recurrent NN: First Results",
+   "year": 2014,
+   "first_author": "Jan Chorowski",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1647671624",
+   "doi": "",
+   "title": "Binary Codes capable of currecting deletions, insertions, and reversals",
+   "year": 1965,
+   "first_author": "V.I. Levenshtein",
+   "venue": "Soviet physics. Doklady",
+   "internal_id": ""
+  },
+  {
+   "id": "W1836465849",
+   "doi": "10.48550/arxiv.1502.03167",
+   "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+   "year": 2015,
+   "first_author": "Sergey Ioffe",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W1922655562",
+   "doi": "10.48550/arxiv.1412.5567",
+   "title": "Deep Speech: Scaling up end-to-end speech recognition",
+   "year": 2014,
+   "first_author": "Awni Hannun",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2016095526",
+   "doi": "10.4314/og.v5i1.52324",
+   "title": "Motivations For Code-Switching Among Igboenglish Bilinguals: A Linguistic And Sociopsychological Survey",
+   "year": 2010,
+   "first_author": "GO Obiamalu",
+   "venue": "OGIRISI a New Journal of African Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2041113956",
+   "doi": "10.1007/s10624-008-9037-x",
+   "title": "Stemming the tide of centrifugal forces in Igbo orthography",
+   "year": 2007,
+   "first_author": "Chinyere Ohiri-Aniche",
+   "venue": "Dialectical Anthropology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2061272101",
+   "doi": "10.1515/ling.1980.18.7-8.581",
+   "title": "Sometimes I’ll start a sentence in Spanish Y TERMINO EN ESPAÑOL: toward a typology of code-switching1",
+   "year": 1980,
+   "first_author": "Shana Poplack",
+   "venue": "Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2095705004",
+   "doi": "",
+   "title": "Dropout: a simple way to prevent neural networks from overfitting",
+   "year": 2014,
+   "first_author": "Nitish Srivastava",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W2103869314",
+   "doi": "10.1121/1.1915893",
+   "title": "A Scale for the Measurement of the Psychological Magnitude Pitch",
+   "year": 1937,
+   "first_author": "S. S. Stevens",
+   "venue": "The Journal of the Acoustical Society of America",
+   "internal_id": ""
+  },
+  {
+   "id": "W2125610452",
+   "doi": "",
+   "title": "Speech communication",
+   "year": 1987,
+   "first_author": "Douglas D. O’Shaughnessy",
+   "venue": "Addison-Wesley Longman Publishing Co., Inc. eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2127141656",
+   "doi": "10.1145/1143844.1143891",
+   "title": "Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks",
+   "year": 2006,
+   "first_author": "Alex Graves",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131774270",
+   "doi": "10.1109/78.650093",
+   "title": "Bidirectional recurrent neural networks",
+   "year": 1997,
+   "first_author": "Mike Schuster",
+   "venue": "IEEE Transactions on Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2143612262",
+   "doi": "10.1109/icassp.2013.6638947",
+   "title": "Speech recognition with deep recurrent neural networks",
+   "year": 2013,
+   "first_author": "Alex Graves",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2193413348",
+   "doi": "10.48550/arxiv.1512.02595",
+   "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+   "year": 2016,
+   "first_author": "Dario Amodei",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2302255633",
+   "doi": "10.1007/978-3-319-46493-0_38",
+   "title": "Identity Mappings in Deep Residual Networks",
+   "year": 2016,
+   "first_author": "Kaiming He",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2327501763",
+   "doi": "10.1109/icassp.2016.7472621",
+   "title": "Listen, attend and spell: A neural network for large vocabulary conversational speech recognition",
+   "year": 2016,
+   "first_author": "William Chan",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2524544624",
+   "doi": "10.15439/2016f153",
+   "title": "First Automatic Fongbe Continuous Speech Recognition System: Development of Acoustic Models and Language Models",
+   "year": 2016,
+   "first_author": "Fréjus A. A. Laleye",
+   "venue": "Annals of Computer Science and Information Systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2745596852",
+   "doi": "10.21437/interspeech.2017-1683",
+   "title": "Comparison of Decoding Strategies for CTC Acoustic Models",
+   "year": 2017,
+   "first_author": "Thomas Zenkel",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2750167318",
+   "doi": "10.21437/interspeech.2017-1139",
+   "title": "Rapid Development of TTS Corpora for Four South African Languages",
+   "year": 2017,
+   "first_author": "Daniel Rudolph van Niekerk",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2775304348",
+   "doi": "10.1109/icassp.2018.8462105",
+   "title": "State-of-the-Art Speech Recognition with Sequence-to-Sequence Models",
+   "year": 2018,
+   "first_author": "Chung‐Cheng Chiu",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2899663614",
+   "doi": "10.48550/arxiv.1606.08415",
+   "title": "Gaussian Error Linear Units (GELUs)",
+   "year": 2016,
+   "first_author": "Dan Hendrycks",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2901616036",
+   "doi": "10.48550/arxiv.1811.05467",
+   "title": "Towards Neural Machine Translation for African Languages",
+   "year": 2018,
+   "first_author": "JZ Abbott",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2903739847",
+   "doi": "10.1609/aaai.v33i01.33016706",
+   "title": "Neural Speech Synthesis with Transformer Network",
+   "year": 2019,
+   "first_author": "Naihan Li",
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W2908510526",
+   "doi": "10.48550/arxiv.1711.05101",
+   "title": "Decoupled Weight Decay Regularization",
+   "year": 2017,
+   "first_author": "Ilya Loshchilov",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2936774411",
+   "doi": "10.21437/interspeech.2019-2680",
+   "title": "SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition",
+   "year": 2019,
+   "first_author": "Daniel Park",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2936995161",
+   "doi": "",
+   "title": "A method for solving the convex programming problem with convergence rate O(1/k^2)",
+   "year": 1983,
+   "first_author": "Yurii E. Nesterov",
+   "venue": "Доклады Академии наук",
+   "internal_id": ""
+  },
+  {
+   "id": "W2939710050",
+   "doi": "10.21437/interspeech.2019-1873",
+   "title": "wav2vec: Unsupervised Pre-Training for Speech Recognition",
+   "year": 2019,
+   "first_author": "Steffen Schneider",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2945078028",
+   "doi": "10.48550/arxiv.1905.06791",
+   "title": "Almost Unsupervised Text to Speech and Automatic Speech Recognition",
+   "year": 2019,
+   "first_author": "Yi Ren",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949650786",
+   "doi": "10.48550/arxiv.1512.03385",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "first_author": "Kaiming He",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962699523",
+   "doi": "10.1109/asru.2017.8268950",
+   "title": "Listening while speaking: Speech chain by deep learning",
+   "year": 2017,
+   "first_author": "Andros Tjandra",
+   "venue": "IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963500086",
+   "doi": "10.21437/interspeech.2018-42",
+   "title": "Attentive Sequence-to-Sequence Learning for Diacritic Restoration of YorùBá Language Text",
+   "year": 2018,
+   "first_author": "Iroro Orife",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963739817",
+   "doi": "10.1109/icassp.2019.8683307",
+   "title": "Cycle-consistency Training for End-to-end Speech Recognition",
+   "year": 2019,
+   "first_author": "Takaaki Hori",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2970971581",
+   "doi": "10.48550/arxiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "first_author": "Adam Paszke",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2971230710",
+   "doi": "10.1016/c2012-0-00024-5",
+   "title": "Time-Frequency Signal Analysis and Processing",
+   "year": 2016,
+   "first_author": "B. Boashash",
+   "venue": "Elsevier eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2975100556",
+   "doi": "10.1109/asru46091.2019.9003990",
+   "title": "Speech Recognition with Augmented Synthesized Speech",
+   "year": 2019,
+   "first_author": "Andrew Rosenberg",
+   "venue": "IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2981978471",
+   "doi": "10.1109/icassp40776.2020.9053571",
+   "title": "Towards Unsupervised Speech Recognition and Synthesis with Quantized Speech Representation Learning",
+   "year": 2020,
+   "first_author": "Alexander H. Liu",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2988736778",
+   "doi": "10.48550/arxiv.1911.03912",
+   "title": "Effectiveness of self-supervised pre-training for speech recognition",
+   "year": 2019,
+   "first_author": "Alexei Baevski",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3009096638",
+   "doi": "10.1007/978-3-030-42058-1_33",
+   "title": "End-to-End Speech Recognition in Agglutinative Languages",
+   "year": 2020,
+   "first_author": "Orken J. Mamyrbayev",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013122861",
+   "doi": "10.48550/arxiv.2003.11529",
+   "title": "Masakhane -- Machine Translation For Africa",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3017311573",
+   "doi": "10.18653/v1/2020.acl-main.560",
+   "title": "The State and Fate of Linguistic Diversity and Inclusion in the NLP World",
+   "year": 2020,
+   "first_author": "Pratik Joshi",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W3034854768",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3037057938",
+   "doi": "10.21437/interspeech.2021-329",
+   "title": "Unsupervised Cross-Lingual Representation Learning for Speech Recognition",
+   "year": 2021,
+   "first_author": "Alexis Conneau",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3044684492",
+   "doi": "10.18653/v1/2020.winlp-1.18",
+   "title": "AI4D - African Language Dataset Challenge",
+   "year": 2020,
+   "first_author": "Kathleen Siminyu",
+   "venue": "Widening Natural Language Processing Workshop (WiNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3081416955",
+   "doi": "10.1145/3394486.3403331",
+   "title": "LRSpeech: Extremely Low-Resource Speech Synthesis and Recognition",
+   "year": 2020,
+   "first_author": "Jin Xu",
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092614733",
+   "doi": "10.18653/v1/2020.findings-emnlp.195",
+   "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+   "year": 2020,
+   "first_author": "Wilhelmina Nekoto",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3092791109",
+   "doi": "10.21437/interspeech.2020-1096",
+   "title": "Developing an Open-Source Corpus of Yoruba Speech",
+   "year": 2020,
+   "first_author": "Alexander Gutkin",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3134606166",
+   "doi": "10.48550/arxiv.2103.05132",
+   "title": "AfriVEC: Word Embedding Models for African Languages. Case Study of Fon and Nobiin",
+   "year": 2021,
+   "first_author": "Bonaventure F. P. Dossou",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2021.africanlp-arxiv.2103-05132"
+  },
+  {
+   "id": "W3149448910",
+   "doi": "",
+   "title": "The Fourier Transform and Its Applications",
+   "year": 1999,
+   "first_author": "Bracewell",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4232336823",
+   "doi": "10.1121/1.1901999",
+   "title": "A Scale for the Measurement of the Psychological Magnitude Pitch",
+   "year": 1937,
+   "first_author": "John E. Volkmann",
+   "venue": "The Journal of the Acoustical Society of America",
+   "internal_id": ""
+  },
+  {
+   "id": "W4242426056",
+   "doi": "10.4314/og.v12i1.14",
+   "title": "Igbo and Chinese tonal systems: a comparative analysis",
+   "year": 2016,
+   "first_author": "Sunny Ifeanyi Odinye",
+   "venue": "OGIRISI a New Journal of African Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W4287757874",
+   "doi": "10.48550/arxiv.2006.09217",
+   "title": "FFR v1.1: Fon-French Neural Machine Translation",
+   "year": 2020,
+   "first_author": "Bonaventure F. P. Dossou",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W6965348476",
+   "doi": "10.35111/7988-wd73",
+   "title": "IARPA Babel Igbo Language Pack IARPA-babel306b-v2.0c",
+   "year": 2019,
+   "first_author": "Nikki Adams",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7097023696",
+   "doi": "",
+   "title": "Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473",
+   "year": null,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7147727851",
+   "doi": "10.70675/78a793e6zfc50z424dzaff7zc0be8c7cda76",
+   "title": "Contributions à l'étude et à la reconnaissance automatique de la parole en Fongbe",
+   "year": 2016,
+   "first_author": "Fréjus A. A. Laleye",
+   "venue": "theses.fr (ABES)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 18,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-07762/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-07762/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-07762/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

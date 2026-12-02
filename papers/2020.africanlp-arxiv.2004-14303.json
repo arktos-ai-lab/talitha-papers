@@ -39,7 +39,9 @@
    "internal_id": ""
   }
  ],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2104-00124"
+ ],
  "cited_by_count_openalex": 35,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

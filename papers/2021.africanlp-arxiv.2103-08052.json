@@ -1,0 +1,356 @@
+{
+ "id": "2021.africanlp-arxiv.2103-08052",
+ "title": "Crowdsourced Phrase-Based Tokenization for Low-Resourced Neural Machine Translation: The Case of Fon Language",
+ "authors": [
+  "Bonaventure F. P. Dossou",
+  "Chris C. Emezue"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2103.08052)",
+ "source_url": "https://arxiv.org/abs/2103.08052",
+ "doi": "",
+ "arxiv_id": "2103.08052",
+ "openalex_id": "W3131961509",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "fon",
+   "name": "Fon"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W46679369",
+   "doi": "10.5555/177910.177914",
+   "title": "A new algorithm for data compression",
+   "year": 1994,
+   "first_author": "Philip Gage",
+   "venue": "C/C++ users journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W571987451",
+   "doi": "10.1515/9783110870534",
+   "title": "A Comparative Phonology of Gbe",
+   "year": 1991,
+   "first_author": "Hounkpati B.C. Capo",
+   "venue": "Mouton eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1766606308",
+   "doi": "",
+   "title": "Tagging sentence boundaries",
+   "year": 2000,
+   "first_author": "Andrei Mikheev",
+   "venue": "OLAC - Open Language Archives Community",
+   "internal_id": ""
+  },
+  {
+   "id": "W1816313093",
+   "doi": "10.18653/v1/p16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W1999051122",
+   "doi": "10.3115/1075434.1075492",
+   "title": "Some applications of tree-based modelling to speech and language",
+   "year": 1989,
+   "first_author": "Michael Riley",
+   "venue": "DARPA Workshop on Speech and Natural Language (HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2123301721",
+   "doi": "",
+   "title": "METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments",
+   "year": 2005,
+   "first_author": "Satanjeev Banerjee",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2157331557",
+   "doi": "10.3115/v1/d14-1179",
+   "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+   "year": 2014,
+   "first_author": "Kyunghyun Cho",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250342921",
+   "doi": "10.18653/v1/w15-3049",
+   "title": "chrF: character n-gram F-score for automatic MT evaluation",
+   "year": 2015,
+   "first_author": "Maja Popović",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251937554",
+   "doi": "10.18653/v1/w15-2605",
+   "title": "An Analysis of Biomedical Tokenization: Problems and Strategies",
+   "year": 2015,
+   "first_author": "Noa P. Cruz Díaz",
+   "venue": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2284660317",
+   "doi": "10.18653/v1/p16-1009",
+   "title": "Improving Neural Machine Translation Models with Monolingual Data",
+   "year": 2016,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2403707901",
+   "doi": "10.21248/jlcl.28.2013.176",
+   "title": "Word and Sentence Tokenization with Hidden Markov Models",
+   "year": 2013,
+   "first_author": "Bryan Jurish",
+   "venue": "LDV-Forum/Journal for language technology and computational linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2512848817",
+   "doi": "10.18653/v1/w16-2342",
+   "title": "CharacTer: Translation Edit Rate on Character Level",
+   "year": 2016,
+   "first_author": "Weiyue Wang",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2561274697",
+   "doi": "10.18653/v1/d16-1160",
+   "title": "Exploiting Source-side Monolingual Data in Neural Machine Translation",
+   "year": 2016,
+   "first_author": "Jiajun Zhang",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2740433069",
+   "doi": "10.18653/v1/w17-4739",
+   "title": "The University of Edinburgh's Neural MT Systems for WMT17",
+   "year": 2017,
+   "first_author": "Rico Sennrich",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2767982226",
+   "doi": "10.1007/s10590-017-9203-5",
+   "title": "Neural machine translation for low-resource languages without parallel corpora",
+   "year": 2017,
+   "first_author": "Alina Karakanta",
+   "venue": "Machine Translation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2798362442",
+   "doi": "10.18653/v1/w18-6319",
+   "title": "A Call for Clarity in Reporting BLEU Scores",
+   "year": 2018,
+   "first_author": "Matt Post",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807931239",
+   "doi": "10.1007/978-3-030-00794-2_30",
+   "title": "Morphological and Language-Agnostic Word Segmentation for NMT",
+   "year": 2018,
+   "first_author": "Dominik Macháček",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2886095922",
+   "doi": "10.18653/v1/w18-2703",
+   "title": "Iterative Back-Translation for Neural Machine Translation",
+   "year": 2018,
+   "first_author": "Vu Cong Duy Hoang",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2901616036",
+   "doi": "10.48550/arxiv.1811.05467",
+   "title": "Towards Neural Machine Translation for African Languages",
+   "year": 2018,
+   "first_author": "JZ Abbott",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2902614977",
+   "doi": "10.18653/v1/w18-6315",
+   "title": "Using Monolingual Data in Neural Machine Translation: a Systematic Study",
+   "year": 2018,
+   "first_author": "Franck Burlot",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2907279971",
+   "doi": "10.18653/v1/w18-6412",
+   "title": "The University of Edinburgh’s Submissions to the WMT18 News Translation Task",
+   "year": 2018,
+   "first_author": "Barry Haddow",
+   "venue": "Conference on Machine Translation (WMT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2949973181",
+   "doi": "10.18653/v1/p19-1021",
+   "title": "Revisiting Low-Resource Neural Machine Translation: A Case Study",
+   "year": 2019,
+   "first_author": "Rico Sennrich",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2952289245",
+   "doi": "10.48550/arxiv.1806.05482",
+   "title": "Morphological and Language-Agnostic Word Segmentation for NMT",
+   "year": 2018,
+   "first_author": "Dominik Macháček",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962784628",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963216553",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963993537",
+   "doi": "10.18653/v1/n18-1032",
+   "title": "Universal Neural Machine Translation for Extremely Low Resource Languages",
+   "year": 2018,
+   "first_author": "Jiatao Gu",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2977908232",
+   "doi": "10.48550/arxiv.1809.02223",
+   "title": "Character-Aware Decoder for Translation into Morphologically Rich Languages",
+   "year": 2018,
+   "first_author": "Adithya Renduchintala",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2979478220",
+   "doi": "10.18653/v1/d19-5228",
+   "title": "Overcoming the Rare Word Problem for low-resource language pairs in Neural Machine Translation",
+   "year": 2019,
+   "first_author": "Thi-Vinh Ngo",
+   "venue": "Workshop on Asian Translation (WAT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013122861",
+   "doi": "10.48550/arxiv.2003.11529",
+   "title": "Masakhane -- Machine Translation For Africa",
+   "year": 2020,
+   "first_author": "Iroro Orife",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013352134",
+   "doi": "10.48550/arxiv.2003.12111",
+   "title": "FFR V1.0: Fon-French Neural Machine Translation",
+   "year": 2020,
+   "first_author": "Bonaventure F. P. Dossou",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": "2020.africanlp-arxiv.2003-12111"
+  },
+  {
+   "id": "W3016151632",
+   "doi": "10.48550/arxiv.2004.04418",
+   "title": "On Optimal Transformer Depth for Low-Resource Language Translation",
+   "year": 2020,
+   "first_author": "Elan van Biljon",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3017311573",
+   "doi": "10.18653/v1/2020.acl-main.560",
+   "title": "The State and Fate of Linguistic Diversity and Inclusion in the NLP World",
+   "year": 2020,
+   "first_author": "Pratik Joshi",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 12,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2103-08052/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2103-08052/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2103-08052/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

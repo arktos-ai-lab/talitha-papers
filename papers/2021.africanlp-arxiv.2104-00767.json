@@ -1,0 +1,308 @@
+{
+ "id": "2021.africanlp-arxiv.2104-00767",
+ "title": "Canonical and Surface Morphological Segmentation for Nguni Languages",
+ "authors": [
+  "Tumi Moeng",
+  "Sheldon Reay",
+  "Aaron Daniels",
+  "Jan Buys"
+ ],
+ "year": 2021,
+ "venue": "AfricaNLP 2021 workshop at EACL 2021 (arXiv version 2104.00767)",
+ "source_url": "https://arxiv.org/abs/2104.00767",
+ "doi": "",
+ "arxiv_id": "2104.00767",
+ "openalex_id": "W3144818841",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W201383918",
+   "doi": "10.53228/njas.v15i4.37",
+   "title": "A Comparison of Approaches to Word Class Tagging: Disjunctively vs. Conjunctively Written Bantu Languages",
+   "year": 2006,
+   "first_author": "Elsabé Taljard",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1512777974",
+   "doi": "",
+   "title": "Ukwabelana - An open-source morphological Zulu corpus",
+   "year": 2010,
+   "first_author": "Sebastian Spiegler",
+   "venue": "Explore Bristol Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W1522301498",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "first_author": "Diederik P. Kingma",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1995875735",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+   "title": "A Mathematical Theory of Communication",
+   "year": 1948,
+   "first_author": "Claude E. Shannon",
+   "venue": "Bell System Technical Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2032942114",
+   "doi": "10.1145/1322391.1322394",
+   "title": "Morph-based speech recognition and modeling of out-of-vocabulary words across languages",
+   "year": 2007,
+   "first_author": "Mathias Creutz",
+   "venue": "ACM Transactions on Speech and Language Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2053306448",
+   "doi": "10.1145/1187415.1187418",
+   "title": "Unsupervised models for morpheme segmentation and morphology learning",
+   "year": 2007,
+   "first_author": "Mathias Creutz",
+   "venue": "ACM Transactions on Speech and Language Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2064675550",
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "title": "Long Short-Term Memory",
+   "year": 1997,
+   "first_author": "Sepp Hochreiter",
+   "venue": "Neural Computation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2130942839",
+   "doi": "10.48550/arxiv.1409.3215",
+   "title": "Sequence to Sequence Learning with Neural Networks",
+   "year": 2014,
+   "first_author": "Ilya Sutskever",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131774270",
+   "doi": "10.1109/78.650093",
+   "title": "Bidirectional recurrent neural networks",
+   "year": 1997,
+   "first_author": "Mike Schuster",
+   "venue": "IEEE Transactions on Signal Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2133564696",
+   "doi": "10.48550/arxiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147880316",
+   "doi": "",
+   "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+   "year": 2001,
+   "first_author": "John Lafferty",
+   "venue": "ScholarlyCommons (University of Pennsylvania)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2163963178",
+   "doi": "10.1109/slt.2008.4777827",
+   "title": "Learning the morphology of Zulu with different degrees of supervision",
+   "year": 2008,
+   "first_author": "Sebastian Spiegler",
+   "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251565024",
+   "doi": "10.18653/v1/k15-1017",
+   "title": "Labeled Morphological Segmentation with Semi-Markov Models",
+   "year": 2015,
+   "first_author": "Ryan Cotterell",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251670681",
+   "doi": "",
+   "title": "Supervised Morphological Segmentation in a Low-Resource Learning Setting using Conditional Random Fields",
+   "year": 2013,
+   "first_author": "Teemu Ruokolainen",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251689968",
+   "doi": "10.63317/3ra22d4bqjf4",
+   "title": "Developing Text Resources for Ten South African Languages",
+   "year": 2014,
+   "first_author": "Roald Eiselen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2296283641",
+   "doi": "10.18653/v1/n16-1030",
+   "title": "Neural Architectures for Named Entity Recognition",
+   "year": 2016,
+   "first_author": "Guillaume Lample",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2461808544",
+   "doi": "10.18653/v1/n16-1080",
+   "title": "A Joint Model of Orthography and Morphological Segmentation",
+   "year": 2016,
+   "first_author": "Ryan Cotterell",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2514307064",
+   "doi": "10.1609/aaai.v30i1.10363",
+   "title": "Morphological Segmentation with Window LSTM Neural Networks",
+   "year": 2016,
+   "first_author": "Linlin Wang",
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W2561296568",
+   "doi": "10.18653/v1/d16-1097",
+   "title": "Neural Morphological Analysis: Encoding-Decoding Canonical Segments",
+   "year": 2016,
+   "first_author": "Katharina Kann",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2626778328",
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "year": 2017,
+   "first_author": "Ashish Vaswani",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2739688273",
+   "doi": "10.18653/v1/k17-1020",
+   "title": "Neural Sequence-to-sequence Learning of Internal Word Structure",
+   "year": 2017,
+   "first_author": "Tatyana Ruzsics",
+   "venue": "Conference on Computational Natural Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2754843079",
+   "doi": "10.48550/arxiv.1709.03756",
+   "title": "Cross-lingual Word Segmentation and Morpheme Segmentation as Sequence Labelling",
+   "year": 2017,
+   "first_author": "Yan Shao",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2767412749",
+   "doi": "10.5788/27-1-1398",
+   "title": "A Computational Approach to Zulu Verb Morphology within the Context of Lexical Semantics",
+   "year": 2017,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2942577784",
+   "doi": "10.1109/robomech.2019.8704816",
+   "title": "Towards an unsupervised morphological segmenter for isiXhosa",
+   "year": 2019,
+   "first_author": "Lulamile Mzamo",
+   "venue": "Southern African Universities Power Engineering Conference/Robotics and Mechatronics/Pattern Recognition Association of South Africa (SAUPEC/RobMech/PRASA)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2951408652",
+   "doi": "10.63317/33epqdtznrrs",
+   "title": "Experimental Fast-Tracking of Morphological Analysers for Nguni Languages",
+   "year": 2008,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2962902328",
+   "doi": "10.18653/v1/p16-1101",
+   "title": "End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF",
+   "year": 2016,
+   "first_author": "Xuezhe Ma",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2964121744",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2015,
+   "first_author": "D.P. Kingma",
+   "venue": "UvA-DARE (University of Amsterdam)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3013882674",
+   "doi": "",
+   "title": "Evaluation of combined bi-directional branching entropy language models for morphological segmentation of isiXhosa.",
+   "year": 2019,
+   "first_author": "Lulamile Mzamo",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4252724296",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7097023696",
+   "doi": "",
+   "title": "Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473",
+   "year": null,
+   "first_author": "Dzmitry Bahdanau",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 33,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/",
+  "fr": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00767/",
+  "sw": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00767/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
