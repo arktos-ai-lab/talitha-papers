@@ -1,0 +1,51 @@
+{
+ "id": "2023.africanlp-arxiv.2303-12582",
+ "title": "AfroDigits: A Community-Driven Spoken Digit Dataset for African Languages",
+ "authors": [
+  "Chris Chinenye Emezue",
+  "Sanchit Gandhi",
+  "Lewis Tunstall",
+  "Abubakar Abid",
+  "Josh Meyer",
+  "Quentin Lhoest",
+  "Pete Allen",
+  "Patrick Von Platen",
+  "Douwe Kiela",
+  "Yacine Jernite",
+  "Julien Chaumond",
+  "Merve Noyan",
+  "Omar Sanseviero"
+ ],
+ "year": 2023,
+ "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2303.12582)",
+ "source_url": "https://arxiv.org/abs/2303.12582",
+ "doi": "",
+ "arxiv_id": "2303.12582",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-nc-sa-4.0",
+  "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2023.africanlp-arxiv.2303-12582/",
+  "fr": "https://talithapapers.com/fr/papers/2023.africanlp-arxiv.2303-12582/",
+  "sw": "https://talithapapers.com/sw/papers/2023.africanlp-arxiv.2303-12582/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

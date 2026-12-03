@@ -1,0 +1,65 @@
+{
+ "id": "2023.africanlp-arxiv.2302-08956",
+ "title": "AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages",
+ "authors": [
+  "Shamsuddeen Hassan Muhammad",
+  "Idris Abdulmumin",
+  "Abinew Ali Ayele",
+  "Nedjma Ousidhoum",
+  "David Ifeoluwa Adelani",
+  "Seid Muhie Yimam",
+  "Ibrahim Sa’id Ahmad",
+  "Meriem Beloucif",
+  "Saif M. Mohammad",
+  "Sebastian Ruder",
+  "Oumaima Hourrane",
+  "Pavel Brazdil",
+  "Alípio Jorge",
+  "Felermino Dário Mário António Ali",
+  "Davis David",
+  "Salomey Osei",
+  "Bello Shehu Bello",
+  "Falalu Ibrahim",
+  "Tajuddeen Gwadabe",
+  "Samuel Rutunda",
+  "Tadesse Belay",
+  "Wendimu Baye Messelle",
+  "Hailu Beshada Balcha",
+  "Sisay Adugna Chala",
+  "Hagos Tesfahun Gebremichael",
+  "Bernard Opoku",
+  "Steven Arthur"
+ ],
+ "year": 2023,
+ "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2302.08956)",
+ "source_url": "https://arxiv.org/abs/2302.08956",
+ "doi": "",
+ "arxiv_id": "2302.08956",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2023.africanlp-arxiv.2302-08956/",
+  "fr": "https://talithapapers.com/fr/papers/2023.africanlp-arxiv.2302-08956/",
+  "sw": "https://talithapapers.com/sw/papers/2023.africanlp-arxiv.2302-08956/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

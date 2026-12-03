@@ -1,0 +1,53 @@
+{
+ "id": "2023.africanlp-arxiv.2304-13634",
+ "title": "HausaNLP at SemEval-2023 Task 12: Leveraging African Low Resource TweetData for Sentiment Analysis",
+ "authors": [
+  "Saheed Abdullahi Salahudeen",
+  "Falalu Ibrahim Lawan",
+  "Ahmad Mustapha Wali",
+  "Amina Abubakar Imam",
+  "Aliyu Rabiu Shuaibu",
+  "Aliyu Yusuf",
+  "Nur Bala Rabiu",
+  "Musa Bello",
+  "Shamsuddeen Umaru Adamu",
+  "Saminu Mohammad Aliyu",
+  "Murja Sani Gadanya",
+  "Sanah Abdullahi Muaz",
+  "Mahmoud Said Ahmad",
+  "Abdulkadir Abdullahi",
+  "Abdulmalik Yusuf Jamoh"
+ ],
+ "year": 2023,
+ "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2304.13634)",
+ "source_url": "https://arxiv.org/abs/2304.13634",
+ "doi": "",
+ "arxiv_id": "2304.13634",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
+ "licence": {
+  "id": "cc0-1.0",
+  "name": "Creative Commons CC0 1.0 Universal (Public Domain Dedication)",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2023.africanlp-arxiv.2304-13634/",
+  "fr": "https://talithapapers.com/fr/papers/2023.africanlp-arxiv.2304-13634/",
+  "sw": "https://talithapapers.com/sw/papers/2023.africanlp-arxiv.2304-13634/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

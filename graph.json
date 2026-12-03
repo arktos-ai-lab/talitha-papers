@@ -129,10 +129,22 @@
    "name": "Sepedi"
   },
   {
+   "id": "lang:ruc",
+   "type": "language",
+   "iso639_3": "ruc",
+   "name": "Ruuli"
+  },
+  {
    "id": "lang:sdj",
    "type": "language",
    "iso639_3": "sdj",
    "name": "Suundi"
+  },
+  {
+   "id": "lang:som",
+   "type": "language",
+   "iso639_3": "som",
+   "name": "Somali"
   },
   {
    "id": "lang:sot",
@@ -163,6 +175,12 @@
    "type": "language",
    "iso639_3": "tso",
    "name": "Tsonga"
+  },
+  {
+   "id": "lang:ven",
+   "type": "language",
+   "iso639_3": "ven",
+   "name": "Venda"
   },
   {
    "id": "lang:vmw",
@@ -1022,6 +1040,188 @@
    "authors": "Flammie A Pirinen, Trond Trosterud, Sjur N. Moshagen, Linda Wiechetek",
    "licence": "cc-by-sa-4.0",
    "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/4451",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2102-06991",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2102-06991",
+   "title": "The first large scale collection of diverse Hausa language datasets",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2102.06991)",
+   "authors": "Isa Inuwa-Dutse",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2102.06991",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2302-08956",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2302-08956",
+   "title": "AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2302.08956)",
+   "authors": "Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Abinew Ali Ayele, Nedjma Ousidhoum, David Ifeoluwa Adelani, Seid Muhie Yimam, Ibrahim Sa’id Ahmad, Meriem Beloucif, Saif M. Mohammad, Sebastian Ruder, Oumaima Hourrane, Pavel Brazdil, Alípio Jorge, Felermino Dário Mário António Ali, Davis David, Salomey Osei, Bello Shehu Bello, Falalu Ibrahim, Tajuddeen Gwadabe, Samuel Rutunda, Tadesse Belay, Wendimu Baye Messelle, Hailu Beshada Balcha, Sisay Adugna Chala, Hagos Tesfahun Gebremichael, Bernard Opoku, Steven Arthur",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2302.08956",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2303-12582",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2303-12582",
+   "title": "AfroDigits: A Community-Driven Spoken Digit Dataset for African Languages",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2303.12582)",
+   "authors": "Chris Chinenye Emezue, Sanchit Gandhi, Lewis Tunstall, Abubakar Abid, Josh Meyer, Quentin Lhoest, Pete Allen, Patrick Von Platen, Douwe Kiela, Yacine Jernite, Julien Chaumond, Merve Noyan, Omar Sanseviero",
+   "licence": "cc-by-nc-sa-4.0",
+   "source_url": "https://arxiv.org/abs/2303.12582",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2303-16985",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2303-16985",
+   "title": "Adapting to the Low-Resource Double-Bind: Investigating Low-Compute Methods on Low-Resource African Languages",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2303.16985)",
+   "authors": "Colin Leong, Herumb Shandilya, Bonaventure F. P. Dossou, Atnafu Lambebo Tonja, Joel Mathew, Abdul-Hakeem Omotayo, Oreen Yousuf, Zainab Akinjobi, Chris Chinenye Emezue, Shamsudeen Muhammad, Steven Kolawole, Younwoo Choi, Tosin Adewumi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2303.16985",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2303-17972",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2303-17972",
+   "title": "ε KÚ <MASK>: Integrating Yorùbá cultural greetings into machine translation",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2303.17972)",
+   "authors": "Idris Akinade, Jesujoba Alabi, David Adelani, Clement Odoje, Dietrich Klakow",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2303.17972",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2304-03145",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2304-03145",
+   "title": "Evaluating the Robustness of Machine Reading Comprehension Models to Low Resource Entity Renaming",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2304.03145)",
+   "authors": "Clemencia Siro, Tunde Oluwaseyi Ajayi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2304.03145",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2304-03952",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2304-03952",
+   "title": "MphayaNER: Named Entity Recognition for Tshivenda",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2304.03952)",
+   "authors": "Rendani Mbuvha, David I. Adelani, Tendani Mutavhatsindi, Tshimangadzo Rakhuhu, Aluwani Mauda, Tshifhiwa Joshua Maumela, Andisani Masindi, Seani Rananga, Vukosi Marivate, Tshilidzi Marwala",
+   "licence": "cc-by-nc-sa-4.0",
+   "source_url": "https://arxiv.org/abs/2304.03952",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2304-09972",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2304-09972",
+   "title": "MasakhaNEWS: News Topic Classification for African languages",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2304.09972)",
+   "authors": "David Ifeoluwa Adelani, Marek Masiak, Israel Abebe Azime, Jesujoba Oluwadara Alabi, Atnafu Lambebo Tonja, Christine Mwase, Odunayo Ogundepo, Bonaventure F. P. Dossou, Akintunde Oladipo, Doreen Nixdorf, Chris Chinenye Emezue, Sana Sabah al-azzawi, Blessing K. Sibanda, Davis David, Lolwethu Ndolela, Jonathan Mukiibi, Tunde Oluwaseyi Ajayi, Tatiana Moteu Ngoli, Brian Odhiambo, Abraham Toluwase Owodunni, Nnaemeka C. Obiefuna, Muhidin Mohamed, Shamsuddeen Hassan Muhammad, Teshome Mulugeta Ababu, Saheed Salahudeen Abdullahi, Mesay Gemeda Yigezu, Tajuddeen Gwadabe, Idris Abdulmumin, Mahlet Taye Bame, Oluwabusayo Olufunke Awoyomi, Iyanuoluwa Shode, Tolulope Anu Adelani, Habiba Abdulganiy Kailani, Abdul-Hakeem Omotayo, Adetola Adeeko, Afolabi Abeeb, Anuoluwapo Aremu, Olanrewaju Samuel, Clemencia Siro, Wangari Kimotho, Onyekachi Raphael Ogbu, Chinedu E. Mbonu, Chiamaka I. Chukwuneke, Samuel Fanijo, Jessica Ojo, Oyinkansola F. Awosan, Tadesse Kebede Guge, Sakayo Toadoum Sari, Pamela Nyatsine, Freedmore Sidume, Oreen Yousuf, Mardiyyah Oduwole, Kanda P. Tshinu, Ussen Kimanuka, Thina Diko, Siyanda Nxakama, Sinodos Gebre, Abdulmejid Tuni Johar, Shafie Abdi Mohamed, Fuad Mire Hassan, Moges Ahmed Mehamed, Evrard Ngabire, Jules Jules, Ivan Ssenkungu, Pontus Stenetorp",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2304.09972",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2304-13634",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2304-13634",
+   "title": "HausaNLP at SemEval-2023 Task 12: Leveraging African Low Resource TweetData for Sentiment Analysis",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2304.13634)",
+   "authors": "Saheed Abdullahi Salahudeen, Falalu Ibrahim Lawan, Ahmad Mustapha Wali, Amina Abubakar Imam, Aliyu Rabiu Shuaibu, Aliyu Yusuf, Nur Bala Rabiu, Musa Bello, Shamsuddeen Umaru Adamu, Saminu Mohammad Aliyu, Murja Sani Gadanya, Sanah Abdullahi Muaz, Mahmoud Said Ahmad, Abdulkadir Abdullahi, Abdulmalik Yusuf Jamoh",
+   "licence": "cc0-1.0",
+   "source_url": "https://arxiv.org/abs/2304.13634",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2305-06530",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2305-06530",
+   "title": "How Good are Commercial Large Language Models on African Languages?",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2305.06530)",
+   "authors": "Jessica Ojo, Kelechi Ogueji",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2305.06530",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2306-00253",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2306-00253",
+   "title": "AfriNames: Most ASR models \"butcher\" African Names",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2306.00253)",
+   "authors": "Tobi Olatunji, Tejumade Afonja, Bonaventure F. P. Dossou, Atnafu Lambebo Tonja, Chris Chinenye Emezue, Amina Mardiyyah Rufai, Sahib Singh",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2306.00253",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2308-01785",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2308-01785",
+   "title": "Lexicon and Rule-based Word Lemmatization Approach for the Somali Language",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2308.01785)",
+   "authors": "Shafie Abdi Mohamed, Muhidin Abdullahi Mohamed",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2308.01785",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.africanlp-arxiv.2609-33734",
+   "type": "paper",
+   "paper_id": "2023.africanlp-arxiv.2609-33734",
+   "title": "Yorùbá in Unicode: An Overview of a Problem",
+   "year": 2023,
+   "venue": "AfricaNLP 2023 workshop at ICLR 2023 (arXiv version 2609.33734)",
+   "authors": "Kólá Túbòsún",
+   "licence": "cc-by-4.0",
+   "source_url": "https://arxiv.org/abs/2609.33734",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -13941,6 +14141,71 @@
   {
    "source": "paper:2022.rail-jdhasa.4450",
    "target": "lang:nbv",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2102-06991",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2302-08956",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2303-12582",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2303-16985",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2303-17972",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2304-03952",
+   "target": "lang:ven",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2304-09972",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2304-13634",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2305-06530",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2306-00253",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2308-01785",
+   "target": "lang:ruc",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2308-01785",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.africanlp-arxiv.2609-33734",
+   "target": "lang:yor",
    "type": "studies_language"
   },
   {
