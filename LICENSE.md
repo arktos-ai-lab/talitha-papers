@@ -17,7 +17,7 @@ paper's original language reproduces, stays under the licence its authors chose.
 
 | Original paper | Translation | What you may do | Papers |
 |---|---|---|---|
-| CC BY 4.0 | CC BY 4.0 | Reuse allowed, including commercial, with attribution. | 46 |
+| CC BY 4.0 | CC BY 4.0 | Reuse allowed, including commercial, with attribution. | 73 |
 | CC BY-NC 4.0 | CC BY-NC 4.0 | Reuse allowed with attribution, non-commercial only. | 39 |
 | CC BY-NC-SA 4.0 | CC BY-NC-SA 4.0 | Reuse allowed with attribution, non-commercial only; share adaptations alike. | 3 |
 | CC BY-SA 4.0 | CC BY-SA 4.0 | Reuse allowed with attribution; share adaptations alike. | 41 |

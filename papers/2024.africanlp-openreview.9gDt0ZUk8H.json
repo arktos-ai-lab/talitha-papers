@@ -1,0 +1,36 @@
+{
+ "id": "2024.africanlp-openreview.9gDt0ZUk8H",
+ "title": "Comparative Study of LLMs for Personal Financial Decision in Low Resource Language",
+ "authors": [
+  "Rashidat Sikiru",
+  "Olubayo Adekanmbi",
+  "Anthony Soronnadi"
+ ],
+ "year": 2024,
+ "venue": "AfricaNLP 2024 workshop at ICLR 2024",
+ "source_url": "https://openreview.net/forum?id=9gDt0ZUk8H",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2024.africanlp-openreview.9gDt0ZUk8H/",
+  "fr": "https://talithapapers.com/fr/papers/2024.africanlp-openreview.9gDt0ZUk8H/",
+  "sw": "https://talithapapers.com/sw/papers/2024.africanlp-openreview.9gDt0ZUk8H/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
