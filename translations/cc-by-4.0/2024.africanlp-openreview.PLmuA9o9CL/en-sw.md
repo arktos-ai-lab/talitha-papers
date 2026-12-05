@@ -2,7 +2,7 @@
 
 | English | Kiswahili |
 |---|---|
-| **LEVERAGING GEO-NLP FOR ENHANCED ANTIRETROVIRAL DRUG DISTRIBUTION IN NIGERIA: INSIGHTS FROM SOCIAL MEDIA AND NEWS DATA** | **KUTUMIA GEO-NLP KWA USAMBAZAJI ULIoboreshwa WA DAWA ZA KUPUNGUZA MAKALI YA VVU NCHINI NIGERIA: MAONI KUTOKA KWA DATA YA MITANDAO YA KIJAMII NA HABARI** |
+| **LEVERAGING GEO-NLP FOR ENHANCED ANTIRETROVIRAL DRUG DISTRIBUTION IN NIGERIA: INSIGHTS FROM SOCIAL MEDIA AND NEWS DATA** | **KUTUMIA GEO-NLP KWA USAMBAZAJI ULIOBORESHWA WA DAWA ZA KUPUNGUZA MAKALI YA VVU NCHINI NIGERIA: MAONI KUTOKA KWA DATA YA MITANDAO YA KIJAMII NA HABARI** |
 | Bashirudeen Opeyemi Ibrahim, Anthony Soronnadi, Olubayo Adekanmbi, Ahmad Ibrahim Ismail, David Akanji | Bashirudeen Opeyemi Ibrahim, Anthony Soronnadi, Olubayo Adekanmbi, Ahmad Ibrahim Ismail, David Akanji |
 | **Affiliations**<br>Bashirudeen Opeyemi Ibrahim, Anthony Soronnadi, Olubayo Adekanmbi,<br>Ahmad Ibrahim Ismail & David Akanji<br>Research and Innovation Department<br>Data Scientist Networks<br>33, Queens Street, Yaba, Lagos, Nigeria<br> | **Taasisi**<br>Bashirudeen Opeyemi Ibrahim, Anthony Soronnadi, Olubayo Adekanmbi,<br>Ahmad Ibrahim Ismail & David Akanji<br>Research and Innovation Department<br>Data Scientist Networks<br>33, Queens Street, Yaba, Lagos, Nigeria<br> |
 | **ABSTRACT** | **MUHTASARI** |

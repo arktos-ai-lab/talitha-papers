@@ -113,13 +113,13 @@
 | **B.0.2 TASK SPECIFIC** | **B.0.2 TÂCHE SPÉCIFIQUE** |
 | Adapted from TextBrewer. | Adapté de TextBrewer. |
 | temperature: 8 | température : 8 |
-| **C ADDITIONAL RESULTS REFERENCES FOR DISTILLATION** | **C RÉSULTATS SUPPLÉMENTAIRES RÉFÉRENCES POUR LA DISTILLATION** |
+| **C ADDITIONAL RESULTS REFERENCES FOR DISTILLATION** | **RÉSULTATS SUPPLÉMENTAIRES RÉFÉRENCES POUR LA DISTILLATION** |
 | See table 1 and figures 3 & 4 for references. | Voir le tableau 1 et les figures 3 et 4 pour les références. |
-| **D PRUNING** | **D PRUNING** |
+| **D PRUNING** | **D TAILLAGE** |
 | Unstructured magnitude pruning involves setting a binary mask, M, that determines which weights in the network are pruned based on their magnitude relative to a pruning threshold, t. Specifically, we define the mask M as: | L'élagage de magnitude non structuré implique la définition d'un masque binaire, M, qui détermine quels poids dans le réseau sont élagués en fonction de leur magnitude par rapport à un seuil d'élagage, t. Plus précisément, nous définissons le masque M comme suit : |
 | p10-02.png | p10-02.png |
 | where W<sub>i,j</sub> is the weight at position (i, j) in the weight matrix, and t is a threshold determined by the desired sparsity level. | où W<sub>i,j</sub> est le poids à la position (i, j) dans la matrice de poids, et t est un seuil déterminé par le niveau de parcimonie souhaité. |
-| **D.1 AVERAGE PERFORMANCES BEFORE AND AFTER FINE-TUNING** | **D.1 PERFORMANCES MOYENNES AVANT ET APRÈS L'ADAPTATION** |
+| **D.1 AVERAGE PERFORMANCES BEFORE AND AFTER FINE-TUNING** | **D.1 PERFORMANCES MOYENNES AVANT ET APRÈS RÉGLAGE** |
 | This section details the performance scores of all language tasks on all sparsity levels, before and after fine-tuning. See Tables 8 & 9 and Figures 5 & 6 for references. | Cette section détaille les scores de performance de toutes les tâches linguistiques sur tous les niveaux de parcimonie, avant et après l'ajustement fin. Voir les tableaux 8 et 9 et les figures 5 et 6 pour les références. |
 | **D.2 THE IMPACT OF PRUNING ON CROSS-LINGUAL TRANSFER** | **D.2 L'IMPACT DE L'ÉLAGAGE SUR LE TRANSFERT INTERLINGUE** |
 | This section analyses the impact of pruning on the cross-lingual transfer learning capabilities of the AfriBERTa model. | Cette section analyse l'impact de l'élagage sur les capacités d'apprentissage par transfert interlingue du modèle AfriBERTa. |

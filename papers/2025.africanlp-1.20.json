@@ -1,0 +1,49 @@
+{
+ "id": "2025.africanlp-1.20",
+ "title": "YodiV3: NLP for Togolese Languages with Eyaa-Tom Dataset and the Lom Metric",
+ "authors": [
+  "Justin E. Bakoubolo",
+  "Catherine Nana Nyaah Essuman",
+  "Messan Agbobli",
+  "Ahoefa Kansiwer",
+  "Kpona Sekpane Kpatika",
+  "Notou Your Timibe",
+  "Agossou",
+  "Guedela Bakouya",
+  "Bruno Koukoudjoe",
+  "Samuel Kossi Mawouena Afola",
+  "et al."
+ ],
+ "year": 2025,
+ "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+ "source_url": "https://aclanthology.org/2025.africanlp-1.20/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "tod",
+   "name": "Toma"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2025.africanlp-1.20/",
+  "fr": "https://talithapapers.com/fr/papers/2025.africanlp-1.20/",
+  "sw": "https://talithapapers.com/sw/papers/2025.africanlp-1.20/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

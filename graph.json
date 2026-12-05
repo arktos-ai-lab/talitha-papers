@@ -21,6 +21,12 @@
    "name": "Amharic"
   },
   {
+   "id": "lang:byv",
+   "type": "language",
+   "iso639_3": "byv",
+   "name": "Medumba"
+  },
+  {
    "id": "lang:eth",
    "type": "language",
    "iso639_3": "eth",
@@ -99,6 +105,12 @@
    "name": "Masai"
   },
   {
+   "id": "lang:mgo",
+   "type": "language",
+   "iso639_3": "mgo",
+   "name": "Meta'"
+  },
+  {
    "id": "lang:mlg",
    "type": "language",
    "iso639_3": "mlg",
@@ -175,6 +187,12 @@
    "type": "language",
    "iso639_3": "tan",
    "name": "Tangale"
+  },
+  {
+   "id": "lang:tod",
+   "type": "language",
+   "iso639_3": "tod",
+   "name": "Toma"
   },
   {
    "id": "lang:tsn",
@@ -2046,6 +2064,398 @@
    "authors": "Laurette Marais, Laurette Pretorius, Lionel Clive Posthumus",
    "licence": "cc-by-nc-4.0",
    "source_url": "https://aclanthology.org/2024.rail-1.9/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.1",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.1",
+   "title": "Yankari: Monolingual Yoruba Dataset",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Maro Akpobi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.1/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.10",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.10",
+   "title": "Exploring Transliteration-Based Zero-Shot Transfer for Amharic ASR",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Hellina Hailu Nigatu, Hanan Aldarmaki",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.10/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.11",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.11",
+   "title": "Fine-tuning Whisper Tiny for Swahili ASR: Challenges and Recommendations for Low-Resource Speech Recognition",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Avinash Kumar Sharma, Manas Pandya, Arpit Shukla",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.11/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.12",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.12",
+   "title": "Who Wrote This? Identifying Machine vs Human-Generated Text in Hausa",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Babangida Sani, Aakansha Soy, Sukairaj Hafiz Imam, Ahmad Mustapha, Lukman Jibril Aliyu, Idris Abdulmumin, Ibrahim Said Ahmad, Shamsuddeen Hassan Muhammad",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.12/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.13",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.13",
+   "title": "Automatic Speech Recognition for African Low-Resource Languages: Challenges and Future Directions",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Sukairaj Hafiz Imam, Babangida Sani, Dawit Ketema Gete, Bedru Yimam Ahmed, Ibrahim Said Ahmad, Idris Abdulmumin, Seid Muhie Yimam, Muhammad Yahuza Bello, Shamsuddeen Hassan Muhammad",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.13/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.14",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.14",
+   "title": "SabiYarn: Advancing Low Resource Languages with Multitask NLP Pretraining",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Jeffrey Otoibhi, Oduguwa Damilola, Okpare David",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.14/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.15",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.15",
+   "title": "Retrieval-Augmented Generation Meets Local Languages for Improved Drug Information Access and Comprehension.",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Ahmad Ibrahim Ismail, Bashirudeen Ibrahim Opeyemi, Olubayo Adekanmbi, Ife Adebara",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.15/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.16",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.16",
+   "title": "Story Generation with Large Language Models for African Languages",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Catherine Nana Nyaah Essuman, Jan Buys",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.16/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.17",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.17",
+   "title": "Command R7B Arabic: a small, enterprise-focused, multilingual, and culturally aware Arabic LLM",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Yazeed Alnumay, Alexandre Barbet, Anna Bialas, William Darling, Shaan Desai, Joan Devassy, Kyle Duffy, Stephanie Howe, Olivia Lasche, Justin Lee, Anirudh Shrinivason, Jennifer Tracey",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.17/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.18",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.18",
+   "title": "Challenges and Limitations in Gathering Resources for Low-Resource Languages: The Case of Medumba",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Tatiana Moteu Ngoli, Mbuh Christabel, Njeunga Yopa",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.18/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.2",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.2",
+   "title": "Supervised Machine Learning based Amharic Text Complexity Classification Using Automatic Annotator Tool",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Gebregziabihier Nigusie",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.2/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.20",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.20",
+   "title": "YodiV3: NLP for Togolese Languages with Eyaa-Tom Dataset and the Lom Metric",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Justin E. Bakoubolo, Catherine Nana Nyaah Essuman, Messan Agbobli, Ahoefa Kansiwer, Kpona Sekpane Kpatika, Notou Your Timibe, Agossou, Guedela Bakouya, Bruno Koukoudjoe, Samuel Kossi Mawouena Afola, et al.",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.20/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.22",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.22",
+   "title": "Challenging Multimodal LLMs with African Standardized Exams: A Document VQA Evaluation",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Victor Olufemi, Oreoluwa Babatunde, Kausar Moshood, Emmanuel Bolarinwa",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.22/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.23",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.23",
+   "title": "MOZ-Smishing: A Benchmark Dataset for Detecting Mobile Money Frauds",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Felermino D. M. A. Ali, Saide M. Saide, Rui Sousa-Silva, Henrique Lopes Cardoso",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.23/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.26",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.26",
+   "title": "In-Domain African Languages Translation Using LLMs and Multi-armed Bandits",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Pratik Rakesh Singh, Kritarth Prasad, Mohammadi Zaki, Pankaj Wasnik",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.26/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.27",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.27",
+   "title": "HausaNLP: Current Status, Challenges and Future Directions for Hausa Natural Language Processing",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Shamsuddeen Hassan Muhammad, Ibrahim Said Ahmad, Idris Abdulmumin, Falalu Ibrahim Lawan, Sukairaj Hafiz Imam, Yusuf Aliyu, Sani Abdullahi Sani, Ali Usman Umar, Tajuddeen Gwadabe, Kenneth Church, Vukosi Marivate",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.27/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.28",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.28",
+   "title": "Beyond Generalization :Evaluating Multilingual LLMs for Yorùbá Animal Health Translation",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Godwin Adegbehingbe, Anthony Soronnadi, Ife Adebara, Olubayo Adekanmbi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.28/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.29",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.29",
+   "title": "Evaluating Robustness of LLMs to Typographical Noise in Yorùbá QA",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Paul Okewunmi, Favour James, Oluwadunsin Fajemila",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.29/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.3",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.3",
+   "title": "On the Tolerance of Repetition Before Performance Degradation in Kiswahili Automatic Speech Recognition",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Kathleen Siminyu, Kathy Reid, Rebecca Ryakitimbo, Britone Mwasaru, Chenai Chair",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.3/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.30",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.30",
+   "title": "Swahili News Classification: Performance, Challenges, and Explainability Across ML, DL, and Transformers",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Manas Pandya, Avinash Kumar Sharma, Arpit Shukla",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.30/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.31",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.31",
+   "title": "Neural Morphological Tagging for Nguni Languages",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Cael Marquard, Simbarashe Mawere, Francois Meyer",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.31/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.32",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.32",
+   "title": "Multilingual NLP for African Healthcare: Bias, Translation, and Explainability Challenges",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Ugochi Okafor",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.32/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.33",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.33",
+   "title": "Beyond Metrics: Evaluating LLMs Effectiveness in Culturally Nuanced, Low-Resource Real-World Scenarios",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Millicent Ochieng, Varun Gumma, Sunayana Sitaram, Jindong Wang, Vishrav Chaudhary, Keshet Ronen, Kalika Bali, Jacki O’Neill",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.33/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.34",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.34",
+   "title": "Y-NQ: English-Yorùbá Evaluation dataset for Open-Book Reading Comprehension with Open-Ended Questions",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Marta R. Costa-jussà, Joy Chen, Ife Adebara, Joe Chuang, Christophe Ropers, Eduardo Sánchez",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.34/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.5",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.5",
+   "title": "Enhancing AI-Driven Farming Advisory in Kenya with Efficient RAG Agents via Quantized Fine-Tuned Language Models",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Theophilus Lincoln Owiti, Andrew Kiprop Kipkebut",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.5/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.6",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.6",
+   "title": "Pretraining Strategies using Monolingual and Parallel Data for Low-Resource Machine Translation",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Idriss Nguepi Nguefack, Mara Finkelstein, Toadoum Sari Sakayo",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.6/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.7",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.7",
+   "title": "Designing and Contextualising Probes for African Languages",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Wisdom Aduah, Francois Meyer",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.7/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.africanlp-1.8",
+   "type": "paper",
+   "paper_id": "2025.africanlp-1.8",
+   "title": "Building a Functional Machine Translation Corpus for Kpelle",
+   "year": 2025,
+   "venue": "Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)",
+   "authors": "Kweku Andoh Yamoah, Jackson Weako, Emmanuel Dorley",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.africanlp-1.8/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -14861,6 +15271,106 @@
   {
    "source": "paper:2024.rail-1.9",
    "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.1",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.10",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.11",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.12",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.13",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.15",
+   "target": "lang:mgo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.16",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.18",
+   "target": "lang:byv",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.2",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.20",
+   "target": "lang:tod",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.22",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.26",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.27",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.28",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.29",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.3",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.30",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.32",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.34",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.africanlp-1.7",
+   "target": "lang:afr",
    "type": "studies_language"
   },
   {

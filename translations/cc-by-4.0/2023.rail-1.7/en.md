@@ -17,12 +17,9 @@ University of Cape Town
 Sanjin Muftic  
 Digital Library Services  
 University of Cape Town  
-jschoots@  
-sun.ac.za  
-amandla.ngwendu@  
-jacques.dewet@  
-sanjin.muftic@  
-uct.ac.za  
+  
+@  
+  
 uct.ac.za  
 uct.ac.za
 
