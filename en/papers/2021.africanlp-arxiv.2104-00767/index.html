@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Canonical and Surface Morphological Segmentation for Nguni Languages | Talitha</title>
-<meta name="description" content="Morphological Segmentation involves decomposing words into morphemes, the smallest meaning-bearing units of language. This is an important NLP task for...">
+<title>Canonical and Surface Morphological Segmentation: model</title>
+<meta name="description" content="Morphological analysis model (AfricaNLP 2021 paper). Full text with French and Swahili translations. Morphological Segmentation involves decomposing...">
 <link rel="canonical" href="https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/">
 <link rel="alternate" hreflang="en" href="https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/">
 <link rel="alternate" hreflang="fr" href="https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00767/">
 <link rel="alternate" hreflang="sw" href="https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00767/">
 <link rel="alternate" hreflang="x-default" href="https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/">
-<meta property="og:title" content="Canonical and Surface Morphological Segmentation for Nguni Languages | Talitha">
-<meta property="og:description" content="Morphological Segmentation involves decomposing words into morphemes, the smallest meaning-bearing units of language. This is an important NLP task for...">
+<meta property="og:title" content="Canonical and Surface Morphological Segmentation: model">
+<meta property="og:description" content="Morphological analysis model (AfricaNLP 2021 paper). Full text with French and Swahili translations. Morphological Segmentation involves decomposing...">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Talitha">
 <meta property="og:locale" content="en_US">
@@ -31,7 +31,7 @@
 <meta name="citation_fulltext_html_url" content="https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/">
 <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2104.00767">
 <link rel="alternate" type="application/json" href="https://talithapapers.com/papers/2021.africanlp-arxiv.2104-00767.json">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Canonical and Surface Morphological Segmentation for Nguni Languages", "headline": "Canonical and Surface Morphological Segmentation for Nguni Languages", "inLanguage": "en", "author": [{"@type": "Person", "name": "Tumi Moeng"}, {"@type": "Person", "name": "Sheldon Reay"}, {"@type": "Person", "name": "Aaron Daniels"}, {"@type": "Person", "name": "Jan Buys"}], "description": "Morphological Segmentation involves decomposing words into morphemes, the smallest meaning-bearing units of language. This is an important NLP task for...", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Talitha"}, "url": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/", "datePublished": "2021", "isPartOf": {"@type": "CreativeWork", "name": "AfricaNLP 2021 workshop at EACL 2021"}, "sameAs": "https://arxiv.org/abs/2104.00767", "workTranslation": [{"@type": "ScholarlyArticle", "name": "Segmentation morphologique canonique et de surface pour les langues Nguni", "inLanguage": "fr", "url": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00767/"}, {"@type": "ScholarlyArticle", "name": "Ugawaji wa Kimofolojia wa Kikanoni na wa Uso kwa Lugha za Nguni", "inLanguage": "sw", "url": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00767/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Canonical and Surface Morphological Segmentation for Nguni Languages", "headline": "Canonical and Surface Morphological Segmentation for Nguni Languages", "inLanguage": "en", "author": [{"@type": "Person", "name": "Tumi Moeng"}, {"@type": "Person", "name": "Sheldon Reay"}, {"@type": "Person", "name": "Aaron Daniels"}, {"@type": "Person", "name": "Jan Buys"}], "description": "Morphological analysis model (AfricaNLP 2021 paper). Full text with French and Swahili translations. Morphological Segmentation involves decomposing...", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Talitha"}, "url": "https://talithapapers.com/en/papers/2021.africanlp-arxiv.2104-00767/", "datePublished": "2021", "isPartOf": {"@type": "CreativeWork", "name": "AfricaNLP 2021 workshop at EACL 2021"}, "sameAs": "https://arxiv.org/abs/2104.00767", "workTranslation": [{"@type": "ScholarlyArticle", "name": "Segmentation morphologique canonique et de surface pour les langues Nguni", "inLanguage": "fr", "url": "https://talithapapers.com/fr/papers/2021.africanlp-arxiv.2104-00767/"}, {"@type": "ScholarlyArticle", "name": "Ugawaji wa Kimofolojia wa Kikanoni na wa Uso kwa Lugha za Nguni", "inLanguage": "sw", "url": "https://talithapapers.com/sw/papers/2021.africanlp-arxiv.2104-00767/"}]}</script>
 <link rel="stylesheet" href="../../../static/style.css">
 <link rel="icon" href="../../../static/icon.svg" type="image/svg+xml">
 </head>
@@ -44,7 +44,7 @@
 <article class="paper" lang="en">
 <p class="eyebrow">AfricaNLP 2021<span class="badge">Original text</span></p>
 <h1>Canonical and Surface Morphological Segmentation for Nguni Languages</h1>
-<p class="authors">Tumi Moeng, Sheldon Reay, Aaron Daniels, Jan Buys</p>
+<p class="authors"><a href="../../../en/authors/tumi-moeng/index.html">Tumi Moeng</a>, <a href="../../../en/authors/sheldon-reay/index.html">Sheldon Reay</a>, <a href="../../../en/authors/aaron-daniels/index.html">Aaron Daniels</a>, <a href="../../../en/authors/jan-buys/index.html">Jan Buys</a></p>
 <nav class="langswitch" aria-label="Read this paper in"><span>Read this paper in</span> <strong aria-current="page" lang="en">English <i>original</i></strong><a href="../../../fr/papers/2021.africanlp-arxiv.2104-00767/index.html" hreflang="fr" lang="fr">Français</a><a href="../../../sw/papers/2021.africanlp-arxiv.2104-00767/index.html" hreflang="sw" lang="sw">Kiswahili</a></nav>
 <div class="meta">
 <a class="btn" href="https://arxiv.org/abs/2104.00767" rel="noopener">Original paper</a>

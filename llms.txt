@@ -7,6 +7,9 @@
 ## Pages
 - https://talithapapers.com/en/, https://talithapapers.com/fr/, https://talithapapers.com/sw/: listings per language
 - https://talithapapers.com/en/papers/<paper id>/ (also fr, sw): one paper; the original text on the page of its original language
+- https://talithapapers.com/en/authors/: authors A to Z; https://talithapapers.com/en/authors/<name slug>/: one author's papers on this site (English only for now)
+- https://talithapapers.com/en/languages/: languages studied; https://talithapapers.com/en/languages/<ISO 639-3 code>/: the papers on one language and
+  the datasets, corpora, models and tools they link to, with each link and licence as stated in the paper
 - https://talithapapers.com/sitemap.xml
 
 ## Data files

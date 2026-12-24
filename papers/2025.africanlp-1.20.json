@@ -21,12 +21,7 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [
-  {
-   "iso639_3": "tod",
-   "name": "Toma"
-  }
- ],
+ "languages_studied": [],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

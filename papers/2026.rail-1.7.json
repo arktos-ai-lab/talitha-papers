@@ -14,12 +14,7 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [
-  {
-   "iso639_3": "les",
-   "name": "Lese"
-  }
- ],
+ "languages_studied": [],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

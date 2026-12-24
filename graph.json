@@ -3,12 +3,6 @@
  "note": "Citation edges and external works come from OpenAlex (CC0). Paper metadata and language tags are the Talitha corpus metadata.",
  "nodes": [
   {
-   "id": "lang:aao",
-   "type": "language",
-   "iso639_3": "aao",
-   "name": "Algerian Saharan Arabic"
-  },
-  {
    "id": "lang:afr",
    "type": "language",
    "iso639_3": "afr",
@@ -19,6 +13,12 @@
    "type": "language",
    "iso639_3": "amh",
    "name": "Amharic"
+  },
+  {
+   "id": "lang:apd",
+   "type": "language",
+   "iso639_3": "apd",
+   "name": "Sudanese Arabic"
   },
   {
    "id": "lang:bam",
@@ -39,12 +39,6 @@
    "name": "Efik"
   },
   {
-   "id": "lang:eth",
-   "type": "language",
-   "iso639_3": "eth",
-   "name": "Ethiopian Sign Language"
-  },
-  {
    "id": "lang:fia",
    "type": "language",
    "iso639_3": "fia",
@@ -57,28 +51,22 @@
    "name": "Fon"
   },
   {
-   "id": "lang:ful",
+   "id": "lang:gaa",
    "type": "language",
-   "iso639_3": "ful",
-   "name": "Fula"
+   "iso639_3": "gaa",
+   "name": "Ga"
   },
   {
    "id": "lang:gez",
    "type": "language",
    "iso639_3": "gez",
-   "name": "Geez"
+   "name": "Ge'ez"
   },
   {
    "id": "lang:hau",
    "type": "language",
    "iso639_3": "hau",
    "name": "Hausa"
-  },
-  {
-   "id": "lang:hay",
-   "type": "language",
-   "iso639_3": "hay",
-   "name": "Haya"
   },
   {
    "id": "lang:hts",
@@ -105,12 +93,6 @@
    "name": "Iraqw"
   },
   {
-   "id": "lang:les",
-   "type": "language",
-   "iso639_3": "les",
-   "name": "Lese"
-  },
-  {
    "id": "lang:lug",
    "type": "language",
    "iso639_3": "lug",
@@ -120,31 +102,13 @@
    "id": "lang:mas",
    "type": "language",
    "iso639_3": "mas",
-   "name": "Masai"
-  },
-  {
-   "id": "lang:mgo",
-   "type": "language",
-   "iso639_3": "mgo",
-   "name": "Meta'"
+   "name": "Maasai"
   },
   {
    "id": "lang:mlg",
    "type": "language",
    "iso639_3": "mlg",
    "name": "Malagasy"
-  },
-  {
-   "id": "lang:myg",
-   "type": "language",
-   "iso639_3": "myg",
-   "name": "Manta"
-  },
-  {
-   "id": "lang:mzy",
-   "type": "language",
-   "iso639_3": "mzy",
-   "name": "Mozambican Sign Language"
   },
   {
    "id": "lang:nbl",
@@ -165,16 +129,10 @@
    "name": "Sepedi"
   },
   {
-   "id": "lang:ruc",
+   "id": "lang:pcm",
    "type": "language",
-   "iso639_3": "ruc",
-   "name": "Ruuli"
-  },
-  {
-   "id": "lang:sdj",
-   "type": "language",
-   "iso639_3": "sdj",
-   "name": "Suundi"
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
   },
   {
    "id": "lang:som",
@@ -192,7 +150,7 @@
    "id": "lang:ssw",
    "type": "language",
    "iso639_3": "ssw",
-   "name": "Swati"
+   "name": "Siswati"
   },
   {
    "id": "lang:swa",
@@ -207,18 +165,6 @@
    "name": "Tangale"
   },
   {
-   "id": "lang:tms",
-   "type": "language",
-   "iso639_3": "tms",
-   "name": "Tima"
-  },
-  {
-   "id": "lang:tod",
-   "type": "language",
-   "iso639_3": "tod",
-   "name": "Toma"
-  },
-  {
    "id": "lang:tsn",
    "type": "language",
    "iso639_3": "tsn",
@@ -231,12 +177,6 @@
    "name": "Tsonga"
   },
   {
-   "id": "lang:ugn",
-   "type": "language",
-   "iso639_3": "ugn",
-   "name": "Ugandan Sign Language"
-  },
-  {
    "id": "lang:ven",
    "type": "language",
    "iso639_3": "ven",
@@ -246,13 +186,7 @@
    "id": "lang:vmw",
    "type": "language",
    "iso639_3": "vmw",
-   "name": "Makhuwa"
-  },
-  {
-   "id": "lang:wes",
-   "type": "language",
-   "iso639_3": "wes",
-   "name": "Cameroon Pidgin"
+   "name": "Emakhuwa"
   },
   {
    "id": "lang:wol",
@@ -11290,6 +11224,11 @@
   },
   {
    "source": "paper:2020.africanlp-arxiv.2003-12660",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2020.africanlp-arxiv.2003-12660",
    "target": "work:W1816313093",
    "type": "cites"
   },
@@ -11367,11 +11306,6 @@
    "source": "paper:2020.africanlp-arxiv.2003-14386",
    "target": "work:W6968487046",
    "type": "cites"
-  },
-  {
-   "source": "paper:2020.africanlp-arxiv.2003-14402",
-   "target": "lang:afr",
-   "type": "studies_language"
   },
   {
    "source": "paper:2020.africanlp-arxiv.2003-14402",
@@ -11709,11 +11643,6 @@
    "type": "cites"
   },
   {
-   "source": "paper:2020.rail-1.1",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2020.rail-1.3",
    "target": "lang:nso",
    "type": "studies_language"
@@ -11836,11 +11765,6 @@
   {
    "source": "paper:2020.rail-1.5",
    "target": "lang:amh",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2020.rail-1.5",
-   "target": "lang:les",
    "type": "studies_language"
   },
   {
@@ -11975,11 +11899,6 @@
   },
   {
    "source": "paper:2020.rail-1.6",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2020.rail-1.6",
    "target": "work:W1956762213",
    "type": "cites"
   },
@@ -12024,13 +11943,8 @@
    "type": "cites"
   },
   {
-   "source": "paper:2020.rail-1.8",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2020.rail-1.9",
-   "target": "lang:afr",
+   "source": "paper:2020.rail-1.7",
+   "target": "lang:gaa",
    "type": "studies_language"
   },
   {
@@ -12042,11 +11956,6 @@
    "source": "paper:2020.rail-1.9",
    "target": "work:W2795494677",
    "type": "cites"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2103-05132",
-   "target": "lang:afr",
-   "type": "studies_language"
   },
   {
    "source": "paper:2021.africanlp-arxiv.2103-05132",
@@ -12875,11 +12784,6 @@
   },
   {
    "source": "paper:2021.africanlp-arxiv.2103-08993",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2103-08993",
    "target": "work:W2127141656",
    "type": "cites"
   },
@@ -13007,11 +12911,6 @@
    "source": "paper:2021.africanlp-arxiv.2103-08993",
    "target": "work:W4297808394",
    "type": "cites"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2103-11811",
-   "target": "lang:afr",
-   "type": "studies_language"
   },
   {
    "source": "paper:2021.africanlp-arxiv.2103-11811",
@@ -13670,11 +13569,6 @@
   },
   {
    "source": "paper:2021.africanlp-arxiv.2103-15845",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2103-15845",
    "target": "work:W1510207615",
    "type": "cites"
   },
@@ -14080,11 +13974,6 @@
   },
   {
    "source": "paper:2021.africanlp-arxiv.2104-00772",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2104-00772",
    "target": "work:W1591801644",
    "type": "cites"
   },
@@ -14365,11 +14254,6 @@
   },
   {
    "source": "paper:2021.africanlp-arxiv.2104-02516",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2104-02516",
    "target": "paper:2020.africanlp-arxiv.2003-10564",
    "type": "cites"
   },
@@ -14435,11 +14319,6 @@
   },
   {
    "source": "paper:2021.africanlp-arxiv.2104-05753",
-   "target": "lang:mzy",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.africanlp-arxiv.2104-05753",
    "target": "lang:vmw",
    "type": "studies_language"
   },
@@ -14502,11 +14381,6 @@
    "source": "paper:2021.africanlp-arxiv.2104-05753",
    "target": "work:W7160280901",
    "type": "cites"
-  },
-  {
-   "source": "paper:2021.rail-jdhasa.3815",
-   "target": "lang:afr",
-   "type": "studies_language"
   },
   {
    "source": "paper:2021.rail-jdhasa.3815",
@@ -14802,11 +14676,6 @@
    "source": "paper:2021.rail-jdhasa.3819",
    "target": "work:W7095193677",
    "type": "cites"
-  },
-  {
-   "source": "paper:2021.rail-jdhasa.3820",
-   "target": "lang:afr",
-   "type": "studies_language"
   },
   {
    "source": "paper:2021.rail-jdhasa.3820",
@@ -15190,11 +15059,6 @@
   },
   {
    "source": "paper:2021.rail-jdhasa.3823",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2021.rail-jdhasa.3823",
    "target": "work:W1845951405",
    "type": "cites"
   },
@@ -15329,11 +15193,6 @@
    "type": "cites"
   },
   {
-   "source": "paper:2022.rail-jdhasa.4437",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2022.rail-jdhasa.4439",
    "target": "lang:mlg",
    "type": "studies_language"
@@ -15341,11 +15200,6 @@
   {
    "source": "paper:2022.rail-jdhasa.4440",
    "target": "lang:sot",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2022.rail-jdhasa.4441",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15366,11 +15220,6 @@
   {
    "source": "paper:2022.rail-jdhasa.4446",
    "target": "lang:swa",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2022.rail-jdhasa.4447",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15399,21 +15248,6 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2023.africanlp-arxiv.2302-08956",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2303-12582",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2303-16985",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2023.africanlp-arxiv.2303-17972",
    "target": "lang:yor",
    "type": "studies_language"
@@ -15421,31 +15255,6 @@
   {
    "source": "paper:2023.africanlp-arxiv.2304-03952",
    "target": "lang:ven",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2304-09972",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2304-13634",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2305-06530",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2306-00253",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.africanlp-arxiv.2308-01785",
-   "target": "lang:ruc",
    "type": "studies_language"
   },
   {
@@ -15469,18 +15278,8 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2023.rail-1.11",
-   "target": "lang:wes",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2023.rail-1.12",
    "target": "lang:igl",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.rail-1.14",
-   "target": "lang:eth",
    "type": "studies_language"
   },
   {
@@ -15495,27 +15294,12 @@
   },
   {
    "source": "paper:2023.rail-1.3",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.rail-1.3",
    "target": "paper:2020.rail-1.3",
    "type": "cites"
   },
   {
-   "source": "paper:2023.rail-1.4",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2023.rail-1.5",
    "target": "lang:sot",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.rail-1.6",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15526,11 +15310,6 @@
   {
    "source": "paper:2023.rail-1.7",
    "target": "lang:xho",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2023.rail-1.8",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15574,28 +15353,8 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2024.africanlp-arxiv.2412-20223",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2024.africanlp-openreview.4JT3ntOlyU",
    "target": "lang:amh",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.africanlp-openreview.8hlUTqwLfp",
-   "target": "lang:myg",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.africanlp-openreview.9CsL0PvDDV",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.africanlp-openreview.D698BEfwgv",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15629,16 +15388,6 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2024.africanlp-openreview.zLOhcft2E7",
-   "target": "lang:aao",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.africanlp-openreview.zLOhcft2E7",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2024.rail-1.1",
    "target": "lang:hts",
    "type": "studies_language"
@@ -15654,23 +15403,8 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2024.rail-1.1",
-   "target": "lang:sdj",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.rail-1.10",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2024.rail-1.11",
    "target": "lang:gez",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.rail-1.12",
-   "target": "lang:eth",
    "type": "studies_language"
   },
   {
@@ -15696,11 +15430,6 @@
   {
    "source": "paper:2024.rail-1.5",
    "target": "lang:tsn",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2024.rail-1.6",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15744,21 +15473,6 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2025.africanlp-1.13",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.africanlp-1.15",
-   "target": "lang:mgo",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.africanlp-1.16",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2025.africanlp-1.18",
    "target": "lang:byv",
    "type": "studies_language"
@@ -15766,21 +15480,6 @@
   {
    "source": "paper:2025.africanlp-1.2",
    "target": "lang:amh",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.africanlp-1.20",
-   "target": "lang:tod",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.africanlp-1.22",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.africanlp-1.26",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15809,33 +15508,13 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2025.africanlp-1.32",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2025.africanlp-1.34",
    "target": "lang:yor",
    "type": "studies_language"
   },
   {
-   "source": "paper:2025.africanlp-1.7",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.rail-jdhasa.6733",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2025.rail-jdhasa.6734",
    "target": "lang:nbl",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2025.rail-jdhasa.6736",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15884,43 +15563,13 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2025.rail-jdhasa.6748",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2025.rail-jdhasa.6749",
    "target": "lang:ssw",
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.africanlp-main.1",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.africanlp-main.12",
    "target": "lang:swa",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.13",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.14",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.15",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.16",
-   "target": "lang:afr",
    "type": "studies_language"
   },
   {
@@ -15934,43 +15583,13 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.africanlp-main.19",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.19",
-   "target": "lang:ful",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.20",
-   "target": "lang:tms",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.20",
-   "target": "lang:ugn",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.21",
-   "target": "lang:ugn",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.22",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.africanlp-main.23",
    "target": "lang:yor",
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.africanlp-main.24",
-   "target": "lang:afr",
+   "source": "paper:2026.africanlp-main.25",
+   "target": "lang:apd",
    "type": "studies_language"
   },
   {
@@ -15984,21 +15603,6 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.africanlp-main.28",
-   "target": "lang:tod",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.30",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.africanlp-main.5",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.africanlp-main.6",
    "target": "lang:efi",
    "type": "studies_language"
@@ -16009,28 +15613,13 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.rail-1.10",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.rail-1.11",
    "target": "lang:afr",
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.rail-1.12",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.13",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.2",
-   "target": "lang:afr",
+   "source": "paper:2026.rail-1.3",
+   "target": "lang:fon",
    "type": "studies_language"
   },
   {
@@ -16039,43 +15628,13 @@
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.rail-1.4",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.5",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.rail-1.6",
    "target": "lang:amh",
    "type": "studies_language"
   },
   {
-   "source": "paper:2026.rail-1.7",
-   "target": "lang:les",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.8",
-   "target": "lang:afr",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.8",
-   "target": "lang:myg",
-   "type": "studies_language"
-  },
-  {
    "source": "paper:2026.rail-1.9",
    "target": "lang:hau",
-   "type": "studies_language"
-  },
-  {
-   "source": "paper:2026.rail-1.9",
-   "target": "lang:hay",
    "type": "studies_language"
   },
   {

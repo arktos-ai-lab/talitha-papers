@@ -28,12 +28,7 @@
  "arxiv_id": "2104.02516",
  "openalex_id": "W3143109105",
  "original_language": "en",
- "languages_studied": [
-  {
-   "iso639_3": "afr",
-   "name": "Afrikaans"
-  }
- ],
+ "languages_studied": [],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

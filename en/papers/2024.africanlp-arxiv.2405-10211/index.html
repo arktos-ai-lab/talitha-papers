@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Building a Luganda Text-to-Speech Model From Crowdsourced Data | Talitha</title>
-<meta name="description" content="Text-to-speech (TTS) development for African languages such as Luganda is still limited, primarily due to the scarcity of high-quality, single-speaker...">
+<title>Building a Luganda Text-to-Speech Model From Crowdsourced Data</title>
+<meta name="description" content="Text-to-speech for Luganda (AfricaNLP 2024 paper). Full text with French and Swahili translations. Text-to-speech (TTS) development for African...">
 <link rel="canonical" href="https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/">
 <link rel="alternate" hreflang="en" href="https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/">
 <link rel="alternate" hreflang="fr" href="https://talithapapers.com/fr/papers/2024.africanlp-arxiv.2405-10211/">
 <link rel="alternate" hreflang="sw" href="https://talithapapers.com/sw/papers/2024.africanlp-arxiv.2405-10211/">
 <link rel="alternate" hreflang="x-default" href="https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/">
-<meta property="og:title" content="Building a Luganda Text-to-Speech Model From Crowdsourced Data | Talitha">
-<meta property="og:description" content="Text-to-speech (TTS) development for African languages such as Luganda is still limited, primarily due to the scarcity of high-quality, single-speaker...">
+<meta property="og:title" content="Building a Luganda Text-to-Speech Model From Crowdsourced Data">
+<meta property="og:description" content="Text-to-speech for Luganda (AfricaNLP 2024 paper). Full text with French and Swahili translations. Text-to-speech (TTS) development for African...">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Talitha">
 <meta property="og:locale" content="en_US">
@@ -31,7 +31,7 @@
 <meta name="citation_fulltext_html_url" content="https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/">
 <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2405.10211">
 <link rel="alternate" type="application/json" href="https://talithapapers.com/papers/2024.africanlp-arxiv.2405-10211.json">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Building a Luganda Text-to-Speech Model From Crowdsourced Data", "headline": "Building a Luganda Text-to-Speech Model From Crowdsourced Data", "inLanguage": "en", "author": [{"@type": "Person", "name": "Sulaiman Kagumire"}, {"@type": "Person", "name": "Andrew Katumba"}, {"@type": "Person", "name": "Joyce Nakatumba-Nabende"}, {"@type": "Person", "name": "John Quinn"}], "description": "Text-to-speech (TTS) development for African languages such as Luganda is still limited, primarily due to the scarcity of high-quality, single-speaker...", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Talitha"}, "url": "https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/", "datePublished": "2024", "isPartOf": {"@type": "CreativeWork", "name": "AfricaNLP 2024 workshop at ICLR 2024"}, "sameAs": "https://arxiv.org/abs/2405.10211", "workTranslation": [{"@type": "ScholarlyArticle", "name": "Construire un modèle de synthèse vocale de texte en luganda à partir de données issues d'une collecte participative", "inLanguage": "fr", "url": "https://talithapapers.com/fr/papers/2024.africanlp-arxiv.2405-10211/"}, {"@type": "ScholarlyArticle", "name": "Kujenga Modeli ya Usanisi wa Usemi wa Luganda Kutoka kwa Data Iliyokusanywa kwa Umati", "inLanguage": "sw", "url": "https://talithapapers.com/sw/papers/2024.africanlp-arxiv.2405-10211/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Building a Luganda Text-to-Speech Model From Crowdsourced Data", "headline": "Building a Luganda Text-to-Speech Model From Crowdsourced Data", "inLanguage": "en", "author": [{"@type": "Person", "name": "Sulaiman Kagumire"}, {"@type": "Person", "name": "Andrew Katumba"}, {"@type": "Person", "name": "Joyce Nakatumba-Nabende"}, {"@type": "Person", "name": "John Quinn"}], "description": "Text-to-speech for Luganda (AfricaNLP 2024 paper). Full text with French and Swahili translations. Text-to-speech (TTS) development for African...", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Talitha"}, "url": "https://talithapapers.com/en/papers/2024.africanlp-arxiv.2405-10211/", "datePublished": "2024", "isPartOf": {"@type": "CreativeWork", "name": "AfricaNLP 2024 workshop at ICLR 2024"}, "sameAs": "https://arxiv.org/abs/2405.10211", "workTranslation": [{"@type": "ScholarlyArticle", "name": "Construire un modèle de synthèse vocale de texte en luganda à partir de données issues d'une collecte participative", "inLanguage": "fr", "url": "https://talithapapers.com/fr/papers/2024.africanlp-arxiv.2405-10211/"}, {"@type": "ScholarlyArticle", "name": "Kujenga Modeli ya Usanisi wa Usemi wa Luganda Kutoka kwa Data Iliyokusanywa kwa Umati", "inLanguage": "sw", "url": "https://talithapapers.com/sw/papers/2024.africanlp-arxiv.2405-10211/"}], "about": [{"@type": "Language", "name": "Luganda", "alternateName": "lug"}]}</script>
 <link rel="stylesheet" href="../../../static/style.css">
 <link rel="icon" href="../../../static/icon.svg" type="image/svg+xml">
 </head>
@@ -44,7 +44,8 @@
 <article class="paper" lang="en">
 <p class="eyebrow">AfricaNLP 2024<span class="badge">Original text</span></p>
 <h1>Building a Luganda Text-to-Speech Model From Crowdsourced Data</h1>
-<p class="authors">Sulaiman Kagumire, Andrew Katumba, Joyce Nakatumba-Nabende, John Quinn</p>
+<p class="authors"><a href="../../../en/authors/sulaiman-kagumire/index.html">Sulaiman Kagumire</a>, <a href="../../../en/authors/andrew-katumba/index.html">Andrew Katumba</a>, <a href="../../../en/authors/joyce-nakatumba-nabende/index.html">Joyce Nakatumba-Nabende</a>, <a href="../../../en/authors/john-quinn/index.html">John Quinn</a></p>
+<p class="authors">Languages studied: <a href="../../../en/languages/lug/index.html">Luganda</a></p>
 <nav class="langswitch" aria-label="Read this paper in"><span>Read this paper in</span> <strong aria-current="page" lang="en">English <i>original</i></strong><a href="../../../fr/papers/2024.africanlp-arxiv.2405-10211/index.html" hreflang="fr" lang="fr">Français</a><a href="../../../sw/papers/2024.africanlp-arxiv.2405-10211/index.html" hreflang="sw" lang="sw">Kiswahili</a></nav>
 <div class="meta">
 <a class="btn" href="https://arxiv.org/abs/2405.10211" rel="noopener">Original paper</a>

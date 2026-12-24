@@ -13,16 +13,7 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [
-  {
-   "iso639_3": "afr",
-   "name": "Afrikaans"
-  },
-  {
-   "iso639_3": "myg",
-   "name": "Manta"
-  }
- ],
+ "languages_studied": [],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

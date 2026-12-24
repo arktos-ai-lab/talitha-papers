@@ -15,6 +15,10 @@
  "original_language": "en",
  "languages_studied": [
   {
+   "iso639_3": "fon",
+   "name": "Fon"
+  },
+  {
    "iso639_3": "hau",
    "name": "Hausa"
   }

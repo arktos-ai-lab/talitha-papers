@@ -12,7 +12,12 @@
  "arxiv_id": "2003.12660",
  "openalex_id": "W3013306929",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",
