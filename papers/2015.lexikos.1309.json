@@ -1,0 +1,79 @@
+{
+ "id": "2015.lexikos.1309",
+ "title": "Semi-automatic Term Extraction for an isiZulu Linguistic Terms Dictionary",
+ "authors": [
+  "Langa Khumalo"
+ ],
+ "year": 2015,
+ "venue": "Lexikos, Vol. 25 (2015)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1309",
+ "doi": "10.5788/25-1-1309",
+ "arxiv_id": "",
+ "openalex_id": "W2174555018",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W17172702",
+   "doi": "10.4324/9781315843674",
+   "title": "An Introduction to Corpus Linguistics",
+   "year": 2014,
+   "first_author": "Graeme D. Kennedy",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W254094495",
+   "doi": "10.1075/nlp.2",
+   "title": "Recent Advances in Computational Terminology",
+   "year": 2001,
+   "first_author": "Didier Bourigault",
+   "venue": "Natural language processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W1606527432",
+   "doi": "",
+   "title": "Spotting and Discovering Terms through Natural Language Processing",
+   "year": 1997,
+   "first_author": "Christian Jacquemin",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1979279776",
+   "doi": "10.1093/ijl/10.2.135",
+   "title": "Putting frequencies in the dictionary",
+   "year": 1997,
+   "first_author": "Adam Kilgarriff",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2018.lexikos.1458",
+  "2021.rail-jdhasa.3824"
+ ],
+ "cited_by_count_openalex": 10,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2015.lexikos.1309/",
+  "fr": "https://talithapapers.com/fr/papers/2015.lexikos.1309/",
+  "sw": "https://talithapapers.com/sw/papers/2015.lexikos.1309/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

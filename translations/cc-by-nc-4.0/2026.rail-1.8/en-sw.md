@@ -229,4 +229,4 @@
 | p12-01.png | p12-01.png |
 | Table 2: Per-class F1 scores and prediction distributions. | Jedwali 2: Alama za F1 kwa kila darasa na usambazaji wa utabiri. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

@@ -669,4 +669,4 @@
 | Contextualized | Zilizobainishwa kwa muktadha |
 | Situational | Hali ilivyokuwa † |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

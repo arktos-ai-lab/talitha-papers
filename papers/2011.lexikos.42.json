@@ -1,0 +1,330 @@
+{
+ "id": "2011.lexikos.42",
+ "title": "A Critical Analysis of the Lemmatisation of Nouns and Verbs in isiZulu",
+ "authors": [
+  "D.J. Prinsloo"
+ ],
+ "year": 2011,
+ "venue": "Lexikos, Vol. 21 (2011)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/42",
+ "doi": "10.5788/21-1-42",
+ "arxiv_id": "",
+ "openalex_id": "W2090665764",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W140530686",
+   "doi": "",
+   "title": "Proceedings of the Ninth EURALEX International Congress, EURALEX 2000: Stuttgart, Germany, August 8th - 12th, 2000",
+   "year": 2000,
+   "first_author": "Ulrich Heid",
+   "venue": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+   "internal_id": ""
+  },
+  {
+   "id": "W258988068",
+   "doi": "10.1080/02572117.1999.10587405",
+   "title": "The lemmatization of nouns in African languages with special reference to Sepedi and Cilubà",
+   "year": 1999,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W647221333",
+   "doi": "",
+   "title": "Lexicographers and their works",
+   "year": 1989,
+   "first_author": "Gregory James",
+   "venue": "University of Exeter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W913881704",
+   "doi": "",
+   "title": "Isichazamazwi SesiZulu, M.O. Mbatha (Ed.) : book review",
+   "year": 2007,
+   "first_author": "Rose Masubelele",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W1484821475",
+   "doi": "",
+   "title": "Southern Sotho-English dictionary",
+   "year": 1961,
+   "first_author": "A. Mabille",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1485704332",
+   "doi": "",
+   "title": "English-Zulu dictionary",
+   "year": 1958,
+   "first_author": "Clement M. Doke",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1538803291",
+   "doi": "10.5860/choice.34-1899",
+   "title": "Collins COBUILD English dictionary",
+   "year": 1996,
+   "first_author": "",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W1974798672",
+   "doi": "10.2307/410097",
+   "title": "Zulu-English Dictionary",
+   "year": 1949,
+   "first_author": "Eugene A. Nida",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975126512",
+   "doi": "10.5788/20-0-138",
+   "title": "Revolutionizing Bantu Lexicography — A Zulu Case Study",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2013088366",
+   "doi": "10.1515/flin.1990.24.1-2.45",
+   "title": "MORPHOLOGY AND WORD-FORMATION IN A MACHINE-READABLE DICTIONARY: PROBLEMS AND POSSIBILITIES",
+   "year": 1990,
+   "first_author": "Willem Meijs",
+   "venue": "Folia Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2029234559",
+   "doi": "10.1093/ijl/ecp009",
+   "title": "Current Lexicography Practice in Bantu with Specific Reference to the Oxford Northern Sotho School Dictionary",
+   "year": 2009,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2044110255",
+   "doi": "10.1093/ijl/12.1.55",
+   "title": "A USER'S GUIDE TO ELECTRONIC DICTIONARIES FOR LANGUAGE LEARNERS",
+   "year": 1999,
+   "first_author": "Hilary Nesi",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2054778727",
+   "doi": "10.5788/2-1-1132",
+   "title": "A Critical Survey of Xhosa Lexicography 1772-1989",
+   "year": 2013,
+   "first_author": "P. T. Mtuze",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2066750411",
+   "doi": "10.5788/5-1-1057",
+   "title": "Linguistic Assumptions and Lexicographical Traditions in the African Languages",
+   "year": 2013,
+   "first_author": "E. B. van Wyk",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2069241659",
+   "doi": "10.1093/ijl/16.2.143",
+   "title": "Lexicographers' Dreams in the Electronic-Dictionary Age",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2088553838",
+   "doi": "10.1515/jall.1986.8.1.1",
+   "title": "Grammar in the Lexicon: Two Bantu Cases",
+   "year": 1986,
+   "first_author": "Patrick Bennett",
+   "venue": "Journal of African Languages and Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2104649978",
+   "doi": "10.5788/11-0-845",
+   "title": "The Compilation of Electronic Dictionaries for the African Languages",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2107126982",
+   "doi": "",
+   "title": "Oxford Advanced Learner's Dictionary of Current English.",
+   "year": 2000,
+   "first_author": "Albert Sydney Hornby",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131219325",
+   "doi": "10.5788/8-1-945",
+   "title": "Analysis of the Word-Initial Segment with Reference to Lemmatising Zulu Nasal Nouns",
+   "year": 2012,
+   "first_author": "M.H. Mpungose",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2154177140",
+   "doi": "10.1093/ijl/eci002",
+   "title": "Left-expanded Article Structures in Bantu with Special Reference to isiZulu and Sepedi",
+   "year": 2005,
+   "first_author": "Rufus H. Gouws",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2187362635",
+   "doi": "10.7146/hjlcb.v18i34.25798",
+   "title": "Electronic Dictionaries viewed from South Africa",
+   "year": 2017,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "HERMES - Journal of Language and Communication in Business",
+   "internal_id": ""
+  },
+  {
+   "id": "W2240951265",
+   "doi": "",
+   "title": "Adding electronic value: The electronic version of the \"Grote Van Dale\"",
+   "year": 2000,
+   "first_author": "Dirk Geeraerts",
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2333366265",
+   "doi": "",
+   "title": "Oxford bilingual school dictionary: Zulu and English",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2412947775",
+   "doi": "10.1080/02572117.1994.10587037",
+   "title": "Lemmatization of verbs in Northern Sotho",
+   "year": 1994,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2495827062",
+   "doi": "10.18820/9781919980911",
+   "title": "Principles and Practice of South African Lexicography",
+   "year": 2010,
+   "first_author": "Rufus H. Gouws",
+   "venue": "African Sun Media eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2552718977",
+   "doi": "10.1080/02572117.1996.10587126",
+   "title": "Formulating a new dictionary convention for the lemmatization of verbs in Northern Sotho",
+   "year": 1996,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2596968245",
+   "doi": "",
+   "title": "Bilingual Dictionaries: Past, Present and Future",
+   "year": 1996,
+   "first_author": "Sue B. T. Atkins",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2991612840",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4230036123",
+   "doi": "10.1093/ijl/3.2.133",
+   "title": "Reviews",
+   "year": 1990,
+   "first_author": "Dwight L. Bolinger",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W4253975976",
+   "doi": "10.4314/lex.v11i1.51310",
+   "title": "The compilation of electronic dictionaries for the African languages",
+   "year": 2010,
+   "first_author": "Dawn Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W6664212001",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7015676606",
+   "doi": "",
+   "title": "Textbook of Zulu Grammar",
+   "year": 1927,
+   "first_author": "Clement M. Doke",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2018.lexikos.1458"
+ ],
+ "cited_by_count_openalex": 42,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2011.lexikos.42/",
+  "fr": "https://talithapapers.com/fr/papers/2011.lexikos.42/",
+  "sw": "https://talithapapers.com/sw/papers/2011.lexikos.42/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

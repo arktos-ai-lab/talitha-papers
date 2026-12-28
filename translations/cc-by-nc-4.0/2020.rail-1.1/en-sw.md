@@ -100,4 +100,4 @@
 | Voβen, R. (2013). The Khoesan Languages. Routledge Language Family Series. London: Routledge. | Voβen, R. (2013). The Khoesan Languages. Routledge Language Family Series. London: Routledge. |
 | Witzlack-Makarevich, Al. (2006). Aspects of Information Structure in Richtersveld Nama. MA thesis, Institut für Linguistik der Universität Leipzig. | Witzlack-Makarevich, Al. (2006). Aspects of Information Structure in Richtersveld Nama. MA thesis, Institut für Linguistik der Universität Leipzig. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

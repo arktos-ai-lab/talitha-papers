@@ -1,0 +1,67 @@
+{
+ "id": "2016.lexikos.1343",
+ "title": "Learner Features in a New Corpus-based Swahili Dictionary",
+ "authors": [
+  "Beata Wójtowicz"
+ ],
+ "year": 2016,
+ "venue": "Lexikos, Vol. 26 (2016)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1343",
+ "doi": "10.5788/26-1-1343",
+ "arxiv_id": "",
+ "openalex_id": "W2556029864",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W2018371941",
+   "doi": "10.5788/16-0-648",
+   "title": "Do Dictionary Users Really Look Up Frequent Words?-On the Overestimation of the Value of Corpus-based Lexicography",
+   "year": 2011,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2182479061",
+   "doi": "",
+   "title": "SALAMA Dictionary Compiler: A Method for Corpus-Based Dictionary Compilation",
+   "year": 2008,
+   "first_author": "Arvi Hurskainen",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2907217388",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 4,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2016.lexikos.1343/",
+  "fr": "https://talithapapers.com/fr/papers/2016.lexikos.1343/",
+  "sw": "https://talithapapers.com/sw/papers/2016.lexikos.1343/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

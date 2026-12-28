@@ -1,0 +1,187 @@
+{
+ "id": "2017.lexikos.1398",
+ "title": "A Computational Approach to Zulu Verb Morphology within the Context of Lexical Semantics",
+ "authors": [
+  "Sonja E. Bosch",
+  "Laurette Pretorius"
+ ],
+ "year": 2017,
+ "venue": "Lexikos, Vol. 27 (2017)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1398",
+ "doi": "10.5788/27-1-1398",
+ "arxiv_id": "",
+ "openalex_id": "W2767412749",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W16264408",
+   "doi": "",
+   "title": "The significance of computational morphological analysis for Zulu lexicography",
+   "year": 2002,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975126512",
+   "doi": "10.5788/20-0-138",
+   "title": "Revolutionizing Bantu Lexicography — A Zulu Case Study",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2014611589",
+   "doi": "10.3115/1609049.1609057",
+   "title": "Foma: a finite-state compiler and library",
+   "year": 2009,
+   "first_author": "Mans Hulden",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2048368038",
+   "doi": "10.1007/s10590-004-2477-4",
+   "title": "Finite-State Computational Morphology: An Analyzer Prototype For Zulu",
+   "year": 2003,
+   "first_author": "Laurette Pretorius",
+   "venue": "Machine Translation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2065490969",
+   "doi": "10.2989/salals.2008.26.2.3.567",
+   "title": "Containing overgeneration in Zulu computational morphology",
+   "year": 2008,
+   "first_author": "Laurette Pretorius",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2127663015",
+   "doi": "10.5788/8-1-950",
+   "title": "Using the Predictability Criterion for Selecting Extended Verbs for Shona Dictionaries",
+   "year": 2012,
+   "first_author": "Emmanuel Chabata",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2161626264",
+   "doi": "",
+   "title": "A finite-state approach to linguistic constraints in Zulu morphological analysis",
+   "year": 2006,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Studia Orientalia Electronica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2167419393",
+   "doi": "",
+   "title": "Compositional-ly Derived Representations of Morphologically Complex Words in Distributional Semantics",
+   "year": 2013,
+   "first_author": "Angeliki Lazaridou",
+   "venue": "BOA (University of Milano-Bicocca)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2286582138",
+   "doi": "10.1080/02572117.2002.10587494",
+   "title": "The significance of computational morphological for Zulu lexicography",
+   "year": 2002,
+   "first_author": "Sonja E. Bosch",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2501224536",
+   "doi": "10.2200/s00717ed1v01y201605hlt034",
+   "title": "Linked Lexical Knowledge Bases: Foundations and Applications",
+   "year": 2016,
+   "first_author": "Iryna Gurevych",
+   "venue": "Synthesis lectures on human language technologies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2913109738",
+   "doi": "",
+   "title": "Bitext Alignment",
+   "year": 2011,
+   "first_author": "Jörg Tiedemann",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4211139566",
+   "doi": "10.2200/s00367ed1v01y201106hlt014",
+   "title": "Bitext Alignment",
+   "year": 2011,
+   "first_author": "Jörg Tiedemann",
+   "venue": "Synthesis lectures on human language technologies",
+   "internal_id": ""
+  },
+  {
+   "id": "W4250894278",
+   "doi": "10.1002/9781405198431.wbeal0695",
+   "title": "Lexical Semantics",
+   "year": 2012,
+   "first_author": "Carita Paradis",
+   "venue": "Wiley eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W6687220486",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6959522905",
+   "doi": "10.1184/r1/28685066",
+   "title": "Diverse Context for Learning Word Representations",
+   "year": 2025,
+   "first_author": "Manaal Faruqui",
+   "venue": "KiltHub Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W7015676606",
+   "doi": "",
+   "title": "Textbook of Zulu Grammar",
+   "year": 1927,
+   "first_author": "Clement M. Doke",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.africanlp-arxiv.2104-00767"
+ ],
+ "cited_by_count_openalex": 14,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2017.lexikos.1398/",
+  "fr": "https://talithapapers.com/fr/papers/2017.lexikos.1398/",
+  "sw": "https://talithapapers.com/sw/papers/2017.lexikos.1398/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

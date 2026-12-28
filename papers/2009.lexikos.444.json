@@ -1,0 +1,504 @@
+{
+ "id": "2009.lexikos.444",
+ "title": "Towards a Corpus of South African English: Corralling the Sub-varieties",
+ "authors": [
+  "Leela Pienaar",
+  "Vivian de Klerk"
+ ],
+ "year": 2009,
+ "venue": "Lexikos, Vol. 19 (2009)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/444",
+ "doi": "10.5788/19-0-444",
+ "arxiv_id": "",
+ "openalex_id": "W2037975753",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W22237177",
+   "doi": "",
+   "title": "Sociolinguistics and Communication in Small Groups.",
+   "year": 1970,
+   "first_author": "John J. Gumperz",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W309795154",
+   "doi": "",
+   "title": "English Corpus Linguistics: An Introduction. Studies in English Language.",
+   "year": 2002,
+   "first_author": "Charles F. Meyer",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W565739154",
+   "doi": "",
+   "title": "Language and Computers: A Practical Introduction to the Computer Analysis of Language",
+   "year": 1996,
+   "first_author": "Geoff Barnbrook",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W587654052",
+   "doi": "",
+   "title": "Working with speech : perspectives on research into the Lancaster/IBM Spoken English Corpus",
+   "year": 1996,
+   "first_author": "G.W.S. Knowles",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W605980504",
+   "doi": "",
+   "title": "World Englishes : Critical Concepts in Linguistics",
+   "year": 2006,
+   "first_author": "Kingsley Bolton",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W625653125",
+   "doi": "",
+   "title": "A lexicon of South African Indian English",
+   "year": 1992,
+   "first_author": "Rajend Mesthrie",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W628960435",
+   "doi": "",
+   "title": "Comparing English worldwide : the International Corpus of English",
+   "year": 1996,
+   "first_author": "Sidney Greenbaum",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W633922780",
+   "doi": "",
+   "title": "Spoken Language and Applied Linguistics",
+   "year": 1998,
+   "first_author": "Michael McCarthy",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1523813253",
+   "doi": "",
+   "title": "Word Frequencies in Written and Spoken English: Based on the British National Corpus",
+   "year": 2001,
+   "first_author": "Geoffrey Leech",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1543044126",
+   "doi": "",
+   "title": "Language in South Africa",
+   "year": 2002,
+   "first_author": "Rajend Mesthrie",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1546097390",
+   "doi": "",
+   "title": "The Sketch Engine",
+   "year": 2004,
+   "first_author": "Adam Kilgarriff",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1550639909",
+   "doi": "",
+   "title": "Corpus linguistics and world Englishes : an analysis of Xhosa English",
+   "year": 2006,
+   "first_author": "Vivian de Klerk",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1560611397",
+   "doi": "10.1111/b.9781405111850.2006.00021.x",
+   "title": "The Handbook of World Englishes",
+   "year": 2006,
+   "first_author": "",
+   "venue": "Blackwell Publishing Ltd eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1575662909",
+   "doi": "",
+   "title": "The London-Lund corpus of spoken english",
+   "year": 1990,
+   "first_author": "Sidney Greenbaum",
+   "venue": "Lund University Publications (Lund University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1964502498",
+   "doi": "10.2989/16073610309486353",
+   "title": "On compiling a corpus of South African English",
+   "year": 2003,
+   "first_author": "Chris Jeffery",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1970439377",
+   "doi": "10.1111/j.0883-2919.2005.00384.x",
+   "title": "South African English: labels, comprehensibility and status",
+   "year": 2005,
+   "first_author": "Susan Coetzee‐Van Rooy",
+   "venue": "World Englishes",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975161010",
+   "doi": "10.5860/choice.34-4812",
+   "title": "A Dictionary of South African English on historical principles",
+   "year": 1997,
+   "first_author": "",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W1994014545",
+   "doi": "",
+   "title": "The English language",
+   "year": 1966,
+   "first_author": "David S. Crystal",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1996250712",
+   "doi": "10.2307/329786",
+   "title": "Genre Analysis: English in Academic and Research Settings",
+   "year": 1992,
+   "first_author": "Mark O. James",
+   "venue": "Modern Language Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2009294485",
+   "doi": "10.1177/00754240122005369",
+   "title": "Defining Core Vocabulary and Tracking Its Distribution across Spoken and Written Genres: Evidence of a Gradience of Variation from the British National Corpus",
+   "year": 2001,
+   "first_author": "David Y. W. Lee",
+   "venue": "Journal of English Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2014284806",
+   "doi": "10.1111/j.1467-971x.2003.00313.x",
+   "title": "Towards A Norm in South African Englishes: The Case for Xhosa English",
+   "year": 2003,
+   "first_author": "Vivian de Klerk",
+   "venue": "World Englishes",
+   "internal_id": ""
+  },
+  {
+   "id": "W2020894861",
+   "doi": "10.1075/ijcl.7.1.02dek",
+   "title": "Starting with Xhosa English towards a spoken corpus",
+   "year": 2002,
+   "first_author": "Vivian de Klerk",
+   "venue": "International Journal of Corpus Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2024290786",
+   "doi": "",
+   "title": "Observing and Analysing Natural Language: A Critical Account of Sociolinguistic Method",
+   "year": 1991,
+   "first_author": "Lesley Milroy",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2051783146",
+   "doi": "10.2989/16073610309486343",
+   "title": "Spoken language corpora for the nine official African languages of South Africa",
+   "year": 2003,
+   "first_author": "Jens S. Allwood",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2084682249",
+   "doi": "10.2989/16073610209486296",
+   "title": "Towards a Corpus of Black South African English",
+   "year": 2002,
+   "first_author": "Vivian de Klerk",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2104630935",
+   "doi": "",
+   "title": "Developing Linguistic Corpora: a Guide to Good Practice",
+   "year": 2005,
+   "first_author": "Martin Wynne",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2110345857",
+   "doi": "10.1075/veaw.g15",
+   "title": "Focus on South Africa",
+   "year": 1996,
+   "first_author": "Vivian de Klerk",
+   "venue": "Varieties of English around the world. General series",
+   "internal_id": ""
+  },
+  {
+   "id": "W2159870211",
+   "doi": "10.1111/j.0083-2919.2006.00450.x",
+   "title": "The core and periphery of world Englishes: a corpus‐based exploration",
+   "year": 2006,
+   "first_author": "Gerald Nelson",
+   "venue": "World Englishes",
+   "internal_id": ""
+  },
+  {
+   "id": "W2223806136",
+   "doi": "10.1017/cbo9780511486692.009",
+   "title": "Language change, survival, decline: Indian languages in South Africa",
+   "year": 2002,
+   "first_author": "Rajend Mesthrie",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2244314041",
+   "doi": "",
+   "title": "The syntactic features of South African Indian English among students in Natal, with regard to use and attitudes towards usage.",
+   "year": 1987,
+   "first_author": "Susan L. Crossley",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2288504939",
+   "doi": "10.1017/cbo9780511486692.018",
+   "title": "From second language to first language: Indian South African English",
+   "year": 2002,
+   "first_author": "Rajend Mesthrie",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2319432815",
+   "doi": "10.1097/00000446-197110000-00038",
+   "title": "Where Did You Grow up?",
+   "year": 1971,
+   "first_author": "Lois Jean Davitz",
+   "venue": "AJN American Journal of Nursing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2321621029",
+   "doi": "10.2307/416471",
+   "title": "Genre analysis : English in academic and research settings. By John M. Swales (Cambridge applied linguistics series.) Cambridge & New York: Cambridge University Press, 1990. Pp. 260. Cloth $34.50, paper $15.95.",
+   "year": 1993,
+   "first_author": "Ingrid U. Pufahl",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2485037838",
+   "doi": "10.1017/chol9780521264785.011",
+   "title": "ENGLISH IN SOUTH ASIA",
+   "year": 1994,
+   "first_author": "Braj Β. Kachru",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2497709192",
+   "doi": "10.1075/veaw.g15.06gou",
+   "title": "Black English in South Africa",
+   "year": 1996,
+   "first_author": "David H. Gough",
+   "venue": "Varieties of English around the world. General series",
+   "internal_id": ""
+  },
+  {
+   "id": "W2506984308",
+   "doi": "10.1075/veaw.g15.07mes",
+   "title": "Language Contact, Transmission, Shift: South African Indian English",
+   "year": 1996,
+   "first_author": "Rajend Mesthrie",
+   "venue": "Varieties of English around the world. General series",
+   "internal_id": ""
+  },
+  {
+   "id": "W2784383418",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4210975548",
+   "doi": "10.1017/cbo9780511606311",
+   "title": "English Corpus Linguistics: An Introduction",
+   "year": 2002,
+   "first_author": "Charles F. Meyer",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4230333812",
+   "doi": "10.1075/veaw.g15.08wat",
+   "title": "Afrikaans English",
+   "year": 1996,
+   "first_author": "Susan Watermeyer",
+   "venue": "Varieties of English around the world. General series",
+   "internal_id": ""
+  },
+  {
+   "id": "W4232690630",
+   "doi": "10.2307/2073872",
+   "title": "Observing and Analyzing Natural Language: A Critical Account of Sociolinguistic Method.",
+   "year": 1989,
+   "first_author": "Stanford W. Gregory",
+   "venue": "Contemporary Sociology A Journal of Reviews",
+   "internal_id": ""
+  },
+  {
+   "id": "W4251412417",
+   "doi": "10.1075/scl.8",
+   "title": "Trends in Teenage Talk: Corpus compilation, analysis and findings",
+   "year": 2002,
+   "first_author": "Anna‐Brita Stenström",
+   "venue": "Studies in corpus linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W4255384295",
+   "doi": "10.1017/cbo9780511597893",
+   "title": "English in Language Shift: The History, Structure and Sociolinguistics of South African Indian English",
+   "year": 1993,
+   "first_author": "Rajend Mesthrie",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4297950506",
+   "doi": "10.1111/b.9781405111850.2006.00031.x",
+   "title": "The Handbook of World Englishes",
+   "year": 2006,
+   "first_author": "",
+   "venue": "Blackwell Publishing Ltd eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4300680633",
+   "doi": "10.1111/b.9781405111850.2006.00003.x",
+   "title": "The Handbook of World Englishes",
+   "year": 2006,
+   "first_author": "",
+   "venue": "Blackwell Publishing Ltd eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4388119632",
+   "doi": "10.1093/oso/9780198235828.003.0003",
+   "title": "The Design of the Corpus",
+   "year": 1996,
+   "first_author": "Gerald Nelson",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4388119644",
+   "doi": "10.1093/oso/9780198235828.003.0013",
+   "title": "Second-Language Corpora",
+   "year": 1996,
+   "first_author": "Josef J. Schmied",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W6601569847",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6655542696",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6722671027",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6999730895",
+   "doi": "",
+   "title": "A dictionary of South African English on historical principles",
+   "year": 1996,
+   "first_author": "Silva, Penny",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7000635770",
+   "doi": "",
+   "title": "Genre analysis : english in academic and research settings",
+   "year": 1999,
+   "first_author": "John M. Swales",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7096399952",
+   "doi": "",
+   "title": "Facilitating a description of intercultural conversations: the Hong Kong Corpus of Conversational",
+   "year": null,
+   "first_author": "Winnie Cheng",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 7,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2009.lexikos.444/",
+  "fr": "https://talithapapers.com/fr/papers/2009.lexikos.444/",
+  "sw": "https://talithapapers.com/sw/papers/2009.lexikos.444/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

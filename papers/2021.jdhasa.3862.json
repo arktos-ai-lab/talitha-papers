@@ -1,0 +1,341 @@
+{
+ "id": "2021.jdhasa.3862",
+ "title": "UPLOrc: A Networked, Live Coding Laptop Orchestra based in South Africa",
+ "authors": [
+  "Melandri Laubscher"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3862",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214937011",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W83665440",
+   "doi": "",
+   "title": "“Whatever Works”: an Action-Centred Approach to Creation and Mediation in Designing Laptop Orchestra Performances",
+   "year": 2014,
+   "first_author": "Eldad Tsabary",
+   "venue": "Gli Spazi della Musica",
+   "internal_id": ""
+  },
+  {
+   "id": "W122259971",
+   "doi": "",
+   "title": "Proceedings of the 7th international conference on New interfaces for musical expression",
+   "year": 2007,
+   "first_author": "C. Northcote Parkinson",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1503920958",
+   "doi": "10.1162/comj_a_00053",
+   "title": "Collaborative Textual Improvisation in a Laptop Ensemble",
+   "year": 2011,
+   "first_author": "Jason Freeman",
+   "venue": "Computer Music Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W1508781443",
+   "doi": "10.1162/lmj.2009.19.95",
+   "title": "Telematic Music: Six Perspectives",
+   "year": 2009,
+   "first_author": "Pauline Oliveros",
+   "venue": "Leonardo Music Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W1587096508",
+   "doi": "10.21083/csieci.v8i1.1558",
+   "title": "Improvisation as Tool and Intention: Organizational Practices in Laptop Orchestras and Their Effect on Personal Musical Approaches",
+   "year": 2012,
+   "first_author": "Jeff Albert",
+   "venue": "Critical Studies in Improvisation / Études critiques en improvisation",
+   "internal_id": ""
+  },
+  {
+   "id": "W1602371507",
+   "doi": "",
+   "title": "Network Music Performance (NMP) in Narrow Band Networks",
+   "year": 2006,
+   "first_author": "Alexander Carôt",
+   "venue": "Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1823742419",
+   "doi": "",
+   "title": "Creative Mind: Myths and Mechanisms",
+   "year": 2003,
+   "first_author": "Margaret A. Boden",
+   "venue": "Figshare",
+   "internal_id": ""
+  },
+  {
+   "id": "W1970282688",
+   "doi": "10.1162/lmj_a_00009",
+   "title": "“Comprovisation”: The Various Facets of Composed Improvisation within Interactive Performance Systems",
+   "year": 2010,
+   "first_author": "Richard Dudas",
+   "venue": "Leonardo Music Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W1994652705",
+   "doi": "10.5465/amr.1984.4277836",
+   "title": "An Emic Perspective and Ethnoscience Methods for Organizational Research",
+   "year": 1984,
+   "first_author": "Nancy C. Morey",
+   "venue": "Academy of Management Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W1999003117",
+   "doi": "10.1017/s135577180700180x",
+   "title": "Why a laptop orchestra?",
+   "year": 2007,
+   "first_author": "Dan Trueman",
+   "venue": "Organised Sound",
+   "internal_id": ""
+  },
+  {
+   "id": "W2017522430",
+   "doi": "10.1145/2633638.2633647",
+   "title": "Making programming languages to dance to: live coding with tidal",
+   "year": 2014,
+   "first_author": "Alex McLean",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2052355397",
+   "doi": "10.1080/0749446032000156919",
+   "title": "Generative Music and Laptop Performance",
+   "year": 2003,
+   "first_author": "Nick Collins",
+   "venue": "Contemporary Music Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2084574168",
+   "doi": "10.1017/s1355771811000513",
+   "title": "Composing for a Networked, Pulse-Based, Laptop Orchestra",
+   "year": 2012,
+   "first_author": "David Ogborn",
+   "venue": "Organised Sound",
+   "internal_id": ""
+  },
+  {
+   "id": "W2111957608",
+   "doi": "",
+   "title": "STANFORD LAPTOP ORCHESTRA (SLORK)",
+   "year": 2009,
+   "first_author": "Ge Wang",
+   "venue": "International Computer Music Conference",
+   "internal_id": ""
+  },
+  {
+   "id": "W2117145118",
+   "doi": "10.1017/s135577180300030x",
+   "title": "Live coding in laptop performance",
+   "year": 2003,
+   "first_author": "Nick Collins",
+   "venue": "Organised Sound",
+   "internal_id": ""
+  },
+  {
+   "id": "W2160505759",
+   "doi": "10.1162/comj_a_00026",
+   "title": "Designing Constraints: Composing and Performing with Digital Musical Systems",
+   "year": 2010,
+   "first_author": "Thor Magnusson",
+   "venue": "Computer Music Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2183387999",
+   "doi": "10.1162/lmj_a_00934",
+   "title": "Changing Music’s Constitution: Network Music and Radical Democratization",
+   "year": 2015,
+   "first_author": "Shelly Knotts",
+   "venue": "Leonardo Music Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2185656867",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2256981893",
+   "doi": "",
+   "title": "International Computer Music Conference 2011",
+   "year": 2011,
+   "first_author": "Richard Dudas",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2284040437",
+   "doi": "10.5281/zenodo.19349",
+   "title": "Extramuros: Making Music in a Browser-Based, Language-Neutral Collaborative Live Coding Environment",
+   "year": 2015,
+   "first_author": "David Ogborn",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2398186411",
+   "doi": "10.5281/zenodo.1178838",
+   "title": "The Politics Of Laptop Ensembles: A Survey Of 160 Laptop Ensembles And Their Organisational Structures",
+   "year": 2014,
+   "first_author": "Shelly Knotts",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2504089782",
+   "doi": "10.1007/978-1-4020-6067-0_2",
+   "title": "Integrated Development Environment",
+   "year": 2007,
+   "first_author": "",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2521978758",
+   "doi": "",
+   "title": "Writing eFieldnotes: Some ethical considerations",
+   "year": 2016,
+   "first_author": "Mieke Schrooten",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2535255545",
+   "doi": "10.1121/1.392015",
+   "title": "Audio Engineering Society Convention",
+   "year": 1985,
+   "first_author": "",
+   "venue": "The Journal of the Acoustical Society of America",
+   "internal_id": ""
+  },
+  {
+   "id": "W2762826582",
+   "doi": "10.1057/978-1-349-95241-0_14",
+   "title": "Embodied Music Interaction: Creative Design Synergies Between Music Performance and HCI",
+   "year": 2017,
+   "first_author": "Anna Xambó",
+   "venue": "Palgrave Macmillan UK eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2800826825",
+   "doi": "10.1007/978-3-319-58316-7_9",
+   "title": "Force-Feedback Instruments for the Laptop Orchestra of Louisiana",
+   "year": 2018,
+   "first_author": "Edgar J. Berdahl",
+   "venue": "Springer series on touch and haptic systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2883059744",
+   "doi": "10.3389/fpsyg.2018.01285",
+   "title": "Collaborative Musical Creativity: How Ensembles Coordinate Spontaneity",
+   "year": 2018,
+   "first_author": "Laura Bishop",
+   "venue": "Frontiers in Psychology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2883249885",
+   "doi": "10.1177/1321103x18773804",
+   "title": "Musical competency development in a laptop ensemble",
+   "year": 2018,
+   "first_author": "Lee Cheng",
+   "venue": "Research Studies in Music Education",
+   "internal_id": ""
+  },
+  {
+   "id": "W2946921836",
+   "doi": "10.1108/rsr-01-2019-0002",
+   "title": "Development of a framework for digital literacy",
+   "year": 2019,
+   "first_author": "Julia Feerrar",
+   "venue": "Reference Services Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2967775924",
+   "doi": "",
+   "title": "Social Systems for Improvisation in Live Computer Music",
+   "year": 2018,
+   "first_author": "Michelle Anne Knotts",
+   "venue": "Durham e-Theses (Durham University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4220893811",
+   "doi": "10.5281/zenodo.6205096",
+   "title": "Layers of Unpredictability: Developing the Aesthetic and Identity of a Network-Based Live Coding Ensemble",
+   "year": 2022,
+   "first_author": "Mynah Marie",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4234302106",
+   "doi": "10.1386/jmte.9.1.17_1",
+   "title": "Live coding together: Three potentials of collective live coding",
+   "year": 2016,
+   "first_author": "David Ogborn",
+   "venue": "Journal of Music Technology and Education",
+   "internal_id": ""
+  },
+  {
+   "id": "W4245497302",
+   "doi": "10.21428/92fbeb44.718da650",
+   "title": "SuperContinent: Global, collective live coding improvisation",
+   "year": 2021,
+   "first_author": "Celeste Betancur",
+   "venue": "New Interfaces for Musical Expression",
+   "internal_id": ""
+  },
+  {
+   "id": "W4298255197",
+   "doi": "10.5281/zenodo.437693",
+   "title": "Designing Constraints: Composing And Performing With Digital Musical Systems",
+   "year": 2010,
+   "first_author": "Thor Magnusson",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 1,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3862/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3862/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3862/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -99,4 +99,4 @@
 | [17] J. Howard and S. Ruder, "Universal language model fine-tuning for text classification," arXiv preprint arXiv:1801.06146, 2018. | [17] J. Howard and S. Ruder, "Universal language model fine-tuning for text classification," arXiv preprint arXiv:1801.06146, 2018. |
 | [18] G. Neubig and J. Hu, "Rapid adaptation of neural machine translation to new languages," in Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. Brussels, Belgium: Association for Computational Linguistics, Oct.-Nov. 2018, pp. 875–880. [Online]. Available: https://www.aclweb.org/anthology/D18-1103 | [18] G. Neubig and J. Hu, "Rapid adaptation of neural machine translation to new languages," in Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. Brussels, Belgium: Association for Computational Linguistics, Oct.-Nov. 2018, pp. 875–880. [Online]. Available: https://www.aclweb.org/anthology/D18-1103 |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

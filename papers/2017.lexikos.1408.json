@@ -1,0 +1,198 @@
+{
+ "id": "2017.lexikos.1408",
+ "title": "Direct User Guidance in e-Dictionaries for Text Production and Text Reception — The Verbal Relative in Sepedi as a Case Study",
+ "authors": [
+  "D.J. Prinsloo",
+  "Theo J.D. Bothma",
+  "Ulrich Heid",
+  "Daniel J. Prinsloo"
+ ],
+ "year": 2017,
+ "venue": "Lexikos, Vol. 27 (2017)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1408",
+ "doi": "10.5788/27-1-1408",
+ "arxiv_id": "",
+ "openalex_id": "W2767723896",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W304821955",
+   "doi": "10.1515/9783110349023",
+   "title": "Theory and Practice of Specialised Online Dictionaries: Lexicography versus Terminography",
+   "year": 2014,
+   "first_author": "Pedro A. Fuertes-Olivera",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1549720787",
+   "doi": "10.5040/9781474211833",
+   "title": "e-Lexicography : The Internet, Digital Initiatives and Lexicography",
+   "year": 2011,
+   "first_author": "",
+   "venue": "Bloomsbury Academic eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1963627488",
+   "doi": "10.5788/22-1-1009",
+   "title": "Devices for Information Presentation in Electronic Dictionaries",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2005917464",
+   "doi": "10.1093/ijl/ecp029",
+   "title": "Search and You Will Find. From Stand-Alone Lexicographic Tools to User Driven Task and Problem-oriented Multifunctional Leximats",
+   "year": 2009,
+   "first_author": "S. Verlinde",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2044860963",
+   "doi": "10.1016/j.sbspro.2013.10.675",
+   "title": "Possible Effects of Free on Line Data Driven Lexicographic Instruments on Foreign Language Learning: The Case of Linguee and the Interactive Language Toolbox",
+   "year": 2013,
+   "first_author": "Kris Buyse",
+   "venue": "Procedia - Social and Behavioral Sciences",
+   "internal_id": ""
+  },
+  {
+   "id": "W2069241659",
+   "doi": "10.1093/ijl/16.2.143",
+   "title": "Lexicographers' Dreams in the Electronic-Dictionary Age",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2118156848",
+   "doi": "10.7202/1006175ar",
+   "title": "La lexicographie et l’analyse de corpus : nouvelles perspectives",
+   "year": 2011,
+   "first_author": "Ann Bertels",
+   "venue": "Meta Journal des traducteurs",
+   "internal_id": ""
+  },
+  {
+   "id": "W2165671531",
+   "doi": "10.5788/22-1-999",
+   "title": "Lexicography and the Relevance Criterion",
+   "year": 2012,
+   "first_author": "Theo Bothma",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2243096387",
+   "doi": "",
+   "title": "Interactive, dynamic electronic dictionaries for text production",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Publication Server of the Institute for German Language (Institute for German Language)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2244152351",
+   "doi": "",
+   "title": "Writing assistants and automatic lexical error correction: word combinatorics",
+   "year": 2013,
+   "first_author": "Leo Wanner",
+   "venue": "Lirias",
+   "internal_id": ""
+  },
+  {
+   "id": "W2495827062",
+   "doi": "10.18820/9781919980911",
+   "title": "Principles and Practice of South African Lexicography",
+   "year": 2010,
+   "first_author": "Rufus H. Gouws",
+   "venue": "African Sun Media eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2564698121",
+   "doi": "10.1515/lexi.2012-0013",
+   "title": "Online dictionaries: today and tomorrow",
+   "year": 2012,
+   "first_author": "Sven Tarp",
+   "venue": "Lexicographica - International Annual for Lexicography / Internationales Jahrbuch für Lexikographie",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597321805",
+   "doi": "",
+   "title": "Kinship terminology in English–Zulu/Northern Sotho dictionaries — a challenge for the Bantu lexicographer",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Proceedings of the 15th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W3216386611",
+   "doi": "10.1515/9783484970434",
+   "title": "Lexicography in the Borderland between Knowledge and Non-Knowledge: General Lexicographical Theory with Particular Focus on Learner's Lexicography",
+   "year": 2008,
+   "first_author": "Sven Tarp",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4205459158",
+   "doi": "10.5040/9781474211833.ch-004",
+   "title": "Filtering and Adapting Data and Information in an Online Environment in Response to User Needs",
+   "year": 2014,
+   "first_author": "Theo J.D. Bothma",
+   "venue": "Bloomsbury Academic eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4234842225",
+   "doi": "10.5040/9781474211833.ch-013",
+   "title": "Modelling Interactive Reading, Translation and Writing Assistants",
+   "year": 2014,
+   "first_author": "",
+   "venue": "Bloomsbury Academic eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4248946385",
+   "doi": "10.5040/9781474211833.ch-003",
+   "title": "Lexicographical and Other e-Tools for Consultation Purposes: Towards the Individualization of Needs Satisfaction",
+   "year": 2014,
+   "first_author": "Sven Tarp",
+   "venue": "Bloomsbury Academic eBooks",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2018.lexikos.1459"
+ ],
+ "cited_by_count_openalex": 41,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2017.lexikos.1408/",
+  "fr": "https://talithapapers.com/fr/papers/2017.lexikos.1408/",
+  "sw": "https://talithapapers.com/sw/papers/2017.lexikos.1408/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

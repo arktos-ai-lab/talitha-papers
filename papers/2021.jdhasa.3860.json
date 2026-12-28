@@ -1,0 +1,167 @@
+{
+ "id": "2021.jdhasa.3860",
+ "title": "Morphology-based investigation of differences between spoken and written isiZulu",
+ "authors": [
+  "Marais Laurette",
+  "Ilana Wilken"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3860",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214827825",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1985057352",
+   "doi": "10.3115/1564508.1564526",
+   "title": "Exploiting cross-linguistic similarities in Zulu and Xhosa computational morphology",
+   "year": 2009,
+   "first_author": "Laurette Pretorius",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2036794129",
+   "doi": "10.2307/416702",
+   "title": "Negation in English speech and writing : A study in variation. (Quantitative analyses of linguistic structure, 4.) By Gunnel Tottie. San Diego: Academic Press, 1991. Pp. xix, 353. Cloth $79.00.",
+   "year": 1993,
+   "first_author": "Malcah Yaeger‐Dror",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2040084799",
+   "doi": "10.1016/0001-6918(62)90006-9",
+   "title": "Differences between written and spoken language",
+   "year": 1962,
+   "first_author": "G.H.J. Drieman",
+   "venue": "Acta Psychologica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2044138293",
+   "doi": "10.1016/j.specom.2013.07.001",
+   "title": "A smartphone-based ASR data collection tool for under-resourced languages",
+   "year": 2013,
+   "first_author": "Nic J. de Vries",
+   "venue": "Speech Communication",
+   "internal_id": ""
+  },
+  {
+   "id": "W2048368038",
+   "doi": "10.1007/s10590-004-2477-4",
+   "title": "Finite-State Computational Morphology: An Analyzer Prototype For Zulu",
+   "year": 2003,
+   "first_author": "Laurette Pretorius",
+   "venue": "Machine Translation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2066114033",
+   "doi": "10.1016/0010-0277(96)00705-6",
+   "title": "Towards a psychology of literacy: on the relations between speech and writing",
+   "year": 1996,
+   "first_author": "David R. Olson",
+   "venue": "Cognition",
+   "internal_id": ""
+  },
+  {
+   "id": "W2087630203",
+   "doi": "10.1080/10228195.2011.571703",
+   "title": "Adult literacy rates in South Africa: A comparison of different measures",
+   "year": 2011,
+   "first_author": "Dorrit Ruth Posel",
+   "venue": "Language Matters",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251689968",
+   "doi": "10.63317/3ra22d4bqjf4",
+   "title": "Developing Text Resources for Ten South African Languages",
+   "year": 2014,
+   "first_author": "Roald Eiselen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2769948357",
+   "doi": "",
+   "title": "I tweet like I talk : Aspects of speech and writing on Twitter",
+   "year": 2017,
+   "first_author": "Peter Wikström",
+   "venue": "Digitala vetenskapliga arkivet (Diva) (Karlstad University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2806730296",
+   "doi": "10.63317/5j7f6ra8mxhn",
+   "title": "A First South African Corpus of Multilingual Code-switched Soap Opera Speech",
+   "year": 2018,
+   "first_author": "Ewald van der Westhuizen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2810647283",
+   "doi": "10.1080/09296174.2018.1480856",
+   "title": "Exploring Personal Metadiscourse Markers across Speech and Writing Using Cluster Analysis",
+   "year": 2018,
+   "first_author": "Man Zhang",
+   "venue": "Journal of Quantitative Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W4231865988",
+   "doi": "10.4324/9781315727509",
+   "title": "Education between Speech and Writing: Crossing the Boundaries of Dao and Deconstruction",
+   "year": 2017,
+   "first_author": "Ruyu Hung",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4301342229",
+   "doi": "10.4324/9780203221525",
+   "title": "The Language of Speech and Writing",
+   "year": 2002,
+   "first_author": "Sandra Cornbleet",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W7030375970",
+   "doi": "",
+   "title": "Negation in English speech and writing a study in variation",
+   "year": 1991,
+   "first_author": "Gunnel Tottie",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 1,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3860/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3860/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3860/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

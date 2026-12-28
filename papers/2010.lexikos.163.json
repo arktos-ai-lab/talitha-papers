@@ -1,0 +1,105 @@
+{
+ "id": "2010.lexikos.163",
+ "title": "Borrowing and Loan Words: The Lemmatizing of Newly Acquired Lexical Items in Sesotho sa Leboa",
+ "authors": [
+  "V.M. Mojela"
+ ],
+ "year": 2010,
+ "venue": "Lexikos, Vol. 20 (2010)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/163",
+ "doi": "10.5788/20-0-163",
+ "arxiv_id": "",
+ "openalex_id": "W2051584083",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W53974214",
+   "doi": "10.1515/9783110810752.277",
+   "title": "SOCIOLINGUISTIC ASPECTS OF WORD-BORROWING",
+   "year": 1979,
+   "first_author": "Masanori Higa",
+   "venue": "Mouton eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W598264454",
+   "doi": "",
+   "title": "Longman modern English dictionary",
+   "year": 1976,
+   "first_author": "Owen C. Watson",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2321368448",
+   "doi": "10.2307/2092889",
+   "title": "International Encyclopedia of the Social Sciences.",
+   "year": 1968,
+   "first_author": "Otis Dudley Duncan",
+   "venue": "American Sociological Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807529169",
+   "doi": "",
+   "title": "Semantic changes accompanying loan-words in the Northern Sotho lexicon",
+   "year": 1991,
+   "first_author": "V.M. Mojela",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4236250912",
+   "doi": "10.2307/2092893",
+   "title": "International Encyclopedia of the Social Sciences.",
+   "year": 1968,
+   "first_author": "Kurt H. Wolff",
+   "venue": "American Sociological Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W4253363254",
+   "doi": "10.2307/2092891",
+   "title": "International Encyclopedia of the Social Sciences.",
+   "year": 1968,
+   "first_author": "Gerhard E. Lenski",
+   "venue": "American Sociological Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W6686087641",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2014.lexikos.1258"
+ ],
+ "cited_by_count_openalex": 22,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2010.lexikos.163/",
+  "fr": "https://talithapapers.com/fr/papers/2010.lexikos.163/",
+  "sw": "https://talithapapers.com/sw/papers/2010.lexikos.163/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

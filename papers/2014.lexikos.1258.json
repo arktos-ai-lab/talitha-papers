@@ -1,0 +1,283 @@
+{
+ "id": "2014.lexikos.1258",
+ "title": "The Lemmatization of Loan Words in the isiNdebele–English isiHlathululi-imagama/Dictionary and Their Successful Incorporation into the Language",
+ "authors": [
+  "Sponono Mahlangu"
+ ],
+ "year": 2014,
+ "venue": "Lexikos, Vol. 24 (2014)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1258",
+ "doi": "10.5788/24-1-1258",
+ "arxiv_id": "",
+ "openalex_id": "W2101039902",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "nbl",
+   "name": "Ndebele"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W132989304",
+   "doi": "",
+   "title": "A practical approach to the standardisation and elaboration of Zulu as a technical language",
+   "year": 2003,
+   "first_author": "Linda van Huyssteen",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W292689350",
+   "doi": "10.1080/02572117.1997.10587167",
+   "title": "Language frontiers, language standardization, and mother tongue education: the Zaire-Zambia Border area with reference to the Bemba cluster",
+   "year": 1997,
+   "first_author": "NKONKO MUDIPANU KAMWANGAMALU",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W601302577",
+   "doi": "",
+   "title": "Lexicography : principles and practice",
+   "year": 1983,
+   "first_author": "R. Hartmann",
+   "venue": "Academic Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W819699323",
+   "doi": "",
+   "title": "Adoption of loanwords in isiNdebele",
+   "year": 2008,
+   "first_author": "Katjie Sponono Mahlangu",
+   "venue": "UpSpace Institutional Repository (University of Pretoria)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1483324006",
+   "doi": "",
+   "title": "Linguistics and bilingual dictionaries",
+   "year": 1977,
+   "first_author": "ʿAlī Qāsimī",
+   "venue": "BRILL eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975126512",
+   "doi": "10.5788/20-0-138",
+   "title": "Revolutionizing Bantu Lexicography — A Zulu Case Study",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W1977343495",
+   "doi": "10.5788/9-1-918",
+   "title": "Dictionaries and the Standardization of Spelling in Swahili",
+   "year": 2012,
+   "first_author": "James S. Mdee",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2051584083",
+   "doi": "10.5788/20-0-163",
+   "title": "Borrowing and Loan Words: The Lemmatizing of Newly Acquired Lexical Items in Sesotho sa Leboa",
+   "year": 2010,
+   "first_author": "V.M. Mojela",
+   "venue": "Lexikos",
+   "internal_id": "2010.lexikos.163"
+  },
+  {
+   "id": "W2056457918",
+   "doi": "10.5788/13-0-722",
+   "title": "User-oriented Understanding of Descriptive, Proscriptive and Prescriptive Lexicography*",
+   "year": 2010,
+   "first_author": "Henning Bergenholtz",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2108401694",
+   "doi": "10.5788/12-0-758",
+   "title": "Loan Words versus Indigenous Words in Northern Sotho - A Lexicographic Perspective *",
+   "year": 2010,
+   "first_author": "Salmina Nong",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2109825135",
+   "doi": "10.5788/20-0-131",
+   "title": "A Functional Approach to the Choice between Descriptive, Prescriptive and Proscriptive Lexicography",
+   "year": 2011,
+   "first_author": "Henning Bergenholtz",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2117615882",
+   "doi": "10.1016/0024-3841(90)90066-t",
+   "title": "Language contact, creolization, and genetic linguistics",
+   "year": 1990,
+   "first_author": "Terrence S. Kaufman",
+   "venue": "Lingua",
+   "internal_id": ""
+  },
+  {
+   "id": "W2128380796",
+   "doi": "10.5788/15-0-20",
+   "title": "Language Development or Language Corruption? The Case of Loan-words in Isichazamazwi SesiNdebele",
+   "year": 2011,
+   "first_author": "Cornelias Ncube",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2134061030",
+   "doi": "",
+   "title": "An introduction to descriptive linguistics",
+   "year": 1955,
+   "first_author": "H. A. Gleason",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2268635980",
+   "doi": "",
+   "title": "Foreign words as a problem in standardisation / lexicography : English and Afrikaans loan-words in isiXhosa : lexiconotes",
+   "year": 2001,
+   "first_author": "Anja Drame",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2275855670",
+   "doi": "10.1080/02572117.2002.10587499",
+   "title": "The use of slashes as a lexicographic device, with special reference to the African languages",
+   "year": 2002,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2280980659",
+   "doi": "10.2959/logo.1996.7.1.127",
+   "title": "The positive role of large corporations in US book publishing",
+   "year": 1996,
+   "first_author": "Martin P. Levin",
+   "venue": "Logos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2312465823",
+   "doi": "10.2307/3726710",
+   "title": "Linguistics and Bilingual Dictionaries",
+   "year": 1979,
+   "first_author": "Colin I. Smith",
+   "venue": "The Modern Language Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2314297151",
+   "doi": "10.2307/410568",
+   "title": "An introduction to descriptive linguistics . By H. A. GleasonJr. Pp. ix, 389. New York: Henry Holt and Company, 1955. - Workbook in descriptive linguistics . By Henry Allan Gleason Jr. Pp. 88, offset. New York: Henry Holt and Company, 1955.",
+   "year": 1956,
+   "first_author": "Frederick B. Agard",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2324892243",
+   "doi": "10.2307/413022",
+   "title": "Linguistics and bilingual dictionaries . By Ali M. Al-Kasimi. Leiden: E. J. Brill, 1977. Pp. x, 131.",
+   "year": 1978,
+   "first_author": "Russell G. Schuh",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807529169",
+   "doi": "",
+   "title": "Semantic changes accompanying loan-words in the Northern Sotho lexicon",
+   "year": 1991,
+   "first_author": "V.M. Mojela",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2991833390",
+   "doi": "",
+   "title": "Problems of terminology in African languages with special reference to Xitsonga",
+   "year": 1987,
+   "first_author": "C. P.N. Nkondo",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2992185770",
+   "doi": "",
+   "title": "The development of terminology in Xhosa, a case study",
+   "year": 1987,
+   "first_author": "N. Jafta",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4238254265",
+   "doi": "10.4314/lex.v15i1.51466",
+   "title": "Language development or language corruption? The Case of Loan-words in \"Isichazamazwi SesiNdebele\" *",
+   "year": 2010,
+   "first_author": "C Ncube",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4251544507",
+   "doi": "10.4314/lex.v20i1.62683",
+   "title": "A Functional Approach to the Choice between Descriptive, Prescriptive and Proscriptive Lexicography",
+   "year": 2010,
+   "first_author": "Henning Bergenholtz",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4300386811",
+   "doi": "10.1525/9780520912793",
+   "title": "Language Contact, Creolization, and Genetic Linguistics",
+   "year": 1988,
+   "first_author": "Sarah G. Thomason",
+   "venue": "University of California Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W6680205720",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 10,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2014.lexikos.1258/",
+  "fr": "https://talithapapers.com/fr/papers/2014.lexikos.1258/",
+  "sw": "https://talithapapers.com/sw/papers/2014.lexikos.1258/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

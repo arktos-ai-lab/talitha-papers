@@ -153,4 +153,4 @@
 | p11-02.png | p11-02.png |
 | Table 5: Micro-F1 scores for NER per embedding model variant across ten South African languages | Jedwali la 5: Alama za Micro-F1 kwa NER kwa kila kibadala cha muundo wa upachikaji katika lugha kumi za Afrika Kusini |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

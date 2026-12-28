@@ -175,4 +175,4 @@
 | **9. Language Resource References** | **9. Références des ressources linguistiques** |
 | https://typecraft.org/tc2wiki/TypeGramhttps://typecraft.org/tc2wiki/Ga_Valence_Profile | https://typecraft.org/tc2wiki/TypeGramhttps://typecraft.org/tc2wiki/Ga_Valence_Profile |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

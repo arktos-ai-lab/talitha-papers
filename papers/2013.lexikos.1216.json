@@ -1,0 +1,103 @@
+{
+ "id": "2013.lexikos.1216",
+ "title": "A Balanced and Representative Corpus: The Effects of Strict Corpus-based Dictionary Compilation in Sesotho sa Leboa",
+ "authors": [
+  "V.M. Mojela"
+ ],
+ "year": 2013,
+ "venue": "Lexikos, Vol. 23 (2013)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1216",
+ "doi": "10.5788/23-1-1216",
+ "arxiv_id": "",
+ "openalex_id": "W2145530321",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W17172702",
+   "doi": "10.4324/9781315843674",
+   "title": "An Introduction to Corpus Linguistics",
+   "year": 2014,
+   "first_author": "Graeme D. Kennedy",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W598264454",
+   "doi": "",
+   "title": "Longman modern English dictionary",
+   "year": 1976,
+   "first_author": "Owen C. Watson",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1988522523",
+   "doi": "10.5788/18-0-480",
+   "title": "Standardization or Stigmatization? Challenges Confronting Lexicography and Terminography in Sesotho sa Leboa",
+   "year": 2011,
+   "first_author": "V.M. Mojela",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2495827062",
+   "doi": "10.18820/9781919980911",
+   "title": "Principles and Practice of South African Lexicography",
+   "year": 2010,
+   "first_author": "Rufus H. Gouws",
+   "venue": "African Sun Media eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2807529169",
+   "doi": "",
+   "title": "Semantic changes accompanying loan-words in the Northern Sotho lexicon",
+   "year": 1991,
+   "first_author": "V.M. Mojela",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3096384574",
+   "doi": "10.1002/9781119779728",
+   "title": "Introduction to Corpus Linguistics",
+   "year": 2020,
+   "first_author": "Sandrine Zufferey",
+   "venue": "Wiley eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W6600686690",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 11,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2013.lexikos.1216/",
+  "fr": "https://talithapapers.com/fr/papers/2013.lexikos.1216/",
+  "sw": "https://talithapapers.com/sw/papers/2013.lexikos.1216/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

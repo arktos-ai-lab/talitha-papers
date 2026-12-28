@@ -226,7 +226,7 @@
    "year": 2017,
    "first_author": "Sonja E. Bosch",
    "venue": "Lexikos",
-   "internal_id": ""
+   "internal_id": "2017.lexikos.1398"
   },
   {
    "id": "W2942577784",
@@ -292,7 +292,9 @@
    "internal_id": ""
   }
  ],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2021.jdhasa.3865"
+ ],
  "cited_by_count_openalex": 33,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

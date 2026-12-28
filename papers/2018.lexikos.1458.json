@@ -1,0 +1,617 @@
+{
+ "id": "2018.lexikos.1458",
+ "title": "Corpus-driven Bantu Lexicography Part 2: Lemmatisation and Rulers for Lusoga",
+ "authors": [
+  "Gilles-Maurice de Schryver",
+  "Minah Nabirye"
+ ],
+ "year": 2018,
+ "venue": "Lexikos, Vol. 28 (2018)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1458",
+ "doi": "10.5788/28-1-1458",
+ "arxiv_id": "",
+ "openalex_id": "W2904163612",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "xog",
+   "name": "Soga"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W68441731",
+   "doi": "10.1515/9780748628889-004",
+   "title": "2 The British National Corpus",
+   "year": 2020,
+   "first_author": "Guy Aston",
+   "venue": "Edinburgh University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W157374122",
+   "doi": "10.53228/njas.v1i1.61",
+   "title": "A Two-Level Computer Formalism for the Analysis of Bnatu Morphology. An Application to Swahili",
+   "year": 1992,
+   "first_author": "Arvi Hurskainen",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W574512530",
+   "doi": "10.4324/9781315105093",
+   "title": "The Bantu Languages of Western Equatorial Africa: Handbook of African Languages",
+   "year": 2017,
+   "first_author": "Malcolm Guthrie",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W601302577",
+   "doi": "",
+   "title": "Lexicography : principles and practice",
+   "year": 1983,
+   "first_author": "R. Hartmann",
+   "venue": "Academic Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W608711127",
+   "doi": "",
+   "title": "Lexicography: An Introduction",
+   "year": 2002,
+   "first_author": "Howard Jackson",
+   "venue": "Thammasat University Digital Collections",
+   "internal_id": ""
+  },
+  {
+   "id": "W650064429",
+   "doi": "",
+   "title": "A Handbook of Lexicography: The Theory and Practice of Dictionary-Making",
+   "year": 2009,
+   "first_author": "Bo Svensén",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W935245848",
+   "doi": "",
+   "title": "Proceedings of the XIII EURALEX International Congress (Barcelona, 15-19 July 2008)",
+   "year": 2008,
+   "first_author": "Janet Ann DeCesaris",
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1498266206",
+   "doi": "10.53228/njas.v17i2.237",
+   "title": "Experimental Bootstrapping of Morphological Analysers for Nguni Languages",
+   "year": 2008,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1538803291",
+   "doi": "10.5860/choice.34-1899",
+   "title": "Collins COBUILD English dictionary",
+   "year": 1996,
+   "first_author": "",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W1550070548",
+   "doi": "10.1108/rr.2002.16.8.8.374",
+   "title": "Dictionaries: the Art and Craft of Lexicography (2nd edition)",
+   "year": 2002,
+   "first_author": "Stuart James",
+   "venue": "Reference Reviews",
+   "internal_id": ""
+  },
+  {
+   "id": "W1562768541",
+   "doi": "10.1080/02572117.2000.10587437",
+   "title": "Electronic corpora as a basis for the compilation of African-language dictionaries, Part 1: Themacrostructure",
+   "year": 2000,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1604193268",
+   "doi": "",
+   "title": "User-friendly Dictionaries for Zulu: An Exercise in Complexicography",
+   "year": 2008,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1811761119",
+   "doi": "10.1080/02572117.2003.10587203",
+   "title": "Drawing up the macrostructure of a Nguni dictionary, with special reference to isiNdebele",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1975126512",
+   "doi": "10.5788/20-0-138",
+   "title": "Revolutionizing Bantu Lexicography — A Zulu Case Study",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W1979279776",
+   "doi": "10.1093/ijl/10.2.135",
+   "title": "Putting frequencies in the dictionary",
+   "year": 1997,
+   "first_author": "Adam Kilgarriff",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W1987609707",
+   "doi": "10.1093/ijl/eci003",
+   "title": "Concurrent Over- and Under-treatment in Dictionaries - The Woordeboek van die Afrikaanse Taal as a Case in Point",
+   "year": 2005,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2008507349",
+   "doi": "10.5788/18-0-477",
+   "title": "A New Way to Lemmatize Adjectives in a User-friendly Zulu–English Dictionary",
+   "year": 2011,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2012184050",
+   "doi": "10.5788/14-0-682",
+   "title": "The Lexicographic Treatment of the Demonstrative Copulative in Sesotho sa Leboa ? An Exercise in Multiple Cross-referencing",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2019564875",
+   "doi": "10.5788/18-0-478",
+   "title": "The Lexicographic Treatment of Quantitative Pronouns in Zulu",
+   "year": 2009,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2034756654",
+   "doi": "10.5788/17-0-1163",
+   "title": "Compiling a Corpus-based Dictionary Grammar: An Example for Northern Sotho",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2047549098",
+   "doi": "10.1080/04966740.1965.10587852",
+   "title": "DIE PROBLEME VAN LEKSIKOGRAFIE IN DIE SUID-AFRIKAANSE BANTOETALE",
+   "year": 1965,
+   "first_author": "D. Ziervogel",
+   "venue": "Taalfasette",
+   "internal_id": ""
+  },
+  {
+   "id": "W2066750411",
+   "doi": "10.5788/5-1-1057",
+   "title": "Linguistic Assumptions and Lexicographical Traditions in the African Languages",
+   "year": 2013,
+   "first_author": "E. B. van Wyk",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2075812951",
+   "doi": "10.5788/20-0-149",
+   "title": "Die verifiëring, verfyning en toepassing van leksikografiese liniale vir Afrikaans",
+   "year": 2010,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2085293629",
+   "doi": "10.5788/14-0-688",
+   "title": "Revising Matumo's Setswana-English-Setswana Dictionary",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2090665764",
+   "doi": "10.5788/21-1-42",
+   "title": "A Critical Analysis of the Lemmatisation of Nouns and Verbs in isiZulu",
+   "year": 2012,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": "2011.lexikos.42"
+  },
+  {
+   "id": "W2127212932",
+   "doi": "10.53228/njas.v10i3.577",
+   "title": "Corpus-based Activities versus Intuition- based Compilations by Lexicographers, the Sepedi Lemma-Sign List as a Case in Point ∗",
+   "year": 2001,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131219325",
+   "doi": "10.5788/8-1-945",
+   "title": "Analysis of the Word-Initial Segment with Reference to Lemmatising Zulu Nasal Nouns",
+   "year": 2012,
+   "first_author": "M.H. Mpungose",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147922831",
+   "doi": "10.5788/19-0-429",
+   "title": "The Lexicographic Treatment of Ideophones in Zulu",
+   "year": 2011,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2151227648",
+   "doi": "10.1353/dic.2003.0014",
+   "title": "Compiling a lemma-sign list for a specific target user group: The Junior Dictionary as a case in point",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Dictionaries",
+   "internal_id": ""
+  },
+  {
+   "id": "W2155025174",
+   "doi": "10.1162/coli.2006.32.1.143",
+   "title": "Multilingualism and Electronic Language Management",
+   "year": 2006,
+   "first_author": "David Nathan",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2167646176",
+   "doi": "10.1007/11846406_25",
+   "title": "Data-Driven Part-of-Speech Tagging of Kiswahili",
+   "year": 2006,
+   "first_author": "Guy De Pauw",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2174555018",
+   "doi": "10.5788/25-1-1309",
+   "title": "Semi-automatic Term Extraction for an isiZulu Linguistic Terms Dictionary",
+   "year": 2015,
+   "first_author": "Langa Khumalo",
+   "venue": "Lexikos",
+   "internal_id": "2015.lexikos.1309"
+  },
+  {
+   "id": "W2181487071",
+   "doi": "10.53228/njas.v11i2.359",
+   "title": "TOWARDS AN 11 X 11 ARRAY FOR THE DEGREE OF CONJUNCTIVISM / DISJUNCTIVISM OF THE SOUTH AFRICAN LANGUAGES",
+   "year": 2002,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2243541030",
+   "doi": "",
+   "title": "Designing a Measurement Instrument for the Relative Length of Alphabetical Stretches in Dictionaries, with special reference to Afrikaans and English",
+   "year": 2002,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2259857239",
+   "doi": "",
+   "title": "Resource-Light Bantu Part-of-Speech Tagging",
+   "year": 2012,
+   "first_author": "Guy De Pauw",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2316904474",
+   "doi": "10.2307/1415586",
+   "title": "The Psycho-Biology of Language",
+   "year": 1936,
+   "first_author": "Miles Albert Tinker",
+   "venue": "The American Journal of Psychology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2319060873",
+   "doi": "",
+   "title": "Beknopt woordenboek Cilubà-Nederlands & Kalombodi-mfùndilu kàà Cilubà (Spellingsgids Cilubà)",
+   "year": 1998,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2335307889",
+   "doi": "",
+   "title": "Representing and describing words flexibly with the dictionary application TshwaneLex",
+   "year": 2005,
+   "first_author": "David Joffe",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337310821",
+   "doi": "10.2989/16073610209486311",
+   "title": "The Zulu locative prefix ku- revisited: a corpus-based approach",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2401410308",
+   "doi": "",
+   "title": "Proceedings of the workshop on language technology for normalisation of less-resourced languages (SaLTMiL 8 - AfLaT 2012)",
+   "year": 2012,
+   "first_author": "Guy De Pauw",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2406517398",
+   "doi": "10.63317/2sxej9uov327",
+   "title": "Software Tools for Morphological Tagging of Zulu Corpora and Lexicon Development",
+   "year": 2004,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2478647162",
+   "doi": "10.1515/9783110238136.1384",
+   "title": "101. Tools to support the design of a macrostructure",
+   "year": 2013,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2489659069",
+   "doi": "10.1080/02572117.1991.10586891",
+   "title": "Towards computer-assisted word frequency studies in Northern Sotho",
+   "year": 1991,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2560176552",
+   "doi": "",
+   "title": "A corpus-based grammar of Lusoga",
+   "year": 2016,
+   "first_author": "Minah Nabirye",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2591395319",
+   "doi": "",
+   "title": "Cawdrey’s A Table Alphabeticall: a quantitative approach",
+   "year": 2004,
+   "first_author": "Rosamund Moon",
+   "venue": "Proceedings of the 11th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597321805",
+   "doi": "",
+   "title": "Kinship terminology in English–Zulu/Northern Sotho dictionaries — a challenge for the Bantu lexicographer",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Proceedings of the 15th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2615999650",
+   "doi": "",
+   "title": "Effektiewe vordering met die Woordeboek van die Afrikaanse Taal soos gemeet in terme van 'n multidimensionele Liniaal [Effective Progress with the Woordeboek van die Afrikaanse Taal as Measured in Terms of a Multidimensional Ruler]",
+   "year": 2003,
+   "first_author": "Dioné Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2725321361",
+   "doi": "",
+   "title": "Crafting a Multidimensional Ruler for the Compilation of Sesotho sa Leboa Dictionaries",
+   "year": 2007,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2743557000",
+   "doi": "10.17159/2224-7912/2017/v57n2-1a6",
+   "title": "Honderd jaar Afrikaanse Woordelys en Spelreëls - 'n oorsig en waardering. Deel 2: Die gebruiker in fokus",
+   "year": 2017,
+   "first_author": "Elsabé Taljard",
+   "venue": "Tydskrif vir Geesteswetenskappe",
+   "internal_id": ""
+  },
+  {
+   "id": "W2780084734",
+   "doi": "",
+   "title": "Managing eleven parallel corpora and the extraction of data in all official South African languages",
+   "year": 2005,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2787023060",
+   "doi": "",
+   "title": "Online Kiswahili (Swahili) – English Dictionary",
+   "year": 2004,
+   "first_author": "Sarah Marleen Hillewaert",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2797719519",
+   "doi": "",
+   "title": "Multilingualism and electronic language management: proceedings of the 4th International MIDP Colloquium, 22-23 September 2003, Bloemfontein, South Africa",
+   "year": 2005,
+   "first_author": "Walter M. P. Daelemans",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2891205947",
+   "doi": "",
+   "title": "The Bantu Languages of Africa: Handbook of African Languages",
+   "year": 2017,
+   "first_author": "M. A. Bryan",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W3126158128",
+   "doi": "10.4324/9781315104546",
+   "title": "The Southern Bantu Languages: Handbook of African Languages",
+   "year": 2017,
+   "first_author": "Clement M. Doke",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W3159486753",
+   "doi": "",
+   "title": "Keynote Speech : The Probable and the Possible ; Lexicography in the Age of the Internet",
+   "year": 2001,
+   "first_author": "Patrick Hanks",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4238102723",
+   "doi": "10.4314/lex.v18i1.47244",
+   "title": "A New Way to Lemmatize Adjectives in a User-friendly Zulu–English Dictionary",
+   "year": 2009,
+   "first_author": "G-M De Schryver",
+   "venue": "Lexikos",
+   "internal_id": "2008.lexikos.477"
+  },
+  {
+   "id": "W4241618912",
+   "doi": "10.4314/lex.v19i1.49068",
+   "title": "The lexicographic treatment of Ideophones in Zulu",
+   "year": 2009,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4298411200",
+   "doi": "10.5788/14--688",
+   "title": "Revising Matumo's Setswana-English-Setswana Dictionary",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4299551692",
+   "doi": "10.1007/11846406",
+   "title": "Text, Speech and Dialogue: 9th International Conference, TSD 2006, Brno, Czech Republic, September 11-15, 2006. Proceedings",
+   "year": 2006,
+   "first_author": "Petr Sojka",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W6632146684",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6691273638",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6845083439",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6986921056",
+   "doi": "",
+   "title": "A revision of the word categories in Zulu",
+   "year": 1975,
+   "first_author": "Nkabinde, Abram Charles",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7097647810",
+   "doi": "",
+   "title": "Nordic Journal of African Studies 10(3): 374-398 (2001) Corpus-based Activities versus Intuition- based Compilations by Lexicographers, the Sepedi Lemma-Sign List as a Case in Point∗",
+   "year": null,
+   "first_author": "Gilles-maurice De Schryver",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 6,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2018.lexikos.1458/",
+  "fr": "https://talithapapers.com/fr/papers/2018.lexikos.1458/",
+  "sw": "https://talithapapers.com/sw/papers/2018.lexikos.1458/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -175,4 +175,4 @@
 | p16-02.png | p16-02.png |
 | Table 7: Baseline results on. We compare different article content types (i.e headline and headline+text) used to train news topic classification models. Average is over 5 runs. Evaluation is based on weighted F1-score. | Jedwali 7: Matokeo ya msingi kwenye. Tunalinganisha aina tofauti za maudhui ya makala (yaani, kichwa na kichwa+maandishi) zilizotumika kufunza mifano ya uainishaji wa mada za habari. Wastani ni juu ya uendeshaji 5. Tathmini inategemea alama ya F1 iliyopimwa kwa uzito. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

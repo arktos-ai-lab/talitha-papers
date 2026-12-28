@@ -200,4 +200,4 @@
 | Table 10: Language tags used for multi-lingual training | Jedwali la 10: Lebo za lugha zinazotumika kwa mafunzo ya lugha nyingi |
 | p13-02.png | p13-02.png |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

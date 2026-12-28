@@ -1,0 +1,167 @@
+{
+ "id": "2014.lexikos.1260",
+ "title": "The Lemmatisation of Nouns in Tshivenda Dictionaries",
+ "authors": [
+  "Mashudu Nthambeleni",
+  "Nelson Mbulaheni Musehane"
+ ],
+ "year": 2014,
+ "venue": "Lexikos, Vol. 24 (2014)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1260",
+ "doi": "10.5788/24-1-1260",
+ "arxiv_id": "",
+ "openalex_id": "W2030543440",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "ven",
+   "name": "Venda"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W258988068",
+   "doi": "10.1080/02572117.1999.10587405",
+   "title": "The lemmatization of nouns in African languages with special reference to Sepedi and Cilubà",
+   "year": 1999,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W591145940",
+   "doi": "",
+   "title": "Tsonga - English Dictionary",
+   "year": 1997,
+   "first_author": "R. Cuenod",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W655440441",
+   "doi": "",
+   "title": "Venda dictionary : Tshivenda-English",
+   "year": 1989,
+   "first_author": "Van Warmelo",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1485704332",
+   "doi": "",
+   "title": "English-Zulu dictionary",
+   "year": 1958,
+   "first_author": "Clement M. Doke",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2021034890",
+   "doi": "10.2307/330144",
+   "title": "Corpus, Concordance, Collocation",
+   "year": 1994,
+   "first_author": "Terence Odlin",
+   "venue": "Modern Language Journal",
+   "internal_id": ""
+  },
+  {
+   "id": "W2081220818",
+   "doi": "10.5788/10-0-885",
+   "title": "The Concept of \"Simultaneous Feedback\": Towards a New Methodology for Compiling Dictionaries",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2158222730",
+   "doi": "10.1108/rr.1998.12.7.4.358",
+   "title": "Dictionary of Lexicography",
+   "year": 1998,
+   "first_author": "Stuart James",
+   "venue": "Reference Reviews",
+   "internal_id": ""
+  },
+  {
+   "id": "W2190359394",
+   "doi": "",
+   "title": "Thalusamaipfi ya nyambotharu yo khwiniswaho : Luvenda, Luvhuru, Luisimane = Verbeterde drietalige woordeboek : Venda, Afrikaans, Engels = Improved trilingual dictionary : Venda, Afrikaans, English",
+   "year": 1982,
+   "first_author": "P. J. Wentzel",
+   "venue": "Unisa Institutional Repository (University of South Africa)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2246382425",
+   "doi": "10.4324/9780203017685",
+   "title": "Dictionary of Lexicography",
+   "year": 2002,
+   "first_author": "R. Hartmann",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2535576378",
+   "doi": "10.1080/02572117.1993.10587020",
+   "title": "A LINGUISTIC ANALYSIS OF VENDA",
+   "year": 1993,
+   "first_author": "George Poulos",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2752672336",
+   "doi": "",
+   "title": "Corpus, Concordance, Collocation",
+   "year": 1992,
+   "first_author": "Patricio Novoa Green",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4299728898",
+   "doi": "10.4324/9780203159040",
+   "title": "Dictionary of Lexicography",
+   "year": 1998,
+   "first_author": "R. Hartmann",
+   "venue": "Taylor & Francis eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W6617743854",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7055622393",
+   "doi": "",
+   "title": "Corpus, concordance, collocation",
+   "year": 1991,
+   "first_author": "John Sinclair",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 2,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2014.lexikos.1260/",
+  "fr": "https://talithapapers.com/fr/papers/2014.lexikos.1260/",
+  "sw": "https://talithapapers.com/sw/papers/2014.lexikos.1260/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

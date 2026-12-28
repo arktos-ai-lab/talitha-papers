@@ -1,0 +1,191 @@
+{
+ "id": "2021.jdhasa.3865",
+ "title": "NLAPOST2021 1st Shared Task on Part-of-Speech Tagging for Nguni Languages",
+ "authors": [
+  "Franziska Pannach",
+  "Francois Meyer",
+  "Edgar Jembere",
+  "Sibonelo Zamokuhle Dlamini"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3865",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214812941",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W569478347",
+   "doi": "",
+   "title": "International Conference on Learning Representations (ICLR 2013)",
+   "year": 2013,
+   "first_author": "豊 松尾",
+   "venue": "人工知能学会誌 = Journal of Japanese Society for Artificial Intelligence",
+   "internal_id": ""
+  },
+  {
+   "id": "W1502957213",
+   "doi": "10.18653/v1/d16-1",
+   "title": "Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing",
+   "year": 2016,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1522301498",
+   "doi": "10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "first_author": "Diederik P. Kingma",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1528012351",
+   "doi": "",
+   "title": "Proceedings of the Eighteenth International Conference on Machine Learning",
+   "year": 2001,
+   "first_author": "Carla E. Brodley",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1899794420",
+   "doi": "10.18653/v1/d15-1176",
+   "title": "Finding Function in Form: Compositional Character Models for Open Vocabulary Word Representation",
+   "year": 2015,
+   "first_author": "Ling Wang",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2007321142",
+   "doi": "10.1214/aoms/1177699147",
+   "title": "Statistical Inference for Probabilistic Functions of Finite State Markov Chains",
+   "year": 1966,
+   "first_author": "Leonard E. Baum",
+   "venue": "The Annals of Mathematical Statistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2064675550",
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "title": "Long Short-Term Memory",
+   "year": 1997,
+   "first_author": "Sepp Hochreiter",
+   "venue": "Neural Computation",
+   "internal_id": ""
+  },
+  {
+   "id": "W2110448499",
+   "doi": "10.3115/1667583.1667595",
+   "title": "Part of speech tagger for Assamese text",
+   "year": 2009,
+   "first_author": "Navanath Saharia",
+   "venue": "Joint Conference of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (ACL-IJCNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2144839729",
+   "doi": "10.3115/1557769.1557833",
+   "title": "Automatic part-of-speech tagging for Bengali: an approach for morphologically rich languages in a poor resource scenario",
+   "year": 2007,
+   "first_author": "Sandipan Dandapat",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2250963822",
+   "doi": "",
+   "title": "Part of Speech (POS) Tagger for Kokborok",
+   "year": 2012,
+   "first_author": "Braja Gopal Patra",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2251689968",
+   "doi": "10.63317/3ra22d4bqjf4",
+   "title": "Developing Text Resources for Ten South African Languages",
+   "year": 2014,
+   "first_author": "Roald Eiselen",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597513101",
+   "doi": "",
+   "title": "Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)",
+   "year": 2014,
+   "first_author": "Rico Sennrich",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2599140595",
+   "doi": "",
+   "title": "Proceedings of the ACL-IJCNLP 2009 Conference Short Papers",
+   "year": 2009,
+   "first_author": "Phil Blunsom",
+   "venue": "The Association for Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2913048852",
+   "doi": "",
+   "title": "Proceedings of the 45th Annual Meeting of the ACL on Interactive Poster and Demonstration Sessions",
+   "year": 2007,
+   "first_author": "Sophia Ananiadou",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2946730224",
+   "doi": "10.1145/3314942",
+   "title": "Toward an Effective Igbo Part-of-Speech Tagger",
+   "year": 2019,
+   "first_author": "Ikechukwu Onyenwe",
+   "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2963711067",
+   "doi": "10.18653/v1/n19-1097",
+   "title": "A Systematic Study of Leveraging Subword Information for Learning Word Representations",
+   "year": 2019,
+   "first_author": "Yi Zhu",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3144818841",
+   "doi": "10.1007/978-3-030-95070-5_9",
+   "title": "Canonical and Surface Morphological Segmentation for Nguni Languages",
+   "year": 2022,
+   "first_author": "Tumi Moeng",
+   "venue": "Communications in computer and information science",
+   "internal_id": "2021.africanlp-arxiv.2104-00767"
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 7,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3865/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3865/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3865/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

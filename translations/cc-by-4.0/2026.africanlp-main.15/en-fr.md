@@ -124,4 +124,4 @@
 | p08-03.png | p08-03.png |
 | Figure 8: Distribution of factors cited by annotators for why a translation is judged worse than its counterpart for each language. Post-edits often suffer from omissions or bad additions. | Figure 8 : Distribution des facteurs cités par les annotateurs pour expliquer pourquoi une traduction est jugée pire que sa contrepartie pour chaque langue. Les post-éditions souffrent souvent d'omissions ou de mauvaises additions. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

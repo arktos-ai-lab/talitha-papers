@@ -1,0 +1,250 @@
+{
+ "id": "2008.lexikos.488",
+ "title": "Improving the Computational Morphological Analysis of a Swahili Corpus for Lexicographic Purposes",
+ "authors": [
+  "Guy De Pauw",
+  "Gilles-Maurice de Schryver"
+ ],
+ "year": 2008,
+ "venue": "Lexikos, Vol. 18 (2008)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/488",
+ "doi": "10.5788/18-0-488",
+ "arxiv_id": "",
+ "openalex_id": "W4252173250",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W18265741",
+   "doi": "10.21437/interspeech.2007-438",
+   "title": "Bootstrapping morphological analysis of gĩkũyũ using unsupervised maximum entropy learning",
+   "year": 2007,
+   "first_author": "Guy De Pauw",
+   "venue": "Interspeech (USB)",
+   "internal_id": ""
+  },
+  {
+   "id": "W40022206",
+   "doi": "",
+   "title": "Morfessor and Hutmegs : Unsupervised Morpheme Segmentation for Highly-Inflecting and Compounding Languages",
+   "year": 2005,
+   "first_author": "Mathias Creutz",
+   "venue": "Helda - University of Helsinki Institutional Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W58214520",
+   "doi": "10.1007/978-3-540-78135-6_10",
+   "title": "A Probabilistic Model for Guessing Base Forms of New Words by Analogy",
+   "year": 2008,
+   "first_author": "Krister Lindén",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W116558967",
+   "doi": "10.53228/njas.v10i3.578",
+   "title": "Mapping between disjoining and conjoining writing systems in Bantu languages: Implementation on Kwanyama",
+   "year": 2001,
+   "first_author": "Arvi Hurskainen",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W157374122",
+   "doi": "10.53228/njas.v1i1.61",
+   "title": "A Two-Level Computer Formalism for the Analysis of Bnatu Morphology. An Application to Swahili",
+   "year": 1992,
+   "first_author": "Arvi Hurskainen",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W173654124",
+   "doi": "",
+   "title": "Computational analysis of Kinyarwanda morphology : the morphological alternations.",
+   "year": 2007,
+   "first_author": "Jackson Muhirwe",
+   "venue": "Fountain Publishers eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W201288405",
+   "doi": "",
+   "title": "Two-Level Morphology: A General Computational Model for Word-Form Recognition and Production",
+   "year": 1983,
+   "first_author": "Kimmo Koskenniemi",
+   "venue": "Helda - University of Helsinki Institutional Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W1510207615",
+   "doi": "10.53228/njas.v13i3.293",
+   "title": "Swahili Language Manager: A Storehouse for Developing Multiple Computational Applications",
+   "year": 2004,
+   "first_author": "Arvi Hurskainen",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1528278015",
+   "doi": "10.1007/978-3-540-78135-6",
+   "title": "Computational Linguistics and Intelligent Text Processing : 9th International Conference, CICLing 2008, Haifa, Israel, February 17-23, 2008 : proceedings",
+   "year": 2008,
+   "first_author": "Alexander F. Gelbukh",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1551539392",
+   "doi": "10.1080/02572117.2005.10587249",
+   "title": "A computational morphological analyser for Northern Sotho deverbative nouns: applying Xerox finite-state software to traditional grammar",
+   "year": 2005,
+   "first_author": "Petronella Maria Kotzé",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1588292562",
+   "doi": "10.48550/arxiv.cmp-lg/9408005",
+   "title": "A Modular and Flexible Architecture for an Integrated Corpus Query System",
+   "year": 1994,
+   "first_author": "Christ, Oliver",
+   "venue": "arXiv (Cornell University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1599588252",
+   "doi": "10.1007/978-3-540-78135-6_32",
+   "title": "Statistical Machine Translation into a Morphologically Complex Language",
+   "year": 2008,
+   "first_author": "Kemal Oflazer",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1964370110",
+   "doi": "10.3115/1622153.1622161",
+   "title": "A comparison of two different approaches to morphological analysis of Dutch",
+   "year": 2004,
+   "first_author": "Guy De Pauw",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1984426124",
+   "doi": "10.3115/992628.992726",
+   "title": "Disambiguation of morphological analysis in Bantu languages",
+   "year": 1996,
+   "first_author": "Arvi Hurskainen",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2018637948",
+   "doi": "10.5788/17-0-554",
+   "title": "Dictionary Writing System (DWS) + Corpus Query Package (CQP): The Case of TshwaneLex",
+   "year": 2014,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2034898550",
+   "doi": "10.4314/ajst.v6i1.55170",
+   "title": "Swahili text-to-speech system",
+   "year": 2010,
+   "first_author": "K Ngugi",
+   "venue": "African Journal of Science and Technology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2065490969",
+   "doi": "10.2989/salals.2008.26.2.3.567",
+   "title": "Containing overgeneration in Zulu computational morphology",
+   "year": 2008,
+   "first_author": "Laurette Pretorius",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101711363",
+   "doi": "10.1162/089120101750300490",
+   "title": "Unsupervised Learning of the Morphology of a Natural Language",
+   "year": 2001,
+   "first_author": "John Goldsmith",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2105378193",
+   "doi": "10.3115/1034678.1034726",
+   "title": "Memory-based morphological analysis",
+   "year": 1999,
+   "first_author": "Antal P. J. van den Bosch",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "internal_id": ""
+  },
+  {
+   "id": "W2167646176",
+   "doi": "10.1007/11846406_25",
+   "title": "Data-Driven Part-of-Speech Tagging of Kiswahili",
+   "year": 2006,
+   "first_author": "Guy De Pauw",
+   "venue": "Lecture notes in computer science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2219395048",
+   "doi": "10.1007/978-1-4020-6046-5_11",
+   "title": "Memory-based Morphological Analysis and Part-of-speech Tagging of Arabic",
+   "year": 2007,
+   "first_author": "Antal P. J. van den Bosch",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2590798831",
+   "doi": "",
+   "title": "Unsupervised induction of Dholuo word classes using maximum entropy learning",
+   "year": 2013,
+   "first_author": "Guy De Pauw",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7099779945",
+   "doi": "",
+   "title": "2/ROBERT ELWELL Finite State Methods for Bantu Verb Morphology",
+   "year": null,
+   "first_author": "Robert Elwell",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2009.lexikos.443"
+ ],
+ "cited_by_count_openalex": 25,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2008.lexikos.488/",
+  "fr": "https://talithapapers.com/fr/papers/2008.lexikos.488/",
+  "sw": "https://talithapapers.com/sw/papers/2008.lexikos.488/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

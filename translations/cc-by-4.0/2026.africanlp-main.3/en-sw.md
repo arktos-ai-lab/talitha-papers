@@ -356,4 +356,4 @@
 | Table 11: Snapshot of 20 instruction-response pairs from ZarmaInstruct-50k. Snapshot of the Generated Drafts. Columns represent: instr_fr = French instruction, instr_lrl = Instruction in target LRL, resp_lrl = Response in LRL, CoT_lrl = Chain of Thoughts in response generation in LRL (N/A for non-reasoning topic), topic_fr = Topic name in French, lang = Language code. | Jedwali 11: Picha ya jozi 20 za maagizo-majibu kutoka ZarmaInstruct-50k. Picha ya Rasimu zilizozalishwa. Safu zinawakilisha: instr_fr = maagizo ya Kifaransa, instr_lrl = maagizo katika LRL inayolengwa, resp_lrl = Majibu katika LRL, CoT_lrl = Mnyororo wa Mawazo katika kizazi cha majibu katika LRL (N / A kwa mada isiyo na hoja), topic_fr = Jina la mada kwa Kifaransa, lang = Nambari ya lugha. |
 | p20-01.png | p20-01.png |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

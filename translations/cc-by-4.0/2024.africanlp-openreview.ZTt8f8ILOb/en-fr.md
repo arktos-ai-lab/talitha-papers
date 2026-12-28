@@ -41,4 +41,4 @@
 | p04-02.png | p04-02.png |
 | Figure 4: Without RAG | Figure 4 : Sans RAG |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

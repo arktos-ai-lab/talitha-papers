@@ -150,4 +150,4 @@
 | Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1–7. | Wilken, I., Gumede, T., Moors, C. & Calteaux, K. (2018), Human Language Technology Audit 2018: Design considerations and methodology, in 'International Conference on Intelligent and Innovative Computing Applications (ICONIC)', IEEE, pp. 1–7. |
 | Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19–19. | Wissing, D. & Roux, J. C. (2017), 'The status of tone in Sesotho: a production and perception study', Nordic Journal of African Studies 26, 19–19. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

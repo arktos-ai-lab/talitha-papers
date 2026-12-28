@@ -1,0 +1,168 @@
+{
+ "id": "2008.lexikos.477",
+ "title": "A New Way to Lemmatize Adjectives in a User-friendly Zulu–English Dictionary",
+ "authors": [
+  "Gilles-Maurice de Schryver"
+ ],
+ "year": 2008,
+ "venue": "Lexikos, Vol. 18 (2008)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/477",
+ "doi": "10.5788/18-0-477",
+ "arxiv_id": "",
+ "openalex_id": "W4238102723",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W935245848",
+   "doi": "",
+   "title": "Proceedings of the XIII EURALEX International Congress (Barcelona, 15-19 July 2008)",
+   "year": 2008,
+   "first_author": "Janet Ann DeCesaris",
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1485704332",
+   "doi": "",
+   "title": "English-Zulu dictionary",
+   "year": 1958,
+   "first_author": "Clement M. Doke",
+   "venue": "Americanae (AECID Library)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1604193268",
+   "doi": "",
+   "title": "User-friendly Dictionaries for Zulu: An Exercise in Complexicography",
+   "year": 2008,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1811761119",
+   "doi": "10.1080/02572117.2003.10587203",
+   "title": "Drawing up the macrostructure of a Nguni dictionary, with special reference to isiNdebele",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1974798672",
+   "doi": "10.2307/410097",
+   "title": "Zulu-English Dictionary",
+   "year": 1949,
+   "first_author": "Eugene A. Nida",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2018637948",
+   "doi": "10.5788/17-0-554",
+   "title": "Dictionary Writing System (DWS) + Corpus Query Package (CQP): The Case of TshwaneLex",
+   "year": 2014,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2019564875",
+   "doi": "10.5788/18-0-478",
+   "title": "The Lexicographic Treatment of Quantitative Pronouns in Zulu",
+   "year": 2009,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2034756654",
+   "doi": "10.5788/17-0-1163",
+   "title": "Compiling a Corpus-based Dictionary Grammar: An Example for Northern Sotho",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2080824070",
+   "doi": "10.1093/ijl/ecn024",
+   "title": "Why Does Africa Need Sinclair?",
+   "year": 2008,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2189544430",
+   "doi": "",
+   "title": "A CORPUS-BASED INVESTIGATION OF THE ZULU NOMINAL SUFFIX -KAZI: A PRELIMINARY STUDY",
+   "year": 2004,
+   "first_author": "Rachélle Gauton",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337310821",
+   "doi": "10.2989/16073610209486311",
+   "title": "The Zulu locative prefix ku- revisited: a corpus-based approach",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2476198820",
+   "doi": "10.1075/z.lt1.66sin",
+   "title": "Collocation: a progress report",
+   "year": 1987,
+   "first_author": "John McH. Sinclair",
+   "venue": "John Benjamins Publishing Company eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4235724664",
+   "doi": "10.1075/cilt.171.02sin",
+   "title": "The Lexical Item",
+   "year": 1998,
+   "first_author": "John McH. Sinclair",
+   "venue": "Amsterdam studies in the theory and history of linguistic science. Series 4, Current issues in linguistic theory",
+   "internal_id": ""
+  },
+  {
+   "id": "W4252692499",
+   "doi": "10.4324/9781315104942-13",
+   "title": "Lexicography and natural language processing",
+   "year": 2017,
+   "first_author": "Aleš Horák",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2018.lexikos.1458"
+ ],
+ "cited_by_count_openalex": 18,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2008.lexikos.477/",
+  "fr": "https://talithapapers.com/fr/papers/2008.lexikos.477/",
+  "sw": "https://talithapapers.com/sw/papers/2008.lexikos.477/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

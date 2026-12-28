@@ -1,0 +1,423 @@
+{
+ "id": "2021.jdhasa.3864",
+ "title": "An analysis of readability metrics on English exam texts",
+ "authors": [
+  "Johannes Sibeko",
+  "Menno van Zaanen"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3864",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214820006",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W32706388",
+   "doi": "",
+   "title": "How accurate are lexile text measures?",
+   "year": 2006,
+   "first_author": "A. Jackson Stenner",
+   "venue": "PubMed",
+   "internal_id": ""
+  },
+  {
+   "id": "W62806745",
+   "doi": "",
+   "title": "Evaluating the functionality of the translated Sepedi Home Language CAPS for Grade 10-12.",
+   "year": 2014,
+   "first_author": "Thelma Machoene Johanna Tshesane",
+   "venue": "University of the Witwatersrand, Johannesburg Institutional Repository on DSpace (University of the Witwatersrand, Johannesburg)",
+   "internal_id": ""
+  },
+  {
+   "id": "W63592799",
+   "doi": "",
+   "title": "Lix and Rix: Variations on a Little-Known Readability Index.",
+   "year": 1983,
+   "first_author": "Jonathan Anderson",
+   "venue": "The Journal of Reading",
+   "internal_id": ""
+  },
+  {
+   "id": "W133394232",
+   "doi": "",
+   "title": "Automated readability index.",
+   "year": 1967,
+   "first_author": "Eastern A. Smith",
+   "venue": "PubMed",
+   "internal_id": ""
+  },
+  {
+   "id": "W291973978",
+   "doi": "",
+   "title": "Using a Computer to Calculate the Dale-Chall Formula",
+   "year": 1975,
+   "first_author": "Jeanne G. Barry",
+   "venue": "The Journal of Reading",
+   "internal_id": ""
+  },
+  {
+   "id": "W1481128830",
+   "doi": "",
+   "title": "SMOG Grading - A New Readability Formula.",
+   "year": 1969,
+   "first_author": "G. Harry McLaughlin",
+   "venue": "The Journal of Reading",
+   "internal_id": ""
+  },
+  {
+   "id": "W1507711477",
+   "doi": "10.21236/ada006655",
+   "title": "Derivation of New Readability Formulas (Automated Readability Index, Fog Count and Flesch Reading Ease Formula) for Navy Enlisted Personnel",
+   "year": 1975,
+   "first_author": "J. Peter Kincaid",
+   "venue": "Defense Technical Information Center (DTIC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1551105619",
+   "doi": "10.1002/pits.21740",
+   "title": "CAN READABILITY FORMULAS BE USED TO SUCCESSFULLY GAUGE DIFFICULTY OF READING MATERIALS?",
+   "year": 2013,
+   "first_author": "John C. Begeny",
+   "venue": "Psychology in the Schools",
+   "internal_id": ""
+  },
+  {
+   "id": "W1690476117",
+   "doi": "10.1002/rrq.019",
+   "title": "Toward a Theoretical Model of Text Complexity for the Early Grades: Learning From the Past, Anticipating the Future",
+   "year": 2012,
+   "first_author": "Heidi Anne E. Mesmer",
+   "venue": "Reading Research Quarterly",
+   "internal_id": ""
+  },
+  {
+   "id": "W1967390364",
+   "doi": "10.1037/h0057532",
+   "title": "A new readability yardstick.",
+   "year": 1948,
+   "first_author": "Rudolph Flesch",
+   "venue": "Journal of Applied Psychology",
+   "internal_id": ""
+  },
+  {
+   "id": "W1974388374",
+   "doi": "10.1007/s10648-011-9181-8",
+   "title": "Reconstructing Readability: Recent Developments and Recommendations in the Analysis of Text Difficulty",
+   "year": 2011,
+   "first_author": "Rebekah George Benjamin",
+   "venue": "Educational Psychology Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2015264571",
+   "doi": "10.1097/00011363-200307000-00009",
+   "title": "Vocabulary and Readability: How Knowing Word Meanings Affects Comprehension",
+   "year": 2003,
+   "first_author": "Steven A. Stahl",
+   "venue": "Topics in Language Disorders",
+   "internal_id": ""
+  },
+  {
+   "id": "W2017590850",
+   "doi": "10.1075/itl.165.2.04vaj",
+   "title": "Readability assessment for text simplification: From analysing documents to identifying sentential simplifications",
+   "year": 2014,
+   "first_author": "Sowmya Vajjala",
+   "venue": "ITL Review of Applied Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2036367260",
+   "doi": "10.1075/itl.165.2.01col",
+   "title": "Computational assessment of text readability: A survey of current and future research",
+   "year": 2014,
+   "first_author": "Kevyn Collins‐Thompson",
+   "venue": "ITL Review of Applied Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2047777014",
+   "doi": "10.1097/00011363-200307000-00007",
+   "title": "Text Coherence and Readability",
+   "year": 2003,
+   "first_author": "Bonnie J. F. Meyer",
+   "venue": "Topics in Language Disorders",
+   "internal_id": ""
+  },
+  {
+   "id": "W2048587526",
+   "doi": "10.1037/h0076540",
+   "title": "A computer readability formula designed for machine scoring.",
+   "year": 1975,
+   "first_author": "Meri Coleman",
+   "venue": "Journal of Applied Psychology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2059097211",
+   "doi": "10.1007/s11145-012-9372-9",
+   "title": "Examining the structure of reading comprehension: do literal, inferential, and evaluative comprehension truly exist?",
+   "year": 2012,
+   "first_author": "Deni Lee Basaraba",
+   "venue": "Reading and Writing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2072359786",
+   "doi": "10.1177/002194368702400202",
+   "title": "Fry, Smog, Lix and Rix: Insinuations About Corporate Business Communications",
+   "year": 1987,
+   "first_author": "John K. Courtis",
+   "venue": "Journal of Business Communication",
+   "internal_id": ""
+  },
+  {
+   "id": "W2101490036",
+   "doi": "10.1177/002194369202900404",
+   "title": "Measuring the Readability of Business Writing: The Cloze Procedure Versus Readability Formulas",
+   "year": 1992,
+   "first_author": "Kevin T. Stevens",
+   "venue": "Journal of Business Communication",
+   "internal_id": ""
+  },
+  {
+   "id": "W2110286374",
+   "doi": "",
+   "title": "Learning to Predict Readability using Diverse Linguistic Features",
+   "year": 2010,
+   "first_author": "Rohit J. Kate",
+   "venue": "International Conference on Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2114559752",
+   "doi": "10.1016/j.ijporl.2013.12.018",
+   "title": "Quality and readability of information pamphlets on hearing and paediatric hearing loss in the Gauteng Province, South Africa",
+   "year": 2013,
+   "first_author": "Karin Joubert",
+   "venue": "International Journal of Pediatric Otorhinolaryngology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2117334662",
+   "doi": "10.1177/002194366900600202",
+   "title": "The Fog Index After Twenty Years",
+   "year": 1969,
+   "first_author": "Robert Gunning",
+   "venue": "Journal of Business Communication",
+   "internal_id": ""
+  },
+  {
+   "id": "W2131920030",
+   "doi": "10.2989/16073614.2010.548020",
+   "title": "Of shoes-and ships-and sealing-wax: A dynamic systems approach to language curriculum orientation1",
+   "year": 2010,
+   "first_author": "Christa van der Walt",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147495818",
+   "doi": "10.1177/001872087301500103",
+   "title": "Validation of the Automated Readability Index: A Follow-Up",
+   "year": 1973,
+   "first_author": "J. Peter Kincaid",
+   "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+   "internal_id": ""
+  },
+  {
+   "id": "W2158897288",
+   "doi": "10.4314/jlt.v48i2.7",
+   "title": "A Linguistic Research Programme for Reading in African Languages to underpin CAPS",
+   "year": 2015,
+   "first_author": "Mark de Vos",
+   "venue": "Journal for Language Teaching",
+   "internal_id": ""
+  },
+  {
+   "id": "W2236380695",
+   "doi": "10.1016/j.lindif.2015.12.008",
+   "title": "How storage and executive functions contribute to children's reading comprehension",
+   "year": 2016,
+   "first_author": "Suzan Nouwens",
+   "venue": "Learning and Individual Differences",
+   "internal_id": ""
+  },
+  {
+   "id": "W2334398681",
+   "doi": "10.1111/cts.12364",
+   "title": "Readability of Invasive Procedure Consent Forms",
+   "year": 2015,
+   "first_author": "Adam E. M. Eltorai",
+   "venue": "Clinical and Translational Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2401884086",
+   "doi": "10.4102/rw.v7i1.84",
+   "title": "Word recognition strategies amongst isiXhosa/English bilingual learners: The interaction of orthography and language of learning and teaching",
+   "year": 2016,
+   "first_author": "Tracy Probert",
+   "venue": "Reading & Writing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2582587878",
+   "doi": "10.5774/46-0-205",
+   "title": "USING READABILITY, COMPREHENSIBILITY AND LEXICAL COVERAGE TO EVALUATE THE SUITABILITY OF AN INTRODUCTORY ACCOUNTANCY TEXTBOOK TO ITS READERSHIP",
+   "year": 2016,
+   "first_author": "Gerrit-Jan Wissing",
+   "venue": "Stellenbosch Papers in Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2587022626",
+   "doi": "10.1109/tpc.2016.2635720",
+   "title": "How Consistent Are the Best-Known Readability Equations in Estimating the Readability of Design Standards?",
+   "year": 2017,
+   "first_author": "Shixiang Zhou",
+   "venue": "IEEE Transactions on Professional Communication",
+   "internal_id": ""
+  },
+  {
+   "id": "W2587411504",
+   "doi": "10.1007/s10648-017-9398-2",
+   "title": "Does Text Complexity Matter in the Elementary Grades? A Research Synthesis of Text Difficulty and Elementary Students’ Reading Fluency and Comprehension",
+   "year": 2017,
+   "first_author": "Steven J. Amendum",
+   "venue": "Educational Psychology Review",
+   "internal_id": ""
+  },
+  {
+   "id": "W2617336167",
+   "doi": "",
+   "title": "Understanding Reading Comprehension: Processes and Practices",
+   "year": 2014,
+   "first_author": "Wayne Tennent",
+   "venue": "Brunel University Research Archive (BURA) (Brunel University London)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2778330999",
+   "doi": "10.5842/53-0-739",
+   "title": "Evaluating Four Readability Formulas For Afrikaans",
+   "year": 2017,
+   "first_author": "Carel Jansen",
+   "venue": "Stellenbosch Papers in Linguistics Plus",
+   "internal_id": ""
+  },
+  {
+   "id": "W2794285276",
+   "doi": "",
+   "title": "A case study of the readability of two grade 4 natural sciences textbooks currently used in South African schools",
+   "year": 2013,
+   "first_author": "Lucy Sibanda",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2849002567",
+   "doi": "10.1007/s11145-018-9883-0",
+   "title": "Understanding the influence of text complexity and question type on reading outcomes",
+   "year": 2018,
+   "first_author": "Mercedes Spencer",
+   "venue": "Reading and Writing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2901973291",
+   "doi": "10.4314/jlt.v52i1.9",
+   "title": "The category Language Structures and Conventions in the CAPS for English First Additional Language: A critical analysis",
+   "year": 2018,
+   "first_author": "Christa van der Walt",
+   "venue": "Journal for Language Teaching",
+   "internal_id": ""
+  },
+  {
+   "id": "W2977498273",
+   "doi": "10.18844/prosoc.v6i5.4369",
+   "title": "National Estonian-language tests: What is measured in text comprehension tasks?",
+   "year": 2019,
+   "first_author": "Triinu Kärbla",
+   "venue": "New Trends and Issues Proceedings on Humanities and Social Sciences",
+   "internal_id": ""
+  },
+  {
+   "id": "W2979330625",
+   "doi": "10.1044/2019_lshss-voia-18-0001",
+   "title": "The Effect of Vocabulary Intervention on Text Comprehension: Who Benefits?",
+   "year": 2019,
+   "first_author": "Dawna Duff",
+   "venue": "Language Speech and Hearing Services in Schools",
+   "internal_id": ""
+  },
+  {
+   "id": "W2997084989",
+   "doi": "10.1177/2332858419892575",
+   "title": "Exploring the Cross-Linguistic Contribution of Spanish and English Academic Language Skills to English Text Comprehension for Middle-Grade Dual Language Learners",
+   "year": 2020,
+   "first_author": "Emily Phillips Galloway",
+   "venue": "AERA Open",
+   "internal_id": ""
+  },
+  {
+   "id": "W3005746868",
+   "doi": "",
+   "title": "Translations of informed consent documents for clinical trials in South Africa: are they readable?",
+   "year": 2019,
+   "first_author": "Makiti Thelma Leopeng",
+   "venue": "Open University of Cape Town (University of Cape Town)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3038994724",
+   "doi": "10.1007/s10212-020-00489-y",
+   "title": "Teaching strategies to improve students’ vocabulary and text comprehension",
+   "year": 2020,
+   "first_author": "Triinu Kärbla",
+   "venue": "European Journal of Psychology of Education",
+   "internal_id": ""
+  },
+  {
+   "id": "W3110264473",
+   "doi": "",
+   "title": "The Validity of Some Popular Readability Formulas",
+   "year": 2012,
+   "first_author": "Pooneh Heydari",
+   "venue": "Mediterranean Journal of Social Sciences",
+   "internal_id": ""
+  },
+  {
+   "id": "W3169999767",
+   "doi": "",
+   "title": "The development of a contextually appropriate measure of individual recovery for mental health service users in a South African context",
+   "year": 2021,
+   "first_author": "Anneliese de Wet",
+   "venue": "SUNScholar (Stellenbosch University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 12,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3864/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3864/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3864/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

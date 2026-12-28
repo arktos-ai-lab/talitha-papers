@@ -150,4 +150,4 @@
 | p10-02.png | p10-02.png |
 | Table 7: Parameter search results using the translated Zulu Corpus | Jedwali 7: Matokeo ya utafutaji wa vigezo kwa kutumia korasi ya Kizulu iliyotafsiriwa |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

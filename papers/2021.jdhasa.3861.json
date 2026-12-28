@@ -1,0 +1,245 @@
+{
+ "id": "2021.jdhasa.3861",
+ "title": "Using ordinal logistic regression to analyse self-reported usage of, and attitudes towards swearwords",
+ "authors": [
+  "Roald Eiselen",
+  "Gerhard B Van Huyssteen"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3861",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214943658",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1140137307",
+   "doi": "10.1075/z.91",
+   "title": "Why We Curse: A neuro-psycho-social theory of speech",
+   "year": 1999,
+   "first_author": "Timothy B. Jay",
+   "venue": "John Benjamins Publishing Company eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1501111391",
+   "doi": "",
+   "title": "Statistics for Linguistics with R : A Practical Introduction",
+   "year": 2021,
+   "first_author": "Stefan Τh. Gries",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1818280085",
+   "doi": "10.1558/jrds.30822",
+   "title": "Five statistical models for Likert-type experimental data on acceptability judgments",
+   "year": 2017,
+   "first_author": "Laura Alexis Janda",
+   "venue": "Journal of Research Design and Statistics in Linguistics and Communication Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W1997802248",
+   "doi": "10.1080/02664760802366783",
+   "title": "Analyzing linguistic data: a practical introduction to statistics using R",
+   "year": 2009,
+   "first_author": "Elisabeth Dévière",
+   "venue": "Journal of Applied Statistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2059630310",
+   "doi": "10.3758/brm.40.4.1065",
+   "title": "Taboo, emotionally valenced, and emotionally neutral word norms",
+   "year": 2008,
+   "first_author": "Kristin Janschewitz",
+   "venue": "Behavior Research Methods",
+   "internal_id": ""
+  },
+  {
+   "id": "W2112735339",
+   "doi": "",
+   "title": "Swearing: A Biopsychosocial Perspective",
+   "year": 2013,
+   "first_author": "A.J.J.M. Vingerhoets",
+   "venue": "Psihologijske teme",
+   "internal_id": ""
+  },
+  {
+   "id": "W2113723352",
+   "doi": "10.5860/choice.192822",
+   "title": "International encyclopedia of the social and behavioral sciences",
+   "year": 2015,
+   "first_author": "",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W2113911207",
+   "doi": "10.22028/d291-23494",
+   "title": "A sociolinguistic analysis of swear word offensiveness",
+   "year": 2007,
+   "first_author": "Kristy Beers Fägersten",
+   "venue": "DiVA - Södertörn University (Södertörns högskola)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2115709314",
+   "doi": "10.61700/2qpnslox87snv2328",
+   "title": "Regression Modeling Strategies",
+   "year": 2015,
+   "first_author": "Frank E. Harrell",
+   "venue": "Springer series in statistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2120577534",
+   "doi": "10.1109/ieem.2008.4738219",
+   "title": "Ordinal logistic regression for affective product design",
+   "year": 2008,
+   "first_author": "Feng Zhou",
+   "venue": "IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2316201269",
+   "doi": "10.1097/00005053-200104000-00013",
+   "title": "Why We Curse. A Neuro-Psycho-Social Theory of Speech.",
+   "year": 2001,
+   "first_author": "Howard I. Kushner",
+   "venue": "The Journal of Nervous and Mental Disease",
+   "internal_id": ""
+  },
+  {
+   "id": "W2343624440",
+   "doi": "",
+   "title": "Statistics for Linguists: A Step-by-Step Guide for Novices",
+   "year": 2015,
+   "first_author": "David Eddington",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2466266272",
+   "doi": "10.1080/01434632.2016.1201092",
+   "title": "Self-reported frequency of swearing in English: do situational, psychological and sociobiographical variables have similar effects on first and foreign language users?",
+   "year": 2016,
+   "first_author": "Jean‐Marc Dewaele",
+   "venue": "Journal of Multilingual and Multicultural Development",
+   "internal_id": ""
+  },
+  {
+   "id": "W3136472404",
+   "doi": "10.1111/lang.12448",
+   "title": "(Generalized Linear) Mixed‐Effects Modeling: A Learner Corpus Example",
+   "year": 2021,
+   "first_author": "Stefan Τh. Gries",
+   "venue": "Language Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W3136852827",
+   "doi": "10.1515/9783110307474",
+   "title": "Statistics for Linguistics with R: A Practical Introduction",
+   "year": 2013,
+   "first_author": "Stefan Τh. Gries",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W3157099140",
+   "doi": "10.1007/978-3-030-46216-1_23",
+   "title": "Generalized Additive Mixed Models",
+   "year": 2020,
+   "first_author": "R. Harald Baayen",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W3205092236",
+   "doi": "10.1515/9781501511202-002",
+   "title": "2. Ten issues facing taboo word scholars",
+   "year": 2020,
+   "first_author": "Timothy B. Jay",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4206358072",
+   "doi": "10.17159/2224-7912/2021/v61n4-1a9",
+   "title": "Oor feekse en helleveë",
+   "year": 2021,
+   "first_author": "Gerhard B. Van Huyssteen",
+   "venue": "Tydskrif vir Geesteswetenskappe",
+   "internal_id": ""
+  },
+  {
+   "id": "W4232576748",
+   "doi": "10.1007/978-3-642-30278-7_11",
+   "title": "Statistical Reasoning with Set-Valued Information: Ontic vs. Epistemic Views",
+   "year": 2012,
+   "first_author": "Didier Dubois",
+   "venue": "Studies in fuzziness and soft computing",
+   "internal_id": ""
+  },
+  {
+   "id": "W4233371963",
+   "doi": "10.1201/b19022",
+   "title": "Discrete Data Analysis with R: Visualization and Modeling Techniques for Categorical and Count Data",
+   "year": 2015,
+   "first_author": "Michael L. Friendly",
+   "venue": "Chapman & Hall/CRC eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4237254037",
+   "doi": "10.4135/9781412963947",
+   "title": "Encyclopedia of Survey Research Methods",
+   "year": 2008,
+   "first_author": "Paul J. Lavrakas",
+   "venue": "Sage eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4238379204",
+   "doi": "10.1016/b978-0-08-097086-8.53037-2",
+   "title": "Quantitative Linguistics",
+   "year": 2015,
+   "first_author": "Stefan Τh. Gries",
+   "venue": "Elsevier eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4243041937",
+   "doi": "10.1017/cbo9780511801686",
+   "title": "Analyzing Linguistic Data: A Practical Introduction to Statistics using R",
+   "year": 2008,
+   "first_author": "R. Harald Baayen",
+   "venue": "Cambridge University Press eBooks",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [
+  "2021.jdhasa.3854"
+ ],
+ "cited_by_count_openalex": 9,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3861/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3861/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3861/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

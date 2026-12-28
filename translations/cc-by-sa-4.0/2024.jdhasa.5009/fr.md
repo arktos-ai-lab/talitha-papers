@@ -1,0 +1,146 @@
+> Machine translation (fr) of "Personal Archives for Community Building: Lessons Learned from PG Sindhi Library" by Soni Wadhwa, https://upjournals.up.ac.za/index.php/dhasa/article/view/5009, licensed Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Translation by Ernst van Gassen (Arktos AI Lab), made with open models (fix-mistral-small3.2-24b, fix-qwen3.6-27b, glossary, madlad-7b, mistral-small3.2-24b, opus-mt); checked against the original by automated review, and sentences with errors were replaced by another open-model translation; not reviewed by a human; changes were made.
+
+## Archives personnelles pour le renforcement communautaire : leçons tirées de la bibliothèque PG Sindhi
+
+Soni Wadhwa
+
+**Affiliations**  
+Soni Wadhwa  
+SRM University, Andhra Pradesh, India  
+
+
+## Résumé
+
+Le besoin d'archiver la tradition littéraire sindhi en Inde provient de l'espace de service à la communauté sindhi et à sa littérature divisées par la partition de l'Inde. Cette littérature régionale sans région a été confrontée à de nombreux défis. Par exemple, elle n'a pas prospéré de la même manière que les littératures des deux autres territoires partitionnés (Pendjab et Bengale) car les Sindhis n'ont pas obtenu de terre ou de province qu'ils puissent appeler leur propre en Inde. Il a également été divisé par script en ce sens que plusieurs scripts sont utilisés et que la pratique de la lecture / écriture en sindhi elle-même disparaît (Daswani, 1989). Le projet d'archives numériques PG Sindhi Library est une tentative de rendre les livres plus anciens publiés dans les premières années de l'Inde indépendante accessibles à la communauté Sindhi et aux personnes intéressées par les études sud-asiatiques, ainsi que d'encourager les lecteurs à contribuer à la bibliothèque, voire à construire leurs propres archives. Cet article partage les découvertes de l'archiviste ou les leçons apprises de l'expérience avec la communauté plus large des humanistes numériques travaillant dans des projets d'archivage. L'objectif est également d'intégrer le travail archivistique à celui du chercheur et de théoriser l'archivage du point de vue du praticien, compte tenu de la nécessité de réfléchir aux besoins archivistiques et numériques uniques de Global South.
+
+## Mots-clés
+
+Sindhi; archivage; Partition de l'Inde; études sur les minorités
+
+Les archives numériques de PG Sindhi Library sont des archives de livres sindhis publiés en Inde et recueillis par Shri Parmanand Ghanshyamdas, aujourd'hui décédé. Le sindhi est une langue d'Asie du Sud parlée au Sindh, au Pakistan, et par la diaspora sindhi dans le monde entier, car elle s'est répandue dans différents pays après la Partition et/ou pour les réseaux de commerce et de négoce dont la communauté faisait traditionnellement partie. Cet article est écrit dans le but de documenter le processus de sa réalisation. Cependant, avant de partager les détails du projet, il est impératif d'attirer l'attention sur le contexte du sindhi en tant que langue et en tant que communauté touchée par la Partition de l'Inde en 1947.
+
+## 1 La nécessité des archives
+
+L'archive, telle qu'elle existe aujourd'hui, a été construite parce que l'archive initialement prévue ou souhaitée n'a pas pu être réalisée. La vision antérieure était de rassembler les voix des lecteurs sindhis alors qu'ils parlent de leurs œuvres préférées de la littérature sindhi. Cette archive était un moyen pour cette archiviste de raviver les conversations sur la tradition littéraire sindhi en Inde, étant donné que sa disparition a été déplorée par L H Ajwani (1962) dès les premières décennies de la migration de la communauté sindhi du Pakistan vers l'Inde. Au fur et à mesure que l'archiviste commençait à chercher des lecteurs sindhis, il devint de plus en plus clair que le contraire est vrai : ce n'est pas la littérature ou les écrivains qui ont disparu, car il est effectivement possible de trouver des écrivains sindhis qui publient eux-mêmes leurs œuvres. Ce qui disparaît, c’est le lectorat et le public. Parce que les archives nécessitaient des lecteurs sindhi, l’archiviste devait contribuer à créer des opportunités de lecture.
+
+La Partition de l'Inde en 1947 a déplacé, en gros, trois communautés linguistiques : les Bengalis, les Punjabis et les Sindhis. Alors que les Bengalis et les Punjabis ont trouvé un territoire qu'ils pouvaient appeler leur foyer en Inde, les Sindhis ne l'ont pas fait. Étant donné que l'Inde a très rapidement organisé ses provinces ou régions, appelées "États" en Inde (Sarangi, 2010), le fait que les Sindhis n'aient pas un État qu'ils peuvent appeler le leur pose un problème unique. Environ 1-2 millions de Sindhis selon différents récits (Ajwani, 1962; Kothari, 2004) sont venus en Inde en tant que réfugiés après leur exode du Sindh (Zamindar, 2007).
+
+Constituant moins de la moitié d'un pour cent de la population de l'Inde (Gehani, n.d.), les Sindhis sont une minorité linguistique en Inde (Bhavnani 2016; Kothari & Thadani 2016). Plus pertinent dans le contexte de l’archive discutée dans cet article est le fait qu’il y a très peu de lecteurs de sindhi dans l’Inde contemporaine : la langue n’a pas de territoire qu’elle peut appeler un espace à part entière comme le font d’autres régions dans les États linguistiquement réorganisés de l’Inde. Par conséquent, le sindhi n'est pas la langue des interactions quotidiennes dans les documents officiels, le commerce, la société et l'éducation scolaire. Les Sindhis sont dispersés dans différentes villes et états de l’Inde (Bhavnani 2014) – une autre raison pour laquelle des espaces tels que les librairies ou les théâtres n’ont pas survécu pour que les lecteurs et les amateurs de littérature et de culture sindhi ressentent un sentiment d’appartenance ou de communauté. Ces carences au niveau des structures et de la communauté ont entravé la culture et la croissance du lectorat sindhi.
+
+Les livres Sindhi eux-mêmes se transforment maintenant en artefacts difficiles à trouver. Ils sont hébergés dans une poignée de bibliothèques du pays. Parmi les exemples de telles bibliothèques, on trouve la bibliothèque et le centre de recherche Lekhraj Aziz, situés au Sindhu Youth Circle à Ulhasnagar (près de Mumbai), et la bibliothèque de l'Indian Institute of Sindhology à Adipur, Gujarat (une province de la partie occidentale de l'Inde). Pour que les lecteurs puissent commencer à découvrir les œuvres de la littérature sindhi, ils ont besoin d'une variété de livres et d'auteurs à consulter. Les collections numériques sont un moyen de surmonter ces défis de découverte et d'accès.
+
+Bien qu'il y ait quelques auteurs sindhis dont les œuvres sont accessibles en ligne par les générations suivantes, les collections sont centrées sur des auteurs individuels (« Shri AJ Uttam : Sindhi Writer », s.d.). C’est dans ce contexte que l’idée de la PG Sindhi Library hébergée sur le site de la Fondation Sanchaya est née (Parmanand Ghanshyamdas Sindhi Library 2023). Les livres sur le site Web proviennent de la collection privée d'un lecteur enthousiaste qui a enseigné les mathématiques pour gagner sa vie mais aimait les livres sindhi et a continué à soutenir la littérature et la langue en achetant des livres. La bibliothèque porte son nom – Parmanand Ghanshyamdas.
+
+Dans ce contexte de la situation du sindhi en Inde, on trouvera ci-après des réflexions sur la manière dont l'archive invite et stimule divers engagements avec les pratiques d'archivage en Asie du Sud, la théorie des archives en général et les pratiques d'archivage autour des langues minoritaires.
+
+## 2 Implications pour les projets d'archivage en Asie du Sud et issues de ces projets
+
+L'Asie du Sud abrite de nombreuses ethnies linguistiques. Elle devient donc une zone critique pour l'expérimentation en matière d'archivage, car les projets apprennent les uns des autres et s'alimentent mutuellement pour élaborer des stratégies de croissance. Une grande partie de cette diversité linguistique est susceptible de résonner avec la condition du Sud global, comme discuté ci-dessous. Mais plus immédiatement dans le cadre de la discussion sur l'Asie du Sud, on pourrait commencer par noter trois facteurs importants qui jouent un rôle énorme dans la conception de l'archive.
+
+La première est la question des systèmes d'écriture, faisant du sindhi un cas d'étude critique en grammatologie postcoloniale (Wadhwa 2023). Le sindhi a traditionnellement été écrit dans plusieurs systèmes d'écriture : Perso-Arabe (qui a été institutionnalisé par les Britanniques au 19e siècle), Devanagari (qui a été rétabli en Inde par la communauté hindoue après la Partition), Gurumukhi (un système d'écriture qu'il partage avec la langue pendjabi), Gujarati (en raison des liens que les langues gujarati et sindhi partagent avec la langue kutchi), et Latin (en raison de la dispersion de la communauté dans différentes parties du monde où ils n'ont accès qu'au système d'écriture latin).
+
+Afin de rester accessible, la bibliothèque PG Sindhi devait être accessible dans plus d'un système d'écriture. Les livres de l'archive n'ont pas été modifiés : les fichiers PDF sont dans le même système d'écriture que celui dans lequel ils ont été mis en ligne. Les métadonnées sur les éléments sont disponibles en trois scripts: devanagari, perso-arabe et romain. La description, cependant, est en anglais. La recherche de collaborateurs qui peuvent aider à la translittération des textes et permettre des annotations participatives se poursuit. Tous les systèmes d'écriture, à l'exception du Perso-Arabe, s'écrivent de gauche à droite. Il est impératif que les métadonnées du projet permettent une recherche ou une exploration conviviale pour le lecteur.
+
+La plateforme sur laquelle l'archive est construite est Omeka. Il faut être assez inventif en termes de conception de l'espace entre les différents descripteurs afin que l'information devienne lisible pour le visiteur du site web.
+
+Le deuxième facteur qui joue un rôle critique est la technologie. L'archiviste peut ne pas se rendre compte que le flux de travail nécessaire pour les langues écrites de droite à gauche nécessite un autre type de manipulation de l'arrière vers l'avant et de droite à gauche. Les PDF sur PG Sindhi Library ont été manuellement inversés de l'arrière vers l'avant parce que le document ne se déroulait pas correctement pour le lecteur. Cette étape du flux de travail m'a rappelé que, bien que les humanistes numériques soient conscients que la technologie numérique n'est pas compatible avec le passé et le futur, compte tenu de la rapidité avec laquelle les mises à niveau se produisent dans les formats de fichiers, les systèmes de stockage et les applications, ils doivent maintenant envisager la possibilité que la technologie numérique dont nous disposons n'est même pas compatible avec le présent. Les processus de numérisation des livres et de conversion en PDF ont dû être adaptés aux exigences de la langue sindhi. Mais la même chose peut ne pas frapper quelqu'un qui ne parle pas ou ne lit pas la langue.
+
+Le troisième facteur est l'utilisation de l'espace. Lorsque la bibliothèque privée de Parmanand Ghamshyamdas était partagée avec l'archiviste, les livres eux-mêmes n'étaient limités qu'à un autre espace personnel ou privé, c'est-à-dire de l'archiviste. Conformément à l'une des "thèses sur l'archive" publiées par Pad.ma (Padma 2015), l'esprit de l'archivage doit être conçu comme une pratique extérieure qui cherche à partager et à projeter plutôt que d'être traité comme quelque chose de protégé ou même isolé des échanges. Avec le partage de la bibliothèque dans l'espace numérique, il était possible pour l'archiviste de rendre les livres disponibles dans le domaine public.
+
+Cependant, pour œuvrer en faveur de la formation de communautés de lecteurs, l'archive, telle qu'elle existe aujourd'hui, a besoin d'une impulsion plus douce avec l'aide de séances ou de clubs de lecture où la lecture, la récitation, le storytelling, et des discussions impressionnistes du texte et de son style sont abordés. En effet, le lancement de l'archive en mai 2023 a également été l'occasion d'une séance de lecture de livres : les personnes présentes ne connaissaient pas toutes le sindhi. La lecture de l’archiviste et de quelques membres du public était entrecoupée d’une explication ou d’une traduction en hindi et en anglais.
+
+Une copie numérique discutée dans un espace de réunion en ligne et annotée numériquement sur le site Web des archives peut aider à surmonter les limites de l’espace physique. Ce pour quoi l'infrastructure physique n'a pu être d'aucun secours pourrait trouver des manifestations créatives dans l'espace numérique. Pour aspirer au cadrage d'une archive numérique par Mueller, PG Sindhi Library cherche à "devenir plus un dispositif de transmission et d'expérience que de préservation" tout en invitant la contribution des utilisateurs, élargissant ainsi le sens du partage dans les deux sens: partager avec la communauté les livres de la collection privée, mais aussi les inviter à partager les livres qu'ils ont, s'ils le souhaitent (Mueller 2017).
+
+Dans son livre récent Digital Codicology, Bridget Whearty (2023) plaide pour l'inclusion des apports des archivistes dans le processus de théorisation des textes et des jeux de données, car leur familiarité avec les textes et les contextes dans lesquels ils sont numérisés enrichit la compréhension qu'un théoricien a du texte. Comme elle le note, le travail critique d'archivage ne consiste pas à tourner mécaniquement des pages, car même la répétitivité produit un sentiment d'intimité avec le texte auquel un chercheur accédant à un texte comme produit fini n'a peut-être pas accès. Avec la bibliothèque PG Sindhi, cette archiviste suggère une autre nuance à la suggestion de Whearty et plaide pour que le travail d'archivage soit considéré comme une recherche en soi.
+
+La construction de la bibliothèque PG Sindhi a aidé l'archiviste à développer des études individuelles sur l'histoire ancienne de la littérature sindhi en Inde et sur l'histoire des débats autour de l'écriture sindhi en Inde, entre autres thèmes. Travailler avec des archives a soulevé de nombreuses préoccupations thématiques qui se sont facilement prêtées à être formulées comme des questions de recherche. Pour la recherche dans le Sud global, cette différence est d'une grande importance : un chercheur ne peut pas se permettre d'aller à l'archive en quête de réponses à des questions tout le temps ; il faut aussi créer des archives et ensuite laisser émerger des questions à partir d'elles. Dans la première approche, l'archive est la source ou la réponse. Dans cette dernière approche, l'archive est une fin à d'autres fins. La première situation se prête très facilement à certains types de silences parce que les archives ne peuvent pas être tenues responsables de la génération de réponses. Cependant, elles peuvent être explorées comme différentes façons de formuler des questions en organisant les fichiers et les éléments différemment. Pour PG Sindhi Library, ce qui a commencé comme un assortiment de livres est devenu un bon échantillon de recherche sur l’histoire du livre et l’histoire de l’entrepreneuriat, compte tenu de la richesse des informations que les archives fournissent sur ces facettes de la culture sindhi et de l’histoire de la communauté au cours des premières années après la partition.
+
+Pour éviter de confondre ces approches avec les approches curatoriales, il faut noter que l'argument présenté ici concerne la curation (et donc la praxis) elle-même en tant que théorie. Dans cette approche, la curation n'est pas une note introductive sur les thèmes, mais un engagement à explorer le thème dans son intégralité. Par exemple, avec l'étude plus approfondie prévue de la publicité que contiennent les livres et les magazines de la collection, une archive se multiplie en plusieurs archives. Les livres parlent de la scène éditoriale et de la scène entrepreneuriale dans la publicité qu’ils contiennent. Ainsi, l'archive s'adresse aux sensibilités littéraires et également à la recherche sociologique. Dans le domaine des études sud-asiatiques, la convergence de multiples perspectives pour la recherche (en plus d'être utile aux lecteurs non universitaires) est une opportunité de poser des questions ancrées aux institutions et aux pratiques.
+
+Particulièrement enrichissant dans la création de l'archive était l'exercice de création de catégories pour donner un sens aux textes et les identifier comme sous-collections. Par exemple, il y avait des textes qui correspondaient à la fois à la fiction et à la traduction. Les magazines auraient facilement pu correspondre à la poésie ainsi qu'à la fiction et à la nouvelle, mais ont finalement été laissés tels quels en tant que magazines car ceux-ci méritaient également d'avoir une identité propre.
+
+## 4 Faire face aux défis des langues minoritaires
+
+Les personnes qui se sont portées volontaires pour aider à la mise en place de la bibliothèque PG Sindhi ne venaient pas de la communauté Sindhi. En effet, la majeure partie du travail a été réalisée dans le sud de l’Inde, une région où l’on n’entend même pas parler des Sindhis en tant que communauté ou du sindhi en tant que langue. Alors qu'une équipe de personnes qui travaillent avec des livres en langue kannada a numérisé les livres, l'associé qui a travaillé intensivement sur le site Web était familier avec le télougou et l'anglais, mais pas le sindhi. L’équipe qui a aidé à enregistrer les métadonnées telles que l’auteur et le titre des livres était familière avec le gurmukhi/punjabi mais connaissait aussi le sindhi via l’ourdou. Leur travail a été reconnu sur le site Web dans un esprit d’adhésion à l’éthique de l’archivage (Murray 2017). Parce qu’ils ont compris les défis auxquels les langues indiennes sont confrontées en matière de création et de maintenance des ressources numériques, ils ont fait de leur mieux. En ce sens, la bibliothèque PG Sindhi est un cas typique de travail avec des ressources limitées plutôt que de poursuivre l'objectif d'exactitude et de richesse fonctionnelle (telle que l'annotation ou la transcription).
+
+Lors du processus de numérisation et de classement, certains livres qui n'avaient pas de couverture se sont mélangés à d'autres livres et ont été numérisés comme un seul élément. Certaines pages qui se sont détachées traînent encore comme des documents en vrac comme des pièces mystérieuses. Beaucoup d'éléments dans l'archive tombent dans la catégorie "inconnu" parce que les pages de couverture de ces livres sont perdues. Cet élément inconnu peut faire partie d'un genre riche spécifique à cette tradition littéraire ou être symbolique de quelque chose partagé par de nombreuses langues. Mais il peut ne pas y avoir de moyen de le savoir à moins qu'un lecteur familier ne découvre l'élément et soit disposé à partager quelque chose à son sujet.
+
+Les défis de l'orthographe des métadonnées dans l'archive tournent autour de la découvrabilité par les moteurs de recherche. Ce que les autres utilisateurs peuvent rechercher peut ne pas être fortement connecté aux pages individuelles des éléments dans les archives. Le type de métriques qui doivent être définies pour déterminer l'utilisation de PG Sindhi Library a été une décision très délicate à prendre pour l'archiviste et les bienfaiteurs du projet. Certains experts ont suggéré que l'accès devrait être lié à une fonction de connexion afin que l'administrateur puisse suivre les détails des utilisateurs et des visites. Cela pourrait aider à atteindre les utilisateurs pour la prochaine phase d'ouverture de l'archive aux annotations des lecteurs. Ce sont des questions fondamentales pour la croissance et l'engagement de l'archive et qui devront être abordées bientôt. Cependant, la poursuite de ces étapes, pour ainsi dire, exige un sens de la prudence: l’archive ne doit pas devenir quelque chose de technique (au sens de se laisser submerger par la technologie et par la technicité que les documents officiels ont tendance à avoir). Au contraire, de telles archives qui s’appuient sur des dossiers personnels pourraient être mieux laissées comme archives personnelles, non officielles et non techniques pour conserver une ouverture à quiconque est assez curieux pour comprendre ce qui n’est pas couvert par les archives officielles et mérite un espace pour leur «volonté d’archiver» que l’État (colonial) assume habituellement (Thirumal et Kommaraju 2018). L'état de la langue et de la littérature sindhi pourrait se révéler différemment dans les archives de l'industrie de l'édition ou dans les archives institutionnelles telles que celles disponibles auprès de la Sahitya Akademi, l'une des premières institutions à soutenir la cause de la langue sindhi en Inde. Les archives nationales, étatiques et institutionnelles ont traditionnellement été caractérisées par des questions de gouvernance (Prasad 1978, Gautam 2013) dont une archive comme la PG Sindhi Library peut peut-être se permettre de rester à l’écart. En un sens, c'est « anarchival » (Furlus et Giannetti 2014) que Wolfgang Ernst (2004, 2016) invoque avec toutes les contraintes d'une archive officielle comme une mémoire en lecture seule qui existe, sans plus, et avec laquelle on ne peut pas expérimenter.
+
+L'envers de la médaille est qu'une archive considérée comme personnelle peut ne recevoir aucun financement pour son développement, une source constante de conflits au sein des institutions étatiques (Seeger & Chaudhuri 2004) et également prise dans les débats autour de la nature nationale et post-nationale des pratiques contemporaines d'archivage (Rosenzweig 2003). Cependant, elle peut recevoir un soutien communautaire de la part de plus grandes organisations d'archivage. La bibliothèque PG Sindhi est hébergée sur le site de la Sanchaya Foundation qui travaille sur les livres et l'édition dans plusieurs langues indiennes (Sanchaya 2010). Les défis et les moyens possibles de les relever, tels que mis en avant par Grace Koch (2004), résonnent encore avec de telles archives et leur intensité se trouve démultipliée. Par exemple, en ce qui concerne les questions de droit d'auteur que Koch mentionne, il convient de noter que si les éditeurs des livres de la bibliothèque PG Sindhi n'existent plus, les successeurs de certains auteurs qui ont créé des sites web pour les auteurs individuels, peuvent s'opposer à la mise en ligne des livres de leurs ancêtres sur l'archive. L'archive personnelle que constitue la bibliothèque PG Sindhi, au sens d'un document qui a été collecté et lu par un Sindhi, pourrait, si la question de l'atteinte au droit d'auteur était soulevée, être considérée comme une plateforme construite à partir des créations d'autres personnes. Une question encore plus vaste est la suivante : cette archive serait-elle considérée comme partageant l'éthique d'une bibliothèque, une institution qui a toujours été mal financée et ignorée même dans le cadre de l'étude de la bibliothéconomie (Bhatt 2009), ou confondue avec le piratage ?
+
+Les implications les plus importantes d'une telle archive pour le processus d'archivage dans les langues minoritaires sont l'expérimentation de la forme d'archivage. C’est-à-dire, située en tant qu’archives personnelles (en relation avec les archives d’État qui, à leur tour, sont enracinées dans les pratiques coloniales d’archivage), PG Sindhi Library se tourne vers les histoires personnelles comme sources de mémoire, une idée éloquemment théorisée par Zimu-Biyela (2022), Ngoepe (2019) et Harris (2011). Les communautés et autres sources qui n'ont conventionnellement pas été au centre des sources de création de mémoire trouvent ici leur place. Comme mentionné ci-dessus, ce que la bibliothèque PG Sindhi révèle sur ce qui a été aimé et acheté comme lecture de loisir en sindhi n'est pas facilement disponible dans les archives de Sahitya Akademi.
+
+## 5 Conclusion
+
+Un livre à la fois, apprécié par un gentleman sindhi qui voulait lire tout ce qui était actuellement publié, est devenu une collection distincte. De même, un livre à la fois était aussi la manière dont cette archiviste a commencé son parcours de lecture du sindhi écrit en système d'écriture perso-arabe. L'archive, aussi longtemps qu'elle est vivante, est une ressource précieuse qui pourrait me conduire au projet réel de trouver des lecteurs de Sindhi. En tant que moyen d'utiliser des artefacts personnels pour se connecter à l'histoire communautaire, elle pourrait servir de modèle à améliorer et à partager davantage.
+
+## Remerciements
+
+L'autrice remercie les évaluateurs anonymes pour le temps et les commentaires qu'ils ont consacrés à cet article.
+
+## Notes
+
+3 Synergie entre archivage et théorie
+
+## Références
+
+Ajwani, LH 1962, 'Post-Partition Sindhi Literature', Indian Literature, vol. 5, no. 2, pp.39-41. http://www.jstor.org/stable/23329448
+
+Bhatt, RK 2009, 'Academic libraries in India: a historical study', International Conference on Academic Libraries, Delhi University, Delhi, 5-8 October.
+
+Bhavnani, N 2014, The Making of Exile: Sindhi Hindus and the Partition of India, Tranquebar Press, New Delhi.
+
+Bhavnani, N 2016, 'Unwanted refugees: Sindhi Hindus in India and Muhajirs in Sindh', South Asia: Journal of South Asian Studies, vol. 39, no. 4, pp.790-804.
+
+Daswani, C 1989, 'Multilingualism and language decay: the case of Indian Sindhi', International Journal of the Sociology of Language, vol. 1989, no. 74, pp.55-60.
+
+Ernst, W 2004, 'The archive as metaphor: From archival space to archival time', Nimio, vol. 5, pp.46-53.
+
+Ernst, W 2016, 'Radically de-historicising the Archive: Decolonising archival memory from the supremacy of historical discourse', Decolonising Archives. L'Internationale Online, pp.9-16.
+
+Furlus, E and Giannetti, C (eds) 2014, 'AnArchive(s), A Minimal Encyclopedia on Archaeology of the Arts and Media, Edith-RussHaus für Medienkunst, Oldenburg.
+
+Gehani, M n.d, 'Sindhi literature – A glance', Sindhi Sangat, viewed 4 July 2023, https://www.sahapedia.org/post-partition-sindhi-literature-india-historical-overview
+
+Gautam, M 2013, 'History of archives and archival sciences from 1950 onwards based on Indian practices', Atlanti, vol. 23, no. 13, pp.135-147.
+
+Harris, V 2011, 'Jacques Derrida meets Nelson Mandela: Archival ethics at the endgame', Archival Science, vol. 11, no. 1-2, pp.113-124.
+
+Koch, G 2004, 'Challenges to a small ethnographic archive', in Seeger, A and S. Chaudhuri, S. (eds) Archives for the Future: Global Perspectives on Audiovisual Archives in the 21st Century. Calcutta: Seagull Books.
+
+Kothari, R 2004 'Sindhis: Hardening of identities after partition', Economic & Political Weekly, vol. 39, no. 35, pp. 3885-8.
+
+Kothari, R. & Thadani, J 2016, 'Sindhi Sikhs in India: The missing people', South Asia: Journal of South Asian Studies, vol. 39, no. 4, pp. 873-90.
+
+Müller, K 2017, 'Between lived and archived memory: How digital archives can tell history', Digithum, vol. 19, pp.11-18.
+
+Murray, PR 2017, 'Writing new Sastras: Notes towards building an Indian feminist archive', New Feminisms in South Asian Social Media, Film, and Literature, Routledge, London, pp. 105-117.
+
+Ngoepe, M 2019, 'Archives without archives: a window of opportunity to build inclusive archive in South Africa', Journal of the South African Society of Archivists, vol. 52, pp.149-166.
+
+Padma 2015, '10 theses on the archive', in Anthony, D (ed) Dissonant Archives: Contemporary Visual Culture and Contested Narratives in the Middle East. London; I.B. Tauris, pp. 352-363.
+
+Prasad, SD 1978, 'Archives in India', Archivaria, pp.52-60.
+
+Parmanand Ghanshyamdas Sindhi Library 2023, viewed 4 July 2023, https://pgsindhi-library.sanchaya.net
+
+Rosenzweig, R 2003, 'Scarcity or abundance? Preserving the past in a digital era', The American Historical Review, vol. 108, no. 3, pp.735-762.
+
+Sanchaya 2010, viewed 7 August 2023, https://sanchaya.org/?lang=en
+
+Sarangi, A (ed.) 2010, Languages and Politics in India. New Delhi, Oxford India Paperbacks.
+
+Seeger, A & Chaudhuri, C 2004, 'Appendix B, The First Debate: Archivists vs Administrators' in Archives for the Future: Global Perspectives on Audio Visual Archives, Calcutta, Seagull Press.
+
+Shree A. J. Uttam: Sindhi Writer n.d, 'Shree A. J. Uttam: Sindhi Writer', viewed 4 August 2023, http://www.ajuttam.com/
+
+Thirumal, P and Komarraju, SA 2018, 'Listening to the sonorous: Digital archiving as political practice', SummerHill: IIAS Review, vol. 22, pp.1-10.
+
+Wadhwa, S 2023, 'The question of script for Sindhi in India: Reflections on postcolonial grammatology' Interventions, https://www.tandfonline.com/doi/full/10.1080/1369801X.2023.2252786
+
+Whearty, B 2022, Digital Codicology: Medieval Books and Modern Labor, California, Stanford University Press.
+
+Zimu-Biyela, AN 2022, 'Taking stock of oral history archives in a village in KwaZulu-Natal province, South Africa: Are preservation and publishing feasible?. HTS Teologiese Studies/Theological Studies', vol. 78, no. 3, p.7438.
+
+Zamindar, VF 2007, The Long Partition and the Making of Modern Asia: Refugees, Boundaries, Histories, New York, Columbia University Press.

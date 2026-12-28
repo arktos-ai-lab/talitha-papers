@@ -1,0 +1,207 @@
+{
+ "id": "2021.jdhasa.3863",
+ "title": "Finding topic boundaries in literary text",
+ "authors": [
+  "Nuette Heyns",
+  "Menno van Zaanen"
+ ],
+ "year": 2021,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 3 No. 01 (2021): Proceedings of the International Conference of the Digital",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/3863",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "W4214810534",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [
+  {
+   "id": "W1502957213",
+   "doi": "10.18653/v1/d16-1",
+   "title": "Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing",
+   "year": 2016,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1600006923",
+   "doi": "",
+   "title": "Proceedings of the 26th Annual International Conference on Machine Learning",
+   "year": 2009,
+   "first_author": "Andrea Danyluk",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1880262756",
+   "doi": "10.5555/944919.944937",
+   "title": "Latent dirichlet allocation",
+   "year": 2003,
+   "first_author": "David M. Blei",
+   "venue": "Journal of Machine Learning Research",
+   "internal_id": ""
+  },
+  {
+   "id": "W1981276685",
+   "doi": "10.1016/s0925-2312(97)90018-7",
+   "title": "Advances in neural information processing systems 7",
+   "year": 1997,
+   "first_author": "Krzysztof J. Cios",
+   "venue": "Neurocomputing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2144100511",
+   "doi": "10.1145/1553374.1553515",
+   "title": "Evaluation methods for topic models",
+   "year": 2009,
+   "first_author": "Hanna Wallach",
+   "venue": "International Conference on Machine Learning",
+   "internal_id": ""
+  },
+  {
+   "id": "W2151373442",
+   "doi": "10.7551/mitpress/1120.003.0082",
+   "title": "Latent Dirichlet Allocation",
+   "year": 2002,
+   "first_author": "David M. Blei",
+   "venue": "The MIT Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2155330039",
+   "doi": "10.18653/v1/d13-1068",
+   "title": "Optimized Event Storyline Generation based on Mixture-Event-Aspect Model",
+   "year": 2013,
+   "first_author": "Lifu Huang",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2159426623",
+   "doi": "",
+   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+   "year": 2009,
+   "first_author": "Jonathan Chang",
+   "venue": "neural information processing systems",
+   "internal_id": ""
+  },
+  {
+   "id": "W2318445408",
+   "doi": "10.2307/3683912",
+   "title": "Narrative Discourse: An Essay in Method",
+   "year": 1980,
+   "first_author": "Steven R. Ungar",
+   "venue": "SubStance",
+   "internal_id": ""
+  },
+  {
+   "id": "W2559252370",
+   "doi": "10.1109/dsaa36678.2015",
+   "title": "2015 IEEE International Conference on Data Science and Advanced Analytics (DSAA)",
+   "year": 2015,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2574926767",
+   "doi": "",
+   "title": "Unsupervised storyline extraction from news articles",
+   "year": 2016,
+   "first_author": "Deyu Zhou",
+   "venue": "Aston Publications Explorer (Aston University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2782303220",
+   "doi": "10.1109/dsaa.2017.61",
+   "title": "Full-Text or Abstract? Examining Topic Coherence Scores Using Latent Dirichlet Allocation",
+   "year": 2017,
+   "first_author": "Shaheen Syed",
+   "venue": "IEEE International Conference on Data Science and Advanced Analytics (DSAA)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2882319491",
+   "doi": "10.1080/00437956.1954.11659520",
+   "title": "Distributional Structure",
+   "year": 1954,
+   "first_author": "Zellig Sabbettai Harris",
+   "venue": "WORD",
+   "internal_id": ""
+  },
+  {
+   "id": "W2920277907",
+   "doi": "10.1007/978-94-009-8467-7_1",
+   "title": "Distributional Structure",
+   "year": 1981,
+   "first_author": "Zellig Sabbettai Harris",
+   "venue": "Springer eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W3003542780",
+   "doi": "10.63744/3azubzhryxdx",
+   "title": "Manual Annotation of Unsupervised Models: Close and Distant Reading of Politics on Reddit",
+   "year": 2019,
+   "first_author": "Christoph Aurnhammer",
+   "venue": "Digital humanities quarterly",
+   "internal_id": ""
+  },
+  {
+   "id": "W3006112430",
+   "doi": "10.1007/s11135-020-00976-w",
+   "title": "Topic modeling, long texts and the best number of topics. Some Problems and solutions",
+   "year": 2020,
+   "first_author": "Stefano Sbalchiero",
+   "venue": "Quality & Quantity",
+   "internal_id": ""
+  },
+  {
+   "id": "W3151922143",
+   "doi": "",
+   "title": "2012 IEEE Conference on Computer Vision and Pattern Recognition",
+   "year": 2012,
+   "first_author": "Claudia Loy",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4241562394",
+   "doi": "10.1109/cvprw.2009.5206492",
+   "title": "Understanding videos, constructing plots learning a visually grounded storyline model from annotated videos",
+   "year": 2009,
+   "first_author": "A. Gupta",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "internal_id": ""
+  },
+  {
+   "id": "W7058438769",
+   "doi": "",
+   "title": "Narrative discourse an essay in method",
+   "year": 1983,
+   "first_author": "Gérard Genette",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 2,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2021.jdhasa.3863/",
+  "fr": "https://talithapapers.com/fr/papers/2021.jdhasa.3863/",
+  "sw": "https://talithapapers.com/sw/papers/2021.jdhasa.3863/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

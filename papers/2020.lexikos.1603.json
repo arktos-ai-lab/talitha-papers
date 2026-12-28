@@ -1,0 +1,297 @@
+{
+ "id": "2020.lexikos.1603",
+ "title": "Exploring the Documentation and Preservation of African Indigenous Knowledge in a Digital Lexical Database",
+ "authors": [
+  "Sonja E. Bosch",
+  "Marissa Griesel"
+ ],
+ "year": 2020,
+ "venue": "Lexikos, Vol. 30 (2020)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1603",
+ "doi": "10.5788/30-1-1603",
+ "arxiv_id": "",
+ "openalex_id": "W3096806199",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W7091809",
+   "doi": "10.63317/52hnd3g7yuyi",
+   "title": "Base Concepts in the African Languages Compared to Upper Ontologies and the WordNet Top Ontology",
+   "year": 2010,
+   "first_author": "Winston N. Anderson",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W94301737",
+   "doi": "10.63317/4nbucufyfu6s",
+   "title": "PolNet — Polish WordNet: Data and Tools",
+   "year": 2010,
+   "first_author": "Zygmunt Vetulani",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1974798672",
+   "doi": "10.2307/410097",
+   "title": "Zulu-English Dictionary",
+   "year": 1949,
+   "first_author": "Eugene A. Nida",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2035342009",
+   "doi": "10.1093/ijl/ecu018",
+   "title": "Large-scale Lexicography in the Digital Age",
+   "year": 2014,
+   "first_author": "Christiane Fellbaum",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2036648963",
+   "doi": "10.4102/lit.v29i1.105",
+   "title": "Ontwikkeling van ’n Afrikaanse woordnet: metodologie en integrasie",
+   "year": 2008,
+   "first_author": "Gideon Jozua Kotzé",
+   "venue": "Literator",
+   "internal_id": ""
+  },
+  {
+   "id": "W2038721957",
+   "doi": "10.2307/417141",
+   "title": "WordNet: An electronic lexical database . Ed. by Christiane Fellbaum. Cambridge, MA: MIT Press, 1998. Pp. xxii, 423.",
+   "year": 2000,
+   "first_author": "Adam Kilgarriff",
+   "venue": "Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W2081580037",
+   "doi": "10.1145/219717.219748",
+   "title": "WordNet: a lexical database for English",
+   "year": 1995,
+   "first_author": "George Armitage Miller",
+   "venue": "Communications of the ACM",
+   "internal_id": ""
+  },
+  {
+   "id": "W2085981754",
+   "doi": "10.7553/68-2-744",
+   "title": "Information access in indigenous languages : a case study in Zulu",
+   "year": 2013,
+   "first_author": "Erica Cosijn",
+   "venue": "South African Journal of Libraries and Information Science",
+   "internal_id": ""
+  },
+  {
+   "id": "W2166838649",
+   "doi": "10.63317/4ejh98hk6235",
+   "title": "Boot-Strapping a WordNet Using Multiple Existing WordNets",
+   "year": 2008,
+   "first_author": "Francis Bond",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2252098017",
+   "doi": "10.18653/v1/w14-0116",
+   "title": "Non-Lexicalized Concepts in Wordnets: A Case Study of English and Hungarian",
+   "year": 2014,
+   "first_author": "Veronika Vincze",
+   "venue": "Global WordNet Conference (GWC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2476559764",
+   "doi": "10.1515/9783110238136",
+   "title": "Dictionaries. An International Encyclopedia of Lexicography: Supplementary Volume: Recent Developments with Focus on Electronic and Computational Lexicography",
+   "year": 2013,
+   "first_author": "Piek T. J. M. Vossen",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2595732738",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597943365",
+   "doi": "10.4102/lit.v38i1.1351",
+   "title": "Strategies for building wordnets for under-resourced languages: The case of African languages",
+   "year": 2017,
+   "first_author": "Sonja E. Bosch",
+   "venue": "Literator",
+   "internal_id": ""
+  },
+  {
+   "id": "W2805293870",
+   "doi": "10.63317/4qoznsbmtcwi",
+   "title": "A Survey on Automatically-Constructed WordNets and their Evaluation: Lexical and Word Embedding-based Approaches",
+   "year": 2018,
+   "first_author": "Steven Neale",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2899827922",
+   "doi": "10.1145/3278681.3278716",
+   "title": "Human language technology audit 2018: analysing the development trends in resource availability in all South African languages",
+   "year": 2018,
+   "first_author": "Carmen Moors",
+   "venue": "South African Institute of Computer Scientists and Information Technologists",
+   "internal_id": ""
+  },
+  {
+   "id": "W3031327448",
+   "doi": "10.5281/zenodo.3886951",
+   "title": "Adding Pronunciation Information to Wordnets",
+   "year": 2020,
+   "first_author": "Thierry Declerck",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3031989412",
+   "doi": "",
+   "title": "Identification of Indigenous Knowledge Concepts through Semantic Networks, Spelling Tools and Word Embeddings.",
+   "year": 2020,
+   "first_author": "Renato Rocha Souza",
+   "venue": "Language Resources and Evaluation",
+   "internal_id": ""
+  },
+  {
+   "id": "W3035085802",
+   "doi": "10.18653/v1/2016.gwc-1.59",
+   "title": "Toward a truly multilingual GlobalWordnet Grid",
+   "year": 2016,
+   "first_author": "Piek T. J. M. Vossen",
+   "venue": "Global WordNet Conference (GWC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3088594455",
+   "doi": "",
+   "title": "Navigating Challenges of Multilingual Resource Development for Under-Resourced Languages: The Case of the African Wordnet Project",
+   "year": 2020,
+   "first_author": "Marissa Griesel",
+   "venue": "",
+   "internal_id": "2020.rail-1.8"
+  },
+  {
+   "id": "W3089100606",
+   "doi": "",
+   "title": "Usability and Accessibility of Bantu Language Dictionaries in the Digital Age: Mobile Access in an Open Environment",
+   "year": 2020,
+   "first_author": "Thomas Eckart",
+   "venue": "",
+   "internal_id": "2020.rail-1.2"
+  },
+  {
+   "id": "W3158116754",
+   "doi": "10.18653/v1/2019.gwc-1.24",
+   "title": "Thinking globally, acting locally – Progress in the African Wordnet Project",
+   "year": 2019,
+   "first_author": "Marissa Griesel",
+   "venue": "Global WordNet Conference (GWC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3159095883",
+   "doi": "10.18653/v1/2018.gwc-1.22",
+   "title": "WordnetLoom – a Multilingual Wordnet Editing System Focused on Graph-based Presentation",
+   "year": 2018,
+   "first_author": "Tomasz Naskręt",
+   "venue": "Global WordNet Conference (GWC)",
+   "internal_id": ""
+  },
+  {
+   "id": "W3216468474",
+   "doi": "10.5281/zenodo.4382319",
+   "title": "English WordNet: A new open-source WordNet for English",
+   "year": 2020,
+   "first_author": "John Philip McCrae",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4235505822",
+   "doi": "10.7551/mitpress/7287.001.0001",
+   "title": "WordNet: An Electronic Lexical Database",
+   "year": 1998,
+   "first_author": "Christiane Fellbaum",
+   "venue": "The MIT Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4386506836",
+   "doi": "10.1515/9781474471459-050",
+   "title": "5.7 The WORDNET lexical database of English",
+   "year": 2019,
+   "first_author": "Vincent B. Y. Ooi",
+   "venue": "Edinburgh University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4391156274",
+   "doi": "",
+   "title": "Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)",
+   "year": 2018,
+   "first_author": "Joseph Mariani",
+   "venue": "HAL",
+   "internal_id": ""
+  },
+  {
+   "id": "W6635237019",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7095106823",
+   "doi": "",
+   "title": "BalkaNet: Aims, Methods, Results and Perspectives. A General Overview",
+   "year": null,
+   "first_author": "D. Tufis",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7099000475",
+   "doi": "",
+   "title": "S.: Hebrew WordNet: a test case of aligning lexical databases across languages",
+   "year": null,
+   "first_author": "Noam Ordan",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 10,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2020.lexikos.1603/",
+  "fr": "https://talithapapers.com/fr/papers/2020.lexikos.1603/",
+  "sw": "https://talithapapers.com/sw/papers/2020.lexikos.1603/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

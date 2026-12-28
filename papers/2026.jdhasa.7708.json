@@ -1,0 +1,43 @@
+{
+ "id": "2026.jdhasa.7708",
+ "title": "Interpreting isiZulu Idioms with Large Language Models: A Comparative Study of Zero-Shot Prompting, Retrieval-Augmented Generation, and Supervised Fine-Tuning",
+ "authors": [
+  "Nontokozo Buhle Ntandoyenkosi Manukuza",
+  "Vukosi Marivate",
+  "Joseph Sefara",
+  "Kwanele R",
+  "Sthembiso Mkhwanazi"
+ ],
+ "year": 2026,
+ "venue": "Journal of the Digital Humanities Association of Southern Africa, Vol. 7 No. 2 (2026): DHASA2026 Selected Papers",
+ "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/7708",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-sa-4.0",
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2026.jdhasa.7708/",
+  "fr": "https://talithapapers.com/fr/papers/2026.jdhasa.7708/",
+  "sw": "https://talithapapers.com/sw/papers/2026.jdhasa.7708/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

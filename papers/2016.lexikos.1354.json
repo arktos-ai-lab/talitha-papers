@@ -1,0 +1,184 @@
+{
+ "id": "2016.lexikos.1354",
+ "title": "Lemmatisation of Fixed Expressions: The Case of Proverbs in Northern Sotho",
+ "authors": [
+  "I.M. Kosch"
+ ],
+ "year": 2016,
+ "venue": "Lexikos, Vol. 26 (2016)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1354",
+ "doi": "10.5788/26-1-1354",
+ "arxiv_id": "",
+ "openalex_id": "W2551749370",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W582963193",
+   "doi": "",
+   "title": "Shuters new Sepedi dictionary : English-Sepedi (Northern Sotho), Sepedi (Northern Sotho)-English",
+   "year": 1996,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Shuter & Shooter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W631547091",
+   "doi": "",
+   "title": "Pukuntšu ye kgolo ya sesotho sa leboa : sesotho sa leboa seburu/seisimane = Groot Noord-Sotho-woordeboek : Noord-Sotho Afrikaans/Engels = Comprehensive Northern Sotho dictionary : Northern Sotho Afrikaans/English",
+   "year": 1975,
+   "first_author": "D. Ziervogel",
+   "venue": "J.L. van Schaik eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1607950955",
+   "doi": "",
+   "title": "Popular Northern Sotho Dictionary: N. Sotho-English English-N. Sotho",
+   "year": 1976,
+   "first_author": "T. J. Kriel",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2025374880",
+   "doi": "10.5788/13-0-727",
+   "title": "The Lexicographic Treatment of Sublexical and Multilexical Items in a Northern Sotho Monolingual Dictionary: A Challenge for Lexicographers",
+   "year": 2011,
+   "first_author": "Motlokwe Clifford Mphahlele",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2028807822",
+   "doi": "10.1353/dic.1991.0003",
+   "title": "Toward a Lexicon-based Lexicography",
+   "year": 1991,
+   "first_author": "Rufus H. Gouws",
+   "venue": "Dictionaries",
+   "internal_id": ""
+  },
+  {
+   "id": "W2029762301",
+   "doi": "10.2989/02572117.2013.793940",
+   "title": "The language factor in the development of Africa: A case for the compilation of specialised dictionaries in indigenous African languages",
+   "year": 2013,
+   "first_author": "Emmanuel Chabata",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2041918684",
+   "doi": "10.5788/17-0-1179",
+   "title": "The User Perspective in Lexicography: The Lemmatisation of Fixed Expressions in Duramazwi Guru reChiShona",
+   "year": 2011,
+   "first_author": "Nomalanga Mpofu",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2325142337",
+   "doi": "10.2989/sajal.2012.32.2.14.1151",
+   "title": "An intertextual and interdiscursive analysis of contemporary thinking about womanhood in Mokitimi's (1997) The Voice of the People: Proverbs of the Basotho",
+   "year": 2012,
+   "first_author": "Andrew Tichaenzana Manyawu",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2495827062",
+   "doi": "10.18820/9781919980911",
+   "title": "Principles and Practice of South African Lexicography",
+   "year": 2010,
+   "first_author": "Rufus H. Gouws",
+   "venue": "African Sun Media eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2576779347",
+   "doi": "",
+   "title": "Proceedings of the XIV Euralex International Congress",
+   "year": 2010,
+   "first_author": "A. Dykstra",
+   "venue": "Data Archiving and Networked Services (DANS)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597970873",
+   "doi": "",
+   "title": "A Semantic and Lexical-Based Approach to the Lemmatisation of Idioms in Bilingual Italian-English Dictionaries",
+   "year": 2010,
+   "first_author": "Chris Mulhall",
+   "venue": "Proceedings of the 14th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2983388563",
+   "doi": "",
+   "title": "Phraseologie und Lexikografie: Phraseologismen in ein- und zweisprachigen Wörterbüchern mit Deutsch",
+   "year": 2011,
+   "first_author": "Jarmo Korhonen",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W4240213347",
+   "doi": "10.4314/lex.v13i1.51385",
+   "title": "The lexicographic treatment of sublexical and multilexical items in a northern Sotho monolingual dictionary: a challenge for lexicographers",
+   "year": 2010,
+   "first_author": "Motlokwe Clifford Mphahlele",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4251045392",
+   "doi": "10.4314/lex.v17i1.51556",
+   "title": "The User Perspective in Lexicography: The Lemmatisation of Fixed Expressions in \"Duramazwi Guru reChiShona\"",
+   "year": 2010,
+   "first_author": "N Mpofu",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W6987095552",
+   "doi": "",
+   "title": "1 Semantics and the lemmatisation of idiomatic expressions: an analysis of Bilingual Italian-English Dictionaries",
+   "year": 2007,
+   "first_author": "Chris Mulhall",
+   "venue": "SETU Waterford Libraries - Open Access Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W6987168888",
+   "doi": "",
+   "title": "Sepedi (Northern Sotho) proverbs",
+   "year": 2004,
+   "first_author": "Nape'a Motana",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 8,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2016.lexikos.1354/",
+  "fr": "https://talithapapers.com/fr/papers/2016.lexikos.1354/",
+  "sw": "https://talithapapers.com/sw/papers/2016.lexikos.1354/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -229,4 +229,4 @@
 | p12-01.png | p12-01.png |
 | Table 2: Per-class F1 scores and prediction distributions. | Tableau 2 : Scores F1 par classe et distributions de prédiction. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

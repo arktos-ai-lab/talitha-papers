@@ -1,0 +1,365 @@
+{
+ "id": "2018.lexikos.1457",
+ "title": "Corpus-driven Bantu Lexicography Part 1: Organic Corpus Building for Lusoga",
+ "authors": [
+  "Gilles-Maurice de Schryver",
+  "Minah Nabirye"
+ ],
+ "year": 2018,
+ "venue": "Lexikos, Vol. 28 (2018)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1457",
+ "doi": "10.5788/28-1-1457",
+ "arxiv_id": "",
+ "openalex_id": "W2903911015",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "xog",
+   "name": "Soga"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W68441731",
+   "doi": "10.1515/9780748628889-004",
+   "title": "2 The British National Corpus",
+   "year": 2020,
+   "first_author": "Guy Aston",
+   "venue": "Edinburgh University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W630490129",
+   "doi": "",
+   "title": "Towards a reconstructed past : historical texts from Busoga, Uganda",
+   "year": 1985,
+   "first_author": "Doron Cohen",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1440581344",
+   "doi": "10.1016/j.sbspro.2015.07.464",
+   "title": "The Making of Lingala Corpus: An Under-resourced Language and the Internet",
+   "year": 2015,
+   "first_author": "Bienvenu Sene Mongaba",
+   "venue": "Procedia - Social and Behavioral Sciences",
+   "internal_id": ""
+  },
+  {
+   "id": "W1527535637",
+   "doi": "10.53228/njas.v11i2.360",
+   "title": "Web for/as corpus: a perspective for the African languages",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1551734246",
+   "doi": "10.2307/197559",
+   "title": "The Uganda Protectorate. An Attempt to Give Some Description of the Physical Geography, Botany, Zoology, Anthropology, Languages, and History of the Territories under British Protection in East Central Africa between the Congo Free State and the Rift Valley, and between the First Degree of South Latitude and the Fifth Degree of North Latitude",
+   "year": 1903,
+   "first_author": "Harry Johnston",
+   "venue": "Bulletin of the American Geographical Society",
+   "internal_id": ""
+  },
+  {
+   "id": "W1565941978",
+   "doi": "10.5282/journalipp/393",
+   "title": "Endangered languages with millions of speakers: Focus on Quechua in Peru",
+   "year": 2014,
+   "first_author": "Willem F. H. Adelaar",
+   "venue": "Leiden Repository (Leiden University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W1572136706",
+   "doi": "",
+   "title": "The compilation of electronic corpora, with special reference to the African Languages",
+   "year": 2000,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1976324062",
+   "doi": "10.5788/21-1-40",
+   "title": "From Corpus to Dictionary: A Hybrid Prescriptive, Descriptive and Proscriptive Undertaking",
+   "year": 2012,
+   "first_author": "Minah Nabirye",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2074952134",
+   "doi": "10.1093/llc/7.1.1",
+   "title": "Corpus Design Criteria",
+   "year": 1992,
+   "first_author": "S. ATKINS",
+   "venue": "Literary and Linguistic Computing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2075353065",
+   "doi": "10.5788/12-0-766",
+   "title": "The Ndebele Language Corpus: A Review of Some Factors Influencing the Content of the Corpus*",
+   "year": 2011,
+   "first_author": "Samukele Hadebe",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2110786375",
+   "doi": "10.5788/10-0-887",
+   "title": "The Shona Corpus and the Problem of Tagging?",
+   "year": 2011,
+   "first_author": "Emmanuel Chabata",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2155025174",
+   "doi": "10.1162/coli.2006.32.1.143",
+   "title": "Multilingualism and Electronic Language Management",
+   "year": 2006,
+   "first_author": "David Nathan",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2166114340",
+   "doi": "10.1353/dic.2001.0004",
+   "title": "Monitoring the Stability of a Growing Organic Corpus, with special reference to Sepedi and Xitsonga",
+   "year": 2001,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Dictionaries",
+   "internal_id": ""
+  },
+  {
+   "id": "W2180330045",
+   "doi": "10.5788/25-1-1300",
+   "title": "Corpus-based Lexicography for Lesser-resourced Languages — Maximizing the Limited Corpus",
+   "year": 2015,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2183810206",
+   "doi": "10.1075/dia.32.2.01bos",
+   "title": "Linguistic innovation, political centralization and economic integration in the Kongo kingdom: Reconstructing the spread of prefix reduction*",
+   "year": 2015,
+   "first_author": "Koen A. G. Bostoen",
+   "venue": "Diachronica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2313183070",
+   "doi": "10.1093/ijl/ecs026",
+   "title": "The Corpus Revolution in Lexicography",
+   "year": 2012,
+   "first_author": "Patrick Hanks",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2317554221",
+   "doi": "10.3406/aflin.2010.989",
+   "title": "A quantitative analysis of the morphology, morphophonology and semantic import of the Lusoga noun",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Africana Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337310821",
+   "doi": "10.2989/16073610209486311",
+   "title": "The Zulu locative prefix ku- revisited: a corpus-based approach",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2463185975",
+   "doi": "",
+   "title": "Morphosyntaxe et structure informationnelle en kirundi: focus et stratégies de focalisation",
+   "year": 2016,
+   "first_author": "Ernest Nshemezimana",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2477278292",
+   "doi": "10.5962/bhl.title.56321",
+   "title": "The Uganda protectorate; an attempt to give some description of the physical geography, botany, zoology, anthropology, languages and history of the territories under British protection in East Central Africa, between the Congo Free State and the Rift Valley and between the first degree of south latitude and the fifth degree of north latitude",
+   "year": 1902,
+   "first_author": "Harry Johnston",
+   "venue": "Hutchinson & Co. eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2555910732",
+   "doi": "10.1515/jall-2016-0011",
+   "title": "Entre verbe et adverbe : Grammaticalisation et dégrammaticalisation du marqueur épistémique umeengo/umeenga en kirundi (bantou, JD62)",
+   "year": 2016,
+   "first_author": "Ferdinand Mberamihigo",
+   "venue": "Journal of African Languages and Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2556048729",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2560176552",
+   "doi": "",
+   "title": "A corpus-based grammar of Lusoga",
+   "year": 2016,
+   "first_author": "Minah Nabirye",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2566746512",
+   "doi": "10.3719/weed.46.211",
+   "title": "Introduction of Ceremony",
+   "year": 2001,
+   "first_author": "Hirofumi Yamaguchi",
+   "venue": "Journal of Weed Science and Technology",
+   "internal_id": ""
+  },
+  {
+   "id": "W2608891690",
+   "doi": "",
+   "title": "From usually going to epistemic possibility. Origin and development of an epistemic sentence adverb in Swahili",
+   "year": 2016,
+   "first_author": "Maud Devos",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2609761173",
+   "doi": "",
+   "title": "From 'habitually going' to 'maybe': Grammaticalization and Lexicalization of an Epistemic Sentence Adverb in Swahili",
+   "year": 2013,
+   "first_author": "Maud Devos",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2617595646",
+   "doi": "10.1017/s0025100315000249",
+   "title": "Lusoga (Lutenga)",
+   "year": 2016,
+   "first_author": "Minah Nabirye",
+   "venue": "Journal of the International Phonetic Association",
+   "internal_id": ""
+  },
+  {
+   "id": "W2769643905",
+   "doi": "10.1016/j.pragma.2018.01.011",
+   "title": "From conditionality to modality in Luganda (Bantu, JE15): A synchronic and diachronic corpus analysis of the verbal prefix -andi-",
+   "year": 2018,
+   "first_author": "Deo Kawalya",
+   "venue": "Journal of Pragmatics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2780084734",
+   "doi": "",
+   "title": "Managing eleven parallel corpora and the extraction of data in all official South African languages",
+   "year": 2005,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2797719519",
+   "doi": "",
+   "title": "Multilingualism and electronic language management: proceedings of the 4th International MIDP Colloquium, 22-23 September 2003, Bloemfontein, South Africa",
+   "year": 2005,
+   "first_author": "Walter M. P. Daelemans",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2898386402",
+   "doi": "",
+   "title": "Les verbes de mouvement et l’expression du lieu en kirundi (bantou, JD62) : une étude linguistique basée sur un corpus",
+   "year": 2018,
+   "first_author": "Manoah-Joël Misago",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W4250627433",
+   "doi": "10.4314/lex.v12i1.51360",
+   "title": "The Ndebele Language Corpus: A Review of Some Factors Influencing the Content of the Corpus",
+   "year": 2010,
+   "first_author": "S Hadebe",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4254090324",
+   "doi": "10.1017/s0266078400006751",
+   "title": "The corpus revolution",
+   "year": 1992,
+   "first_author": "Michael Rundell",
+   "venue": "English Today",
+   "internal_id": ""
+  },
+  {
+   "id": "W6691273638",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6999434815",
+   "doi": "",
+   "title": "A corpus-driven study of the expression of modality in Luganda (Bantu, JE15)",
+   "year": 2017,
+   "first_author": "Deo Kawalya",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7098187286",
+   "doi": "",
+   "title": "The online version of the New Updated Guthrie List, a referential classification of the Bantu languages Compiled by",
+   "year": null,
+   "first_author": "Jouni Filip Maho",
+   "venue": "",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 6,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2018.lexikos.1457/",
+  "fr": "https://talithapapers.com/fr/papers/2018.lexikos.1457/",
+  "sw": "https://talithapapers.com/sw/papers/2018.lexikos.1457/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

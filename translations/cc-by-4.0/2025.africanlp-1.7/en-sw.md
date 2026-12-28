@@ -129,4 +129,4 @@
 | p13-01.png | p13-01.png |
 | Figure 7: Raw F1-scores for Named Entity Recognition. | Picha 7: Alama za F1 za asili kwa Utambuzi wa Huluki Zenye Majina. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

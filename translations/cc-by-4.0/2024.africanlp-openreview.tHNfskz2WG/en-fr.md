@@ -85,4 +85,4 @@
 | Figure 4: Interface of our in-house system receiving all the data. | Figure 4 : Interface de notre système interne recevant toutes les données. |
 | p09-01.png | p09-01.png |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

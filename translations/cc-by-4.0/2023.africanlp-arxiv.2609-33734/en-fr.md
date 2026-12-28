@@ -168,4 +168,4 @@
 | W3C. (n.d.). I18N/CanonicalNormalizationIssues. https://www.w3.org/wiki/I18N/CanonicalNormalizationIssues | W3C. (n.d.). I18N/CanonicalNormalizationIssues. https://www.w3.org/wiki/I18N/CanonicalNormalizationIssues |
 | Yip, M. (2002). Tone. Cambridge University Press. | Yip, M. (2002). Tone. Cambridge University Press. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

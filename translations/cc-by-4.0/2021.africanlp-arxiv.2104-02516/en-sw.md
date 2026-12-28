@@ -157,4 +157,4 @@
 | Bonny Sands and B Sands. 2018. Language revitalization in africa. The Oxford Handbook of Endangered Languages, pages 613–636. | Bonny Sands and B Sands. 2018. Language revitalization in africa. The Oxford Handbook of Endangered Languages, pages 613–636. |
 | Kathleen Siminyu, Sackey Freshia, Jade Abbott, and Vukosi Marivate. 2020. Ai4d–african language dataset challenge. arXiv preprint arXiv:2007.11865. | Kathleen Siminyu, Sackey Freshia, Jade Abbott, and Vukosi Marivate. 2020. Ai4d–african language dataset challenge. arXiv preprint arXiv:2007.11865. |
 
-† The selection step marked this sentence as low confidence; read it against the English.
+† The selection step marked this sentence as low confidence; read it against the original.

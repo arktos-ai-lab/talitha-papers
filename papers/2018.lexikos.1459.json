@@ -1,0 +1,959 @@
+{
+ "id": "2018.lexikos.1459",
+ "title": "Corpus-driven Bantu Lexicography Part 3: Mapping Meaning onto Use in Lusoga",
+ "authors": [
+  "Gilles-Maurice de Schryver",
+  "Minah Nabirye"
+ ],
+ "year": 2018,
+ "venue": "Lexikos, Vol. 28 (2018)",
+ "source_url": "https://lexikos.journals.ac.za/pub/article/view/1459",
+ "doi": "10.5788/28-1-1459",
+ "arxiv_id": "",
+ "openalex_id": "W2904493859",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "xog",
+   "name": "Soga"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [
+  {
+   "id": "W16234965",
+   "doi": "",
+   "title": "Lexical Analysis: Norms and Exploitations",
+   "year": 2013,
+   "first_author": "Patrick Hanks",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W178598126",
+   "doi": "",
+   "title": "A morphosyntacic description of Northern Sotho as a basis for an automated translation from Northern Sotho into English",
+   "year": 2010,
+   "first_author": "Gertrud Faaβ",
+   "venue": "UpSpace Institutional Repository (University of Pretoria)",
+   "internal_id": ""
+  },
+  {
+   "id": "W258988068",
+   "doi": "10.1080/02572117.1999.10587405",
+   "title": "The lemmatization of nouns in African languages with special reference to Sepedi and Cilubà",
+   "year": 1999,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W623622508",
+   "doi": "",
+   "title": "Looking up : an account of the COBUILD Project in lexical computing and the development of the Collins COBUILD English Language Dictionary",
+   "year": 1987,
+   "first_author": "John McH. Sinclair",
+   "venue": "Collins ELT eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W650288370",
+   "doi": "",
+   "title": "Fixed Expressions and Idioms in English: A Corpus-Based Approach",
+   "year": 1998,
+   "first_author": "Rosamund Moon",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1519839264",
+   "doi": "",
+   "title": "Computer-assisted extraction of terms in specific domains: The case of Swahili",
+   "year": 2001,
+   "first_author": "S. S. Sewangi",
+   "venue": "Helda - University of Helsinki Institutional Repository",
+   "internal_id": ""
+  },
+  {
+   "id": "W1527535637",
+   "doi": "10.53228/njas.v11i2.360",
+   "title": "Web for/as corpus: a perspective for the African languages",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1535435633",
+   "doi": "10.1093/acprof:oso/9780198700302.001.0001",
+   "title": "Theories of Lexical Semantics",
+   "year": 2009,
+   "first_author": "Dirk Geeraerts",
+   "venue": "Oxford University Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W1537248594",
+   "doi": "10.1080/02572117.2002.10587500",
+   "title": "‘Abbreviated nouns’ in African languages: a morphological, semantic and lexicographic perspective",
+   "year": 2002,
+   "first_author": "Sonja E. Bosch",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1546097390",
+   "doi": "",
+   "title": "The Sketch Engine",
+   "year": 2004,
+   "first_author": "Adam Kilgarriff",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W1548013757",
+   "doi": "10.5860/choice.27-4243",
+   "title": "Collins COBUILD English language dictionary",
+   "year": 1990,
+   "first_author": "",
+   "venue": "Choice Reviews Online",
+   "internal_id": ""
+  },
+  {
+   "id": "W1560011947",
+   "doi": "10.1080/02572117.2006.10587279",
+   "title": "Corpus-based linguistic investigation for the South African Bantu languages: a Northern Sotho case study",
+   "year": 2006,
+   "first_author": "Elsabé Taljard",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1562768541",
+   "doi": "10.1080/02572117.2000.10587437",
+   "title": "Electronic corpora as a basis for the compilation of African-language dictionaries, Part 1: Themacrostructure",
+   "year": 2000,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1582286985",
+   "doi": "10.53228/njas.v9i2.621",
+   "title": "Tapping the Neglected Resource in Kiswahili Terminology: Automatic Compilation of the Domain-Specific Terms from Corpus",
+   "year": 2000,
+   "first_author": "S. S. Sewangi",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W1603805005",
+   "doi": "10.1080/02572117.2006.10587280",
+   "title": "Lexicographic presentation of grammatical divergence in Sesotho sa Leboa",
+   "year": 2006,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W1947820304",
+   "doi": "10.1075/sl.39.2.03dom",
+   "title": "Antipassive/associative polysemy in Cilubà (Bantu, L31a): A plurality of relations analysis",
+   "year": 2015,
+   "first_author": "Sebastian Dom",
+   "venue": "Studies in Language",
+   "internal_id": ""
+  },
+  {
+   "id": "W1963627488",
+   "doi": "10.5788/22-1-1009",
+   "title": "Devices for Information Presentation in Electronic Dictionaries",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W1976324062",
+   "doi": "10.5788/21-1-40",
+   "title": "From Corpus to Dictionary: A Hybrid Prescriptive, Descriptive and Proscriptive Undertaking",
+   "year": 2012,
+   "first_author": "Minah Nabirye",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W1982878818",
+   "doi": "10.1075/scl.6",
+   "title": "Corpus Linguistics at Work",
+   "year": 2001,
+   "first_author": "Elena Tognini-Bonelli",
+   "venue": "Studies in corpus linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2012184050",
+   "doi": "10.5788/14-0-682",
+   "title": "The Lexicographic Treatment of the Demonstrative Copulative in Sesotho sa Leboa ? An Exercise in Multiple Cross-referencing",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2012837641",
+   "doi": "10.5788/24-1-1262",
+   "title": "A Critical Evaluation of the Paradigm Approach in Sepedi Lemmatisation — The Groot Noord-Sotho Woordeboek as a Case in Point",
+   "year": 2014,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": "2014.lexikos.1262"
+  },
+  {
+   "id": "W2019273546",
+   "doi": "10.5788/11-0-837",
+   "title": "The Lexicographic Treatment of Days in Sepedi, or When Mother-Tongue Intuition Fails*",
+   "year": 2011,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2028899970",
+   "doi": "10.2989/16073614.2012.739318",
+   "title": "Corpus-based language teaching: An African language perspective",
+   "year": 2012,
+   "first_author": "Elsabé Taljard",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2029234559",
+   "doi": "10.1093/ijl/ecp009",
+   "title": "Current Lexicography Practice in Bantu with Specific Reference to the Oxford Northern Sotho School Dictionary",
+   "year": 2009,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2034756654",
+   "doi": "10.5788/17-0-1163",
+   "title": "Compiling a Corpus-based Dictionary Grammar: An Example for Northern Sotho",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2046356259",
+   "doi": "10.1075/ijcl.19.1.03kaw",
+   "title": "Diachronic semantics of the modal verb -sóból- in Luganda: A corpus-driven approach",
+   "year": 2014,
+   "first_author": "Deo Kawalya",
+   "venue": "International Journal of Corpus Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2048543274",
+   "doi": "10.5788/12-0-759",
+   "title": "The Lemmatization of Copulatives in Northern Sotho *",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2061362192",
+   "doi": "10.5788/23-1-1232",
+   "title": "An Analysis of the Oxford Bilingual School Dictionary: Northern Sotho and English (De Schryver 2007)",
+   "year": 2013,
+   "first_author": "Inge Kosch",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2064001888",
+   "doi": "10.1515/cllt.2005.1.2.225",
+   "title": "Usage-based approaches in Cognitive Linguistics: A technical state of the art",
+   "year": 2005,
+   "first_author": "José Tummers",
+   "venue": "Corpus Linguistics and Linguistic Theory",
+   "internal_id": ""
+  },
+  {
+   "id": "W2066710135",
+   "doi": "10.5788/13-0-720",
+   "title": "The Lemmatisation of Adverbs in Northern Sotho*",
+   "year": 2011,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2069241659",
+   "doi": "10.1093/ijl/16.2.143",
+   "title": "Lexicographers' Dreams in the Electronic-Dictionary Age",
+   "year": 2003,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2077593754",
+   "doi": "10.5788/22-1-1008",
+   "title": "Die leksikografiese bewerking van verwantskapsterme in Sepedi",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2077913044",
+   "doi": "10.1093/llc/17.2.263",
+   "title": "Corpus Linguistics at Work (Studies in Corpus Linguistics.)",
+   "year": 2002,
+   "first_author": "Vincent B. Y. Ooi",
+   "venue": "Literary and Linguistic Computing",
+   "internal_id": ""
+  },
+  {
+   "id": "W2080824070",
+   "doi": "10.1093/ijl/ecn024",
+   "title": "Why Does Africa Need Sinclair?",
+   "year": 2008,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2084894123",
+   "doi": "10.2989/16073614.2012.693719",
+   "title": "The applicative in ciLubà grammar and discourse: A semantic goal analysis",
+   "year": 2012,
+   "first_author": "Jasper De Kind",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2085028738",
+   "doi": "10.5788/16-0-656",
+   "title": "Compiling a Bidirectional Dictionary Bridging English and the Sotho Languages: A Viability Study",
+   "year": 2010,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2085969534",
+   "doi": "10.5788/12-0-760",
+   "title": "Semi-automatic Term Extraction for the African Languages, with Special Reference to Northern Sotho",
+   "year": 2010,
+   "first_author": "Elsabé Taljard",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2093331062",
+   "doi": "10.5788/19-0-434",
+   "title": "Compiling the First Monolingual Lusoga Dictionary",
+   "year": 2009,
+   "first_author": "Minah Nabirye",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2098044071",
+   "doi": "10.5788/24-1-1263",
+   "title": "Lexicographic Treatment of Kinship Terms in an English/Sepedi–Setswana–Sesotho Dictionary with an Amalgamated Lemmalist",
+   "year": 2014,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2104516369",
+   "doi": "10.5788/23-1-1217",
+   "title": "Digitizing the Monolingual Lusoga Dictionary: Challenges and Prospects",
+   "year": 2013,
+   "first_author": "Minah Nabirye",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2108243432",
+   "doi": "10.1515/ling.2006.005",
+   "title": "Locative trigrams in Northern Sotho, preceded by analyses of formative bigrams",
+   "year": 2006,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2108401694",
+   "doi": "10.5788/12-0-758",
+   "title": "Loan Words versus Indigenous Words in Northern Sotho - A Lexicographic Perspective *",
+   "year": 2010,
+   "first_author": "Salmina Nong",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2147893213",
+   "doi": "10.5788/20-0-133",
+   "title": "The Utilisation of Outer Texts in the Practical Lexicography of African Languages",
+   "year": 2011,
+   "first_author": "Emmanuel Chabata",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2151742481",
+   "doi": "10.5788/20-0-146",
+   "title": "The Monolingual Lusoga Dictionary Faced with Demands from a New User Category",
+   "year": 2010,
+   "first_author": "Minah Nabirye",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2152588898",
+   "doi": "10.5788/2-1-1133",
+   "title": "Lemmatization of Reflexives in Northern Sotho",
+   "year": 2013,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2154177140",
+   "doi": "10.1093/ijl/eci002",
+   "title": "Left-expanded Article Structures in Bantu with Special Reference to isiZulu and Sepedi",
+   "year": 2005,
+   "first_author": "Rufus H. Gouws",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2156653694",
+   "doi": "10.5788/7-1-971",
+   "title": "Lemmatisation of Adjectives in Sepedi",
+   "year": 2012,
+   "first_author": "Rufus H. Gouws",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2160287230",
+   "doi": "10.5788/20-0-145",
+   "title": "The Tshivenda–English Thalusamaipfi/Dictionary as a Product of South African Lexicographic Processes",
+   "year": 2010,
+   "first_author": "Mbulungeni Madiba",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W2164246647",
+   "doi": "10.1017/s0266078400006520",
+   "title": "The corpus revolution",
+   "year": 1992,
+   "first_author": "Michael Rundell",
+   "venue": "English Today",
+   "internal_id": ""
+  },
+  {
+   "id": "W2172904835",
+   "doi": "10.1515/flih-2015-0005",
+   "title": "Event-centrality and the pragmatics–semantics interface in Kikongo: From predication focus to progressive aspect and vice versa",
+   "year": 2015,
+   "first_author": "Jasper De Kind",
+   "venue": "Folia Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2183810206",
+   "doi": "10.1075/dia.32.2.01bos",
+   "title": "Linguistic innovation, political centralization and economic integration in the Kongo kingdom: Reconstructing the spread of prefix reduction*",
+   "year": 2015,
+   "first_author": "Koen A. G. Bostoen",
+   "venue": "Diachronica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2184822048",
+   "doi": "",
+   "title": "One database, many dictionaries – varying co(n)text with the dictionary application TshwaneLex",
+   "year": 2005,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2185820190",
+   "doi": "10.1080/02572117.2002.10587507",
+   "title": "Reversing an African-language lexicon: theNorthern Sotho Terminology and Orthography No. 4as a case in point",
+   "year": 2002,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2186503553",
+   "doi": "",
+   "title": "Atti del XII Congresso Internazionale di Lessicografia",
+   "year": 2006,
+   "first_author": "Corino",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2187362635",
+   "doi": "10.7146/hjlcb.v18i34.25798",
+   "title": "Electronic Dictionaries viewed from South Africa",
+   "year": 2017,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "HERMES - Journal of Language and Communication in Business",
+   "internal_id": ""
+  },
+  {
+   "id": "W2189544430",
+   "doi": "",
+   "title": "A CORPUS-BASED INVESTIGATION OF THE ZULU NOMINAL SUFFIX -KAZI: A PRELIMINARY STUDY",
+   "year": 2004,
+   "first_author": "Rachélle Gauton",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2236675983",
+   "doi": "10.53228/njas.v14i3.256",
+   "title": "Discovering Usage Patterns for the Swahili Amba-Relative Forms cl. 16, 17, 18: Using Corpus Data to Support Autonomous Learning of Kiswahili by Italian Speakers",
+   "year": 2005,
+   "first_author": "Maddalena Toscano",
+   "venue": "Nordic journal of African studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2240951265",
+   "doi": "",
+   "title": "Adding electronic value: The electronic version of the \"Grote Van Dale\"",
+   "year": 2000,
+   "first_author": "Dirk Geeraerts",
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2295040835",
+   "doi": "10.3406/aflin.2012.1005",
+   "title": "Grammaticalization and subjectification in the semantic domain of possibility in Kirundi (Bantu, JD62)",
+   "year": 2012,
+   "first_author": "Koen A. G. Bostoen",
+   "venue": "Africana Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2313183070",
+   "doi": "10.1093/ijl/ecs026",
+   "title": "The Corpus Revolution in Lexicography",
+   "year": 2012,
+   "first_author": "Patrick Hanks",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2317554221",
+   "doi": "10.3406/aflin.2010.989",
+   "title": "A quantitative analysis of the morphology, morphophonology and semantic import of the Lusoga noun",
+   "year": 2010,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Africana Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2335773430",
+   "doi": "10.1093/ijl/ecv002",
+   "title": "Cognitive Semantics and the Lexicon",
+   "year": 2015,
+   "first_author": "Patrick Hanks",
+   "venue": "International Journal of Lexicography",
+   "internal_id": ""
+  },
+  {
+   "id": "W2337310821",
+   "doi": "10.2989/16073610209486311",
+   "title": "The Zulu locative prefix ku- revisited: a corpus-based approach",
+   "year": 2002,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2400138050",
+   "doi": "10.1515/9783110490831-014",
+   "title": "14. The conjoint/disjoint alternation in Kirundi (JD62): A case for its abolition",
+   "year": 2016,
+   "first_author": "Ernest Nshemezimana",
+   "venue": "De Gruyter eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W2412947775",
+   "doi": "10.1080/02572117.1994.10587037",
+   "title": "Lemmatization of verbs in Northern Sotho",
+   "year": 1994,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2413159484",
+   "doi": "",
+   "title": "Cleft Constructions and Focus in Kirundi",
+   "year": 2016,
+   "first_author": "Mena B. Lafkioui",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2463185975",
+   "doi": "",
+   "title": "Morphosyntaxe et structure informationnelle en kirundi: focus et stratégies de focalisation",
+   "year": 2016,
+   "first_author": "Ernest Nshemezimana",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2482670250",
+   "doi": "10.2989/16073614.2016.1206478",
+   "title": "A corpus-driven account of the noun classes and genders in Northern Sotho",
+   "year": 2016,
+   "first_author": "Elsabé Taljard",
+   "venue": "Southern African Linguistics and Applied Language Studies",
+   "internal_id": ""
+  },
+  {
+   "id": "W2520447918",
+   "doi": "",
+   "title": "Currents and undercurrents in lexical semantics, twenty years after",
+   "year": 2009,
+   "first_author": "Dirk Geeraerts",
+   "venue": "Lirias",
+   "internal_id": ""
+  },
+  {
+   "id": "W2552718977",
+   "doi": "10.1080/02572117.1996.10587126",
+   "title": "Formulating a new dictionary convention for the lemmatization of verbs in Northern Sotho",
+   "year": 1996,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W2554849516",
+   "doi": "",
+   "title": "Taking Dictionaries for Bantu Languages into the New Millennium - with special reference to Kiswahili, Sepedi and isiZulu.",
+   "year": 2000,
+   "first_author": "DJ Prinsloo",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2555910732",
+   "doi": "10.1515/jall-2016-0011",
+   "title": "Entre verbe et adverbe : Grammaticalisation et dégrammaticalisation du marqueur épistémique umeengo/umeenga en kirundi (bantou, JD62)",
+   "year": 2016,
+   "first_author": "Ferdinand Mberamihigo",
+   "venue": "Journal of African Languages and Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2560176552",
+   "doi": "",
+   "title": "A corpus-based grammar of Lusoga",
+   "year": 2016,
+   "first_author": "Minah Nabirye",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2563531882",
+   "doi": "",
+   "title": "Towards a Sound Lemmatisation Strategy for the Bantu Verb through the Use of Frequency-based Tail Slots - with special reference to Cilubà, Sepedi and Kiswahili.",
+   "year": 2000,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2596295831",
+   "doi": "",
+   "title": "Corpus pattern analysis",
+   "year": 2004,
+   "first_author": "Patrick Hanks",
+   "venue": "Proceedings of the 11th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2596968245",
+   "doi": "",
+   "title": "Bilingual Dictionaries: Past, Present and Future",
+   "year": 1996,
+   "first_author": "Sue B. T. Atkins",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W2597321805",
+   "doi": "",
+   "title": "Kinship terminology in English–Zulu/Northern Sotho dictionaries — a challenge for the Bantu lexicographer",
+   "year": 2012,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Proceedings of the 15th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2608891690",
+   "doi": "",
+   "title": "From usually going to epistemic possibility. Origin and development of an epistemic sentence adverb in Swahili",
+   "year": 2016,
+   "first_author": "Maud Devos",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2609761173",
+   "doi": "",
+   "title": "From 'habitually going' to 'maybe': Grammaticalization and Lexicalization of an Epistemic Sentence Adverb in Swahili",
+   "year": 2013,
+   "first_author": "Maud Devos",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2612113568",
+   "doi": "",
+   "title": "Can the new African Language dictionaries empower the African language speakers of South Africa or are they just a half-hearted implementation of language policies?",
+   "year": 2010,
+   "first_author": "Juliane Klein",
+   "venue": "Proceedings of the 14th EURALEX International Congress",
+   "internal_id": ""
+  },
+  {
+   "id": "W2767723896",
+   "doi": "10.5788/27-1-1408",
+   "title": "Direct User Guidance in e-Dictionaries for Text Production and Text Reception — The Verbal Relative in Sepedi as a Case Study",
+   "year": 2017,
+   "first_author": "Danie J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": "2017.lexikos.1408"
+  },
+  {
+   "id": "W2769643905",
+   "doi": "10.1016/j.pragma.2018.01.011",
+   "title": "From conditionality to modality in Luganda (Bantu, JE15): A synchronic and diachronic corpus analysis of the verbal prefix -andi-",
+   "year": 2018,
+   "first_author": "Deo Kawalya",
+   "venue": "Journal of Pragmatics",
+   "internal_id": ""
+  },
+  {
+   "id": "W2770124199",
+   "doi": "10.2143/al.23.0.3256919",
+   "title": "A corpus-based description of locative and non-locative reference in Kirundi locative enclitics",
+   "year": 2017,
+   "first_author": "Maud Devos",
+   "venue": "Africana Linguistica",
+   "internal_id": ""
+  },
+  {
+   "id": "W2898386402",
+   "doi": "",
+   "title": "Les verbes de mouvement et l’expression du lieu en kirundi (bantou, JD62) : une étude linguistique basée sur un corpus",
+   "year": 2018,
+   "first_author": "Manoah-Joël Misago",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W2936869884",
+   "doi": "10.1016/0346-251x(88)90082-6",
+   "title": "Collins COBUILD English language dictionary",
+   "year": 1988,
+   "first_author": "Ewald Standop",
+   "venue": "System",
+   "internal_id": ""
+  },
+  {
+   "id": "W4206813637",
+   "doi": "10.7551/mitpress/9780262018579.001.0001",
+   "title": "Lexical Analysis: Norms and Exploitations",
+   "year": 2013,
+   "first_author": "Patrick Hanks",
+   "venue": "The MIT Press eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4229767654",
+   "doi": "10.1080/02572117.2000.10587438",
+   "title": "Electronic corpora as a basis for the compilation of African-language dictionaries, Part 2: The microstructure",
+   "year": 2000,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "South African Journal of African Languages",
+   "internal_id": ""
+  },
+  {
+   "id": "W4231949744",
+   "doi": "10.1515/9783484604742.420",
+   "title": "Lexicography and Natural Language Processing. A Festschrift in Honour of B. T. S. Atkins. Edited by Marie-Hélène Corréard. Euralex (http://www.euralex.org/), August 2002. (24 × 17 cm, viii + 248 pp., ISBN 2-9518583-0-2, € 30)",
+   "year": 2006,
+   "first_author": "Gilles-Maurice de Schryver",
+   "venue": "Lexicographica - International Annual for Lexicography / Internationales Jahrbuch für Lexikographie",
+   "internal_id": ""
+  },
+  {
+   "id": "W4238217744",
+   "doi": "10.1017/s026607840000626x",
+   "title": "The corpus revolution",
+   "year": 1992,
+   "first_author": "Michael Rundell",
+   "venue": "English Today",
+   "internal_id": ""
+  },
+  {
+   "id": "W4238692581",
+   "doi": "10.4314/lex.v20i1.62685",
+   "title": "The Utilisation of Outer Texts in the Practical Lexicography of African Languages",
+   "year": 2010,
+   "first_author": "Emmanuel Chabata",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4242559504",
+   "doi": "10.4314/lex.v12i1.51352",
+   "title": "The lemmatization of copulatives in northern Sotho",
+   "year": 2010,
+   "first_author": "Daniel J. Prinsloo",
+   "venue": "Lexikos",
+   "internal_id": ""
+  },
+  {
+   "id": "W4252692499",
+   "doi": "10.4324/9781315104942-13",
+   "title": "Lexicography and natural language processing",
+   "year": 2017,
+   "first_author": "Aleš Horák",
+   "venue": "Routledge eBooks",
+   "internal_id": ""
+  },
+  {
+   "id": "W4254090324",
+   "doi": "10.1017/s0266078400006751",
+   "title": "The corpus revolution",
+   "year": 1992,
+   "first_author": "Michael Rundell",
+   "venue": "English Today",
+   "internal_id": ""
+  },
+  {
+   "id": "W4302423368",
+   "doi": "10.1162/coli.2002.28.4.583a",
+   "title": "Corpus Linguistics at Work",
+   "year": 2002,
+   "first_author": "Elena Tognini-Bonelli",
+   "venue": "Computational Linguistics",
+   "internal_id": ""
+  },
+  {
+   "id": "W6632575403",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6682264487",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6691273638",
+   "doi": "",
+   "title": "",
+   "year": null,
+   "first_author": "",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W6999434815",
+   "doi": "",
+   "title": "A corpus-driven study of the expression of modality in Luganda (Bantu, JE15)",
+   "year": 2017,
+   "first_author": "Deo Kawalya",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  },
+  {
+   "id": "W7005409596",
+   "doi": "",
+   "title": "Proceedings of the XVI EURALEX: the User in Focus ; 15-19 July 2014, Bolzano/Bozen",
+   "year": 2014,
+   "first_author": "Andrea Abel",
+   "venue": "Libera Università di Bolzano",
+   "internal_id": ""
+  },
+  {
+   "id": "W7034821673",
+   "doi": "",
+   "title": "Words in Asian cultural contexts: Proceedings of the 4th Asialex Conference 1-3 June 2005, M Hotel, Singapore",
+   "year": 2005,
+   "first_author": "Ooi, Beng Yeow Vincent",
+   "venue": "National University of Singapore",
+   "internal_id": ""
+  },
+  {
+   "id": "W7038066808",
+   "doi": "",
+   "title": "Fons verborum feestbundel voor A. M. F. J. (Fons) Moerdijk aangeboden door vrienden en collega's bij zijn afscheid van het Instituut voor Nederlandse Lexicologie",
+   "year": 2009,
+   "first_author": "Beijk, Egbert",
+   "venue": "",
+   "internal_id": ""
+  },
+  {
+   "id": "W7055365942",
+   "doi": "",
+   "title": "Compiling Modern Bilingual Dictionaries for Bantu Languages: Case Studies for Northern Sotho and Zulu",
+   "year": 2006,
+   "first_author": "de Schryver, Gilles-Maurice",
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "internal_id": ""
+  }
+ ],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 5,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2018.lexikos.1459/",
+  "fr": "https://talithapapers.com/fr/papers/2018.lexikos.1459/",
+  "sw": "https://talithapapers.com/sw/papers/2018.lexikos.1459/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
