@@ -15,7 +15,24 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "dav",
+   "name": "Taita"
+  },
+  {
+   "iso639_3": "kln",
+   "name": "Kalenjin"
+  },
+  {
+   "iso639_3": "luo",
+   "name": "Dholuo"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  }
+ ],
  "licence": {
   "id": "cc-by-sa-4.0",
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",

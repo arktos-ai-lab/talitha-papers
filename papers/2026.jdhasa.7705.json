@@ -11,7 +11,68 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "bam",
+   "name": "Bambara"
+  },
+  {
+   "iso639_3": "ful",
+   "name": "Fulfulde"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "run",
+   "name": "Kirundi"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "nde",
+   "name": "Zimbabwean Ndebele"
+  },
+  {
+   "iso639_3": "sag",
+   "name": "Sango"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  }
+ ],
  "licence": {
   "id": "cc-by-sa-4.0",
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",

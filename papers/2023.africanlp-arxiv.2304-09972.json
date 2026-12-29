@@ -75,7 +75,64 @@
  "arxiv_id": "2304.09972",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  },
+  {
+   "iso639_3": "run",
+   "name": "Kirundi"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

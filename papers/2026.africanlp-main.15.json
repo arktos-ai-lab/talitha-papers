@@ -13,7 +13,28 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

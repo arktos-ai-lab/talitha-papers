@@ -12,7 +12,28 @@
  "arxiv_id": "2404.02534",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "umb",
+   "name": "Umbundu"
+  },
+  {
+   "iso639_3": "kmb",
+   "name": "Kimbundu"
+  },
+  {
+   "iso639_3": "cjk",
+   "name": "Chokwe"
+  },
+  {
+   "iso639_3": "kon",
+   "name": "Kongo"
+  },
+  {
+   "iso639_3": "lua",
+   "name": "Luba-Lulua"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

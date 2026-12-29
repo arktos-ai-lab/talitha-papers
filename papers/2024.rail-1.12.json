@@ -14,7 +14,96 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "bst",
+   "name": "Basketo"
+  },
+  {
+   "iso639_3": "dwr",
+   "name": "Dawro"
+  },
+  {
+   "iso639_3": "gmv",
+   "name": "Gamo"
+  },
+  {
+   "iso639_3": "gof",
+   "name": "Gofa"
+  },
+  {
+   "iso639_3": "kbr",
+   "name": "Kafa"
+  },
+  {
+   "iso639_3": "mdy",
+   "name": "Male"
+  },
+  {
+   "iso639_3": "moy",
+   "name": "Shekkacho"
+  },
+  {
+   "iso639_3": "wal",
+   "name": "Wolaytta"
+  },
+  {
+   "iso639_3": "aar",
+   "name": "Afar"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "awn",
+   "name": "Awngi"
+  },
+  {
+   "iso639_3": "dsh",
+   "name": "Daasanach"
+  },
+  {
+   "iso639_3": "hdy",
+   "name": "Hadiyya"
+  },
+  {
+   "iso639_3": "kxc",
+   "name": "Konso"
+  },
+  {
+   "iso639_3": "sid",
+   "name": "Sidamo"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "gez",
+   "name": "Ge'ez"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "mpe",
+   "name": "Majang"
+  },
+  {
+   "iso639_3": "mur",
+   "name": "Murle"
+  },
+  {
+   "iso639_3": "nus",
+   "name": "Nuer"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

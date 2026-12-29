@@ -21,7 +21,48 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "ewe",
+   "name": "Ewe"
+  },
+  {
+   "iso639_3": "kbp",
+   "name": "Kabiyè"
+  },
+  {
+   "iso639_3": "ajg",
+   "name": "Adja"
+  },
+  {
+   "iso639_3": "kdh",
+   "name": "Tem"
+  },
+  {
+   "iso639_3": "mfq",
+   "name": "Moba"
+  },
+  {
+   "iso639_3": "las",
+   "name": "Lama"
+  },
+  {
+   "iso639_3": "xon",
+   "name": "Konkomba"
+  },
+  {
+   "iso639_3": "gej",
+   "name": "Gen"
+  },
+  {
+   "iso639_3": "bud",
+   "name": "Ntcham"
+  },
+  {
+   "iso639_3": "nmz",
+   "name": "Nawdm"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

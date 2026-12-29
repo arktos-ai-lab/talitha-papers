@@ -13,7 +13,12 @@
  "arxiv_id": "2004.14303",
  "openalex_id": "W4287810359",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "aeb",
+   "name": "Tunisian Arabic"
+  }
+ ],
  "licence": {
   "id": "cc0-1.0",
   "name": "Creative Commons CC0 1.0 Universal (Public Domain Dedication)",

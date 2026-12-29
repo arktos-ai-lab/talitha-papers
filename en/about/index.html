@@ -25,15 +25,27 @@
 <body>
 <header class="nav"><div class="wrap">
 <a class="brand" href="../../en/index.html">Talitha</a>
-<nav><a href="../../en/index.html">Papers</a><a href="../../en/about/index.html">About</a><span class="langs" role="group" aria-label="Language"><strong aria-current="page" lang="en">EN</strong><a href="../../fr/about/index.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="../../sw/about/index.html" hreflang="sw" lang="sw" title="Kiswahili">SW</a></span></nav>
+<nav><a href="../../en/index.html">Papers</a><a href="../../en/languages/index.html">Map</a><a href="../../en/authors/index.html">Authors</a><a href="../../en/about/index.html">About</a><span class="langs" role="group" aria-label="Language"><strong aria-current="page" lang="en">EN</strong><a href="../../fr/about/index.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="../../sw/about/index.html" hreflang="sw" lang="sw" title="Kiswahili">SW</a></span></nav>
 </div></header>
 <main class="wrap">
 <article class="prose">
 <h1>About</h1>
-<p>Talitha makes open-access research on African language technology readable in French and Swahili, so that the people these papers are about can read them in a language they use every day. Each paper keeps its original text, and the translations sit next to it. The site now holds the papers of the RAIL workshop (Resources for African Indigenous Languages) from 2020 to 2024. More years, and the AfricaNLP workshop, follow as their translations are checked.</p>
+<p>Talitha makes open-access research on African language technology readable in French and Swahili, so that the people these papers are about can read them in a language they use every day. Each paper keeps its original text, and the translations sit next to it.</p>
+<p>The site now holds 341 papers on 138 African languages, from these venues: AfricaNLP 2020-2026, RAIL 2020-2026, JDHASA 2021-2026, Lexikos 1992-2025. We add one year of one venue at a time, and only when all its translations are ready.</p>
+<h2>What you can do here</h2>
+<ul>
+<li>Find papers by topic, venue or licence, or search by title and author.</li>
+<li>Read a paper in English, French or Swahili, or read the original and the translation side by side.</li>
+<li>Explore the map: see which languages have been studied, for which tasks, and which papers build on each other.</li>
+<li>Open the page of a language to see its papers, the datasets and tools they link to, and what is still missing on this site.</li>
+<li>Follow the references: when a paper cites another paper that is also here, you can open it in the same language.</li>
+</ul>
 <h2>How the translations are made</h2>
-<p>The text is taken from each paper&#x27;s PDF and split into sentences. Several open models translate every sentence: MADLAD-400, OPUS-MT, Mistral Small (French) and Qwen (Swahili). Automatic quality estimation (AfriCOMET and LaBSE) and a set of checks pick one candidate per sentence. The checks catch lost numbers and links, copied or truncated sentences, and African language names that went missing or changed. Sentences the checks were unsure about are marked on every translated page.</p>
-<p>Nobody has reviewed these translations yet. Figures, tables and layout are not reproduced exactly. The original paper is always the reference version, and every page links to it.</p>
+<p>The text is taken from each paper&#x27;s PDF and split into sentences. Several open models translate every sentence: MADLAD-400, OPUS-MT, Mistral Small (French) and Qwen (Swahili). Automatic quality estimation (AfriCOMET and LaBSE) and a set of checks pick one translation per sentence. The checks catch lost numbers and links, copied or cut sentences, and names of African languages that went missing or changed.</p>
+<p>After that, an AI reader compares translations with the original and reports mistakes. It never writes the translation itself: an open model translates the sentence again. Sentences the checks were unsure about are marked on every translated page.</p>
+<p>No human has reviewed these translations yet. Figures, tables and layout are not reproduced exactly. The original paper is always the reference version, and every page links to it.</p>
+<h2>Where the map and the lists come from</h2>
+<p>An AI reader noted for each paper which languages it studies and what it works on. No human has checked this yet, so mistakes are possible. Links between papers come from their own reference lists and from OpenAlex. The map shows what is on this site, not all research that exists.</p>
 <h2 id="licences">Licences</h2>
 <p>Only papers whose licence allows translation are included. Each translation is by Ernst van Gassen (Arktos AI Lab) and carries the licence of its original paper, never a more restrictive one:</p>
 <ul>

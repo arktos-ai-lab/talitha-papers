@@ -11,7 +11,88 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "ssw",
+   "name": "Siswati"
+  },
+  {
+   "iso639_3": "ewe",
+   "name": "Ewe"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "luy",
+   "name": "Luhya"
+  },
+  {
+   "iso639_3": "kam",
+   "name": "Kamba"
+  },
+  {
+   "iso639_3": "guz",
+   "name": "Gusii"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "luo",
+   "name": "Dholuo"
+  },
+  {
+   "iso639_3": "aka",
+   "name": "Akan"
+  },
+  {
+   "iso639_3": "dag",
+   "name": "Dagbani"
+  },
+  {
+   "iso639_3": "dga",
+   "name": "Central Dagaare"
+  },
+  {
+   "iso639_3": "kpo",
+   "name": "Ikposo"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  }
+ ],
  "licence": {
   "id": "cc-by-sa-4.0",
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",

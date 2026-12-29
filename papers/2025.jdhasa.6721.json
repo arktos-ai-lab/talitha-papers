@@ -18,12 +18,12 @@
    "name": "Afrikaans"
   },
   {
-   "iso639_3": "nso",
-   "name": "Sepedi"
-  },
-  {
    "iso639_3": "zul",
    "name": "Zulu"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
   }
  ],
  "licence": {

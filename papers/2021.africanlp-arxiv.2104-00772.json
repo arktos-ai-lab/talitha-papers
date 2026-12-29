@@ -14,7 +14,16 @@
  "arxiv_id": "2104.00772",
  "openalex_id": "W3139663946",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

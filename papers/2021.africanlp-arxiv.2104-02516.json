@@ -28,7 +28,84 @@
  "arxiv_id": "2104.02516",
  "openalex_id": "W3143109105",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "ewe",
+   "name": "Ewe"
+  },
+  {
+   "iso639_3": "fon",
+   "name": "Fon"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "twi",
+   "name": "Twi"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  },
+  {
+   "iso639_3": "aeb",
+   "name": "Tunisian Arabic"
+  },
+  {
+   "iso639_3": "nya",
+   "name": "Chichewa"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "nbl",
+   "name": "isiNdebele"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  },
+  {
+   "iso639_3": "sot",
+   "name": "Sesotho"
+  },
+  {
+   "iso639_3": "ssw",
+   "name": "Siswati"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "tso",
+   "name": "Xitsonga"
+  },
+  {
+   "iso639_3": "ven",
+   "name": "Tshivenda"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

@@ -13,7 +13,40 @@
  "arxiv_id": "2103.15845",
  "openalex_id": "W3142309261",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "mlg",
+   "name": "Malagasy"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

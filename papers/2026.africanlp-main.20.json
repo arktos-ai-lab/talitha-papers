@@ -17,7 +17,44 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "ach",
+   "name": "Acoli"
+  },
+  {
+   "iso639_3": "lgg",
+   "name": "Lugbara"
+  },
+  {
+   "iso639_3": "teo",
+   "name": "Ateso"
+  },
+  {
+   "iso639_3": "nyn",
+   "name": "Nyankole"
+  },
+  {
+   "iso639_3": "xog",
+   "name": "Lusoga"
+  },
+  {
+   "iso639_3": "myx",
+   "name": "Masaaba"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

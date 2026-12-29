@@ -12,7 +12,12 @@
  "arxiv_id": "",
  "openalex_id": "W4214943658",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  }
+ ],
  "licence": {
   "id": "cc-by-sa-4.0",
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",

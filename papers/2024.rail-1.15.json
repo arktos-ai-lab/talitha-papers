@@ -16,7 +16,12 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "arq",
+   "name": "Algerian Arabic"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

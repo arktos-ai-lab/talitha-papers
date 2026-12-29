@@ -13,7 +13,28 @@
  "arxiv_id": "2003.14402",
  "openalex_id": "W3014432386",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

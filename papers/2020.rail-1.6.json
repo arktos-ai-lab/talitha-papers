@@ -11,7 +11,16 @@
  "arxiv_id": "",
  "openalex_id": "W3089061015",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "hts",
+   "name": "Hadza"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

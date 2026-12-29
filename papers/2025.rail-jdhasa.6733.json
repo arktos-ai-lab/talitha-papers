@@ -13,7 +13,32 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "mas",
+   "name": "Maasai"
+  },
+  {
+   "iso639_3": "nyf",
+   "name": "Giryama"
+  },
+  {
+   "iso639_3": "yao",
+   "name": "Yao"
+  },
+  {
+   "iso639_3": "kik",
+   "name": "Kikuyu"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  }
+ ],
  "licence": {
   "id": "cc-by-sa-4.0",
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",

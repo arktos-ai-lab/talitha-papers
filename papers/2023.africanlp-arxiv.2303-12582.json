@@ -23,7 +23,32 @@
  "arxiv_id": "2303.12582",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "run",
+   "name": "Kirundi"
+  },
+  {
+   "iso639_3": "kua",
+   "name": "Kuanyama"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-sa-4.0",
   "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",

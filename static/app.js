@@ -81,4 +81,88 @@
       });
     });
   }
+
+  // Map of languages: tooltip, task filter, and the citation lines and papers of the language clicked.
+  var box = document.querySelector('.langmap');
+  if (box) {
+    var D = JSON.parse(document.getElementById('mapdata').textContent), T = D.ui, task = '', on = '';
+    var svg = box.querySelector('svg'), lines = box.querySelector('.lines'), tip = box.querySelector('.tip');
+    var side = box.querySelector('.mapside'), idle = side.innerHTML, dots = box.querySelectorAll('.dots a');
+    var of = function (iso) {
+      return D.langs[iso].papers.filter(function (p) { return !task || D.papers[p].k.indexOf(task) >= 0; });
+    };
+    var count = function (n) { return n === 1 ? T.one : T.n.replace('{n}', n); };
+    var add = function (to, tag, text, cls) {
+      var e = document.createElement(tag);
+      if (text) e.textContent = text;
+      if (cls) e.className = cls;
+      return to.appendChild(e);
+    };
+    var draw = function () {
+      var links = (on && D.links[on]) || {};
+      dots.forEach(function (a) {
+        var iso = a.dataset.iso, n = of(iso).length;
+        a.classList.toggle('none', !n);
+        a.classList.toggle('on', iso === on);
+        a.classList.toggle('dim', !!on && iso !== on && !links[iso]);
+        a.querySelector('.dot').setAttribute('r', n ? (4 + 2.4 * Math.sqrt(n)).toFixed(1) : 2.5);
+      });
+      box.querySelectorAll('.codes text').forEach(function (t) { t.style.display = of(t.dataset.iso).length ? '' : 'none'; });
+      lines.textContent = '';
+      Object.keys(links).forEach(function (k) {
+        if (!D.langs[k]) return;
+        var a = D.langs[on], b = D.langs[k], l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        l.setAttribute('x1', a.x); l.setAttribute('y1', a.y); l.setAttribute('x2', b.x); l.setAttribute('y2', b.y);
+        l.setAttribute('stroke-width', Math.min(6, 1 + links[k] / 2));
+        lines.appendChild(l);
+      });
+      if (!on) { side.innerHTML = idle; return; }
+      side.textContent = '';
+      var L = D.langs[on], ps = of(on);
+      add(side, 'h3', L.name);
+      if (L.where) add(side, 'p', L.where, 'hint');
+      var go = add(side, 'a', T.profile.replace('{language}', L.name));
+      go.href = on + '/index.html';
+      add(side, 'h4', count(ps.length) + (task ? ' · ' + box.querySelector('.chips [aria-pressed="true"]').textContent : ''));
+      var ul = add(side, 'ul');
+      ps.slice(0, 8).forEach(function (p) {
+        var li = add(ul, 'li'), a = add(li, 'a', D.papers[p].t);
+        a.href = '../papers/' + p + '/index.html';
+        add(li, 'span', ' ' + D.papers[p].y, 'm');
+      });
+      if (ps.length > 8) add(side, 'p', T.more.replace('{n}', ps.length - 8), 'hint');
+      var near = Object.keys(links).filter(function (k) { return D.langs[k]; }).sort(function (a, b) { return links[b] - links[a]; });
+      if (near.length) {
+        add(side, 'h4', T.linked);
+        add(side, 'p', near.slice(0, 8).map(function (k) { return D.langs[k].name + ' (' + links[k] + ')'; }).join(', '), 'hint');
+      }
+    };
+    dots.forEach(function (a) {
+      var iso = a.dataset.iso;
+      a.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        on = on === iso ? '' : iso;
+        draw();
+      });
+      var show = function () {
+        var r = svg.getBoundingClientRect(), k = r.width / svg.viewBox.baseVal.width;
+        tip.textContent = D.langs[iso].name + ': ' + count(of(iso).length);
+        tip.style.left = D.langs[iso].x * k + 'px';
+        tip.style.top = D.langs[iso].y * k + 'px';
+        tip.hidden = false;
+      };
+      a.addEventListener('mouseenter', show);
+      a.addEventListener('focus', show);
+      a.addEventListener('mouseleave', function () { tip.hidden = true; });
+      a.addEventListener('blur', function () { tip.hidden = true; });
+    });
+    box.querySelectorAll('.chips button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        task = b.dataset.task;
+        box.querySelectorAll('.chips button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        draw();
+      });
+    });
+  }
 })();

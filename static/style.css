@@ -66,6 +66,12 @@ a:hover { text-decoration: underline; }
 .brand:hover { text-decoration: none; }
 .nav nav a { color: var(--text); font-size: 13px; opacity: 0.8; margin-left: 24px; }
 .nav nav a:hover { opacity: 1; text-decoration: none; }
+.nav nav > a[aria-current] { opacity: 1; font-weight: 600; }
+@media (max-width: 640px) {
+  .nav .wrap { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; row-gap: 6px; }
+  .nav nav { width: 100%; justify-content: space-between; }
+  .nav nav a, .nav .langs { margin-left: 0; }
+}
 
 /* home */
 .hero { text-align: center; padding: 80px 0 56px; }
@@ -206,6 +212,7 @@ th { font-weight: 600; }
 /* i18n: language switcher, notices, citation groups, language chooser */
 .nav nav { display: flex; align-items: center; }
 .nav .langs { display: inline-flex; gap: 2px; margin-left: 24px; }
+.nav .langs a { margin-left: 0; }
 .nav .langs a, .nav .langs strong { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; color: var(--text); opacity: 0.7; }
 .nav .langs a:hover { opacity: 1; text-decoration: none; background: var(--seg); }
 .nav .langs strong { opacity: 1; background: var(--seg); }
@@ -236,3 +243,49 @@ th { font-weight: 600; }
 .graph ul.refs li { margin: 0 0 10px; font-size: 15px; overflow-wrap: anywhere; }
 .graph .m { display: block; color: var(--text-2); font-size: 13px; }
 .graph .avail { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 6px; background: var(--seg); color: var(--text-2); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+
+/* language profiles and the map of languages: one hue, one measure (papers on this site) */
+.where { color: var(--text-2); margin: 4px 0 0; }
+.tiles { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 24px 0; }
+.tiles div { display: flex; flex-direction: column; }
+.tiles dd { margin: 0; font-size: 34px; font-weight: 600; line-height: 1.1; }
+.tiles dt { color: var(--text-2); font-size: 14px; order: 2; }
+.panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin: 8px 0 24px; }
+.panes h2 { font-size: 19px; margin: 0 0 12px; }
+.hbars { list-style: none; margin: 0; padding: 0; }
+.hbars li { display: grid; grid-template-columns: 190px minmax(0, 1fr) 28px; gap: 10px; align-items: center; margin: 0 0 8px; font-size: 14px; }
+.hbars i { display: block; height: 12px; background: var(--accent); border-radius: 0 4px 4px 0; }
+.hbars b { font-weight: 500; color: var(--text-2); text-align: right; font-variant-numeric: tabular-nums; }
+.ybars div { display: flex; align-items: flex-end; gap: 2px; height: 130px; border-bottom: 1px solid var(--line); }
+.ybars i { position: relative; flex: 1 1 0; background: var(--accent); border-radius: 4px 4px 0 0; }
+.ybars b { position: absolute; left: 0; right: 0; top: -20px; text-align: center; font-size: 13px; line-height: 18px; font-weight: 500; font-style: normal; color: var(--text-2); }
+.ybars p { display: flex; justify-content: space-between; margin: 4px 0 0; color: var(--text-2); font-size: 13px; }
+.gaps { background: var(--warm-bg); color: var(--warm-text); border-radius: 12px; padding: 12px 16px; font-size: 15px; }
+.langmap { margin: 24px calc((100% - min(936px, 100vw - 44px)) / 2) 48px; }
+.langmap .hint { color: var(--text-2); }
+.langmap .chips button { background: var(--bg); }
+.langmap .chips button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.mapgrid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; margin: 16px 0 0; align-items: start; }
+.mapbox { position: relative; background: var(--bg-alt); border-radius: 18px; }
+.mapbox svg { display: block; width: 100%; height: auto; }
+.land path { fill: var(--seg); stroke: var(--bg-alt); stroke-width: 1.5; }
+.lines line { stroke: var(--text-2); stroke-opacity: .55; stroke-linecap: round; }
+.hit { fill: transparent; }
+.dot { fill: var(--accent); stroke: var(--bg-alt); stroke-width: 2; }
+.dots a { cursor: pointer; outline: none; }
+.dots a:hover .dot, .dots a:focus-visible .dot, .dots a.on .dot { stroke: var(--text); }
+.dots a.dim .dot { opacity: .3; }
+.dots a.none .dot { fill: var(--text-2); opacity: .5; }
+.codes text { fill: var(--text); font-size: 16px; font-weight: 600; pointer-events: none; paint-order: stroke; stroke: var(--seg); stroke-width: 4px; stroke-linejoin: round; }
+.tip { position: absolute; transform: translate(-50%, calc(-100% - 16px)); background: var(--text); color: var(--bg); font-size: 13px; padding: 4px 10px; border-radius: 8px; white-space: nowrap; pointer-events: none; }
+.mapside h3 { margin: 0; font-size: 24px; }
+.mapside h4 { margin: 16px 0 6px; font-size: 14px; color: var(--text-2); }
+.mapside ul { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.mapside li { margin: 0 0 8px; line-height: 1.35; }
+.mapside .m { color: var(--text-2); }
+@media (max-width: 760px) {
+  .panes, .mapgrid { grid-template-columns: minmax(0, 1fr); }
+  .langmap { margin-left: 0; margin-right: 0; }
+  .codes text { font-size: 20px; }
+  .hbars li { grid-template-columns: 140px minmax(0, 1fr) 28px; }
+}

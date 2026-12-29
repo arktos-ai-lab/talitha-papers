@@ -16,7 +16,88 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "bem",
+   "name": "Bemba"
+  },
+  {
+   "iso639_3": "cjk",
+   "name": "Chokwe"
+  },
+  {
+   "iso639_3": "dik",
+   "name": "Southwestern Dinka"
+  },
+  {
+   "iso639_3": "dyu",
+   "name": "Dyula"
+  },
+  {
+   "iso639_3": "ewe",
+   "name": "Ewe"
+  },
+  {
+   "iso639_3": "fuv",
+   "name": "Nigerian Fulfulde"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "kik",
+   "name": "Kikuyu"
+  },
+  {
+   "iso639_3": "kab",
+   "name": "Kabyle"
+  },
+  {
+   "iso639_3": "kam",
+   "name": "Kamba"
+  },
+  {
+   "iso639_3": "kon",
+   "name": "Kongo"
+  },
+  {
+   "iso639_3": "kmb",
+   "name": "Kimbundu"
+  },
+  {
+   "iso639_3": "lua",
+   "name": "Luba-Lulua"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

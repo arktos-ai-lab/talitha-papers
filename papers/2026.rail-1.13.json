@@ -11,7 +11,144 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "mkw",
+   "name": "Kituba"
+  },
+  {
+   "iso639_3": "dje",
+   "name": "Zarma-Kaado"
+  },
+  {
+   "iso639_3": "mos",
+   "name": "Mooré"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "aka",
+   "name": "Akan"
+  },
+  {
+   "iso639_3": "ewe",
+   "name": "Ewe"
+  },
+  {
+   "iso639_3": "dag",
+   "name": "Dagbani"
+  },
+  {
+   "iso639_3": "dga",
+   "name": "Central Dagaare"
+  },
+  {
+   "iso639_3": "kpo",
+   "name": "Ikposo"
+  },
+  {
+   "iso639_3": "fat",
+   "name": "Fante"
+  },
+  {
+   "iso639_3": "twi",
+   "name": "Twi"
+  },
+  {
+   "iso639_3": "ach",
+   "name": "Acoli"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "myx",
+   "name": "Masaaba"
+  },
+  {
+   "iso639_3": "nyn",
+   "name": "Nyankole"
+  },
+  {
+   "iso639_3": "xog",
+   "name": "Lusoga"
+  },
+  {
+   "iso639_3": "ful",
+   "name": "Fulfulde"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "mlg",
+   "name": "Malagasy"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "sid",
+   "name": "Sidamo"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "wal",
+   "name": "Wolaytta"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  },
+  {
+   "iso639_3": "kik",
+   "name": "Kikuyu"
+  },
+  {
+   "iso639_3": "luo",
+   "name": "Dholuo"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "bam",
+   "name": "Bambara"
+  },
+  {
+   "iso639_3": "fuf",
+   "name": "Pular"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

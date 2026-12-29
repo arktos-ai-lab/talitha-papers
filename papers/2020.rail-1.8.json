@@ -12,7 +12,44 @@
  "arxiv_id": "",
  "openalex_id": "W3088594455",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "ven",
+   "name": "Tshivenda"
+  },
+  {
+   "iso639_3": "tso",
+   "name": "Xitsonga"
+  },
+  {
+   "iso639_3": "sot",
+   "name": "Sesotho"
+  },
+  {
+   "iso639_3": "nbl",
+   "name": "isiNdebele"
+  },
+  {
+   "iso639_3": "ssw",
+   "name": "Siswati"
+  }
+ ],
  "licence": {
   "id": "cc-by-nc-4.0",
   "name": "Creative Commons Attribution-NonCommercial 4.0 International",

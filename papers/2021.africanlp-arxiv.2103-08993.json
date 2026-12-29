@@ -14,7 +14,20 @@
  "arxiv_id": "2103.08993",
  "openalex_id": "W3137832819",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  },
+  {
+   "iso639_3": "gaa",
+   "name": "Ga"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

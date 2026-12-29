@@ -14,7 +14,24 @@
  "arxiv_id": "2104.00767",
  "openalex_id": "W3144818841",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "nbl",
+   "name": "isiNdebele"
+  },
+  {
+   "iso639_3": "ssw",
+   "name": "Siswati"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

@@ -23,7 +23,27 @@
  "languages_studied": [
   {
    "iso639_3": "ven",
-   "name": "Venda"
+   "name": "Tshivenda"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
   }
  ],
  "licence": {

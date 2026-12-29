@@ -11,7 +11,12 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "fr",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "fan",
+   "name": "Fang"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

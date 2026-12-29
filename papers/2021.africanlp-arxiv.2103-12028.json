@@ -62,7 +62,60 @@
  "arxiv_id": "2103.12028",
  "openalex_id": "W3137010024",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "bam",
+   "name": "Bambara"
+  },
+  {
+   "iso639_3": "ful",
+   "name": "Fulfulde"
+  },
+  {
+   "iso639_3": "kon",
+   "name": "Kongo"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "twi",
+   "name": "Twi"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",

@@ -11,7 +11,108 @@
  "arxiv_id": "",
  "openalex_id": "",
  "original_language": "en",
- "languages_studied": [],
+ "languages_studied": [
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  },
+  {
+   "iso639_3": "mer",
+   "name": "Meru"
+  },
+  {
+   "iso639_3": "ven",
+   "name": "Tshivenda"
+  },
+  {
+   "iso639_3": "sot",
+   "name": "Sesotho"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "loz",
+   "name": "Lozi"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "nyn",
+   "name": "Nyankole"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "nya",
+   "name": "Chichewa"
+  },
+  {
+   "iso639_3": "fip",
+   "name": "Fipa"
+  },
+  {
+   "iso639_3": "luy",
+   "name": "Luhya"
+  },
+  {
+   "iso639_3": "yaf",
+   "name": "Yaka"
+  },
+  {
+   "iso639_3": "gev",
+   "name": "Viya"
+  },
+  {
+   "iso639_3": "zaj",
+   "name": "Zaramo"
+  },
+  {
+   "iso639_3": "mye",
+   "name": "Myene"
+  },
+  {
+   "iso639_3": "hka",
+   "name": "Kahe"
+  },
+  {
+   "iso639_3": "suk",
+   "name": "Sukuma"
+  },
+  {
+   "iso639_3": "kik",
+   "name": "Kikuyu"
+  },
+  {
+   "iso639_3": "run",
+   "name": "Kirundi"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  }
+ ],
  "licence": {
   "id": "cc-by-4.0",
   "name": "Creative Commons Attribution 4.0 International",
