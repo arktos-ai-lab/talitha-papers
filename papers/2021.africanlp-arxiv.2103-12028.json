@@ -728,7 +728,13 @@
   }
  ],
  "cited_by_internal": [
-  "2021.africanlp-arxiv.2103-08647"
+  "2021.africanlp-arxiv.2103-08647",
+  "2023.africanlp-arxiv.2303-12582",
+  "2024.africanlp-arxiv.2404-04759",
+  "2024.africanlp-openreview.DAirSCt8kO",
+  "2026.africanlp-main.6",
+  "2026.rail-1.13",
+  "2026.rail-1.5"
  ],
  "cited_by_count_openalex": 527,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",

@@ -293,7 +293,12 @@
   }
  ],
  "cited_by_internal": [
-  "2021.jdhasa.3865"
+  "2021.jdhasa.3865",
+  "2023.rail-1.6",
+  "2024.jdhasa.5013",
+  "2024.jdhasa.5034",
+  "2025.africanlp-1.31",
+  "2025.rail-jdhasa.6741"
  ],
  "cited_by_count_openalex": 33,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",

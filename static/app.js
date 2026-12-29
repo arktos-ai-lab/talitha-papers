@@ -1,5 +1,5 @@
 // Paper page: reading view / side-by-side toggle (#sbs in the URL) and the side-by-side language picker.
-// Home page: search box and licence filter. No tracking, no storage beyond the URL hash.
+// Home page: search box and the language, venue and licence filters. No tracking, no storage beyond the URL hash.
 (function () {
   var tabs = document.querySelectorAll('.seg [role="tab"]');
   if (tabs.length) {
@@ -32,22 +32,25 @@
 
   var q = document.getElementById('q');
   if (q) {
-    var chips = document.querySelectorAll('.chips button');
+    var chips = document.querySelectorAll('.chips button[aria-pressed]');
+    var clear = document.getElementById('clear');
     var items = document.querySelectorAll('.list li');
     var groups = document.querySelectorAll('.group');
     var empty = document.querySelector('.empty');
     var apply = function () {
       var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-      // chips of one kind (licence, venue) combine with OR; the kinds combine with AND
-      var lics = [], venues = [];
+      // chips of one kind (language, venue, licence) combine with OR; the kinds combine with AND
+      var lics = [], venues = [], langs = [];
       chips.forEach(function (c) {
         if (c.getAttribute('aria-pressed') !== 'true') return;
         if (c.dataset.lic) lics.push(c.dataset.lic);
         if (c.dataset.venue) venues.push(c.dataset.venue);
+        if (c.dataset.lang) langs.push(c.dataset.lang);
       });
       var shown = 0;
       items.forEach(function (li) {
         var ok = words.every(function (w) { return li.dataset.q.indexOf(w) >= 0; }) &&
+                 (!langs.length || li.dataset.lang.split('|').some(function (x) { return langs.indexOf(x) >= 0; })) &&
                  (!lics.length || lics.indexOf(li.dataset.lic) >= 0) &&
                  (!venues.length || venues.indexOf(li.dataset.venue) >= 0);
         li.hidden = !ok;
@@ -57,13 +60,18 @@
       empty.hidden = shown > 0;
       var n = document.getElementById('shown');
       if (n) n.textContent = shown;
+      clear.hidden = !(words.length || lics.length || venues.length || langs.length);
     };
     q.addEventListener('input', apply);
-    document.querySelectorAll('.topic-chips button').forEach(function (b) {
+    clear.addEventListener('click', function () {
+      q.value = '';
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      apply();
+    });
+    document.querySelectorAll('.chips .more').forEach(function (b) {
       b.addEventListener('click', function () {
-        q.value = b.dataset.q;
-        apply();
-        document.getElementById('browse').scrollIntoView({ behavior: 'smooth' });
+        b.parentNode.querySelectorAll('button[hidden]').forEach(function (x) { x.hidden = false; });
+        b.remove();
       });
     });
     chips.forEach(function (c) {

@@ -19,7 +19,9 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "references": [],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2024.africanlp-openreview.NCEnKXztVN"
+ ],
  "cited_by_count_openalex": 0,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

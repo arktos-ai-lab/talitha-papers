@@ -18,7 +18,11 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "references": [],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2002.lexikos.759",
+  "2003.lexikos.720",
+  "2011.lexikos.42"
+ ],
  "cited_by_count_openalex": 0,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

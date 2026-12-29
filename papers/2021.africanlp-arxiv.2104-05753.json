@@ -143,7 +143,9 @@
    "internal_id": ""
   }
  ],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2025.rail-jdhasa.6745"
+ ],
  "cited_by_count_openalex": 11,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

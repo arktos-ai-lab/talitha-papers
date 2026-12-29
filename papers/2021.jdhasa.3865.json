@@ -175,7 +175,11 @@
    "internal_id": "2021.africanlp-arxiv.2104-00767"
   }
  ],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2024.africanlp-openreview.DAirSCt8kO",
+  "2025.africanlp-1.31",
+  "2025.jdhasa.6722"
+ ],
  "cited_by_count_openalex": 7,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

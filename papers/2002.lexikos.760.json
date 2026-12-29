@@ -24,7 +24,14 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "references": [],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2004.lexikos.689",
+  "2018.lexikos.1459",
+  "2021.rail-jdhasa.3821",
+  "2024.lexikos.1926",
+  "2025.rail-jdhasa.6734",
+  "2026.jdhasa.7691"
+ ],
  "cited_by_count_openalex": 0,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

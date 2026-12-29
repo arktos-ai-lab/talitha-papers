@@ -407,7 +407,11 @@
    "internal_id": ""
   }
  ],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2022.jdhasa.4039",
+  "2024.jdhasa.5010",
+  "2024.rail-1.8"
+ ],
  "cited_by_count_openalex": 12,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {

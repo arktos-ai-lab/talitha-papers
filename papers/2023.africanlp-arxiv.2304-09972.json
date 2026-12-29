@@ -82,7 +82,22 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "references": [],
- "cited_by_internal": [],
+ "cited_by_internal": [
+  "2024.africanlp-arxiv.2308-09768",
+  "2024.africanlp-arxiv.2402-08015",
+  "2024.africanlp-arxiv.2412-20223",
+  "2024.africanlp-openreview.9CsL0PvDDV",
+  "2024.africanlp-openreview.DAirSCt8kO",
+  "2024.africanlp-openreview.OmCAN790Qj",
+  "2025.africanlp-1.14",
+  "2025.africanlp-1.16",
+  "2025.africanlp-1.18",
+  "2025.africanlp-1.27",
+  "2025.africanlp-1.7",
+  "2025.rail-jdhasa.6736",
+  "2026.africanlp-main.17",
+  "2026.rail-1.8"
+ ],
  "cited_by_count_openalex": 0,
  "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
  "pages": {
