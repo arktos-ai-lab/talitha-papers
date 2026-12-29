@@ -99,6 +99,12 @@
    "name": "Bemba"
   },
   {
+   "id": "lang:bez",
+   "type": "language",
+   "iso639_3": "bez",
+   "name": "Bena"
+  },
+  {
    "id": "lang:bqj",
    "type": "language",
    "iso639_3": "bqj",
@@ -295,6 +301,12 @@
    "type": "language",
    "iso639_3": "hdy",
    "name": "Hadiyya"
+  },
+  {
+   "id": "lang:heh",
+   "type": "language",
+   "iso639_3": "heh",
+   "name": "Hehe"
   },
   {
    "id": "lang:hka",
@@ -645,6 +657,12 @@
    "name": "Sango"
   },
   {
+   "id": "lang:saq",
+   "type": "language",
+   "iso639_3": "saq",
+   "name": "Samburu"
+  },
+  {
    "id": "lang:sid",
    "type": "language",
    "iso639_3": "sid",
@@ -691,6 +709,12 @@
    "type": "language",
    "iso639_3": "swa",
    "name": "Swahili"
+  },
+  {
+   "id": "lang:sxb",
+   "type": "language",
+   "iso639_3": "sxb",
+   "name": "Suba"
   },
   {
    "id": "lang:tan",
@@ -823,6 +847,12 @@
    "type": "language",
    "iso639_3": "zaj",
    "name": "Zaramo"
+  },
+  {
+   "id": "lang:zak",
+   "type": "language",
+   "iso639_3": "zak",
+   "name": "Zanaki"
   },
   {
    "id": "lang:zul",
@@ -5152,6 +5182,90 @@
    "authors": "Nneoma C Udeze, Rob Voigt",
    "licence": "cc-by-4.0",
    "source_url": "https://aclanthology.org/2026.africanlp-main.9/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.eacl-long.122",
+   "type": "paper",
+   "paper_id": "2026.eacl-long.122",
+   "title": "AfriVox: Probing Multilingual and Accent Robustness of Speech LLMs",
+   "year": 2026,
+   "venue": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Busayo Awobade, Mardhiyah Sanni, Tassallah Abdullahi, Chibuzor Okocha, Kelechi Ezema, Devendra Deepak Kayande, Lukman Enegi Ismaila, Tobi Olatunji, Gloria Ashiya Katuka",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.eacl-long.122/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.eacl-long.171",
+   "type": "paper",
+   "paper_id": "2026.eacl-long.171",
+   "title": "AfriMTEB and AfriE5: Benchmarking and Adapting Text Embedding Models for African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Kosei Uemura, Miaoran Zhang, David Ifeoluwa Adelani",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.eacl-long.171/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.eacl-short.27",
+   "type": "paper",
+   "paper_id": "2026.eacl-short.27",
+   "title": "SAFARI: A Community-Engaged Approach and Dataset of Stereotype Resources in the Sub-Saharan African Context",
+   "year": 2026,
+   "venue": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 2: Short Papers)",
+   "authors": "Aishwarya Verma, Laud Ammah, Olivia Nercy Ndlovu Lucas, Andrew Zaldivar, Vinodkumar Prabhakaran, Sunipa Dev",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.eacl-short.27/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-eacl.179",
+   "type": "paper",
+   "paper_id": "2026.findings-eacl.179",
+   "title": "AfriMMT-EA: Multi-domain Machine Translation for Low-Resource East African Languages",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EACL 2026",
+   "authors": "Naome A Etori, Kelechi Ezema, Nathaniel Romney Robinson, Davis David, Alfred Malengo Kondoro, Elisha Ondieki Makori, Michael Samwel Mollel, Maria Gini",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-eacl.179/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-eacl.330",
+   "type": "paper",
+   "paper_id": "2026.findings-eacl.330",
+   "title": "Multi-Hall-SA: A Cross-lingual Benchmark for Multi-Type Hallucination Detection in Low-Resource South African Languages",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EACL 2026",
+   "authors": "Sello Ralethe, Jan Buys",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-eacl.330/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-eacl.349",
+   "type": "paper",
+   "paper_id": "2026.findings-eacl.349",
+   "title": "Active Learning with Non-Uniform Costs for African Natural Language Processing",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EACL 2026",
+   "authors": "Bonaventure F. P. Dossou, Ines Arous, Audrey Durand, Jackie Chi Kit Cheung",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-eacl.349/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -37379,6 +37493,161 @@
   {
    "source": "paper:2026.africanlp-main.9",
    "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.122",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.122",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.122",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.122",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-long.171",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-short.27",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.eacl-short.27",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:bez",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:dav",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:heh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:kik",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:luo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:saq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:sxb",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "lang:zak",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.179",
+   "target": "paper:2021.africanlp-arxiv.2103-08647",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2026.findings-eacl.330",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.330",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.330",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-eacl.330",
+   "target": "lang:zul",
    "type": "studies_language"
   },
   {

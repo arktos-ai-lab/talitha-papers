@@ -85,7 +85,7 @@
 | 7 See https://github.com/ijdutse/hausa-corpus for details. | 7 Tazama https://github.com/ijdutse/hausa-corpus kwa maelezo zaidi. |
 | 8 http://tanzil.net/docs/tanzil_project | 8 http://tanzil.net/docs/tanzil_project |
 | 9 https://www.masakhane.io/ | 9 https://www.masakhane.io/ |
-| 10 the figure is first used in [10] | 10 kielelezo hicho kilitumika kwa mara ya kwanza katika [10] |
+| 10 the figure is first used in [10] | 10 kielelezo hutumika kwa mara ya kwanza katika [10] |
 | 11 a tweet object is a complex data object composed of numerous descriptive fields, which enables the extraction of various features related to a post | 11 kitu cha tweet ni kitu cha data changamano kilichoundwa na sehemu nyingi za maelezo, ambayo inaruhusu utoaji wa vipengele mbalimbali vinavyohusiana na chapisho |
 | 12 see https://developer.twitter.com/en/developer-terms/agreement-and-policy | 12 angalia https://developer.twitter.com/en/developer-terms/agreement-and-policy |
 | 13 The data presented in this paper are available at https://github.com/ijdutse/hausa-corpus | 13 Data zilizowasilishwa katika makala hii zinapatikana kwenye https://github.com/ijdutse/hausa-corpus |

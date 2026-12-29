@@ -178,7 +178,7 @@
 | Wells, Ronald A. 1973. Dictionaries and the Authoritarian Tradition. A Study in English Usage and Lexicography. Janua Linguarum. Series Practica 196. Berlin/The Hague: Mouton de Gruyter. | Wells, Ronald A. 1973. Dictionaries and the Authoritarian Tradition. A Study in English Usage and Lexicography. Janua Linguarum. Series Practica 196. Berlin/The Hague: Mouton de Gruyter. |
 | Ziervogel, D. 1965. Probleme van leksikografie in die Suid-Afrikaanse Bantoetale. Taalfasette 1: 45-53. | Ziervogel, D. 1965. Probleme van leksikografie in die Suid-Afrikaanse Bantoetale. Taalfasette 1: 45-53. |
 | Ziervogel, D. and P.C. Mokgokong. 1975. Pukuntšu ye kgolo ya Sesotho sa Leboa, Sesotho sa Leboa-Seburu/Seisimane/Groot Noord-Sotho-woordeboek, Noord-Sotho–Afrikaans/Engels/Comprehensive Northern Sotho Dictionary, Northern Sotho–Afrikaans/English. Pretoria: J.L. van Schaik. | Ziervogel, D. and P.C. Mokgokong. 1975. Pukuntšu ye kgolo ya Sesotho sa Leboa, Sesotho sa Leboa-Seburu/Seisimane/Groot Noord-Sotho-woordeboek, Noord-Sotho–Afrikaans/Engels/Comprehensive Northern Sotho Dictionary, Northern Sotho–Afrikaans/English. Pretoria: J.L. van Schaik. |
-| **Appendix: The verb stem ROBA in GNSW** | **Nyongeza: Shina la kitenzi ROBA katika GNSW** |
+| **Appendix: The verb stem ROBA in GNSW** | **Kiambatisho: Shina la kitenzi ROBA katika GNSW** |
 | p21-01.png | p21-01.png |
 
 † The selection step marked this sentence as low confidence; read it against the original.

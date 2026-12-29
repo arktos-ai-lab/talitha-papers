@@ -2,7 +2,7 @@
 
 | English | Kiswahili |
 |---|---|
-| **A Morpho-Syntactically Annotated Corpus of Ògè Folk Narratives with a Focus on Nominal Structure** | **Korasi Iliyofafanuliwa kwa Kimofosintaksia ya Hadithi za Kiasili za Ògè, Ikilenga Muundo wa Nomino** |
+| **A Morpho-Syntactically Annotated Corpus of Ògè Folk Narratives with a Focus on Nominal Structure** | **Korasi ya Simulizi za Kiasili za Ògè Iliyofafanuliwa Kimofosintaksia kwa Kuzingatia Muundo wa Nomino** |
 | Priscilla Adenuga | Priscilla Adenuga |
 | **Affiliations**<br>Priscilla Lola Adenuga<br>Independent Researcher<br>Wiesbaden, Germany<br> | **Taasisi**<br>Priscilla Lola Adenuga<br>Independent Researcher<br>Wiesbaden, Germany<br> |
 | **Abstract** | **Muhtasari** |

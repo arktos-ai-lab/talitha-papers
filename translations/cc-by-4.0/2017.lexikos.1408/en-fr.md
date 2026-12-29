@@ -50,7 +50,7 @@
 | a. O/a/le/se/e thušitše mosadi He helped the woman | a. O/a/le/se/e thušitše mosadi He helped the woman |
 | b. ba/e/a/di ja bogobe They eat porridge | b. ba/e/a/di ja bogobe They eat porridge |
 | In (5) the same situation prevails for the selection of the appropriate quantitative pronoun (used as an object of the verb). | Dans (5) la même situation prévaut pour la sélection du pronom quantitatif approprié (utilisé comme objet du verbe). |
-| Example 2: how to express all (quantitative pronouns): | Exemple 2 : comment exprimer « all » (pronoms quantitatifs) : |
+| Example 2: how to express all (quantitative pronouns): | Exemple 2 : comment exprimer "all" (pronoms quantitatifs) : |
 | (5) Go bolaya bohle/yohle/ohle/tšohle To kill all | (5) Go bolaya bohle/yohle/ohle/tšohle To kill all |
 | In (4) and (5) respectively the user has to deal with a single paradigm to complete the sentence. More complicated are situations where (s)he has to negotiate two, as in (6) or even more such grammatical paradigms in a single sentence, cf. (7). | Dans (4) et (5) respectivement l'utilisateur doit traiter avec un seul paradigme pour compléter la phrase. Plus complexes sont les situations où il/elle doit négocier deux paradigmes, comme dans (6), voire davantage de paradigmes de ce type dans une seule phrase, cf. (7). |
 | In (6) the user has to find the correct subject concord and the applicable object concords from the two paradigms o/a/le/se/e and ba/e/a/di to complete the sentence: he as a subject and them as an object: | Dans (6), l'utilisateur doit trouver l'accord sujet correct et les accords objets applicables à partir des deux paradigmes o/a/le/se/e et ba/e/a/di pour compléter la phrase : he en tant que sujet et them en tant qu'objet : |
@@ -105,10 +105,10 @@
 | 1. Direct relative intransitive positive | 1. Relatif direct intransitif positif |
 | 2. Direct relative intransitive negative | 2. Relatif direct intransitif négatif |
 | 3. Direct relative transitive positive with object noun | 3. Relatif direct transitif positif avec nom d’objet |
-| 4. Direct relative transitive negative with object noun | 4. Relatif direct transitif négatif avec nom objet |
-| 5. Direct relative transitive positive with object noun pronominalized with a concord | 5. Relatif direct transitif positif avec nom objet pronominalisé par un accord |
-| 6. Direct relative transitive negative with object noun pronominalized with a concord | 6. Relatif direct transitif négatif avec nom objet pronominalisé par un accord |
-| 7. Direct relative transitive positive with object noun pronominalized with a pronoun | 7. Relatif direct transitif positif avec nom objet pronominalisé par un pronom |
+| 4. Direct relative transitive negative with object noun | 4. Relatif direct transitif négatif dont l'objet est un nom |
+| 5. Direct relative transitive positive with object noun pronominalized with a concord | 5. Relatif direct transitif positif avec le nom objet pronominalisé par un accord |
+| 6. Direct relative transitive negative with object noun pronominalized with a concord | 6. Relatif direct transitif négatif avec le nom objet pronominalisé par un accord |
+| 7. Direct relative transitive positive with object noun pronominalized with a pronoun | 7. Relatif direct transitif positif avec le nom objet pronominalisé par un pronom |
 | 8. Direct relative transitive negative with object noun pronominalized with a pronoun | 8. Relatif direct transitif négatif avec le nom de l'objet pronominalisé par un pronom |
 | 9. Direct relative double transitive positive with indirect and direct object nouns | 9. Relatif direct double transitif positif avec des noms d’objets indirects et directs |
 | 10. Direct relative double transitive negative with indirect and direct object nouns | 10. Relatif direct doublement transitif négatif avec des noms d'objet indirect et direct |
@@ -240,7 +240,7 @@
 | Reflecting on user-studies is not the aim of this article — user feedback will be dealt with in more detail in a forthcoming publication. Recently, two user studies totaling 109 users were conducted on the Sepedihelper and the relative construction in particular. These studies, of which some were performed in class by students on their cellphones, indicate that most users fail to produce "who"- phrases correctly without external help and benefitted much from the guidance by the writing assistant. In these studies the user had to attempt compilation of the phrase first and then to use the writing assistant. The value of the assistant was clear. The most typical problems in respect of producing a "who"-sentence are summarized as follows: | Réfléchir sur les études utilisateurs n'est pas l'objectif de cet article — les retours des utilisateurs seront traités plus en détail dans une publication à venir. Récemment, deux études utilisateurs totalisant 109 utilisateurs ont été menées sur le Sepedihelper et la construction relative en particulier. Ces études, dont certaines ont été réalisées en classe par des étudiants sur leurs téléphones portables, indiquent que la plupart des utilisateurs échouent à produire correctement des phrases avec "qui" sans aide externe et ont beaucoup bénéficié des conseils de l'assistant d'écriture. Dans ces études, l'utilisateur devait d'abord tenter la compilation de la phrase et ensuite utiliser l'assistant d'écriture. La valeur de l'assistant était claire. Les problèmes les plus typiques en ce qui concerne la production d'une phrase «qui» sont résumés comme suit: |
 | Wrong mood | Mode incorrect |
 | Wrong sentence position for the subject of the sentence | Position incorrecte du sujet dans la phrase |
-| Both demonstrative and/or subject concord left out | Démonstratif et/ou accord sujet omis |
+| Both demonstrative and/or subject concord left out | Soit le démonstratif, soit l'accord du sujet, soit les deux sont omis. |
 | Wrong negation morpheme or negation morpheme in wrong syntactic position | Morphème de négation erroné ou morphème de négation dans une position syntaxique incorrecte |
 | Did not change the concord of class 1 to a | N'a pas changé l'accord de la classe 1 en a |
 | Omission of the relative suffix | Omission du suffixe relatif |

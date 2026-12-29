@@ -2,7 +2,7 @@
 
 | English | Français |
 |---|---|
-| **LEXICON AND RULE-BASED WORD LEMMATIZATION APPROACH FOR THE SOMALI LANGUAGE** | **LEXIQUE ET LEMMATISATION DES MOTS À BASE DE RÈGLES POUR LA LANGUE SOMALI** |
+| **LEXICON AND RULE-BASED WORD LEMMATIZATION APPROACH FOR THE SOMALI LANGUAGE** | **APPROCHE DE LEMMATISATION DE MOTS À BASE DE LEXIQUE ET DE RÈGLES POUR LA LANGUE SOMALIE** |
 | Shafie Abdi Mohamed, Muhidin Abdullahi Mohamed | Shafie Abdi Mohamed, Muhidin Abdullahi Mohamed |
 | **Affiliations**<br>Shafie Abdi Mohamed⋄, Muhidin Abdullahi Mohamed⋆,⋄<br>⋄ Center for Graduate Studies, Jamhuriya University, Mogadishu, Somalia<br>⋆ Operations and Information Management, Aston University, Birmingham, UK<br>,  | **Affiliations**<br>Shafie Abdi Mohamed⋄, Muhidin Abdullahi Mohamed⋆,⋄<br>⋄ Center for Graduate Studies, Jamhuriya University, Mogadishu, Somalia<br>⋆ Operations and Information Management, Aston University, Birmingham, UK<br>,  |
 | **ABSTRACT** | **RÉSUMÉ** |

@@ -2,7 +2,7 @@
 
 | English | Kiswahili |
 |---|---|
-| **Creating Bilingual Corpus for isiZulu: A Case Study from the University of KwaZulu-Natal** | **Kuunda Korasi ya Lugha Mbili kwa isiZulu: Utafiti Kifani kutoka Chuo Kikuu cha KwaZulu-Natal** |
+| **Creating Bilingual Corpus for isiZulu: A Case Study from the University of KwaZulu-Natal** | **Kutengeneza Korasi ya Lugha Mbili kwa isiZulu: Utafiti wa Kesi kutoka Chuo Kikuu cha KwaZulu-Natal** |
 | Thandeka Mbali Gumede, Rooweither Mabuya, Njabulo Hadebe | Thandeka Mbali Gumede, Rooweither Mabuya, Njabulo Hadebe |
 | **Affiliations**<br>Thandeka Mbali Gumede¹, Rooweither Mabuya², Njabulo Hadebe³<br>¹University Language Planning and Development Office, UKZN<br>²South African Centre for Digital Language Resources, NWU<br>³University Language Planning and Development Office, UKZN<br>, ,  | **Taasisi**<br>Thandeka Mbali Gumede¹, Rooweither Mabuya², Njabulo Hadebe³<br>¹University Language Planning and Development Office, UKZN<br>²South African Centre for Digital Language Resources, NWU<br>³University Language Planning and Development Office, UKZN<br>, ,  |
 | **Abstract** | **Muhtasari** |

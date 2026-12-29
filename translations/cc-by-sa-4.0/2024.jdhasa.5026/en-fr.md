@@ -134,7 +134,7 @@
 | p13-01.png | p13-01.png |
 | **B Confusion matrix for different models.** | **B Matrice de confusion pour différents modèles.** |
 | p13-02.png | p13-02.png |
-| **C South Africa provincial xenophobia sentiment count over time** | **C Nombre de sentiments sur la xénophobie par province d'Afrique du Sud au fil du temps** |
+| **C South Africa provincial xenophobia sentiment count over time** | **C Nombre de sentiments sur la xénophobie par province en Afrique du Sud au fil du temps** |
 | p14-01.png | p14-01.png |
 | **D ROC-AUC Curve for different sentiment classifiers.** | **D Courbe ROC-AUC pour différents classifieurs de sentiment.** |
 | p14-02.png | p14-02.png |

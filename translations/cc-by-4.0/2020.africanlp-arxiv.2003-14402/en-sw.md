@@ -85,7 +85,7 @@
 | Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Advances in Neural Information Processing Systems, pp. 6000–6010, 2017. | Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Advances in Neural Information Processing Systems, pp. 6000–6010, 2017. |
 | Barret Zoph, Deniz Yuret, Jonathan May, and Kevin Knight. Transfer learning for low-resource neural machine translation. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pp. 1568–1575. Association for Computational Linguistics, 2016. URL https://aclweb.org/anthology/D16-1163. | Barret Zoph, Deniz Yuret, Jonathan May, and Kevin Knight. Transfer learning for low-resource neural machine translation. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pp. 1568–1575. Association for Computational Linguistics, 2016. URL https://aclweb.org/anthology/D16-1163. |
 | **A APPENDIX** | **A KIAMBATISHO** |
-| **A.1 LOW-RESOURCE (SATOS) LANGUAGES** | **A.1 LUGHA ZENYE RASILIMALI CHACHE (SATOS)** |
+| **A.1 LOW-RESOURCE (SATOS) LANGUAGES** | **A.1 LUGHA ZA RASILIMALI CHACHE (SATOS)** |
 | Table 2: Background on the SATOS languages that are considered in this work. Number of speakers is following the estimates provided by https://www.ethnologue.com (2015). | Jedwali 2: Maelezo ya usuli kuhusu lugha za SATOS zinazochukuliwa katika kazi hii. Idadi ya wasemaji inafuata makadirio yaliyotolewa na https://www.ethnologue.com (2015). |
 | p07-01.png | p07-01.png |
 | **A.2 DATA AND STATISTICS** | **A.2 DATA NA TAKWIMU** |

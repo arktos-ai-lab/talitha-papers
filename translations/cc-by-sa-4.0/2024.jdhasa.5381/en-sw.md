@@ -28,7 +28,7 @@
 | A statement that is true at one point during the narrative is classified as single-event. This can for instance be an action like opening a door. The annotation of hyleme functions can be performed with overall very good inter-annotator agreement (Pannach 2023a). The following sequence (Table 1) gives examples derived from the annotated data for each of the functions. | Kauli ambayo ni kweli katika hatua moja wakati wa hadithi imeainishwa kama tukio moja. Hii inaweza kwa mfano kuwa kitendo kama vile kufungua mlango. Ufafanuzi wa utendaji wa hyleme unaweza kufanywa kwa upatanifu mzuri sana kati ya wafafanuzi (Pannach 2023a). Mfuatano uliofuata (Jedwali 1) unatoa mifano inayotokana na data iliyofafanuliwa kwa kila moja ya utendaji. |
 | Table 1: Examples for hyleme functions | Jedwali 1: Mifano ya kazi za hyleme |
 | **Function** | **Kazi** |
-| durative-initial single-event | ya kudumu-ya mwanzo; tukio moja |
+| durative-initial single-event | kudumu-mwanzo tukio-moja |
 | **Example** | **Mfano** |
 | "A woman is pregnant." | "Mwanamke ni mjamzito." |
 | "The woman gives birth to a child." | "Mwanamke anazaa mtoto." |

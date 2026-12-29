@@ -62,7 +62,7 @@
 | ease of use | urahisi wa matumizi |
 | size | ukubwa |
 | audio pronunciation | matamshi ya sauti |
-| storage facility for recent look-ups. | sehemu ya kuhifadhi maneno yaliyotafutwa karibuni |
+| storage facility for recent look-ups. | sehemu ya kuhifadhi utafutaji wa hivi karibuni wa maneno |
 | According to teachers, the advantages of PEDs are: | Kwa mujibu wa walimu, faida za PEDs ni: |
 | speed | kasi |
 | security of seeing translations | usalama wa kuona tafsiri |

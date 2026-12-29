@@ -124,7 +124,7 @@
 | Quentin E Williams. 2016. Ethnicity and extreme locality in south africa's multilingual hip hop ciphas. In Raciolinguistics. Oxford University Press, New York. | Quentin E Williams. 2016. Ethnicity and extreme locality in south africa's multilingual hip hop ciphas. In Raciolinguistics. Oxford University Press, New York. |
 | Kaya Yurieff. 2021. Sorry, millennials. The emoji isn't cool anymore \| CNN Business. | Kaya Yurieff. 2021. Sorry, millennials. The emoji isn't cool anymore \| CNN Business. |
 | **5 Appendix A: Visualisations** | **5 Annexe A : Visualisations** |
-| Clicks racist ad controversy comments | Commentaires sur la controverse autour de la publicité raciste de Clicks |
+| Clicks racist ad controversy comments | Commentaires sur la controverse de la publicité raciste de Clicks |
 | Emoji use in Clicks dataset | L'utilisation d'emojis dans le jeu de données Clicks |
 | p08-01.png | p08-01.png |
 | Figure 2: Frequently used emojis in the Clicks dataset, produced with 4cat.uct.ac.za | Figure 2: Emojis fréquemment utilisés dans l’ensemble de données Clicks, produit avec 4cat.uct.ac.za |

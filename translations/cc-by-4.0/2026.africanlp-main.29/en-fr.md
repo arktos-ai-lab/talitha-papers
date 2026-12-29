@@ -148,4 +148,4 @@
 | p10-01.png | p10-01.png |
 | Table 6: Parameter search results using the crawled Zulu Corpus | Tableau 6 : Résultats de la recherche de paramètres utilisant le corpus zoulou collecté |
 | p10-02.png | p10-02.png |
-| Table 7: Parameter search results using the translated Zulu Corpus | Tableau 7 : Résultats de la recherche de paramètres utilisant le corpus zoulou traduit |
+| Table 7: Parameter search results using the translated Zulu Corpus | Tableau 7 : Résultats de la recherche de paramètres en utilisant le corpus zoulou traduit |

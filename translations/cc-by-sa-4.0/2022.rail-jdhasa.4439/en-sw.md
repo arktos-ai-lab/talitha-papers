@@ -100,7 +100,7 @@
 | n for indicative mood. | n kwa hali ya kiashiria. |
 | **5.4 Main inflectional morphemes of adjectival entries** | **5.4 Mofimu kuu za unyambulishaji za viingizi vya kivumishi** |
 | Table 3 contains the main inflectional morphemes used in this part of the database. | Jedwali la 3 lina mofimu kuu za unyambulishaji zinazotumika katika sehemu hii ya hifadhidata. |
-| Table 3: Main inflectional morphemes of adjectives | Jedwali 3: Mofimu kuu za unyambulishaji za vivumishi |
+| Table 3: Main inflectional morphemes of adjectives | Jedwali la 3: Mofimu kuu za unyambulishaji za vivumishi |
 | p06-03.png | p06-03.png |
 | **5.5 Derivational affixes of adjectives** | **5.5 Viambishi vya kutoa maneno ya sifa** |
 | Table 4 shows different affixes of adjectives generally considered as derivational. The words containing those affixes are not numerous. In the resource, we analyse them as derivatives and encode them as adjectival lemmas. Since our database does not attempt to link them to their bases (cf. Section 3), these affixes have no formal existence as such in the database: the affix/base segmentation is not encoded. | Jedwali la 4 linaonyesha viambishi tofauti vya vivumishi vinavyochukuliwa kwa ujumla kama vya uundaji. Maneno yenye viambishi hivyo si mengi. Katika rasilimali hii, tunazichambua kama viambajengo na kuzisimba kama lema za kivumishi. Kwa kuwa hifadhidata yetu haijaribu kuziunganisha na misingi yake (rej. Sehemu ya 3), viambishi hivi havina uwepo rasmi kama hivyo katika hifadhidata: ugawaji wa kiambishi/msingi haujasimbwa. |
@@ -127,7 +127,7 @@
 | SAdj for 'suffix forming adjectives' . | SAdj kwa 'kiambishi tamati kinachounda vivumishi'. |
 | **6.4 Inflectional morphemes of adjectives** | **6.4 Mofimu za unyambulishaji za vivumishi** |
 | About 65 of the nominal entries that we studied produce adjectival forms that take the m-:n-:h-alternation. Table 5 contains the additional inflectional morphemes used in this part of the database. | Takriban 65 kati ya viingizo vya nomino tulivyochunguza hutoa maumbo ya vivumishi yanayochukua mbadala wa m-:n-:h-. Jedwali la 5 lina mofimu za ziada za unyambulishaji zinazotumika katika sehemu hii ya hifadhidata. |
-| Table 5: Inflectional morphemes of adjectives | Jedwali 5: Mofimu za unyambulishaji za vivumishi |
+| Table 5: Inflectional morphemes of adjectives | Jedwali la 5: Mofimu za unyambulishaji za vivumishi |
 | p08-01.png | p08-01.png |
 | The inflectional adjectivizing prefix m- occurs in words as màizina "dark" from àizina "darkness" , mànitra "fragrant" from hànitra "fragrance" : in these forms, it does not take the role of tense prefix. They form a syntactic future with ho. | Kiambishi awali cha unyambulishaji wa kivumishi m- kinatokea katika maneno kama màizina "yenye giza" kutoka àizina "giza" , mànitra "yenye harufu nzuri" kutoka hànitra "harufu nzuri" : katika maumbo haya, hakichukui dhima ya kiambishi awali cha wakati. Vinaunda wakati ujao wa kisintaksia kwa ho. |
 | **7 Tests** | **7 Majaribio** |

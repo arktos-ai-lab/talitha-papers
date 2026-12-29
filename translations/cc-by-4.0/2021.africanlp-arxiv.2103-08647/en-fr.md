@@ -90,7 +90,7 @@
 | 12 We do not consider Bible alone. Due to its small data size, the BLEU scores are less indicative. | 12 Nous ne considérons pas la Bible seule. En raison de sa petite taille de données, les scores BLEU sont moins indicatifs. |
 | 13 https://www.k4all.org/project/language-dataset-fellowship/ | 13 https://www.k4all.org/project/language-dataset-fellowship/ |
 | 14 https://globalvoices.org | 14 https://globalvoices.org |
-| 15 Also available in https://github.com/Niger-Volta-LTI/yoruba-text | 15 Également disponible sur https://github.com/Niger-Volta-LTI/yoruba-text |
+| 15 Also available in https://github.com/Niger-Volta-LTI/yoruba-text | 15 Également disponible dans https://github.com/Niger-Volta-LTI/yoruba-text |
 | 16 https://learningequality.org/kolibri | 16 https://learningequality.org/kolibri |
 | **References** | **Références** |
 | Agić, Ž. and Vulić, I. (2019). JW300: A wide-coverage parallel corpus for low-resource languages. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 3204–3210, Florence, Italy. Association for Computational Linguistics. | Agić, Ž. and Vulić, I. (2019). JW300: A wide-coverage parallel corpus for low-resource languages. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 3204–3210, Florence, Italy. Association for Computational Linguistics. |
