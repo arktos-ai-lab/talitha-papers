@@ -105,6 +105,12 @@
    "name": "Bena"
   },
   {
+   "id": "lang:blo",
+   "type": "language",
+   "iso639_3": "blo",
+   "name": "Anii"
+  },
+  {
    "id": "lang:bqj",
    "type": "language",
    "iso639_3": "bqj",
@@ -169,6 +175,12 @@
    "type": "language",
    "iso639_3": "dje",
    "name": "Zarma-Kaado"
+  },
+  {
+   "id": "lang:dop",
+   "type": "language",
+   "iso639_3": "dop",
+   "name": "Lukpa"
   },
   {
    "id": "lang:dsh",
@@ -453,6 +465,12 @@
    "name": "Lingala"
   },
   {
+   "id": "lang:lns",
+   "type": "language",
+   "iso639_3": "lns",
+   "name": "Lamnso'"
+  },
+  {
    "id": "lang:loz",
    "type": "language",
    "iso639_3": "loz",
@@ -727,6 +745,12 @@
    "type": "language",
    "iso639_3": "teo",
    "name": "Ateso"
+  },
+  {
+   "id": "lang:tik",
+   "type": "language",
+   "iso639_3": "tik",
+   "name": "Tikar"
   },
   {
    "id": "lang:tir",
@@ -4767,6 +4791,132 @@
    "match_confidence": 0
   },
   {
+   "id": "paper:2026.acl-long.1416",
+   "type": "paper",
+   "paper_id": "2026.acl-long.1416",
+   "title": "CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Eric Onyame, Akash Ghosh, Subhadip Baidya, Sriparna Saha, Xiuying Chen, Chirag Agarwal",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.1416/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.144",
+   "type": "paper",
+   "paper_id": "2026.acl-long.144",
+   "title": "DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Jason S Lucas, Matt Murtagh White, Ali Al-Lawati, Uchendu Uchendu, Adaku Uchendu, Dongwon Lee",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.144/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.1580",
+   "type": "paper",
+   "paper_id": "2026.acl-long.1580",
+   "title": "KinyaProp: Fine-Grained Propaganda Annotation in Kinyarwanda",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Manzi Fabrice Niyigaba, Ivory Yang, Soroush Vosoughi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.1580/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.1869",
+   "type": "paper",
+   "paper_id": "2026.acl-long.1869",
+   "title": "Afri-MCQA: Multimodal Cultural Question Answering for African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Atnafu Lambebo Tonja, Srija Anand, Emilio Villa-Cueva, Israel Abebe Azime, Jesujoba Oluwadara Alabi, Muhidin A. Mohamed, Debela Desalegn Yadeta, Negasi Haile Abadi, Abigail Oppong, Nnaemeka Casmir Obiefuna, Idris Abdulmumin, Naome A Etori, Eric Peter Wairagala, Kanda Patrick Tshinu, Imanigirimbabazi Emmanuel, Gabofetswe Malema, Alham Fikri Aji, David Ifeoluwa Adelani, Thamar Solorio",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.1869/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.1965",
+   "type": "paper",
+   "paper_id": "2026.acl-long.1965",
+   "title": "The African Languages Lab: A Collaborative Approach to Advancing Low-Resource African NLP",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Sheriff Issaka, Keyi Wang, Yinka Ajibola, Oluwatumininu Samuel-Ipaye, Zhaoyi Zhang, Nicte Aguillon Jimenez, Evans Kofi Agyei, Abraham Lin, Rohan Ramachandran, Sadick Abdul Mumin, Faith Nchifor, Mohammed Shuraim Issah, Erick Rosas Gonzalez, Lieqi Liu, Sylvester Kpei, Jemimah Kusi Osei, Carlene Ajeneza, Persis Boateng, Prisca Adwoa Dufie Yeboah, Saadia Gabriel",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.1965/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.267",
+   "type": "paper",
+   "paper_id": "2026.acl-long.267",
+   "title": "AfriqueLLM: How Data Mixing and Model Architecture Impact Continued Pre-training for African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Hao Yu, Tianyi Xu, Michael A. Hedderich, Wassim Hamidouche, Syed Waqas Zamir, David Ifeoluwa Adelani",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.267/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-long.430",
+   "type": "paper",
+   "paper_id": "2026.acl-long.430",
+   "title": "Automatic Correction of Writing Anomalies in Hausa Texts",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "authors": "Ahmad Mustapha Wali, Sergiu Nisioi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-long.430/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-short.29",
+   "type": "paper",
+   "paper_id": "2026.acl-short.29",
+   "title": "Translation or Recitation? Calibrating Evaluation Scores for Machine Translation of Extremely Low-Resource Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+   "authors": "Danlu Chen, Ka Sing He, Jiahe Tian, Chenghao Xiao, Zhaofeng Wu, Taylor Berg-Kirkpatrick, Freda Shi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-short.29/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.acl-srw.67",
+   "type": "paper",
+   "paper_id": "2026.acl-srw.67",
+   "title": "Thesis Proposal: Self-Adaptive and Epistemic Uncertainty-Guided ASR of Dense Intra-Sentential Code-Switched Speech for African Low-Resource Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "authors": "Umar Baba Umar, Sulaimon Adebayo Bashir, Abdulmalik Danlami Mohammed, Amina Gogo Tafida",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.acl-srw.67/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
    "id": "paper:2026.africanlp-main.1",
    "type": "paper",
    "paper_id": "2026.africanlp-main.1",
@@ -5229,6 +5379,244 @@
    "match_confidence": 0
   },
   {
+   "id": "paper:2026.emnlp-main.133",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.133",
+   "title": "AfrIFact: Cultural Information Retrieval, Evidence Extraction And Fact Checking for African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Israel Abebe Azime, Jesujoba Oluwadara Alabi, Crystina Zhang, Iffat Maab, Atnafu Lambebo Tonja, Tadesse Destaw Belay, Folasade Peace Alabi, Salomey Osei, Saminu Mohammad Aliyu, Nkechinyere Faith Aguobi, Bontu Fufa Balcha, Blessing Kudzaishe Sibanda, Davis David, Mouhamadane Mboup, Daud Abolade, Neo Putini, Philipp Slusallek, David Ifeoluwa Adelani, Dietrich Klakow",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.133/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.1611",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.1611",
+   "title": "UniMER: Multilingual Multimodal Emotion Recognition with Prototype-Guided Attention Pooling",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Yinghua Qin, David C. Anastasiu",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.1611/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.1686",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.1686",
+   "title": "TranslatePsy-AfriSLM: High-Quality Data Scaling For Low-Resource Machine Translation",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Milan Gritta, Patrik Lambert, Jihye Back, Amril Nazir",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.1686/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.1896",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.1896",
+   "title": "AfriSUD: A Dependency Treebank Collection for Evaluating Models on African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Happy Buzaaba, Cheikh Mouhamadou Bamba Dione, David Ifeoluwa Adelani, Sylvain Kahane, Bruno Guillaume, Kim Gerdes, Shamsuddeen Hassan Muhammad, Kevin Guan, Anuoluwapo Aremu, Naome A Etori, Utitofon Inyang, Peter Nabende, David Sabiiti Bamutura, Andiswa Bukula, Idris Akinade, Chinedu Uchechukwu, Rooweither Mabuya, Christiane Fellbaum",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.1896/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.2097",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.2097",
+   "title": "The Geometry of Low-Resource Language Representations",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Francois Meyer, Jan Buys",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.2097/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.665",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.665",
+   "title": "NaijaS2ST: A Multi-Accent Benchmark for Speech-to-Speech Translation in Low-Resource Nigerian Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Marie Maltais, Yejin Jeon, Min Ma, Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Maryam Ibrahim Mukhtar, Daud Abolade, Okepefi Joel Monday, Johnson Sewedo Okepefi, David Ifeoluwa Adelani",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.665/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.692",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.692",
+   "title": "TukaBench: A Culturally Grounded Jailbreak Benchmark for African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Victor Olalekan Akinode, Senyu Li, Wassim Hamidouche, Syed Waqas Zamir, Inbal Becker-Reshef, David Ifeoluwa Adelani",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.692/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.757",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.757",
+   "title": "AfriScience-MT: Towards Decolonizing Science in Africa through Text Translation",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Idris Abdulmumin, Tajuddeen Gwadabe, Shamsuddeen Hassan Muhammad, David Ifeoluwa Adelani, Nomonde Khalo, Ibrahim Said Ahmad, Abiodun Modupe, Anina Mumm, Sibusiso Biyela, Michelle Rabie, Johanna Havemann, Marek Rei, Jade Abbott, Vukosi Marivate",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.757/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.emnlp-main.840",
+   "type": "paper",
+   "paper_id": "2026.emnlp-main.840",
+   "title": "Where Do Multilingual Vision-Language Encoders Fail on Low-Resource Languages?",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Donghoon Han, SungHyun Moon, Aidyn Zhakatayev, Junghun Cha, SeungJae Lee",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.emnlp-main.840/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.1223",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.1223",
+   "title": "Kumatigi: Quality-Driven Data Augmentation for Low-Resource Machine Translation",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Cheick Tidiani Cissé",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.1223/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.1663",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.1663",
+   "title": "UbuntuGuard: A Culturally-Grounded Policy Benchmark for Equitable AI Safety in African Languages.",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Tassallah Abdullahi, Macton Mgonzo, Mardiyyah Oduwole, Paul Okewunmi, Abraham Toluwase Owodunni, Ritambhara Singh, Carsten Eickhoff",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.1663/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.17",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.17",
+   "title": "PUMA: Projected Universal Multilingual ASR for Low-Resource Settings. Application to Diverse African Languages",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Ilyes Oukid, Bilal Faye, Hanane Azzag, Mustapha Lebbah, Said Yacine Boulahia",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.17/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.1710",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.1710",
+   "title": "Cross-lingual Matryoshka Representation Learning across Speech and Text",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Yaya SY, Dioula Doucouré, Christophe Cerisara, Irina Illina",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.1710/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.330",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.330",
+   "title": "Evaluating Machine Translation Datasets for Low-Web Data Languages: A Gendered Lens",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Hellina Hailu Nigatu, Bethelhem Yemane Mamo, Bontu Fufa Balcha, Debora Taye Tesfaye, Elbethel Daniel Zewdie, Ikram Behiru Nesiru, Jitu Ewnetu Hailu, Senait Mengesha Yayo",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.330/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.465",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.465",
+   "title": "NSL-MT: Linguistically Informed Negative Samples for Efficient Machine Translation in African Low-Resource Languages",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Mamadou K. Keita, Christopher Homan, Huy Le",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.465/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.491",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.491",
+   "title": "FrameNet-Cultures: A Benchmark for Evaluating LLMs via Cross-Cultural Frame Semantics",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Neda Jamshidi, Anders Søgaard, Monica Bianchini",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.491/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-acl.59",
+   "type": "paper",
+   "paper_id": "2026.findings-acl.59",
+   "title": "Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic Speech Recognition",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "authors": "Yi-Cheng Lin, Yu-Hsuan Li Liang, Hsuan Su, Tzu-Quan Lin, Shang-Tse Chen, Yun-Nung Chen, Hung-yi Lee",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-acl.59/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
    "id": "paper:2026.findings-eacl.179",
    "type": "paper",
    "paper_id": "2026.findings-eacl.179",
@@ -5266,6 +5654,104 @@
    "authors": "Bonaventure F. P. Dossou, Ines Arous, Audrey Durand, Jackie Chi Kit Cheung",
    "licence": "cc-by-4.0",
    "source_url": "https://aclanthology.org/2026.findings-eacl.349/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.1033",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.1033",
+   "title": "SEC: Selective Embedding Correction for Cross-Lingual Transfer in Low-Resource Languages",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Mengting Hu, Wenjie Xue, Peiyu Xu, Xuan Li, Junpeng Huang, Zhiyuan Guang, Xiaoru Zhang, Hang Gao, Sicheng Wei, Bingyang Fan, Tiegang Gao",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.1033/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.1184",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.1184",
+   "title": "When Audit Quality Fails to Predict Downstream Utility: Synthetic-Data Selection for Low-Resource Classification",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Xuan-Bach Le, Phat T. Tran-Truong, Son Ha Xuan",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.1184/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.1308",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.1308",
+   "title": "AFROSCOPE: A Framework for Studying the Linguistic Landscape of Africa",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Sang Yun Kwon, AbdelRahim A. Elmadany, Muhammad Abdul-Mageed",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.1308/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.1603",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.1603",
+   "title": "CultureVLM: Characterizing and Improving Cultural Understanding of Vision-Language Models",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Shudong Liu, Yiqiao Jin, Cheng LI, Qingsong Wen, Lichao Sun, Haipeng Chen, Derek F. Wong, Jindong Wang",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.1603/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.1946",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.1946",
+   "title": "Toward Cultural Alignment: Human-Centered Evaluation of Multimodal AI Stories Across Five African Communities",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Millicent Ochieng, Felermino D. M. A. Ali, Elizabeth A. Ankrah, Najeeb Gambo Abdulhamid, Migisha Boyd, Stephanie Nyairo, Mercy Muchai, Samuel Chege Maina, Aditya Vashistha, Anja Thieme, Jacki O’Neill",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.1946/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.546",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.546",
+   "title": "AFRILANGTUTOR: Advancing Language Tutoring and Culture Education in Low-Resource Languages with Large Language Models",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Tadesse Destaw Belay, Shahriar Kabir Nahin, Israel Abebe Azime, Ocean Monjur, Marek Rei, Chris Biemann, Shamsuddeen Hassan Muhammad, Seid Muhie Yimam, Anshuman Chhabra",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.546/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.findings-emnlp.766",
+   "type": "paper",
+   "paper_id": "2026.findings-emnlp.766",
+   "title": "Agentic Reward Modeling for Medical Reasoning",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "authors": "Hang Zhang, Ruheng Wang, Yuelyu Ji, Min Gu Kwak, Xizhi Wu, Chenyu Li, Li Zhang, Wenqi Shi, Yifan Peng, Yanshan Wang",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2026.findings-emnlp.766/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -36891,6 +37377,181 @@
    "type": "studies_language"
   },
   {
+   "source": "paper:2026.acl-long.1416",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1416",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1416",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1416",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1580",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:bam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:ewe",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:fon",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:mlg",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2026.acl-long.1965",
+   "target": "paper:2021.africanlp-arxiv.2104-02516",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:lin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.267",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.430",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-long.430",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2026.acl-srw.67",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.acl-srw.67",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
    "source": "paper:2026.africanlp-main.1",
    "target": "lang:bam",
    "type": "studies_language"
@@ -37571,6 +38232,501 @@
    "type": "studies_language"
   },
   {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.133",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1611",
+   "target": "lang:aka",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:aka",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:apd",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:bam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:lin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:mlg",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:nya",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:tsn",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1686",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:efi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:nyn",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.1896",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:ewe",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:lin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.2097",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.665",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.665",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.665",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.665",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:nya",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.692",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.757",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.emnlp-main.840",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1223",
+   "target": "lang:bam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1223",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2026.findings-acl.1663",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1663",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1663",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1663",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:fon",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:kab",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.17",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.1710",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.330",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.330",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.330",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:bam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:dje",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:ful",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-acl.465",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
    "source": "paper:2026.findings-eacl.179",
    "target": "lang:bez",
    "type": "studies_language"
@@ -37647,6 +38803,161 @@
   },
   {
    "source": "paper:2026.findings-eacl.330",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1033",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1033",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1184",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1184",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1184",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1184",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:aeb",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:arz",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:bam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:blo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:dop",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:dyu",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:ful",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:lns",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:run",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1308",
+   "target": "lang:tik",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1946",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1946",
+   "target": "lang:kik",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.1946",
+   "target": "lang:luo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.findings-emnlp.546",
    "target": "lang:zul",
    "type": "studies_language"
   },

@@ -1,0 +1,40 @@
+{
+ "id": "2026.findings-acl.59",
+ "title": "Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic Speech Recognition",
+ "authors": [
+  "Yi-Cheng Lin",
+  "Yu-Hsuan Li Liang",
+  "Hsuan Su",
+  "Tzu-Quan Lin",
+  "Shang-Tse Chen",
+  "Yun-Nung Chen",
+  "Hung-yi Lee"
+ ],
+ "year": 2026,
+ "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+ "source_url": "https://aclanthology.org/2026.findings-acl.59/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2026.findings-acl.59/",
+  "fr": "https://talithapapers.com/fr/papers/2026.findings-acl.59/",
+  "sw": "https://talithapapers.com/sw/papers/2026.findings-acl.59/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

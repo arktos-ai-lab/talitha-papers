@@ -1,0 +1,68 @@
+{
+ "id": "2026.emnlp-main.692",
+ "title": "TukaBench: A Culturally Grounded Jailbreak Benchmark for African Languages",
+ "authors": [
+  "Victor Olalekan Akinode",
+  "Senyu Li",
+  "Wassim Hamidouche",
+  "Syed Waqas Zamir",
+  "Inbal Becker-Reshef",
+  "David Ifeoluwa Adelani"
+ ],
+ "year": 2026,
+ "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+ "source_url": "https://aclanthology.org/2026.emnlp-main.692/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "nya",
+   "name": "Chichewa"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2026.emnlp-main.692/",
+  "fr": "https://talithapapers.com/fr/papers/2026.emnlp-main.692/",
+  "sw": "https://talithapapers.com/sw/papers/2026.emnlp-main.692/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -1,0 +1,88 @@
+{
+ "id": "2026.emnlp-main.1896",
+ "title": "AfriSUD: A Dependency Treebank Collection for Evaluating Models on African Languages",
+ "authors": [
+  "Happy Buzaaba",
+  "Cheikh Mouhamadou Bamba Dione",
+  "David Ifeoluwa Adelani",
+  "Sylvain Kahane",
+  "Bruno Guillaume",
+  "Kim Gerdes",
+  "Shamsuddeen Hassan Muhammad",
+  "Kevin Guan",
+  "Anuoluwapo Aremu",
+  "Naome A Etori",
+  "Utitofon Inyang",
+  "Peter Nabende",
+  "David Sabiiti Bamutura",
+  "Andiswa Bukula",
+  "Idris Akinade",
+  "Chinedu Uchechukwu",
+  "Rooweither Mabuya",
+  "Christiane Fellbaum"
+ ],
+ "year": 2026,
+ "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+ "source_url": "https://aclanthology.org/2026.emnlp-main.1896/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "efi",
+   "name": "Efik"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "nyn",
+   "name": "Nyankole"
+  },
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2026.emnlp-main.1896/",
+  "fr": "https://talithapapers.com/fr/papers/2026.emnlp-main.1896/",
+  "sw": "https://talithapapers.com/sw/papers/2026.emnlp-main.1896/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
