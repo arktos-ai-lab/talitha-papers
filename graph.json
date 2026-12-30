@@ -93,6 +93,12 @@
    "name": "Ghomálá'"
   },
   {
+   "id": "lang:bdm",
+   "type": "language",
+   "iso639_3": "bdm",
+   "name": "Buduma"
+  },
+  {
    "id": "lang:bem",
    "type": "language",
    "iso639_3": "bem",
@@ -297,6 +303,12 @@
    "name": "Gofa"
   },
   {
+   "id": "lang:gux",
+   "type": "language",
+   "iso639_3": "gux",
+   "name": "Gourmanchéma"
+  },
+  {
    "id": "lang:guz",
    "type": "language",
    "iso639_3": "guz",
@@ -361,6 +373,12 @@
    "type": "language",
    "iso639_3": "kam",
    "name": "Kamba"
+  },
+  {
+   "id": "lang:kau",
+   "type": "language",
+   "iso639_3": "kau",
+   "name": "Kanuri"
   },
   {
    "id": "lang:kbp",
@@ -681,6 +699,12 @@
    "name": "Samburu"
   },
   {
+   "id": "lang:shi",
+   "type": "language",
+   "iso639_3": "shi",
+   "name": "Tachelhit"
+  },
+  {
    "id": "lang:sid",
    "type": "language",
    "iso639_3": "sid",
@@ -739,6 +763,12 @@
    "type": "language",
    "iso639_3": "tan",
    "name": "Tangale"
+  },
+  {
+   "id": "lang:taq",
+   "type": "language",
+   "iso639_3": "taq",
+   "name": "Tamasheq"
   },
   {
    "id": "lang:teo",
@@ -6018,6 +6048,244 @@
    "authors": "Elton Tshisi, Janelize Morelli",
    "licence": "cc-by-sa-4.0",
    "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/7710",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.109",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.109",
+   "title": "MzansiText and MzansiLM: An Open Corpus and Decoder-Only Language Model for South African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Anri M. Lombard, Simbarashe Mawere, Temi Aina, Ethan Wolff, Sbonelo Gumede, Elan Novick, Francois Meyer, Jan Buys",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.109/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.115",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.115",
+   "title": "Uhura: A Benchmark for Evaluating Scientific Question Answering and Truthfulness in Low-Resource African Languages",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Edward Thomas Bayes, Israel Abebe Azime, Jesujoba Alabi, Jonas Kgomo, Tyna Eloundou, Elizabeth Proehl, Kai Chen, Imaan Khadir, Naome A. Etori, Shamsuddeen Hassan Muhammad, Choice Mpanza, Igneciah Pocia IP Thete, Dietrich Klakow, David Ifeoluwa Adelani",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.115/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.153",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.153",
+   "title": "DATASHI: A Parallel English–Tashlhiyt Corpus for Orthography Normalization and Low-Resource Language Processing.",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Nasser-Eddine Monir, Zakaria Baou",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.153/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.18",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.18",
+   "title": "AfriStereo: A Culturally Grounded Dataset for Evaluating Stereotypical Bias in Large Language Models",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Yann Le Beux, Oluchi Audu, Oche David Ankeli, Dhananjay Balakrishnan, Melissah Weya, Marie Daniella Ralaiarinosy, Ignatius Ezeani",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.18/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.234",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.234",
+   "title": "Mining Naturally Romanized Seed Corpora without Romanizations",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Adrian Benton, Alexander Gutkin, Christo Kirov, Brian Roark",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.234/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.237",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.237",
+   "title": "Sentiment Analysis and Language Models for Kwanyama",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Ndapa Nakashole",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.237/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.253",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.253",
+   "title": "A Dataset of Wolof Ajami Manuscripts for HTR and OCR",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Oreen Yousuf, Elhadji Djibril Diagne, Christian Høgel, Beata Megyesi, Joakim Nivre",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.253/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.299",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.299",
+   "title": "Adja-French Parallel Corpus: A New Resource for Machine Translation of a West African Under-Resourced Language",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Josue Frejus Godeme, Rolando Coto-Solano",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.299/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.383",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.383",
+   "title": "KinyCOMET: Automatic Evaluation of Machine Translation Systems for Kinyarwanda–English",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Prince Chris Mazimpaka, Jan Nehring, Samuel Rutunda, Cristina España-Bonet",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.383/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.40",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.40",
+   "title": "Are LLMs Good Text Diacritizers? An Arabic and Yoruba Case Study",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Hawau Olamide Toyin, Samar Mohamed Magdy, Hanan Aldarmaki",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.40/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.460",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.460",
+   "title": "SALAN: A Massive ASR Dataset for the Languages of Niger",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Mamadou K. Keita, Christopher M. Homan, Emily Prud’hommeaux, Abdoulaye Sako, Seydou Diallo",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.460/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.567",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.567",
+   "title": "YoNER: A New Yorùbá Multi-domain Named Entity Recognition Dataset",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Peace Busola Falola, Jesujoba Alabi, Solomon O. Akinola, Folashade T. Ogunajo, Emmanuel Oluwadunsin Alabi, David Ifeoluwa Adelani",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.567/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.627",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.627",
+   "title": "Amharic DBpedia Chapter: A Knowledge Graph for a Low-Resource Language",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "HIzkiel Mitiku Alemayehu, Tilahun Abedissa Taffa, Meti Adane Bayissa, Andargachew Asfaw Zewge, Hamada Zahera, Ricardo Usbeck, Axel-Cyrille Ngonga Ngomo",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.627/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.639",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.639",
+   "title": "Enhancing Multi-Label Emotion Analysis and Corresponding Intensities for Ethiopian Languages",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Tadesse Destaw Belay, Dawit Ketema Gete, Abinew Ali Ayele, Olga Kolesnikova, Iqra Ameer, Grigori Sidorov, Seid Muhie Yimam",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.639/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.643",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.643",
+   "title": "Surfacing Subtle Stereotypes: A Multilingual, Debate-Oriented Evaluation of Modern LLMs",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Muhammed Yahia Gaffar Saeed, Muhammad Abdul-Mageed, Shady Shehata",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.643/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.792",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.792",
+   "title": "Dynamic Layer Selection for Efficient Tone Recognition in Self-Supervised Speech Models",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Saint Germes B. BENGONO OBIANG, Norbert TSOPZE, Paulin MELATAGIA YONTA",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.792/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2026.lrec-1.812",
+   "type": "paper",
+   "paper_id": "2026.lrec-1.812",
+   "title": "LGSE: Lexically Grounded Subword Embedding Initialization for Low-Resource Language Adaptation",
+   "year": 2026,
+   "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+   "authors": "Hailay Kidu Teklehaymanot, Dren Fazlija, Wolfgang Nejdl",
+   "licence": "cc-by-nc-4.0",
+   "source_url": "https://aclanthology.org/2026.lrec-1.812/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -39229,6 +39497,221 @@
   {
    "source": "paper:2026.jdhasa.7708",
    "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:nbl",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:ssw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:tsn",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:tso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:ven",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.109",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.115",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.153",
+   "target": "lang:shi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.234",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.234",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.237",
+   "target": "lang:kua",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.253",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.299",
+   "target": "lang:ajg",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.383",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.40",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:bdm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:dje",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:ful",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:gux",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:kau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.460",
+   "target": "lang:taq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.567",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.627",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.639",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.639",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.639",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.639",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.643",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.643",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.792",
+   "target": "lang:ybb",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.792",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.812",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2026.lrec-1.812",
+   "target": "lang:tir",
    "type": "studies_language"
   },
   {

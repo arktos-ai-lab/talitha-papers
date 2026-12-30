@@ -1,0 +1,74 @@
+{
+ "id": "2026.lrec-1.115",
+ "title": "Uhura: A Benchmark for Evaluating Scientific Question Answering and Truthfulness in Low-Resource African Languages",
+ "authors": [
+  "Edward Thomas Bayes",
+  "Israel Abebe Azime",
+  "Jesujoba Alabi",
+  "Jonas Kgomo",
+  "Tyna Eloundou",
+  "Elizabeth Proehl",
+  "Kai Chen",
+  "Imaan Khadir",
+  "Naome A. Etori",
+  "Shamsuddeen Hassan Muhammad",
+  "Choice Mpanza",
+  "Igneciah Pocia IP Thete",
+  "Dietrich Klakow",
+  "David Ifeoluwa Adelani"
+ ],
+ "year": 2026,
+ "venue": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+ "source_url": "https://aclanthology.org/2026.lrec-1.115/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-nc-4.0",
+  "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [
+  "2026.findings-eacl.179"
+ ],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2026.lrec-1.115/",
+  "fr": "https://talithapapers.com/fr/papers/2026.lrec-1.115/",
+  "sw": "https://talithapapers.com/sw/papers/2026.lrec-1.115/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}
