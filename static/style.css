@@ -1,3 +1,27 @@
+/* networks of papers and authors: one hue; a click or a topic dims the rest */
+.net h2 { font-size: 24px; margin: 0 0 8px; }
+.net > p { max-width: 720px; margin: 0 0 16px; }
+.netfind { width: 100%; max-width: 360px; font: inherit; font-size: 15px; padding: 9px 14px; margin: 14px 0 0; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); }
+.net .mapbox { overflow-x: auto; }
+.netwrap { position: relative; }
+.all { fill: none; stroke: var(--text-2); stroke-opacity: .35; stroke-width: 1; }
+#authors .all { stroke-opacity: .16; }
+.net .picked .all { stroke-opacity: .08; }
+.net .lines line { stroke: var(--accent); stroke-opacity: .7; stroke-width: 1.5; }
+.net .dot { stroke-width: 1.5; }
+.net .dots a.dim .dot { opacity: .15; }
+.net .codes text { font-size: 14px; stroke: var(--bg-alt); }
+.net .codes text.dim { opacity: .12; }
+.net .tip { max-width: 320px; width: max-content; white-space: normal; }
+.net .tip.under { transform: translate(-50%, 16px); }
+.net .mapside { max-height: 620px; overflow-y: auto; }
+.net .mapside h3 { font-size: 19px; line-height: 1.3; }
+.net .mapside li button { font: inherit; text-align: left; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+.net .mapside li button:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .netwrap { width: 760px; }
+  .net .mapside { max-height: none; }
+}
 [hidden] { display: none !important; }   /* the filters hide list items that have display: flex */
 
 :root {

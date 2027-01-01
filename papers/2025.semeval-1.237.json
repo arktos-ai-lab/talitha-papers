@@ -1,0 +1,94 @@
+{
+ "id": "2025.semeval-1.237",
+ "title": "NTA at SemEval-2025 Task 11: Enhanced Multilingual Textual Multi-label Emotion Detection via Integrated Augmentation Learning",
+ "authors": [
+  "Nguyen Pham Hoang Le",
+  "An Nguyen Tran Khuong",
+  "Tram Nguyen Thi Ngoc",
+  "Thin Dang Van"
+ ],
+ "year": 2025,
+ "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+ "source_url": "https://aclanthology.org/2025.semeval-1.237/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "arq",
+   "name": "Algerian Arabic"
+  },
+  {
+   "iso639_3": "ary",
+   "name": "Moroccan Arabic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "vmw",
+   "name": "Makhuwa"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2025.semeval-1.237/",
+  "fr": "https://talithapapers.com/fr/papers/2025.semeval-1.237/",
+  "sw": "https://talithapapers.com/sw/papers/2025.semeval-1.237/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

@@ -741,6 +741,12 @@
    "name": "Siswati"
   },
   {
+   "id": "lang:stv",
+   "type": "language",
+   "iso639_3": "stv",
+   "name": "Silt'e"
+  },
+  {
    "id": "lang:suk",
    "type": "language",
    "iso639_3": "suk",
@@ -2730,6 +2736,230 @@
    "authors": "Kólá Túbòsún",
    "licence": "cc-by-4.0",
    "source_url": "https://arxiv.org/abs/2609.33734",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.11",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.11",
+   "title": "Better Quality Pre-training Data and T5 Models for African Languages",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Akintunde Oladipo, Mofetoluwa Adeyemi, Orevaoghene Ahia, Abraham Toluwalase Owodunni, Odunayo Ogundepo, David Ifeoluwa Adelani, Jimmy Lin",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.11/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.237",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.237",
+   "title": "COVID-19 Vaccine Misinformation in Middle Income Countries",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Jongin Kim, Byeo Rhee Bak, Aditya Agrawal, Jiaxi Wu, Veronika Wirtz, Traci Hong, Derry Wijaya",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.237/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.282",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.282",
+   "title": "GradSim: Gradient-Based Language Grouping for Effective Multilingual Training",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Mingyang Wang, Heike Adel, Lukas Lange, Jannik Strötgen, Hinrich Schuetze",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.282/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.462",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.462",
+   "title": "Somali Information Retrieval Corpus: Bridging the Gap between Query Translation and Dedicated Language Resources",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Abdisalam Badel, Ting Zhong, Wenxin Tai, Fan Zhou",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.462/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.616",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.616",
+   "title": "MULTITuDE: Large-Scale Multilingual Machine-Generated Text Detection Benchmark",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Dominik Macko, Robert Moro, Adaku Uchendu, Jason Lucas, Michiharu Yamashita, Matúš Pikuliak, Ivan Srba, Thai Le, Dongwon Lee, Jakub Simko, Maria Bielikova",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.616/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.813",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.813",
+   "title": "XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Davis Liang, Hila Gonen, Yuning Mao, Rui Hou, Naman Goyal, Marjan Ghazvininejad, Luke Zettlemoyer, Madian Khabsa",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.813/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.862",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.862",
+   "title": "AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Abinew Ali Ayele, Nedjma Ousidhoum, David Ifeoluwa Adelani, Seid Muhie Yimam, Ibrahim Sa'id Ahmad, Meriem Beloucif, Saif M. Mohammad, Sebastian Ruder, Oumaima Hourrane, Pavel Brazdil, Alipio Jorge, Felermino Dário Mário António Ali, Davis David, Salomey Osei, Bello Shehu Bello, Falalu Ibrahim, Tajuddeen Gwadabe, Samuel Rutunda, Tadesse Belay, Wendimu Baye Messelle, Hailu Beshada Balcha, Sisay Adugna Chala, Hagos Tesfahun Gebremichael, Bernard Opoku, Stephen Arthur",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.862/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.emnlp-main.895",
+   "type": "paper",
+   "paper_id": "2023.emnlp-main.895",
+   "title": "LIMIT: Language Identification, Misidentification, and Translation using Hierarchical Models in 350+ Languages",
+   "year": 2023,
+   "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "authors": "Milind Agarwal, Md Mahfuz Ibn Alam, Antonios Anastasopoulos",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.emnlp-main.895/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.1015",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.1015",
+   "title": "T-Projection: High Quality Annotation Projection for Sequence Labeling Tasks",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Iker García-Ferrero, Rodrigo Agerri, German Rigau",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.1015/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.118",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.118",
+   "title": "TaTA: A Multilingual Table-to-Text Dataset for African Languages",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Sebastian Gehrmann, Sebastian Ruder, Vitaly Nikolaev, Jan Botha, Michael Chavinda, Ankur Parikh, Clara Rivera",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.118/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.175",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.175",
+   "title": "In What Languages are Generative Language Models the Most Formal? Analyzing Formality Distribution across Languages",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Asım Ersoy, Gerson Vizcarra, Tahsin Mayeesha, Benjamin Muller",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.175/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.271",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.271",
+   "title": "Evaluating Emotion Arcs Across Languages: Bridging the Global Divide in Sentiment Analysis",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Daniela Teodorescu, Saif Mohammad",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.271/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.465",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.465",
+   "title": "‘Person’ == Light-skinned, Western Man, and Sexualization of Women of Color: Stereotypes in Stable Diffusion",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Sourojit Ghosh, Aylin Caliskan",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.465/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.788",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.788",
+   "title": "Do “English” Named Entity Recognizers Work Well on Global Englishes?",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Alexander Shan, John Bauer, Riley Carlson, Christopher Manning",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.788/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.941",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.941",
+   "title": "Arabic Mini-ClimateGPT : A Climate Change and Sustainability Tailored Arabic LLM",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Sahal Shaji Mullappilly, Abdelrahman Shaker, Omkar Thawakar, Hisham Cholakkal, Rao Muhammad Anwer, Salman Khan, Fahad Khan",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.941/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2023.findings-emnlp.997",
+   "type": "paper",
+   "paper_id": "2023.findings-emnlp.997",
+   "title": "AfriQA: Cross-lingual Open-Retrieval Question Answering for African Languages",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+   "authors": "Odunayo Ogundepo, Tajuddeen R. Gwadabe, Clara E. Rivera, Jonathan H. Clark, Sebastian Ruder, David Ifeoluwa Adelani, Bonaventure F. P. Dossou, Abdou Aziz Diop, Claytone Sikasote, Gilles Hacheme, Happy Buzaaba, Ignatius Ezeani, Rooweither Mabuya, Salomey Osei, Chris Emezue, Albert Njoroge Kahira, Shamsuddeen Hassan Muhammad, Akintunde Oladipo, Abraham Toluwase Owodunni, Atnafu Lambebo Tonja, Iyanuoluwa Shode, Akari Asai, Tunde Oluwaseyi Ajayi, Clemencia Siro, Steven Arthur, Mofetoluwa Adeyemi, Orevaoghene Ahia, Anuoluwapo Aremu, Oyinkansola Awosan, Chiamaka Chukwuneke, Bernard Opoku, Awokoya Ayodele, Verrah Otiende, Christine Mwase, Boyd Sinkala, Andre Niyongabo Rubungo, Daniel A. Ajisafe, Emeka Felix Onwuegbuzia, Habib Mbow, Emile Niyomutabazi, Eunice Mukonde, Falalu Ibrahim Lawan, Ibrahim Said Ahmad, Jesujoba O. Alabi, Martin Namukombo, Mbonu Chinedu, Mofya Phiri, Neo Putini, Ndumiso Mngoma, Priscilla A. Amouk, Ruqayya Nasir Iro, Sonia Adhiambo",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2023.findings-emnlp.997/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -4816,6 +5046,188 @@
    "authors": "Muzi Matfunjwa",
    "licence": "cc-by-sa-4.0",
    "source_url": "https://upjournals.up.ac.za/index.php/dhasa/article/view/6749",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.113",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.113",
+   "title": "Tue-JMS at SemEval-2025 Task 11: KReLax: An Ensemble-Based Approach for Multilingual Emotion Detection and Addressing Data Imbalance",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Jingyu Han, Megan Horikawa, Suvi Lehtosalo",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.113/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.121",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.121",
+   "title": "Trans-Sent at SemEval-2025 Task 11: Text-based Multi-label Emotion Detection using Pre-Trained BERT Transformer Models",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Zafar Sarif, Md Sharib Akhtar, Abhishek Das, Dipankar Das",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.121/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.185",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.185",
+   "title": "Amado at SemEval-2025 Task 11: Multi-label Emotion Detection in Amharic and English Data",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Girma Yohannis Bade, Olga Kolesnikova, José Luis Oropeza, Grigori Sidorov, Mesay Gemeda Yigezu",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.185/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.196",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.196",
+   "title": "Tewodros at SemEval-2025 Task 11: Multilingual Emotion Intensity Detection using Small Language Models",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Mikiyas Eyasu, Wendmnew Sitot Abebaw, Nida Hafeez, Fatima Uroosa, Tewodros Achamaleh Bizuneh, Grigori Sidorov, Alexander Gelbukh",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.196/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.207",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.207",
+   "title": "UoB-NLP at SemEval-2025 Task 11: Leveraging Adapters for Multilingual and Cross-Lingual Emotion Detection",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Frances Adriana Laureano De Leon, Yixiao Wang, Yue Feng, Mark Lee",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.207/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.212",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.212",
+   "title": "CIC-IPN at SemEval-2025 Task 11: Transformer-Based Approach to Multi-Class Emotion Detection",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Tolulope Abiola, Olumide Ebenezer Ojo, Grigori Sidorov, Olga Kolesnikova, Hiram Calvo",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.212/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.235",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.235",
+   "title": "McGill-NLP at SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Vivek Verma, David Ifeoluwa Adelani",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.235/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.237",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.237",
+   "title": "NTA at SemEval-2025 Task 11: Enhanced Multilingual Textual Multi-label Emotion Detection via Integrated Augmentation Learning",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Nguyen Pham Hoang Le, An Nguyen Tran Khuong, Tram Nguyen Thi Ngoc, Thin Dang Van",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.237/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.253",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.253",
+   "title": "UB_Tel-U at SemEval-2025 Task 11: Emotions Without Borders - A Unified Framework for Multilingual Classification Using Augmentation and Ensemble",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Tirana Noor Fatyanosa, Putra Pandu Adikara, Rochmanu Purnomohadi Erfitra, Muhammad Rajendra Alkautsar Dikna, Sari Dewi Budiwati, Cahyana",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.253/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.261",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.261",
+   "title": "HausaNLP at SemEval-2025 Task 11: Advancing Hausa Text-based Emotion Detection",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Sani Abdullahi Sani, Salim Abubakar, Falalu Ibrahim Lawan, Abdulhamid Abubakar, Maryam Bala",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.261/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.71",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.71",
+   "title": "YNWA_PZ at SemEval-2025 Task 11: Multilingual Multi-Label Emotion Classification",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Mohammad Sadegh Poulaei, Mohammad Erfan Zare, Mohammad Reza Mohammadi, Sauleh Eetemadi",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.71/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.8",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.8",
+   "title": "Domain_adaptation at SemEval-2025 Task 11: Adversarial Domain Adaptation for Text-based Emotion Recognition",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Mikhail Lepekhin, Serge Sharoff",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.8/",
+   "openalex": "",
+   "match_method": "",
+   "match_confidence": 0
+  },
+  {
+   "id": "paper:2025.semeval-1.93",
+   "type": "paper",
+   "paper_id": "2025.semeval-1.93",
+   "title": "LATE-GIL-NLP at SemEval-2025 Task 11: Multi-Language Emotion Detection and Intensity Classification Using Transformer Models with Optimized Loss Functions for Imbalanced Data",
+   "year": 2025,
+   "venue": "Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)",
+   "authors": "Jesús Vázquez-Osorio, Helena Gómez-Adorno, Gerardo Sierra, Vladimir Sierra-Casiano, Diana Canchola-Hernández, José Tovar-Cortés, Roberto Solís-Vilchis, Gabriel Salazar",
+   "licence": "cc-by-4.0",
+   "source_url": "https://aclanthology.org/2025.semeval-1.93/",
    "openalex": "",
    "match_method": "",
    "match_confidence": 0
@@ -36215,6 +36627,581 @@
    "type": "studies_language"
   },
   {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:bem",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:lin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:mlg",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:nya",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:run",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:sot",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.11",
+   "target": "paper:2021.africanlp-arxiv.2103-12028",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:tso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.282",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.462",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:luo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.813",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:tso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.862",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:ful",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:kam",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:lin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:lug",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:luo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:nso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:nya",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:ssw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:stv",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:tsn",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:tso",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:umb",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.emnlp-main.895",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:nya",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:sna",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.1015",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.118",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.118",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.118",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.118",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.118",
+   "target": "paper:2021.africanlp-arxiv.2103-11811",
+   "type": "cites"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.271",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:bem",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:fon",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:twi",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:wol",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2023.findings-emnlp.997",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
    "source": "paper:2023.lexikos.1798",
    "target": "lang:swa",
    "type": "studies_language"
@@ -37642,6 +38629,531 @@
   {
    "source": "paper:2025.rail-jdhasa.6749",
    "target": "lang:ssw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.113",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.121",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.185",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.196",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.207",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.212",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.235",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.237",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.253",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.261",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:xho",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:yor",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.71",
+   "target": "lang:zul",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.8",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.8",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.8",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:afr",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:amh",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:arq",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:ary",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:hau",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:ibo",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:kin",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:orm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:pcm",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:som",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:swa",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:tir",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:vmw",
+   "type": "studies_language"
+  },
+  {
+   "source": "paper:2025.semeval-1.93",
+   "target": "lang:yor",
    "type": "studies_language"
   },
   {

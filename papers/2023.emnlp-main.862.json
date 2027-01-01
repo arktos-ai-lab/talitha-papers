@@ -1,0 +1,113 @@
+{
+ "id": "2023.emnlp-main.862",
+ "title": "AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages",
+ "authors": [
+  "Shamsuddeen Hassan Muhammad",
+  "Idris Abdulmumin",
+  "Abinew Ali Ayele",
+  "Nedjma Ousidhoum",
+  "David Ifeoluwa Adelani",
+  "Seid Muhie Yimam",
+  "Ibrahim Sa'id Ahmad",
+  "Meriem Beloucif",
+  "Saif M. Mohammad",
+  "Sebastian Ruder",
+  "Oumaima Hourrane",
+  "Pavel Brazdil",
+  "Alipio Jorge",
+  "Felermino Dário Mário António Ali",
+  "Davis David",
+  "Salomey Osei",
+  "Bello Shehu Bello",
+  "Falalu Ibrahim",
+  "Tajuddeen Gwadabe",
+  "Samuel Rutunda",
+  "Tadesse Belay",
+  "Wendimu Baye Messelle",
+  "Hailu Beshada Balcha",
+  "Sisay Adugna Chala",
+  "Hagos Tesfahun Gebremichael",
+  "Bernard Opoku",
+  "Stephen Arthur"
+ ],
+ "year": 2023,
+ "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+ "source_url": "https://aclanthology.org/2023.emnlp-main.862/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "arq",
+   "name": "Algerian Arabic"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "twi",
+   "name": "Twi"
+  },
+  {
+   "iso639_3": "tso",
+   "name": "Xitsonga"
+  },
+  {
+   "iso639_3": "ary",
+   "name": "Moroccan Arabic"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "pcm",
+   "name": "Nigerian Pidgin"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2023.emnlp-main.862/",
+  "fr": "https://talithapapers.com/fr/papers/2023.emnlp-main.862/",
+  "sw": "https://talithapapers.com/sw/papers/2023.emnlp-main.862/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

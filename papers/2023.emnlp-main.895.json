@@ -1,0 +1,144 @@
+{
+ "id": "2023.emnlp-main.895",
+ "title": "LIMIT: Language Identification, Misidentification, and Translation using Hierarchical Models in 350+ Languages",
+ "authors": [
+  "Milind Agarwal",
+  "Md Mahfuz Ibn Alam",
+  "Antonios Anastasopoulos"
+ ],
+ "year": 2023,
+ "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+ "source_url": "https://aclanthology.org/2023.emnlp-main.895/",
+ "doi": "",
+ "arxiv_id": "",
+ "openalex_id": "",
+ "original_language": "en",
+ "languages_studied": [
+  {
+   "iso639_3": "afr",
+   "name": "Afrikaans"
+  },
+  {
+   "iso639_3": "amh",
+   "name": "Amharic"
+  },
+  {
+   "iso639_3": "hau",
+   "name": "Hausa"
+  },
+  {
+   "iso639_3": "orm",
+   "name": "Oromo"
+  },
+  {
+   "iso639_3": "som",
+   "name": "Somali"
+  },
+  {
+   "iso639_3": "luo",
+   "name": "Dholuo"
+  },
+  {
+   "iso639_3": "wol",
+   "name": "Wolof"
+  },
+  {
+   "iso639_3": "ful",
+   "name": "Fulfulde"
+  },
+  {
+   "iso639_3": "ibo",
+   "name": "Igbo"
+  },
+  {
+   "iso639_3": "yor",
+   "name": "Yoruba"
+  },
+  {
+   "iso639_3": "lin",
+   "name": "Lingala"
+  },
+  {
+   "iso639_3": "sna",
+   "name": "Shona"
+  },
+  {
+   "iso639_3": "nya",
+   "name": "Chichewa"
+  },
+  {
+   "iso639_3": "umb",
+   "name": "Umbundu"
+  },
+  {
+   "iso639_3": "tsn",
+   "name": "Setswana"
+  },
+  {
+   "iso639_3": "nso",
+   "name": "Sepedi"
+  },
+  {
+   "iso639_3": "zul",
+   "name": "Zulu"
+  },
+  {
+   "iso639_3": "xho",
+   "name": "Xhosa"
+  },
+  {
+   "iso639_3": "ssw",
+   "name": "Siswati"
+  },
+  {
+   "iso639_3": "tso",
+   "name": "Xitsonga"
+  },
+  {
+   "iso639_3": "kam",
+   "name": "Kamba"
+  },
+  {
+   "iso639_3": "swa",
+   "name": "Swahili"
+  },
+  {
+   "iso639_3": "kin",
+   "name": "Kinyarwanda"
+  },
+  {
+   "iso639_3": "lug",
+   "name": "Luganda"
+  },
+  {
+   "iso639_3": "tir",
+   "name": "Tigrinya"
+  },
+  {
+   "iso639_3": "stv",
+   "name": "Silt'e"
+  }
+ ],
+ "licence": {
+  "id": "cc-by-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "references": [],
+ "cited_by_internal": [
+  "2024.rail-1.6",
+  "2026.findings-emnlp.1308"
+ ],
+ "cited_by_count_openalex": 0,
+ "graph_license": "OpenAlex data, CC0 1.0 (https://openalex.org, https://creativecommons.org/publicdomain/zero/1.0/)",
+ "pages": {
+  "en": "https://talithapapers.com/en/papers/2023.emnlp-main.895/",
+  "fr": "https://talithapapers.com/fr/papers/2023.emnlp-main.895/",
+  "sw": "https://talithapapers.com/sw/papers/2023.emnlp-main.895/"
+ },
+ "translation_languages": [
+  "fr",
+  "sw"
+ ],
+ "text_licence_note": "The text of the paper and of its translations is under the paper's own licence (see 'licence'); the site design is not licensed for reuse."
+}

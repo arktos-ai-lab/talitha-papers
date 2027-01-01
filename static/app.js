@@ -83,7 +83,7 @@
   }
 
   // Map of languages: tooltip, task filter, and the citation lines and papers of the language clicked.
-  var box = document.querySelector('.langmap');
+  var box = document.querySelector('.langmap:not(.net)');
   if (box) {
     var D = JSON.parse(document.getElementById('mapdata').textContent), T = D.ui, task = '', on = '';
     var svg = box.querySelector('svg'), lines = box.querySelector('.lines'), tip = box.querySelector('.tip');
@@ -165,4 +165,103 @@
       });
     });
   }
+
+  // Networks: tooltip, search, topic buttons, and the links of the dot that was clicked.
+  document.querySelectorAll('.net').forEach(function (net) {
+    var N = JSON.parse(net.querySelector('script').textContent), ids = Object.keys(N.nodes), ui = N.ui, paper = N.kind === 'paper';
+    var svg = net.querySelector('svg'), lines = net.querySelector('.lines'), tip = net.querySelector('.tip'), find = net.querySelector('.netfind');
+    var side = net.querySelector('.mapside'), idle = side.innerHTML, task = '', on = '', dots = {};
+    var out = {}, back = {};                          // out: cited by this paper / co-authors; back: papers that cite it
+    ids.forEach(function (i) { out[i] = []; back[i] = []; });
+    N.links.forEach(function (l) { out[l[0]].push(l[1]); (paper ? back : out)[l[1]].push(l[0]); });
+    net.querySelectorAll('.dots a').forEach(function (a) { dots[a.dataset.id] = a; });
+    var fold = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var el = function (to, tag, text, cls) {
+      var e = document.createElement(tag);
+      if (text) e.textContent = text;
+      if (cls) e.className = cls;
+      return to.appendChild(e);
+    };
+    var small = function (i) { var v = N.nodes[i]; return paper ? v.s : v.n === 1 ? ui.one : ui.n.replace('{n}', v.n); };
+    var list = function (head, keys) {
+      if (!keys.length) return;
+      if (head) el(side, 'h4', head + ' (' + keys.length + ')');
+      var ul = el(side, 'ul');
+      keys.slice().sort(function (a, b) { return N.nodes[a].t.localeCompare(N.nodes[b].t); }).forEach(function (i) {
+        var li = el(ul, 'li'), b = el(li, 'button', N.nodes[i].t);
+        b.type = 'button';
+        b.addEventListener('click', function () { pick(i); });
+        el(li, 'span', ' ' + small(i), 'm');
+      });
+    };
+    var names = function () {
+      net.querySelectorAll('.codes text').forEach(function (t) { t.classList.toggle('dim', dots[t.dataset.id].classList.contains('dim')); });
+    };
+    var paint = function () {
+      var near = on ? out[on].concat(back[on]) : [];
+      ids.forEach(function (i) {
+        var off = on ? i !== on && near.indexOf(i) < 0 : task && N.nodes[i].k.indexOf(task) < 0;
+        dots[i].classList.toggle('dim', !!off);
+        dots[i].classList.toggle('on', i === on);
+      });
+      names();
+      lines.textContent = '';
+      near.forEach(function (i) {
+        var a = N.nodes[on], b = N.nodes[i], l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        l.setAttribute('x1', a.x); l.setAttribute('y1', a.y); l.setAttribute('x2', b.x); l.setAttribute('y2', b.y);
+        lines.appendChild(l);
+      });
+      svg.classList.toggle('picked', !!on);
+    };
+    var pick = function (i) {
+      on = on === i ? '' : i;
+      paint();
+      if (!on) { side.innerHTML = idle; return; }
+      side.textContent = '';
+      el(side, 'h3', N.nodes[on].t);
+      el(side, 'p', small(on), 'hint');
+      el(side, 'a', ui.open).href = dots[on].getAttribute('href');
+      if (paper) { list(ui.cites, out[on]); list(ui.cited, back[on]); } else list(ui.together, out[on]);
+      if (matchMedia('(max-width: 760px)').matches) side.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    };
+    ids.forEach(function (i) {
+      var a = dots[i];
+      a.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        find.value = '';
+        pick(i);
+      });
+      var show = function () {
+        var k = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width, x = N.nodes[i].x * k;
+        tip.textContent = N.nodes[i].t;
+        tip.hidden = false;
+        var half = tip.offsetWidth / 2;
+        tip.style.left = Math.max(half + 4, Math.min(svg.getBoundingClientRect().width - half - 4, x)) + 'px';
+        tip.style.top = N.nodes[i].y * k + 'px';
+        tip.classList.toggle('under', N.nodes[i].y * k < tip.offsetHeight + 24);
+      };
+      var hide = function () { tip.hidden = true; };
+      a.addEventListener('mouseenter', show); a.addEventListener('focus', show);
+      a.addEventListener('mouseleave', hide); a.addEventListener('blur', hide);
+    });
+    find.addEventListener('input', function () {
+      var words = fold(find.value).split(/\s+/).filter(Boolean);
+      on = '';
+      paint();
+      if (!words.length) { side.innerHTML = idle; return; }
+      var hits = ids.filter(function (i) { var t = fold(N.nodes[i].t + ' ' + (N.nodes[i].s || '')); return words.every(function (w) { return t.indexOf(w) >= 0; }); });
+      side.textContent = '';
+      if (hits.length) list('', hits.slice(0, 12)); else el(side, 'p', ui.none, 'hint');
+      ids.forEach(function (i) { dots[i].classList.toggle('dim', hits.indexOf(i) < 0); });
+      names();
+    });
+    net.querySelectorAll('.chips button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        task = b.dataset.task; on = ''; find.value = ''; side.innerHTML = idle;
+        net.querySelectorAll('.chips button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        paint();
+      });
+    });
+  });
 })();
